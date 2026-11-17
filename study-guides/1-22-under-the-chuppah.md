@@ -1,7 +1,7 @@
 # Under the Chuppah
 
 BEMA 22 · Session 1
-Source transcript: `transcripts/1-22-under-the-chuppah.md`
+Source transcript: [1-22-under-the-chuppah.md](../transcripts/1-22-under-the-chuppah.md)
 
 ## Key Lessons
 
@@ -116,6 +116,16 @@ Prose: Marty walks the whole wedding sequence and finds each element in the text
 - **John the Baptist as the friend of the bridegroom** who stands at the door and listens, announcing the kingdom "at hand." (cf. https://www.biblegateway.com/passage/?search=John%203%3A29&version=NIV )
 - **The three tests (heart/soul/might, the Shema)** from the immediately prior episodes, carried in as the courtship before the wedding.
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Exodus 19:1** — [Otzar Midrashim, Midrash on the Ten Commandments 1:16](https://www.sefaria.org/Otzar_Midrashim%2C_Midrash_on_the_Ten_Commandments_1%3A16?lang=bi): Why not give the Torah the moment Israel left Egypt? God says, "I will do good for them first." He fed them, gave them water and protected them, then offered the covenant. The rescue comes before the commandments, as at a wedding.
+- **Exodus 19:18** — [Mekhilta DeRabbi Yishmael, Tractate Bachodesh 4:1](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Bachodesh_4%3A1?lang=bi): "The whole of Mount Sinai smoked" because the LORD came down "in fire." The Torah is fire: given from fire and like fire, it burns those who come too close and warms those who keep the right distance.
+- **Exodus 19:18** — [Bamidbar Rabbah 1:7](https://www.sefaria.org/Bamidbar_Rabbah_1%3A7?lang=bi): The Torah was given with fire, with water and in the wilderness. Like these, it is free to all who come. The wilderness setting means no one owns Sinai, and the covenant is offered to anyone willing to come.
+- **Exodus 19:5** — [Midrash Tanchuma, Vayeshev 1:6](https://www.sefaria.org/Midrash_Tanchuma%2C_Vayeshev_1%3A6?lang=bi): God calls Israel his portion, his inheritance and his "treasured possession" (*segulah*, 19:5). The midrash collects the terms of endearment God uses for his partner, the language of the betrothal at Sinai.
+- **Exodus 19:11** — [Mekhilta DeRabbi Yishmael, Tractate Bachodesh 3:7](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Bachodesh_3%3A7?lang=bi): "The LORD will come down on Mount Sinai in the sight of all the people" is counted as one of the ten times God "descends" in the Torah. At Sinai God comes down to meet his people, not only to give orders.
+
 ## Discussion Questions
 
 1. Marty insists Sinai is a wedding, not a courtroom. How does hearing the Ten Commandments as *marriage vows* ("I am your husband... be satisfied with what we have together") change the way you relate to God's commands?
@@ -126,7 +136,7 @@ Prose: Marty walks the whole wedding sequence and finds each element in the text
 
 ## Sources
 
-- Transcript: `1-22-under-the-chuppah.md`
+- Transcript: [1-22-under-the-chuppah.md](../transcripts/1-22-under-the-chuppah.md)
 - Exodus 19:5-6 — https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV
 - Exodus 19:10 — https://www.biblegateway.com/passage/?search=Exodus%2019%3A10&version=NIV
 - Exodus 19:16-19 — https://www.biblegateway.com/passage/?search=Exodus%2019%3A16-19&version=NIV

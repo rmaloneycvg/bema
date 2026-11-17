@@ -1,7 +1,7 @@
 # Introductory Lesson
 
 BEMA 0 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-00-introductory-lesson.md`
+Source transcript: [1-0-introductory-lesson.md](../transcripts/1-0-introductory-lesson.md)
 
 > This is the anchor episode for the entire BEMA interpretive approach. It is a **context episode** (no single book of the Bible), so instead of narrative tensions in a text, the whole episode lays out the **East/West interpretive lens** that every later guide tags against. Treat this guide as the reference key for the lens. Session 1's overarching arc is **partnership** — recovering the Bible's own (Eastern/Hebraic) terms so we can hear what God has always been inviting humanity into.
 
@@ -91,6 +91,6 @@ A context episode with no single text, so there are no in-text "doesn't-make-sen
 
 ## Sources
 
-- Transcript: `1-00-introductory-lesson.md`
+- Transcript: [1-0-introductory-lesson.md](../transcripts/1-0-introductory-lesson.md)
 - "Written for us, not to us"; the Super Bowl analogy; the NT-language whole-canon claim; the rabbi/student and "dancing" stories (via Ray Vander Laan): general references in the episode, not pinned to a specific passage.
 - Genesis (opening quoted by Brent, "In the beginning, God created"): https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV

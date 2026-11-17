@@ -2,6 +2,8 @@
 
 BEMA 86 · Session 3
 
+Study guide: [3-86-luke-ordered.md](../study-guides/3-86-luke-ordered.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -174,7 +176,7 @@ Luke
 ## Other Book References and Recommendations
 
 - Luke 1:1-4 (the prologue to "most excellent Theophilus")
-- M. D. Goulder, *The Evangelists' Calendar* — the theory that Luke is a synagogue companion-reading keyed to the parashah/haftarah cycle (out of print and expensive; try a library)
-- Kenneth Bailey, *Poet & Peasant* and *Through Peasant Eyes* — Luke's chiasms and Eastern literary artistry
+- M. D. Goulder, *The Evangelists' Calendar* — the theory that Luke is a synagogue companion-reading keyed to the parashah/haftarah cycle (out of print and expensive; try a library) — Buy: *The Evangelists' Calendar* ([Amazon](https://www.amazon.com/s?k=The+Evangelists%27+Calendar+M.+D.+Goulder&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Evangelists%27+Calendar+M.+D.+Goulder))
+- Kenneth Bailey, *Poet & Peasant* and *Through Peasant Eyes* — Luke's chiasms and Eastern literary artistry — Buy: *Poet and Peasant* ([Amazon](https://www.amazon.com/s?k=Poet+and+Peasant+Kenneth+Bailey&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Poet+and+Peasant+Kenneth+Bailey)); *Through Peasant Eyes* ([Amazon](https://www.amazon.com/s?k=Through+Peasant+Eyes+Kenneth+Bailey&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Through+Peasant+Eyes+Kenneth+Bailey))
 - Deuteronomy 18 ("a prophet like Moses") behind Luke's "second Moses" theme
 - The Asclepion (Luke the physician's likely former training) and the hazzanim/synagogue reading cycle

@@ -2,6 +2,8 @@
 
 BEMA 60 · Session 2
 
+Study guide: [2-60-joel-locusts.md](../study-guides/2-60-joel-locusts.md)
+
 ## Speakers
 
 - Brent Billings

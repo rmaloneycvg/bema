@@ -2,6 +2,8 @@
 
 BEMA 125 · Session 3
 
+Study guide: [3-125-are-you-talking-to-me.md](../study-guides/3-125-are-you-talking-to-me.md)
+
 ## Speakers
 
 - Marty Solomon

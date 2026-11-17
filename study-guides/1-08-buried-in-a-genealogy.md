@@ -1,7 +1,7 @@
 # Buried in a Genealogy
 
 BEMA 8 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-08-buried-in-a-genealogy.md`
+Source transcript: [1-8-buried-in-a-genealogy.md](../transcripts/1-8-buried-in-a-genealogy.md)
 Book: Genesis (center texts Genesis 11:27–32; Genesis 20:12)
 Guest: Elle Grover Fricks (BEMA teaching team; Hebrew / ancient Near East)
 
@@ -104,6 +104,13 @@ Prose: Walking the slides, the hosts surface the "problems" (Iscah's dangling me
 - **The preface's failing characters (Adam & Eve, Cain & Abel, Babel).** Explicitly contrasted with Avram as the first to "trust the story." Marty: *"when I think about Cain and Abel... Tower of Babel... what a contrast."*
 - **Forward-pointing nod: women spotlighted in genealogies (Jesus's line).** Elle: *"if we jump way out in the story, we talk about Jesus's genealogy... there are women in his line. And that stands out."* A deliberate "spoiler alert" that this pattern recurs.
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 11:28** — [Bereshit Rabbah 38:13](https://www.sefaria.org/Bereshit_Rabbah_38%3A13?lang=bi): On Haran's death in Ur: Terah sold idols, and while minding the shop young Abraham mocked the customers and smashed the idols. This is the famous story the rabbis tell to fill in Abraham's background, which Genesis 11 leaves unexplained.
+- **Genesis 20:12** — [Bereshit Rabbah 52:11](https://www.sefaria.org/Bereshit_Rabbah_52%3A11?lang=bi): The midrash works through Abraham's defense to Abimelech, "she is indeed my sister, the daughter of my father," and the fear behind it: "there is no fear of God in this place." It takes the family-tree detail seriously instead of treating it as only an excuse.
+
 ## Discussion Questions
 
 1. The rabbis ask *why* God chose Avram; a Calvinist reading says simply "sovereign will." Which answer have you lived with — and what changes if the reason really is "buried in a genealogy" waiting to be discovered?
@@ -115,7 +122,7 @@ Prose: Walking the slides, the hosts surface the "problems" (Iscah's dangling me
 
 ## Sources
 
-- Transcript: `1-08-buried-in-a-genealogy.md`
+- Transcript: [1-8-buried-in-a-genealogy.md](../transcripts/1-8-buried-in-a-genealogy.md)
 - [Genesis 11:27-32 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2011%3A27-32&version=NIV)
 - [Genesis 20:12 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2020%3A12&version=NIV)
 - Referenced resources named in the episode (not web-fetched): Sandra Richter, *Epic of Eden*; Ibn Ezra; Talmud / rabbinic Midrash; Jewish Women's Archive; Rabbi David Fohrman; Code of Hammurabi; 2 Timothy 3:16.

@@ -2,6 +2,8 @@
 
 BEMA 15 · Session 1
 
+Study guide: [1-15-into-the-pit.md](../study-guides/1-15-into-the-pit.md)
+
 ## Speakers
 
 - Brent Billings (co-host)

@@ -1,7 +1,7 @@
 # The Hardest Story in the Bible (for me)
 
 BEMA 34 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-34-the-hardest-story-in-the-bible-for-me.md`
+Source transcript: [2-34-the-hardest-story-in-the-bible-for-me.md](../transcripts/2-34-the-hardest-story-in-the-bible-for-me.md)
 Book: Joshua (Joshua 1:1-18; Joshua 4:1-3; Joshua 11:16-23) — the conquest narrative wrestled with directly
 Co-host: Brent Billings · Host: Marty Solomon · Guest: Elle Grover Fricks (co-host / archaeology)
 
@@ -162,6 +162,14 @@ Strays with no better home above, parked here per the coverage rule:
 - **"Pope on a rope" and the "Best Dad in the World" frame.** Bookshelf-tour gags (plus the mis-identified "idol" statuette) that double as light counter-examples to true standing stones.
 - **"Chazak va'amatz / Bam!" sign-off.** Brent is pressed to bless the listeners with the Hebrew refrain; Marty's "Bam!" closes the episode.
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Joshua 1:8** — [Pirkei DeRabbi Eliezer 16:2](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_16%3A2?lang=bi): "This book of the Torah shall not depart from your mouth; meditate on it day and night" (Josh 1:8) is cited for the teaching that the world stands on Torah. Joshua's conquest is framed first by a call to keep the covenant, not by military strategy.
+- **Joshua 1:18** — [Midrash Tanchuma Buber, Shmini 3:6](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Shmini_3%3A6?lang=bi): "How happy Joshua was!" He defeated kings and divided the land, and the people pledged, "anyone who rebels against your command shall die" (1:18), an honor Moses never received. The midrash still adds a qualification, showing the rabbis' unease with victory as the measure of a leader.
+- **Joshua 1:14** — [Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 1:7](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Vayehi_Beshalach_1%3A7?lang=bi): *Chamushim* ("armed") links Israel leaving Egypt (Exod 13:18) with crossing the Jordan (Josh 1:14). The rabbis connect the Exodus and the conquest through a single word.
+
 ## Discussion Questions
 
 1. Marty keeps the conquest in view rather than yanking it, insisting the brutal stories are "outliers" ("a thousand to three") rather than the lens. Which hard biblical story most tempts *you* to rebuild your whole picture of God around it — and what would it look like to wrestle it without either explaining it away or sleeping easily?
@@ -174,7 +182,7 @@ Strays with no better home above, parked here per the coverage rule:
 
 ## Sources
 
-- Transcript: `2-34-the-hardest-story-in-the-bible-for-me.md`
+- Transcript: [2-34-the-hardest-story-in-the-bible-for-me.md](../transcripts/2-34-the-hardest-story-in-the-bible-for-me.md)
 - [Joshua 1:1-9 ("be strong and courageous"; the commission, NIV)](https://www.biblegateway.com/passage/?search=Joshua%201%3A1-9&version=NIV)
 - [Joshua 4:1-3 (the twelve Jordan stones / standing stones, NIV)](https://www.biblegateway.com/passage/?search=Joshua%204%3A1-3&version=NIV)
 - [Joshua 11:16-23 (conquest summary; proposed chiastic center, NIV)](https://www.biblegateway.com/passage/?search=Joshua%2011%3A16-23&version=NIV)

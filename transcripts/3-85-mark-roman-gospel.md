@@ -2,6 +2,8 @@
 
 BEMA 85 · Session 3
 
+Study guide: [3-85-mark-roman-gospel.md](../study-guides/3-85-mark-roman-gospel.md)
+
 ## Speakers
 
 - Marty Solomon

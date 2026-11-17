@@ -2,6 +2,8 @@
 
 BEMA 37 · Session 2
 
+Study guide: [2-37-a-love-story.md](../study-guides/2-37-a-love-story.md)
+
 ## Speakers
 
 - Brent Billings (co-host)

@@ -2,6 +2,8 @@
 
 BEMA 18 · Session 1
 
+Study guide: [1-18-a-tale-of-two-kingdoms.md](../study-guides/1-18-a-tale-of-two-kingdoms.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -201,7 +203,7 @@ BEMA 18: A Tale of Two Kingdoms (2017) 28 Jun 22 - Initial public release 8 May 
 
 ## Other Book References and Recommendations
 
-- **Ray Vander Laan — _That the World May Know_, Volume 8: "God Heard Their Cry"** (Focus on the Family), lessons 1-3: "How Big Is Our God?", "Israel in Bondage: God Heard Their Cry," and "Finger of God: The Plagues." The episode walks through these three video lessons.
+- **Ray Vander Laan — _That the World May Know_, Volume 8: "God Heard Their Cry"** (Focus on the Family), lessons 1-3: "How Big Is Our God?", "Israel in Bondage: God Heard Their Cry," and "Finger of God: The Plagues." The episode walks through these three video lessons. — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
 - **_National Geographic_** — the study ranking the Nile Delta/Goshen as the most fertile topsoil on earth (~100 feet).
 - **Egyptian creation mythology (Ra / Amun-Ra; the cartouche)** — contrasted with Genesis; Pharaoh as the priest-king who maintains order in the "vault."
 - **Rabbi David Fohrman** — flagged as the source for the upcoming plagues/Exodus episodes.

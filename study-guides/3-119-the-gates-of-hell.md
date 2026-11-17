@@ -1,7 +1,7 @@
 # The Gates of Hell
 
 BEMA 119 · Session 3 (The Gospels)
-**Source transcript:** `~/workspace/bema/transcripts/3-119-the-gates-of-hell.md`
+**Source transcript:** [3-119-the-gates-of-hell.md](../transcripts/3-119-the-gates-of-hell.md)
 **Hosts:** Marty Solomon & Brent Billings
 **Primary texts:** Matthew 16:13–28; Joshua 3:9–10; Deuteronomy 5:22–29
 
@@ -272,6 +272,7 @@ Every scripture the hosts actually discuss, with the one-line point drawn from i
 
 ## Sources
 
+- Transcript: [3-119-the-gates-of-hell.md](../transcripts/3-119-the-gates-of-hell.md)
 - **Transcript:** `3-119-the-gates-of-hell.md` (BEMA 119, Session 3).
 - **Matthew 16:13–28** — https://www.biblegateway.com/passage/?search=Matthew+16%3A13-28&version=NIV
 - **Matthew 16:14** — https://www.biblegateway.com/passage/?search=Matthew+16%3A14&version=NIV

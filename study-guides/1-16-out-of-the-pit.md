@@ -1,7 +1,7 @@
 # Out of the Pit
 
 BEMA 16 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-16-out-of-the-pit.md`
+Source transcript: [1-16-out-of-the-pit.md](../transcripts/1-16-out-of-the-pit.md)
 Book: Genesis (Genesis 41–50 — the conclusion of the Joseph narrative; read passages: 41:1–45; 43:1–10; 44:30–34; 45:1–15; 50:15–26)
 Co-host: Brent Billings · Host: Marty Solomon · Guest: Elle Grover Fricks (BEMA teaching team; Hebrew / ancient Near East)
 
@@ -113,7 +113,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Callbacks & Cross-References
 
-- **Part one of the Joseph study (BEMA 15, "Into the Pit").** This episode "finish[es] this study of the life of Joseph," picking up where the cupbearer "remember me" cliffhanger left off; the pit, Judah/Tamar, Potiphar, and the dungeon are reviewed. (Callback to 1-15; flag for cross-reference, do not re-explain there.)
+- **Part one of the Joseph study ([BEMA 15](./1-15-into-the-pit.md), "Into the Pit").** This episode "finish[es] this study of the life of Joseph," picking up where the cupbearer "remember me" cliffhanger left off; the pit, Judah/Tamar, Potiphar, and the dungeon are reviewed. (Callback to 1-15; flag for cross-reference, do not re-explain there.)
 - **"His Bow in the Clouds" / remembering the covenant.** Marty's review names Elle's first Session 1 episode and the premise "God is willing to remember the covenant." (Callback to the earlier Noah/covenant episode.)
 - **The patriarch arc: Avram → Isaac (mission realized) → Jacob → Joseph.** The opening review situates Joseph as the culmination; Avram "known by his best moments," Isaac realizing "the fruit of that mission… to bless all nations." (Callback to 1-11/1-12 and the Abraham arc.)
 - **The Jacob narrative — footsteps of the father, now redeemed.** Joseph's "systems brain" and administrative training are tied to Jacob ("I need to go set up my own household" to Laban), and his self-belief reread as Jacob's fire redeemed. (Callback to the Jacob episodes, 1-13/1-14.)
@@ -121,6 +121,16 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **Cain and Abel — the brother-murder story *not* repeated.** Marty: *"Joseph will not replay the story of Cain and Abel… stories of brothers that end in death and murder."* (Callback to the Genesis 4 primeval narrative.) [Genesis 4 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%204&version=NIV)
 - **The Sumerian cyclical-history question (from part one), now answered.** The "do we just cycle the same story?" framing is resolved toward hope — "do we have the ability to write new stories?" (Callback to 1-15's closing question.)
 - **Forward pointer: Joseph's choice between two father figures (Pharaoh/Egypt vs. Jacob/mission).** The explicit set-up for the coming episodes and Session 6 — "Which story is he going to be loyal to?"
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 44:33** — [Midrash Tanchuma Buber, Vayigash 8:3](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Vayigash_8%3A3?lang=bi): Judah keeps calling Joseph "my lord" and finally asks to stay as a slave in Benjamin's place. The midrash reads this as Judah humbling himself, the reversal of the brother who once proposed selling Joseph.
+- **Genesis 41:44** — [Ein Yaakov (Glick Edition), Sotah 7:20](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Sotah_7%3A20?lang=bi): Pharaoh's astrologers protest: "Shall a slave bought for twenty pieces of silver rule over us?" Pharaoh answers that he sees kingly qualities in Joseph. The rise from the pit to the palace is felt as an outrage by the court.
+- **Genesis 41:3** — [Midrash Tanchuma Buber, Miketz 3:4](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Miketz_3%3A4?lang=bi): The cows graze among the *ahu* (Nile reeds), read as *ahin*, brothers. In good years people become brothers to each other, and in bad years they become strangers. Famine tests whether a family stays a family, which is the question facing Joseph's brothers.
+- **Genesis 45:8** — [Bereshit Rabbati, Parashat Vayigash 3](https://www.sefaria.org/Bereshit_Rabbati%2C_Parashat_Vayigash_3?lang=bi): "It was not you who sent me here, but God; he made me a father to Pharaoh." The midrash reads "father" as something like a creditor: Joseph is the one Egypt now owes, which makes his forgiveness a matter of how he understands God's purpose.
+- **Genesis 50:25** — [Shemot Rabbah 20:19](https://www.sefaria.org/Shemot_Rabbah_20%3A19?lang=bi): Moses carrying Joseph's bones out of Egypt (Exod 13:19) is the fulfillment of Joseph's dying "God will surely remember you" (Gen 50:25). The Genesis ending already looks ahead to the Exodus.
 
 ## Discussion Questions
 
@@ -133,7 +143,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `1-16-out-of-the-pit.md`
+- Transcript: [1-16-out-of-the-pit.md](../transcripts/1-16-out-of-the-pit.md)
 - [Genesis 41 (Pharaoh's dreams; Joseph exalted, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2041&version=NIV)
 - [Genesis 41:1-45 (the dreams and interpretation, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2041%3A1-45&version=NIV)
 - [Genesis 41:18 (the Rachel "sleek/beautiful of lines" cue, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2041%3A18&version=NIV)

@@ -2,6 +2,8 @@
 
 BEMA 139 · Session 4
 
+Study guide: [4-139-theosabes.md](../study-guides/4-139-theosabes.md)
+
 ## Speakers
 
 - Marty Solomon

@@ -2,6 +2,8 @@
 
 BEMA 138 · Session 4
 
+Study guide: [4-138-unclean-sheets.md](../study-guides/4-138-unclean-sheets.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -303,6 +305,6 @@ Acts
 
 - Romans 11 (Gentiles grafted into the cultivated Jewish tree)
 - Acts 2 / Shavuot (the first, Jewish Pentecost) vs. the Gentile outpouring in Acts 10
-- The *Jewish Annotated New Testament* (Oxford) — article on *ioudaioi* / "Judeans"
+- The *Jewish Annotated New Testament* (Oxford) — article on *ioudaioi* / "Judeans" — Buy: *The Jewish Annotated New Testament* ([Amazon](https://www.amazon.com/s?k=The+Jewish+Annotated+New+Testament+Oxford+University+Press&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Jewish+Annotated+New+Testament+Oxford+University+Press))
 - Gamaliel the Elder (grandson of Hillel) — Saul's teacher
 - Coming: Galatians (Saul's training timeline) and the Jerusalem Council

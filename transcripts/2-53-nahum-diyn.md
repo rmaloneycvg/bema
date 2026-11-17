@@ -2,6 +2,8 @@
 
 BEMA 53 · Session 2
 
+Study guide: [2-53-nahum-diyn.md](../study-guides/2-53-nahum-diyn.md)
+
 ## Speakers
 
 - Brent Billings
@@ -188,6 +190,6 @@ Nahum
 - **Exodus 34:6-7** — the source of the 1000:3 ratio (loyal love to a thousand generations; sin repaid to the third/fourth generation).
 - **Joshua** — the earlier Session 2 conversation framing God's commitment to protect the people he loves and to confront oppression.
 - **Isaiah / 2 Kings (Hezekiah, Sennacherib)** — Hezekiah's reforms stay God's hand so Judah survives Assyria while the northern kingdom falls.
-- **Marty Solomon & Reed Dent, *The Gospel of Being Human*** — Marty's Moses chapter develops the 1000:3 ratio; Reed's chapter covers Jonah.
+- **Marty Solomon & Reed Dent, *The Gospel of Being Human*** — Marty's Moses chapter develops the 1000:3 ratio; Reed's chapter covers Jonah. — Buy: *The Gospel of Being Human* ([Amazon](https://www.amazon.com/s?k=The+Gospel+of+Being+Human+Marty+Solomon+Reed+Dent&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Gospel+of+Being+Human+Marty+Solomon+Reed+Dent))
 - **Abraham Joshua Heschel** — the *pathos* of the prophet; God has feelings, and the prophet feels them, which is where the ferocious language comes from.
 - **Impact Campus Ministries / BEMA** — equipping college students to live between Jonah and Nahum: a world full of both injustice and potential, learning to be on the right side of the mishpat coin.

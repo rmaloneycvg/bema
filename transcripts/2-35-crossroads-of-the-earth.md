@@ -2,6 +2,8 @@
 
 BEMA 35 · Session 2
 
+Study guide: [2-35-crossroads-of-the-earth.md](../study-guides/2-35-crossroads-of-the-earth.md)
+
 ## Speakers
 
 - Marty Solomon (host)
@@ -237,7 +239,7 @@ Matthew 5:14-16
 
 ## Other Book References and Recommendations
 
-- *The Source* by **James Michener** — the historical-fiction archaeological dig of a tel named **Makor** (“source”); illustrates tels, water sources, and city gates.
+- *The Source* by **James Michener** — the historical-fiction archaeological dig of a tel named **Makor** (“source”); illustrates tels, water sources, and city gates. — Buy: *The Source* ([Amazon](https://www.amazon.com/s?k=The+Source+James+Michener&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Source+James+Michener))
 - **Elle Grover Fricks** — the “casemate housing” anecdote from her study in Israel.
 - **Ray Vander Laan** — cited for the hill-country beauty of Naphtali/Zebulun.
 - Sites referenced on BEMA study tours: **Tel Gezer** (well-excavated Solomonic six-chambered gate — “Solomon's goat”), **Tel Lystra** (Acts; recently begun excavation), and **Tel Dan** (gate excavated back to Abraham's era, with natural springs).

@@ -2,6 +2,8 @@
 
 BEMA 109 · Session 3
 
+Study guide: [3-109-which-soil.md](../study-guides/3-109-which-soil.md)
+
 ## Speakers
 
 - Marty Solomon

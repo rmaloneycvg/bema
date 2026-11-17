@@ -2,6 +2,8 @@
 
 BEMA 20 · Session 1
 
+Study guide: [1-20-with-all-your-heart.md](../study-guides/1-20-with-all-your-heart.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -350,11 +352,11 @@ Exodus
 
 ## Other Book References and Recommendations
 
-- Bruce Feiler, *Walking the Bible*
+- Bruce Feiler, *Walking the Bible* — Buy: *Walking the Bible* ([Amazon](https://www.amazon.com/s?k=Walking+the+Bible+Bruce+Feiler&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Walking+the+Bible+Bruce+Feiler))
 - Martin Buber (quoted in W. Gunther Plaut's Torah commentary)
 - Walter Brueggemann ("imaginative remembering")
-- Meir Sternberg, *The Poetics of Biblical Narrative* (historiographic / ideological / aesthetic dimensions)
-- Ray Vander Laan (RVL), *That the World May Know*, Vol. 8 ("God Heard Their Cry") and Vol. 9
+- Meir Sternberg, *The Poetics of Biblical Narrative* (historiographic / ideological / aesthetic dimensions) — Buy: *The Poetics of Biblical Narrative* ([Amazon](https://www.amazon.com/s?k=The+Poetics+of+Biblical+Narrative+Meir+Sternberg&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Poetics+of+Biblical+Narrative+Meir+Sternberg))
+- Ray Vander Laan (RVL), *That the World May Know*, Vol. 8 ("God Heard Their Cry") and Vol. 9 — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
 - BibleProject (comparison of Exodus 14 and 15)
 - 2 Corinthians 8 (Paul on communal sharing and generosity)
 - Exodus Rabbah / Midrash (the song at the sea; the statute that the weak and marginalized drink first)

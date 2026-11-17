@@ -1,7 +1,7 @@
 # His Bow in the Clouds
 
 **BEMA 4 · Session 1** — Genesis (Noah and the Flood: Genesis 6–9)
-Source transcript: `transcripts/1-04-his-bow-in-the-clouds.md`
+Source transcript: [1-4-his-bow-in-the-clouds.md](../transcripts/1-4-his-bow-in-the-clouds.md)
 Speakers: Marty Solomon, Brent Billings, **Elle Grover Fricks** (guest — M.A., Bible in its ancient Near Eastern context, Hebrew University of Jerusalem)
 
 > **Session 1 arc — partnership.** Session 1 traces a God who keeps seeking partners to help him redeem a good creation. The flood story fits the arc precisely: a God grieved by violence who, rather than ruling by fear, disarms himself and binds himself to creation in covenant. Cited: *Marty* — "he keeps wanting to find people to help him redeem it."
@@ -145,6 +145,15 @@ flowchart TB
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 6:13** — [Midrash Tanchuma, Noach 5:2](https://www.sefaria.org/Midrash_Tanchuma%2C_Noach_5%3A2?lang=bi): "All flesh had corrupted its way" (6:12) is taken to include the animals. Only the creatures that had not corrupted their way were brought into the ark with Noah, so the corruption the flood answers spread through the whole creation.
+- **Genesis 7:21** — [Midrash Tanchuma, Noach 7:5](https://www.sefaria.org/Midrash_Tanchuma%2C_Noach_7%3A5?lang=bi): The giants of that generation were too tall to drown in the waters of the deep, so God also sent fire from above and turned the animals against them. The flood is pictured as creation itself turning on the violence that filled it.
+- **Genesis 7:6** — [Seder Olam Rabbah 1:1](https://www.sefaria.org/Seder_Olam_Rabbah_1%3A1?lang=bi): Counting the genealogy gives 1,656 years from Adam to the flood. Enoch buried Adam, and Methuselah's days ended just before the flood began, a reminder that the Genesis 5 genealogy carries the story's timeline.
+- **Genesis 6:9** — [Learning to Read Midrash, Chapter 3; The Petihta; Using a Verse to Interpret a Verse; The Passerby and the Fortress 6](https://www.sefaria.org/Learning_to_Read_Midrash%2C_Chapter_3%3B_The_Petihta%3B_Using_a_Verse_to_Interpret_a_Verse%3B_The_Passerby_and_the_Fortress_6?lang=bi): A modern guide to midrash contrasts the two callings: Noah is chosen because he is "righteous... blameless in his generation," while Abraham's call gives no reason at all. That gap is why the rabbis tell stories about Abraham's early life, and it is useful for comparing the two.
+
 ## Discussion Questions
 
 1. God hangs his war-bow in the clouds pointed back at himself — he gives away all his leverage. Where in your relationships are you tempted to keep "leverage" or the threat of consequence, and what would it look like to disarm the way God does?
@@ -158,7 +167,7 @@ flowchart TB
 
 ## Sources
 
-- Transcript: `1-04-his-bow-in-the-clouds.md`
+- Transcript: [1-4-his-bow-in-the-clouds.md](../transcripts/1-4-his-bow-in-the-clouds.md)
 - [Genesis 6:5](https://www.biblegateway.com/passage/?search=Genesis%206%3A5&version=NIV)
 - [Genesis 8:1](https://www.biblegateway.com/passage/?search=Genesis%208%3A1&version=NIV)
 - [Genesis 9:8-17](https://www.biblegateway.com/passage/?search=Genesis%209%3A8-17&version=NIV)

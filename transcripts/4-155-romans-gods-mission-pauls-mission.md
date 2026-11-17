@@ -2,6 +2,8 @@
 
 BEMA 155 · Session 4
 
+Study guide: [4-155-romans-gods-mission-pauls-mission.md](../study-guides/4-155-romans-gods-mission-pauls-mission.md)
+
 ## Speakers
 
 - Marty Solomon

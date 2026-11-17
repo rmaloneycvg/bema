@@ -2,6 +2,8 @@
 
 BEMA 25 · Session 1
 
+Study guide: [1-25-a-kingdom-of-what.md](../study-guides/1-25-a-kingdom-of-what.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -254,7 +256,7 @@ Leviticus
 
 ## Other Book References and Recommendations
 
-- Rabbi Jonathan Sacks, *Covenant and Conversation: Leviticus — The Book of Holiness* (also free on Sefaria)
+- Rabbi Jonathan Sacks, *Covenant and Conversation: Leviticus — The Book of Holiness* (also free on Sefaria) — Buy: *Covenant and Conversation: Leviticus* ([Amazon](https://www.amazon.com/s?k=Covenant+and+Conversation%3A+Leviticus+Jonathan+Sacks&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Covenant+and+Conversation%3A+Leviticus+Jonathan+Sacks))
 - Rabbi David Fohrman (teaching on the *moadim* / biblical festivals)
 - Numbers 15 (the command to put tassels with a blue thread on the corners of one's garment)
 - 1 Peter 2:9-10 ("a chosen people, a royal priesthood, a holy nation... once you had not received mercy, but now you have received mercy")

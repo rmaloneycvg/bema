@@ -2,6 +2,8 @@
 
 BEMA 12 · Session 1
 
+Study guide: [1-12-a-mission-realized.md](../study-guides/1-12-a-mission-realized.md)
+
 ## Speakers
 
 - Brent Billings (co-host)

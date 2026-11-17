@@ -216,6 +216,13 @@ Omitted — no chiasm is presented or claimed in this episode.
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Ezra 7:6** — [Esther Rabbah 1:2](https://www.sefaria.org/Esther_Rabbah_1%3A2?lang=bi): The word *hu* ("he/this") introduces five wicked people and five righteous ones in Scripture. "This Ezra (*hu Ezra*) went up from Babylon" (Ezra 7:6) is among the righteous, the scribe who "set his heart to study, do and teach" the Torah.
+- **Ezra 7:8** — [Ein Yaakov, Rosh Hashanah 1:3](https://www.sefaria.org/Ein_Yaakov%2C_Rosh_Hashanah_1%3A3?lang=bi): Rabbi Abahu: Cyrus was a worthy king, so his reign was counted the way Israel's kings' reigns were. The rabbis work through the dates in Ezra to line up the return under the Persian kings.
+
 ## Discussion Questions
 
 1. Marty names three leaders — the pioneer (Zerubbabel), the shepherd/exhorter (Ezra), and the fiery prophet (Nehemiah) — and insists all three were "blessed... because they are working as God has created them to work." Which of the three is closest to how God made *you* to lead, and where have you tried to lead like someone you're not?
@@ -228,6 +235,7 @@ Omitted — no chiasm is presented or claimed in this episode.
 
 ## Sources
 
+- Transcript: [2-66-ezra-nehemiah-passionate-leadership.md](../transcripts/2-66-ezra-nehemiah-passionate-leadership.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-66-ezra-nehemiah-passionate-leadership.md` — BEMA Podcast Episode 66, "Ezra/Nehemiah — Passionate Leadership," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Ezra 7:6–10](https://www.biblegateway.com/passage/?search=Ezra+7%3A6-10&version=NIV), [Nehemiah 13:23–25](https://www.biblegateway.com/passage/?search=Nehemiah+13%3A23-25&version=NIV); [2 Chronicles](https://www.biblegateway.com/passage/?search=2+Chronicles&version=NIV), [Jeremiah](https://www.biblegateway.com/passage/?search=Jeremiah&version=NIV), [Exodus](https://www.biblegateway.com/passage/?search=Exodus&version=NIV), [1 Kings 19](https://www.biblegateway.com/passage/?search=1+Kings+19&version=NIV) (NIV links; the transcript reads Ezra 7 and Nehemiah 13 from the NET).
 - **Cited within the episode:** Jewish tradition reading Ezra/Nehemiah as one book (the Masoretic text); the Persian history of Cyrus and the suzerain-vassal return; the Talmudic midrashic asides about Ezra (compared to Moses; disciple of Baruch, scribe of Jeremiah); the prophet-image review from prior BEMA episodes (3 Isaiah = servant, 4 Isaiah = hope, Ezra/Nehemiah = passionate leadership); the movie *300* (named, not recommended); Marty Solomon & Brent Billings, hosts.

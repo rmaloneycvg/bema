@@ -2,6 +2,8 @@
 
 BEMA 110 · Session 3
 
+Study guide: [3-110-jewish-hermeneutics.md](../study-guides/3-110-jewish-hermeneutics.md)
+
 ## Speakers
 
 - Marty Solomon

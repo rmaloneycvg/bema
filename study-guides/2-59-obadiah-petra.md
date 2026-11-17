@@ -194,6 +194,15 @@ Omitted — no chiasm is presented or claimed for Obadiah in this episode. (The 
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Obadiah 1:1** — [Ein Yaakov (Glick Edition), Sanhedrin 4:27](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Sanhedrin_4%3A27?lang=bi): Why does Obadiah prophesy against Edom? Obadiah lived among two wicked people, Ahab and Jezebel, and did not learn their ways. Esau lived among two righteous people, Isaac and Rebekah, and did not learn theirs. The prophet is chosen to fit the message.
+- **Obadiah 1:21** — [Midrash Aggadah, Genesis 25:26:1](https://www.sefaria.org/Midrash_Aggadah%2C_Genesis_25%3A26%3A1?lang=bi): "After him came his brother, holding Esau's heel": after Esau rules, Jacob will rule, as Obadiah ends, "deliverers will go up on Mount Zion to judge Mount Esau." The twins' birth already foreshadows Obadiah's ending.
+- **Obadiah 1:21** — [Midrash Tanchuma, Terumah 9:4](https://www.sefaria.org/Midrash_Tanchuma%2C_Terumah_9%3A4?lang=bi): Jacob promised Esau he would come to Seir (Gen 33:14), but Scripture never records him going. The midrash says it will happen in the future, when "deliverers go up on Mount Zion" (Obad 21). Obadiah completes the Jacob and Esau story.
+- **Obadiah 1:18** — [Mekhilta DeRabbi Yishmael, Tractate Pischa 12:19](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Pischa_12%3A19?lang=bi): "The house of Esau will be stubble, for the LORD has spoken" (Obad 18): where did he speak it? In Balaam's oracle, "Edom will be a possession... one from Jacob will rule" (Num 24:18–19). Obadiah draws on an older word against Edom.
+
 ## Discussion Questions
 
 1. Marty says Obadiah is unique because God condemns a nation *outside* the covenant — "Even from you I expect a decent treatment of how you treat people." Where do you tend to assume God's moral expectations only apply to "insiders," and how does Edom's brotherhood obligation challenge that?
@@ -206,6 +215,7 @@ Omitted — no chiasm is presented or claimed for Obadiah in this episode. (The 
 
 ## Sources
 
+- Transcript: [2-59-obadiah-petra.md](../transcripts/2-59-obadiah-petra.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-59-obadiah-petra.md` — BEMA Podcast Episode 59, "Obadiah — Petra," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Obadiah 1](https://www.biblegateway.com/passage/?search=Obadiah+1&version=NIV) (the whole book, read in the episode from NET and NIV); [Genesis 25-33](https://www.biblegateway.com/passage/?search=Genesis+25-33&version=NIV), [Habakkuk](https://www.biblegateway.com/passage/?search=Habakkuk&version=NIV), [Amos](https://www.biblegateway.com/passage/?search=Amos&version=NIV), [Matthew 5](https://www.biblegateway.com/passage/?search=Matthew+5&version=NIV), [Luke 6](https://www.biblegateway.com/passage/?search=Luke+6&version=NIV) (NIV links).
 - **Cited within the episode:** the Edom → Idumean → Nabataean → Petra history; *Indiana Jones: The Last Crusade* (the Petra facade); Herod the Great (Session 3 preview); the series' running catalog of prophetic images; Disney films (Aladdin, Beauty and the Beast, Lion King) and SimCity as illustrative asides.

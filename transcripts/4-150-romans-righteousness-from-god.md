@@ -2,6 +2,8 @@
 
 BEMA 150 · Session 4
 
+Study guide: [4-150-romans-righteousness-from-god.md](../study-guides/4-150-romans-righteousness-from-god.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -183,7 +185,7 @@ Romans 3:21-31; Romans 4:1-25; Romans 5:1-5
 
 ## Other Book References and Recommendations
 
-- *Prototype* by **Jonathan Martin** — recommended again; quoted on having already “heard from God” and known oneself “infinitely loved.”
+- *Prototype* by **Jonathan Martin** — recommended again; quoted on having already “heard from God” and known oneself “infinitely loved.” — Buy: *Prototype* ([Amazon](https://www.amazon.com/s?k=Prototype+Jonathan+Martin&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Prototype+Jonathan+Martin))
 - **Genesis 15:6** (“Abraham believed God and it was credited to him as righteousness”) — Paul's proof, as in Galatians: Abraham was justified by faith *before* circumcision (Genesis 17), making him father of the faithful uncircumcised and circumcised alike.
 - **David / Psalm 32:1-2** (“Blessed are those whose transgressions are forgiven”) — quoted in Romans 4:7-8 as a second witness to righteousness credited apart from works.
 - Hermeneutical warning against reading Romans *backwards* through **Augustine, Luther, Calvin** and Reformation legal/penal categories; BEMA's method is to read *forward* through Sessions 1–3 and the primacy of Christ.

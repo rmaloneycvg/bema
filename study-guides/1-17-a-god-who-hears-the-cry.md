@@ -1,7 +1,7 @@
 # A God Who Hears the Cry
 
 BEMA 17 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-17-a-god-who-hears-the-cry.md`
+Source transcript: [1-17-a-god-who-hears-the-cry.md](../transcripts/1-17-a-god-who-hears-the-cry.md)
 Book: Exodus (Exodus 4:21–26; 6:1–12; with references to Exodus 2, 3, 5; and Genesis 18–19)
 Hosts: Marty Solomon (host) · Brent Billings (co-host)
 
@@ -44,7 +44,7 @@ Hosts: Marty Solomon (host) · Brent Billings (co-host)
 
 - **Trust the story (the Session-1 arc; callback to `1-01-trust-the-story.md`).** The episode opens by retracing the whole arc of trust (Avram → Isaac → Jacob → Joseph/Judah) and lands on "trust the story" as God's one answer to Moses. Marty (as God): *"I'm going to go with you and you need to trust the story."* Marked as the overarching Session-1 motif (partnership through trust).
 - **God finds a partner / the family of God (partnership — the Session-1 throughline).** "Who are we?" is answered in partnership terms: *"We are people that God is looking for partners. Are we available?"* Ties directly to the Introduction's claim that *"God finds a partner, and the family of God is born"* (Avram).
-- **Chutzpah (callback to Abraham, ep. 11; Jacob, eps. 13–14).** Named in the recap as Jacob's key ingredient — *"Jacob brought chutzpah. He brought some fire... He wanted the mission of God."* Flagged as cross-reference; not re-explained here.
+- **Chutzpah (callback to Abraham, [ep. 11](./1-11-here-i-am.md); Jacob, [eps. 13](./1-13-grappling-with-god-part-1.md)–[14](./1-14-grappling-with-god-part-2.md)).** Named in the recap as Jacob's key ingredient — *"Jacob brought chutzpah. He brought some fire... He wanted the mission of God."* Flagged as cross-reference; not re-explained here.
 - **Stories of wrath deferred and now revisited (callback to `1-04-his-bow-in-the-clouds.md` and `1-10-walking-the-blood-path.md`).** Marty explicitly reaches back: *"I told you episodes ago... that we were going to come back to these stories of wrath."* The grace-saturated backdrop ("walking the blood path, putting the bow in the clouds... grace, grace, grace, grace") is recalled to frame Sodom/Exodus as outliers.
 - **God hears the cry / restorative justice (mishpat) — seeded here for Session 2.** Marty flags the retributive counterpart for later: *"diyn is retributive justice. We'll talk more about this in session two."* The "God who hears the cry" motif is set as a spine running into the Exodus narrative.
 
@@ -122,7 +122,16 @@ flowchart TB
 - **Walking the blood path & the bow in the clouds.** Named as the grace-saturated backdrop: *"walking the blood path, putting the bow in the clouds... it's just been grace, grace, grace, grace"* (ties to `1-10-walking-the-blood-path.md` and `1-04-his-bow-in-the-clouds.md`).
 - **"We were going to come back to these stories of wrath."** A deliberate deferred-promise callback to earlier episodes, now paid off by revisiting Sodom/Gomorrah alongside the Exodus.
 - **The Genesis arc recap.** Avram (trust/faith), Isaac (faithfulness), Jacob (chutzpah), Joseph/Judah (confession, forgiveness, reconciliation) — "the story of Genesis came full circle" (ties to `1-01-trust-the-story.md` through `1-16-out-of-the-pit.md`).
-- **The Esau outcry.** Noted as the middle (fifth) occurrence of this form of *tsa'aqah* — "He cries out when he's deceived" (ties back to the Jacob/Esau material, eps. 13–15).
+- **The Esau outcry.** Noted as the middle (fifth) occurrence of this form of *tsa'aqah* — "He cries out when he's deceived" (ties back to the Jacob/Esau material, [eps. 13](./1-13-grappling-with-god-part-1.md)–[15](./1-15-into-the-pit.md)).
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Exodus 6:8** — [Shemot Rabbah 6:4](https://www.sefaria.org/Shemot_Rabbah_6%3A4?lang=bi): God tells Moses, "Alas for those who are gone." The patriarchs knew him only as *El Shaddai*, received promises they never saw fulfilled, and still trusted. Moses has been given the name YHWH and still complains. The midrash contrasts the patriarchs' trust with Moses's protest.
+- **Exodus 4:21** — [Shemot Rabbah 5:6](https://www.sefaria.org/Shemot_Rabbah_5%3A6?lang=bi): Which wonders does God mean in 4:21 when he says "perform them before Pharaoh"? The midrash works through the signs of the staff and the leprous hand and ties the commissioning directly to the hardening of Pharaoh's heart that follows.
+- **Exodus 4:24** — [Mekhilta DeRabbi Yishmael, Tractate Amalek 3:24](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Amalek_3%3A24?lang=bi): Rebbi uses the strange night encounter in 4:24 to teach how great circumcision is: because Moses was lax for a short time in circumcising his son, none of his merits protected him and the angel sought to kill him on the way.
+- **Exodus 4:22** — [Midrash Tanchuma Buber, Toldot 4:6](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Toldot_4%3A6?lang=bi): Esau thought he was joking when he sold the birthright, but God confirmed the sale from above, which is why God can later say "Israel is my firstborn son" (Exod 4:22). Pharaoh's firstborn and God's firstborn are part of one story.
 
 ## Discussion Questions
 
@@ -135,7 +144,7 @@ flowchart TB
 
 ## Sources
 
-- Transcript: `1-17-a-god-who-hears-the-cry.md`
+- Transcript: [1-17-a-god-who-hears-the-cry.md](../transcripts/1-17-a-god-who-hears-the-cry.md)
 - [Exodus 4:10 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%204%3A10&version=NIV)
 - [Exodus 4:21-26 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%204%3A21-26&version=NIV)
 - [Exodus 6:1-12 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%206%3A1-12&version=NIV)

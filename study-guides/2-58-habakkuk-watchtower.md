@@ -204,6 +204,12 @@ Omitted — no chiasm is presented or claimed for Habakkuk in this episode. (The
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Habakkuk 2:4** — [Midrash Tanchuma, Terumah 4:2](https://www.sefaria.org/Midrash_Tanchuma%2C_Terumah_4%3A2?lang=bi): "The proud one's soul is not upright, but the righteous shall live by his faithfulness" (Hab 2:4) is set against the nations who were offered the covenant and refused. Israel accepted it. The line Paul later quotes is read here as faithfulness to the covenant, not only inner belief.
+
 ## Discussion Questions
 
 1. Habakkuk assumes a clean line between "the righteous" (us) and "the wicked" (Babylon) — and God's answer dissolves it. Where might we be drawing a confident line between ourselves and the "empire" we accuse, only to find the same indictment lands on us?
@@ -216,6 +222,7 @@ Omitted — no chiasm is presented or claimed for Habakkuk in this episode. (The
 
 ## Sources
 
+- Transcript: [2-58-habakkuk-watchtower.md](../transcripts/2-58-habakkuk-watchtower.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-58-habakkuk-watchtower.md` — BEMA Podcast Episode 58, "Habakkuk — Watchtower," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Habakkuk 1](https://www.biblegateway.com/passage/?search=Habakkuk+1&version=NIV), [Habakkuk 2](https://www.biblegateway.com/passage/?search=Habakkuk+2&version=NIV), [Habakkuk 3](https://www.biblegateway.com/passage/?search=Habakkuk+3&version=NIV); [Habakkuk 1:5-6](https://www.biblegateway.com/passage/?search=Habakkuk+1%3A5-6&version=NIV), [Habakkuk 1:13](https://www.biblegateway.com/passage/?search=Habakkuk+1%3A13&version=NIV), [Habakkuk 3:2](https://www.biblegateway.com/passage/?search=Habakkuk+3%3A2&version=NIV); [Genesis 1](https://www.biblegateway.com/passage/?search=Genesis+1&version=NIV), [Genesis 6-9](https://www.biblegateway.com/passage/?search=Genesis+6-9&version=NIV), [Genesis 18](https://www.biblegateway.com/passage/?search=Genesis+18&version=NIV), [Exodus](https://www.biblegateway.com/passage/?search=Exodus&version=NIV), [1 Samuel 17](https://www.biblegateway.com/passage/?search=1+Samuel+17&version=NIV), [Job](https://www.biblegateway.com/passage/?search=Job&version=NIV), [Jonah](https://www.biblegateway.com/passage/?search=Jonah&version=NIV), [Isaiah 5](https://www.biblegateway.com/passage/?search=Isaiah+5&version=NIV), [Amos](https://www.biblegateway.com/passage/?search=Amos&version=NIV) (NIV links; the transcript reads the book of Habakkuk from NET and NIV).
 - **Cited within the episode:** the running Source A / Source B interpretive frame; the prophet-image review from prior BEMA episodes (Amos, Hosea, Micah, 1 Isaiah, Jonah, Nahum, Zephaniah, 2 Isaiah, Jeremiah, Lamentations); Marty Solomon & Brent Billings, hosts.

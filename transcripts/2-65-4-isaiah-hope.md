@@ -2,6 +2,8 @@
 
 BEMA 65 · Session 2
 
+Study guide: [2-65-4-isaiah-hope.md](../study-guides/2-65-4-isaiah-hope.md)
+
 ## Speakers
 
 - Brent Billings
@@ -214,6 +216,6 @@ Isaiah (4 Isaiah, chapters 55-66)
 - **2 Chronicles 36** — the Tanakh's closing book, ending on Sabbath, explaining the exile as forgetting the invitation to rest.
 - **Malachi** (a few episodes ahead) — Marty hears 4 Isaiah fitting the remnant period well by pairing thematically with Malachi.
 - **Elijah / the 7,000** — the recurring "remnant" motif.
-- **Rachel Held Evans, *Evolving in Monkey Town* (retitled *Faith Unraveled*)** — the corrective on misreading "my ways are not your ways."
-- **Walter Brueggemann, *Out of Babylon* and *Sabbath as Resistance*** — the exilic/remnant framework and the case for Sabbath as countercultural resistance.
+- **Rachel Held Evans, *Evolving in Monkey Town* (retitled *Faith Unraveled*)** — the corrective on misreading "my ways are not your ways." — Buy: *Evolving in Monkey Town (Faith Unraveled)* ([Amazon](https://www.amazon.com/s?k=Evolving+in+Monkey+Town+%28Faith+Unraveled%29+Rachel+Held+Evans&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Evolving+in+Monkey+Town+%28Faith+Unraveled%29+Rachel+Held+Evans))
+- **Walter Brueggemann, *Out of Babylon* and *Sabbath as Resistance*** — the exilic/remnant framework and the case for Sabbath as countercultural resistance. — Buy: *Sabbath as Resistance* ([Amazon](https://www.amazon.com/s?k=Sabbath+as+Resistance+Walter+Brueggemann&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Sabbath+as+Resistance+Walter+Brueggemann)); *Out of Babylon* ([Amazon](https://www.amazon.com/s?k=Out+of+Babylon+Walter+Brueggemann&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Out+of+Babylon+Walter+Brueggemann))
 - Review of Isaiah's voices: 1 Isaiah = vineyard, 2 Isaiah = woe, 3 Isaiah = servant, and now 4 Isaiah = hope. (Prophetic periods: pre-Assyrian → Assyrian → Babylonian → exilic → now the remnant.)

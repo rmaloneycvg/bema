@@ -2,6 +2,8 @@
 
 BEMA 120 · Session 3
 
+Study guide: [3-120-truth-and-light.md](../study-guides/3-120-truth-and-light.md)
+
 ## Speakers
 
 - Marty Solomon

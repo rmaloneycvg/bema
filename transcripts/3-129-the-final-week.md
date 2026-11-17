@@ -2,6 +2,8 @@
 
 BEMA 129 · Session 3
 
+Study guide: [3-129-the-final-week.md](../study-guides/3-129-the-final-week.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -190,7 +192,7 @@ Matthew; Psalms
 - Psalm 22:1 ("My God, my God, why have you forsaken me?")
 - Zechariah 13:7 ("I will strike the shepherd") — quoted at the Mount of Olives
 - Jeremiah / Zechariah 11 (the thirty pieces of silver; the potter's field)
-- *The Case for Christ* by Lee Strobel (the medical/historical reality of crucifixion)
-- *The Last Week* by Borg and Crossan
-- *A Better Atonement* and *Did God Kill Jesus?* by Tony Jones
-- *A Community Called Atonement* by Scot McKnight
+- *The Case for Christ* by Lee Strobel (the medical/historical reality of crucifixion) — Buy: *The Case for Christ* ([Amazon](https://www.amazon.com/s?k=The+Case+for+Christ+Lee+Strobel&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Case+for+Christ+Lee+Strobel))
+- *The Last Week* by Borg and Crossan — Buy: *The Last Week* ([Amazon](https://www.amazon.com/s?k=The+Last+Week+Marcus+Borg+John+Dominic+Crossan&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Last+Week+Marcus+Borg+John+Dominic+Crossan))
+- *A Better Atonement* and *Did God Kill Jesus?* by Tony Jones — Buy: *A Better Atonement* ([Amazon](https://www.amazon.com/s?k=A+Better+Atonement+Tony+Jones&i=stripbooks), [Audible](https://www.audible.com/search?keywords=A+Better+Atonement+Tony+Jones)); *Did God Kill Jesus?* ([Amazon](https://www.amazon.com/s?k=Did+God+Kill+Jesus%3F+Tony+Jones&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Did+God+Kill+Jesus%3F+Tony+Jones))
+- *A Community Called Atonement* by Scot McKnight — Buy: *A Community Called Atonement* ([Amazon](https://www.amazon.com/s?k=A+Community+Called+Atonement+Scot+McKnight&i=stripbooks), [Audible](https://www.audible.com/search?keywords=A+Community+Called+Atonement+Scot+McKnight))

@@ -2,6 +2,8 @@
 
 BEMA 32 · Session 1
 
+Study guide: [1-32-session-1-capstone.md](../study-guides/1-32-session-1-capstone.md)
+
 ## Speakers
 
 - Marty Solomon

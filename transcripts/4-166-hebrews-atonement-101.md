@@ -2,6 +2,8 @@
 
 BEMA 166 · Session 4
 
+Study guide: [4-166-hebrews-atonement-101.md](../study-guides/4-166-hebrews-atonement-101.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -343,11 +345,11 @@ Hebrews 8:1-13; Hebrews 9:1-28; Hebrews 10:1-25
 
 ## Other Book References and Recommendations
 
-- *A Better Atonement: Beyond the Depraved Doctrine of Original Sin* and *Did God Kill Jesus?* by **Tony Jones** (solidarity theory).
-- *The Lion, the Witch, and the Wardrobe* by **C. S. Lewis** — Aslan/the Witch as *ransom captive*.
-- *The [Crucifixion/Death] of the Warrior God* by **Gregory Boyd** — neo-*Christus Victor*.
-- **René Girard** on *scapegoat theory*; *The Jesus Driven Life* by **Michael Hardin** as a synopsis of Girard.
-- *A Community Called Atonement* by **Scot McKnight** — highly recommended; the “golf clubs in a bag” analogy (each theory has its proper use).
+- *A Better Atonement: Beyond the Depraved Doctrine of Original Sin* and *Did God Kill Jesus?* by **Tony Jones** (solidarity theory). — Buy: *A Better Atonement* ([Amazon](https://www.amazon.com/s?k=A+Better+Atonement+Tony+Jones&i=stripbooks), [Audible](https://www.audible.com/search?keywords=A+Better+Atonement+Tony+Jones)); *Did God Kill Jesus?* ([Amazon](https://www.amazon.com/s?k=Did+God+Kill+Jesus%3F+Tony+Jones&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Did+God+Kill+Jesus%3F+Tony+Jones))
+- *The Lion, the Witch, and the Wardrobe* by **C. S. Lewis** — Aslan/the Witch as *ransom captive*. — Buy: *The Lion, the Witch and the Wardrobe* ([Amazon](https://www.amazon.com/s?k=The+Lion%2C+the+Witch+and+the+Wardrobe+C.+S.+Lewis&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Lion%2C+the+Witch+and+the+Wardrobe+C.+S.+Lewis))
+- *The [Crucifixion/Death] of the Warrior God* by **Gregory Boyd** — neo-*Christus Victor*. — Buy: *The Crucifixion of the Warrior God* ([Amazon](https://www.amazon.com/s?k=The+Crucifixion+of+the+Warrior+God+Gregory+Boyd&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Crucifixion+of+the+Warrior+God+Gregory+Boyd))
+- **René Girard** on *scapegoat theory*; *The Jesus Driven Life* by **Michael Hardin** as a synopsis of Girard. — Buy: *The Jesus Driven Life* ([Amazon](https://www.amazon.com/s?k=The+Jesus+Driven+Life+Michael+Hardin&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Jesus+Driven+Life+Michael+Hardin))
+- *A Community Called Atonement* by **Scot McKnight** — highly recommended; the “golf clubs in a bag” analogy (each theory has its proper use). — Buy: *A Community Called Atonement* ([Amazon](https://www.amazon.com/s?k=A+Community+Called+Atonement+Scot+McKnight&i=stripbooks), [Audible](https://www.audible.com/search?keywords=A+Community+Called+Atonement+Scot+McKnight))
 - **Anselm** (satisfaction) vs. **Abelard** (moral exemplar, c. 1000 AD); **John Calvin / Martin Luther** (Reformation legal framing behind PSA); **John Piper** / neo-Calvinism (the “angry God” PSA that BEMA's N. T. Wright-style Kingdom theology diverges from).
 - **Jeremiah 31** (the “new covenant … I will write my laws on their hearts”, quoted in Hebrews 8) and the **Psalms/Prophets** (“sacrifice and offering you did not desire”, quoted in Hebrews 10 — Psalm 40).
 - Session 1 callback: atonement = restoring what was disrupted in Genesis (Cain's fear/insecurity, trusting the story, “creation is good”).

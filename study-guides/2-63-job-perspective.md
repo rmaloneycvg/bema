@@ -164,6 +164,15 @@ Motifs genuinely engaged in this episode (each with a cited quote):
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Job 28:21** — [Kohelet Rabbah 5:11:4](https://www.sefaria.org/Kohelet_Rabbah_5%3A11%3A4?lang=bi): At the funeral of Rabbi Simon bar Zevid, Rabbi Eila eulogized him with Job 28: "Where shall wisdom be found?... It is hidden from the eyes of all living." Job's poem on wisdom becomes the words used to grieve a wise teacher.
+- **Job 28:13** — [Midrash Tanchuma, Noach 3:2](https://www.sefaria.org/Midrash_Tanchuma%2C_Noach_3%3A2?lang=bi): "It is not found in the land of the living" (Job 28:13) is read to mean that wisdom (the Oral Torah) is not found among people who seek comfort and ease, but among those willing to give themselves for it. Wisdom costs something.
+- **Job 28:12** — [Midrash Mishlei 1:1](https://www.sefaria.org/Midrash_Mishlei_1%3A1?lang=bi): "Where can wisdom be found?" opens Proverbs with Solomon, who fasted forty days asking God for wisdom. In this reading wisdom is a gift from God, received, not mined from the earth, which is the point of Job 28.
+- **Job 28:3** — [Midrash Tanchuma Buber, Miketz 1:1](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Miketz_1%3A1?lang=bi): "He sets an end to darkness" (Job 28:3): everything has an end, including Joseph's years in prison. The verse is read as God setting limits on suffering, which fits the book's search for perspective.
+
 ## Discussion Questions
 
 1. Marty says the thing we most lack in suffering is not an answer but **perspective**. Where in your own suffering have you demanded an explanation when what you actually needed was a wider vantage?
@@ -177,6 +186,7 @@ Motifs genuinely engaged in this episode (each with a cited quote):
 
 ## Sources
 
+- Transcript: [2-63-job-perspective.md](../transcripts/2-63-job-perspective.md)
 - BEMA 63 transcript: *Job — Perspective* (Session 2), hosts Marty Solomon and Brent Billings. Primary text read on-air: Job 28 (read in full by Brent). Additional passages/structure referenced: Job 1–2 (prologue and heavenly wager); Job 38 and 42 (the whirlwind and restoration without explanation); the chiastic center at Job 28.
 - Midrashic and cultural references cited by the hosts: midrash on Job (a real Job; wife as Dinah of Genesis 34; Job among Pharaoh's magicians with Jethro and Balaam; Job as a pagan); zodiac references (Pleiades, Orion); the Hellenistic-era personification of Satan.
 - Recommended resources named on-air: Rob Bell's NOOMA films *Matthew* (grief) and *Whirlwind* (Job); the Japanese scholar's algorithmic chiasm/parallelism website (show-notes link); structural parallel with Lamentations.

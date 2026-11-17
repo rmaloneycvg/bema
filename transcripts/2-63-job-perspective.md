@@ -2,6 +2,8 @@
 
 BEMA 63 · Session 2
 
+Study guide: [2-63-job-perspective.md](../study-guides/2-63-job-perspective.md)
+
 ## Speakers
 
 - Brent Billings

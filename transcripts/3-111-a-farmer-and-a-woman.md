@@ -2,6 +2,8 @@
 
 BEMA 111 · Session 3
 
+Study guide: [3-111-a-farmer-and-a-woman.md](../study-guides/3-111-a-farmer-and-a-woman.md)
+
 ## Speakers
 
 - Marty Solomon

@@ -1,7 +1,7 @@
 # A Misplaced Curse
 
 **BEMA 5 · Session 1** — Genesis (Noah's vineyard and curse: Genesis 9:18–29; with Deuteronomy 22:30)
-Source transcript: `transcripts/1-05-a-misplaced-curse.md`
+Source transcript: [1-5-a-misplaced-curse.md](../transcripts/1-5-a-misplaced-curse.md)
 Speakers: Marty Solomon (host), Brent Billings (co-host), **Reed Dent** (guest — BEMA teaching team; campus minister, Campus Christian Fellowship, Truman State University)
 
 > **Session 1 arc — partnership.** Session 1 traces a God who keeps seeking partners to help him redeem a good creation, repeatedly inviting people to trust his way over their own. This episode is the next beat in that invitation: just as Adam and Eve were invited to trust the limit on *creating* and Noah's generation faced the limit on *destroying*, Noah himself is now invited to stop the cycle of destruction — and, tragically, refuses. Cited: *Marty* — "the flood was about learning how to stop destroying. So the next story is now the invitation for Noah to trust. Can you stop destroying? And the answer to that question ends up tragically being no."
@@ -130,6 +130,15 @@ flowchart LR
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 9:20** — [Midrash Tanchuma, Noach 13:1](https://www.sefaria.org/Midrash_Tanchuma%2C_Noach_13%3A1?lang=bi): "Noah, a man of the soil, began...": the verb is read as *hullin*, "degraded himself." Once called "a righteous and blameless man," Noah is now only "a man of the earth," and the vineyard marks his fall.
+- **Genesis 9:23** — [Bereshit Rabbah 36:6](https://www.sefaria.org/Bereshit_Rabbah_36%3A6?lang=bi): Shem started the act of covering their father, and Yefet joined him. The midrash says their descendants were rewarded accordingly, which shows how much the rabbis valued taking the lead in honoring someone else's dignity.
+- **Genesis 9:22** — [Midrash Tanchuma Buber, Noach 21:1](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Noach_21%3A1?lang=bi): Ham "saw with his eyes and told with his mouth," and the consequences fall measure for measure on the eye and the mouth. The midrash makes Ham's sin the exposing and broadcasting of his father's shame, not just seeing it.
+- **Genesis 9:23** — [Midrash Tanchuma, Noach 15:1](https://www.sefaria.org/Midrash_Tanchuma%2C_Noach_15%3A1?lang=bi): Noah's vine came from grape seeds he brought into the ark, from fruit that grew in Eden. And because Genesis 9:23 uses the singular "he took," Shem is credited as the one who moved first to cover his father.
+
 ## Discussion Questions
 
 1. The hosts argue the real offender in this story is **Noah**, not Ham — the lesson is the danger of vengeance, not someone else's sin. Where are you more comfortable focusing on another person's wrong than on your own reaction to it?
@@ -143,7 +152,7 @@ flowchart LR
 
 ## Sources
 
-- Transcript: `1-05-a-misplaced-curse.md`
+- Transcript: [1-5-a-misplaced-curse.md](../transcripts/1-5-a-misplaced-curse.md)
 - [Genesis 9:18-19](https://www.biblegateway.com/passage/?search=Genesis%209%3A18-19&version=NIV)
 - [Genesis 9:18-20](https://www.biblegateway.com/passage/?search=Genesis%209%3A18-20&version=NIV)
 - [Genesis 9:20-21](https://www.biblegateway.com/passage/?search=Genesis%209%3A20-21&version=NIV)

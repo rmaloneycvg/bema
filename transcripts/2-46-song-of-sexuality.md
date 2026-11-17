@@ -2,6 +2,8 @@
 
 BEMA 46 · Session 2
 
+Study guide: [2-46-song-of-sexuality.md](../study-guides/2-46-song-of-sexuality.md)
+
 ## Speakers
 
 - Marty Solomon (host)
@@ -186,9 +188,9 @@ Song of Solomon 1:1-2; 1 Corinthians 7:8-9; 1 Timothy 4:1-5
 
 ## Other Book References and Recommendations
 
-- *God Draws Near* by **Collin Cornell** (prof. at Fuller; PhD Emory) — a critique of “theology of mission” arguing the story is also about **communion** (co-union/intimacy) between God and his people; he grounds it in the tabernacle *and* Song of Songs (Marty's grad-school project book).
-- *Shame-Free Sex Talks* by **Kelly Edmiston** (NavPress) — the book Marty was asked to endorse and now plans to read with his teenage kids.
-- *The Great Sex Rescue* by **Sheila Wray Gregoire** — recommended secondhand (direction Marty trusts).
+- *God Draws Near* by **Collin Cornell** (prof. at Fuller; PhD Emory) — a critique of “theology of mission” arguing the story is also about **communion** (co-union/intimacy) between God and his people; he grounds it in the tabernacle *and* Song of Songs (Marty's grad-school project book). — Buy: *God Draws Near* ([Amazon](https://www.amazon.com/s?k=God+Draws+Near+Collin+Cornell&i=stripbooks), [Audible](https://www.audible.com/search?keywords=God+Draws+Near+Collin+Cornell))
+- *Shame-Free Sex Talks* by **Kelly Edmiston** (NavPress) — the book Marty was asked to endorse and now plans to read with his teenage kids. — Buy: *Shame-Free Sex Talks* ([Amazon](https://www.amazon.com/s?k=Shame-Free+Sex+Talks+Kelly+Edmiston&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Shame-Free+Sex+Talks+Kelly+Edmiston))
+- *The Great Sex Rescue* by **Sheila Wray Gregoire** — recommended secondhand (direction Marty trusts). — Buy: *The Great Sex Rescue* ([Amazon](https://www.amazon.com/s?k=The+Great+Sex+Rescue+Sheila+Wray+Gregoire&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Great+Sex+Rescue+Sheila+Wray+Gregoire))
 - *Sex God* and *The Zimzum of Love* (with Kristen Bell) by **Rob Bell**; plus Rob Bell's **NOOMA** video on the three Hebrew loves (*rayah/ahava/dowd*) — Brent's entry point to Rob Bell and to Hebrew.
 - From the original episode's show notes (kept): a book by **Chris McNaught**, a TED Talk, and the NOOMA.
 - The **NET footnote** on Song of Songs 1:1 (speaker ascriptions “She,” and whether it's one young woman throughout).

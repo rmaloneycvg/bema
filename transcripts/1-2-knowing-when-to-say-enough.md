@@ -2,6 +2,8 @@
 
 BEMA 2 · Session 1
 
+Study guide: [1-02-knowing-when-to-say-enough.md](../study-guides/1-02-knowing-when-to-say-enough.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -343,7 +345,7 @@ Genesis
 ## Other Book References and Recommendations
 
 - **Rabbi David Fohrman** — recurring teacher Marty draws from throughout the series (not a follower of Jesus, but valued for his Torah teaching).
-- **_The Exodus You Almost Passed Over_** by Rabbi David Fohrman — recommended; Part 3 is Marty's favorite presentation of the Talmud's "God who knows when to say enough" teaching.
+- **_The Exodus You Almost Passed Over_** by Rabbi David Fohrman — recommended; Part 3 is Marty's favorite presentation of the Talmud's "God who knows when to say enough" teaching. — Buy: *The Exodus You Almost Passed Over* ([Amazon](https://www.amazon.com/s?k=The+Exodus+You+Almost+Passed+Over+David+Fohrman&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Exodus+You+Almost+Passed+Over+David+Fohrman))
 - **"Serpents of Desire"** — an older Fohrman lecture series on desire in the Adam and Eve story (noted as no longer available online).
 - **Skip Moen** — teaching on "Who told you that you were naked?" read as "What other voices have you been listening to?"
 - **New English Translation (NET)** — cited for its extensive footnotes, including the note on the Hebrew particle *al-khen* in Genesis 2:24.

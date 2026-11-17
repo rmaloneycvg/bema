@@ -1,7 +1,7 @@
 # A King After God's Own Heart
 
 BEMA 39 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-39-a-king-after-god-s-own-heart.md`
+Source transcript: [2-39-a-king-after-god-s-own-heart.md](../transcripts/2-39-a-king-after-god-s-own-heart.md)
 Book: 1 Samuel 17:1-54 (David & Goliath); with Judges 20:15-17 (Benjamin's left-handed slingers) and 1 Samuel 13:13-15 (Saul's rebuke / 600 men)
 Hosts: Marty Solomon & Brent Billings
 
@@ -30,7 +30,7 @@ Hosts: Marty Solomon & Brent Billings
 ## Key Lessons
 
 - **Willingness beats equipment — "throw your stone."** The episode's headline lesson, and Marty's favorite line for college students: *"you've got to throw your stone. God can do nothing with a stone that stays in your pocket."* Saul "may have been the one that was supposed to march down the field with a sling... but never left his tent." David "is not logically the person who should be doing anything, but he's willing." In the Session 2 arc, Israel has a *king* now — the equipped, impressive one — and he does nothing; God's story advances through the one who is simply available.
-- **God tests the heart, and Saul's forty days expose it.** The forty days aren't filler: *"40 is a time of testing... Not a pass-fail test as much as a — I want to know what's in your heart."* Saul "has had 40 days and has done nothing." Then: *"David, you're up."* The king Israel demanded "to fight our battles" (ep. 38) cannot even leave his tent — the unfaithfulness of the partnership laid bare.
+- **God tests the heart, and Saul's forty days expose it.** The forty days aren't filler: *"40 is a time of testing... Not a pass-fail test as much as a — I want to know what's in your heart."* Saul "has had 40 days and has done nothing." Then: *"David, you're up."* The king Israel demanded "to fight our battles" ([ep. 38](./2-38-a-donkey-herder-to-lead-us.md)) cannot even leave his tent — the unfaithfulness of the partnership laid bare.
 - **The right kind of king cares about God's reputation, not his own safety — *kiddush Hashem*.** *"David is concerned about God's reputation. He's not concerned about his own safety... It's about who God is and how God's being represented to the world."* His battle cry: *"the whole world will know that there is a God in Israel... the battle is the Lord's."* Marty guards the nuance: not that *"God needs us to go protect his reputation,"* but that we *"steward what the world sees as God's representatives."*
 - **This story is bigger than David and Goliath — it's the serpent getting its death-blow.** The 6-6-6-and-scales reading turns the duel into the Genesis 3:15 promise: *"he will deal a death blow to your head... How does David kill Goliath?"* — *"A death blow to the head."* Marty: *"this story is also about things beyond, more than just David and Goliath."* The one story is being carried forward: the offspring of the woman crushing the serpent.
 - **Saul looks complete and alive but trusts his own strength — the *ar'ar* bush.** Saul's 600 (vs. the complete 700) is *"incomplete,"* and *"Saul's trying to do this on his own strength."* Marty reaches back to Session 1: *"Saul is the ar'ar bush. He looks really good on the outside... but it's got the empty, poisonous fruit"* — *"cursed is the man who relies on his own strength."* The world's impressive king is life-less; God's overlooked king is life-giving.
@@ -49,10 +49,10 @@ Hosts: Marty Solomon & Brent Billings
 
 - **Trust the story / the one meta-narrative (the arc itself)** *(explicit).* The David-Goliath duel is explicitly folded into the single story — "about things beyond, more than just David and Goliath" — reaching back to Genesis 3:15 and forward to the Messiah. *Advances the arc:* it shows God still driving the one plot (crush the serpent, bless the nations) even while Israel's monarchy wobbles — unfaithful partner, unquitting God.
 - **God chooses the last / not the firstborn** *(explicit).* David is "the eighth son," so young his sisters watch him; the overlooked runt, not the *bechor* Eliab, becomes God's champion. *Advances the arc:* the Session-1 pattern (Isaac, Jacob, Joseph) now becomes the standard for kingship itself — God's king comes from the bottom, against Saul the impressive one.
-- **Sheep & shepherd** *(explicit).* David defends his readiness as a *shepherd* ("a lion or a bear came and carried off a sheep... I went after it"), and Marty contrasts it with Saul the donkey-herder. *Advances the arc:* the shepherd-king motif, inverted by the donkey-herder gag in ep. 38, is now vindicated — the true shepherd steps onto the field the hired/impressive king abandoned.
+- **Sheep & shepherd** *(explicit).* David defends his readiness as a *shepherd* ("a lion or a bear came and carried off a sheep... I went after it"), and Marty contrasts it with Saul the donkey-herder. *Advances the arc:* the shepherd-king motif, inverted by the donkey-herder gag in [ep. 38](./2-38-a-donkey-herder-to-lead-us.md), is now vindicated — the true shepherd steps onto the field the hired/impressive king abandoned.
 - **Empire vs. Shalom / blessing vs. oppression** *(explicit).* The "Israel without weapons" riff names it directly: the Philistines use the leading technology *"to oppress all nations,"* while God wanted Israel "at the crossroads to bless all nations." *Advances the arc:* it exposes the stakes of the king crisis — a kingdom modeled on the nations (empire, coercion) vs. the vocation to bless; David's cause is the oppressed, not conquest.
-- **Bless all nations / kingdom of priests** *(explicit).* Brent states the mission plainly — *"He wanted them to be at the crossroads to bless all nations"* — and Marty extends it to every vocation as shalom-bringing. *Advances the arc:* the mission betrayed in ep. 38 (wanting to be "like the nations") is here re-preached as the measure of faithful kingship and ordinary life.
-- **God's reputation / *kiddush Hashem*** *(explicit).* Promised at the end of ep. 38, delivered here as David's defining orientation: *"it's not his ego, it's God's reputation"* embodied in "the whole world will know there is a God in Israel." *Advances the arc:* it names the heart-difference between the two kings — the thing that makes David "after God's own heart."
+- **Bless all nations / kingdom of priests** *(explicit).* Brent states the mission plainly — *"He wanted them to be at the crossroads to bless all nations"* — and Marty extends it to every vocation as shalom-bringing. *Advances the arc:* the mission betrayed in [ep. 38](./2-38-a-donkey-herder-to-lead-us.md) (wanting to be "like the nations") is here re-preached as the measure of faithful kingship and ordinary life.
+- **God's reputation / *kiddush Hashem*** *(explicit).* Promised at the end of [ep. 38](./2-38-a-donkey-herder-to-lead-us.md), delivered here as David's defining orientation: *"it's not his ego, it's God's reputation"* embodied in "the whole world will know there is a God in Israel." *Advances the arc:* it names the heart-difference between the two kings — the thing that makes David "after God's own heart."
 - **Remember where you came from** *(implied).* David's power is that he knows his smallness and his story — "I know where my help comes from" — the shepherd boy who hasn't forgotten the lion, the bear, and the God who delivered him; set against Saul's self-reliance. *Advances the arc:* the Deuteronomic logic (the lowly remember) is shown as *why* God's king can be trusted where the impressive one cannot.
 
 ## Narrative Tensions
@@ -110,7 +110,7 @@ No clearly-developed chiasm is presented in this episode. The hosts build symbol
 
 ## Callbacks & Foreshadowing
 
-- **"A donkey herder to lead us" (ep. 38)** *(backward)* — David the shepherd vs. Saul the donkey-herder; the eighth-son anointing ("they had to call him in"); *kiddush Hashem* promised there, delivered here.
+- **"A donkey herder to lead us" ([ep. 38](./2-38-a-donkey-herder-to-lead-us.md))** *(backward)* — David the shepherd vs. Saul the donkey-herder; the eighth-son anointing ("they had to call him in"); *kiddush Hashem* promised there, delivered here.
 - **Genesis 3:15 / the serpent curse** *(backward)* — the 666-and-scales Goliath as the serpent getting its "death blow to the head."
 - **Judges 20 — Benjamin's slingers** *(backward)* — the elite left-handed unit that makes Saul-of-Benjamin, not David, the "expected" slinger.
 - **Session 1 desert images — the *ar'ar* bush and rotem/acacia** *(backward)* — reused to characterize Saul ("own strength," empty poisonous fruit) vs. David.
@@ -126,6 +126,15 @@ No clearly-developed chiasm is presented in this episode. The hosts build symbol
 
 - **Marty's candor about disliking the kings era** — "the prophets turn my crank more than David or this king's section" — framing why the episode leans so heavily on RVL and keeps the section brief ("let me do this one story about David and Goliath... and then I'll get out").
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **I Samuel 17:45** — [Mekhilta DeRabbi Yishmael, Tractate Shirah 4:13](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Shirah_4%3A13?lang=bi): "The LORD is his name": God fights with his name and needs no weapons. That is David's line to Goliath, "you come with sword, spear and javelin, but I come in the name of the LORD," paired with Psalm 20:7, "some trust in chariots."
+- **I Samuel 17:8** — [Ein Yaakov (Glick Edition), Sotah 8:3](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Sotah_8%3A3?lang=bi): Goliath's name is read as one who stood "with defiance" (*b'giluy panim*) before God. His challenge to send "a man" is read as aimed at God himself, "the LORD is a man of war" (Exod 15:3). The fight is pictured as between Goliath and God, with David as God's representative.
+- **I Samuel 17:49** — [Vayikra Rabbah 10:7](https://www.sefaria.org/Vayikra_Rabbah_10%3A7?lang=bi): Why did Goliath fall on his face? So that David, the righteous one, would not have to walk his giant length to reach his head, and so that Goliath's mouth, which had blasphemed, would be pressed into the dirt.
+- **I Samuel 17:36** — [Midrash Tanchuma, Beshalach 28:3](https://www.sefaria.org/Midrash_Tanchuma%2C_Beshalach_28%3A3?lang=bi): David reads his past victories over the lion and the bear as signs that God was preparing him for this moment. The midrash pairs him with Mordecai as people who recognized God at work.
+
 ## Discussion Questions
 
 1. Marty says Saul "may have had all the goods he needed, but never left his tent," while David was simply willing. Where in your life are you waiting to be "more educated, more experienced" before you "throw your stone" — and what might God do with the stone if you threw it now?
@@ -138,7 +147,7 @@ No clearly-developed chiasm is presented in this episode. The hosts build symbol
 
 ## Sources
 
-- Transcript: `2-39-a-king-after-god-s-own-heart.md`
+- Transcript: [2-39-a-king-after-god-s-own-heart.md](../transcripts/2-39-a-king-after-god-s-own-heart.md)
 - [1 Samuel 17 (full chapter, NIV)](https://www.biblegateway.com/passage/?search=1%20Samuel%2017&version=NIV)
 - [1 Samuel 17:1-11 (NIV)](https://www.biblegateway.com/passage/?search=1%20Samuel%2017:1-11&version=NIV)
 - [1 Samuel 17:12-24 (NIV)](https://www.biblegateway.com/passage/?search=1%20Samuel%2017:12-24&version=NIV)

@@ -2,6 +2,8 @@
 
 BEMA 64 · Session 2
 
+Study guide: [2-64-3-isaiah-servant.md](../study-guides/2-64-3-isaiah-servant.md)
+
 ## Speakers
 
 - Brent Billings
@@ -209,7 +211,7 @@ The singular "he/servant" is the metaphor for God's whole people. God reaches ba
 
 ## Other Book References and Recommendations
 
-- **Walter Brueggemann, *Out of Babylon*** — Marty's key (heavy, academic) source for this exilic period and the multiple-voices reading of Isaiah; linked again.
+- **Walter Brueggemann, *Out of Babylon*** — Marty's key (heavy, academic) source for this exilic period and the multiple-voices reading of Isaiah; linked again. — Buy: *Out of Babylon* ([Amazon](https://www.amazon.com/s?k=Out+of+Babylon+Walter+Brueggemann&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Out+of+Babylon+Walter+Brueggemann))
 - **Torah** — the one-word summary *partner*, which God reaches back to in naming Israel his servant.
 - **Hebrews** (Session 4 preview) — frames Jesus as showing us *how* to suffer, not suffering so we wouldn't have to.
 - **The Gospels** — Jesus living out Isaiah 53 (and the whole Tanakh) perfectly in his life, death, and resurrection.

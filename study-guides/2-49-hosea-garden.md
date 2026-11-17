@@ -1,7 +1,7 @@
 # Hosea - Garden
 
 BEMA 49 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-49-hosea-garden.md`
+Source transcript: [2-49-hosea-garden.md](../transcripts/2-49-hosea-garden.md)
 Book: Hosea (passages read: 1:1-5; 2:14-23; 6:1-4; 10:12; 11:1-4; 14:1-9 — the transcript prints the NET; Brent reads aloud from the RSV). Narrated at length: 2 Kings 9 (Jehu). Brought in: Isaiah (swords into plowshares).
 Host: Brent Billings · Co-host: Elle Grover Fricks
 Core move throughout: read the *whole* scroll, not a zoomed-in "unfaithful woman" sermon. The name *Hosea* is from *yasha* ("rescue") — so the scroll asks **what is the rescue, and what are the people being rescued from?** Answer: a faith that makes rampant violence (Jehu's bloodshed at Jezreel) feel "kosher." God's *yasha* (chapter 2) is a sevenfold **transformation** — the overgrown garden weeded, so God can plant his seed (*Yizreel*, "God sows").
@@ -43,7 +43,7 @@ Core move throughout: read the *whole* scroll, not a zoomed-in "unfaithful woman
 - **Return to first love / "the days of her youth" out of Egypt (callback to Session 1 courtship).** Hosea 2:15 explicitly reaches back to the Exodus honeymoon. Brent: *"That's not even marriage yet... I can just imagine the anticipation as they're making their journey out."* Elle: *"the first time they see the pillar of fire and pillar of cloud. Red Sea, Sea of Reeds."*
 - **Right-handed (coercive/imperial) vs. God's power — the suspicion of violence and empire.** Jehu's "What do I have to do with peace?", the abolished bow and sword, Jericho "through worship" — the series' recurring refusal of the sword as the way to God's ends.
 - **Names as the key to the story (naming motif).** *Yasha, Yizreel, Ephraim/pri, Ba'al, Achor*, and the renamed children ("Not Pitied" → "You Are My People") — the episode's engine.
-- **The Shema and embodied spiritual discipline (practice through-line).** Elle offers Hosea 2:19-20 in Hebrew as a discipline to say *alongside* the Shema, explicitly recalling Episode 21.
+- **The Shema and embodied spiritual discipline (practice through-line).** Elle offers Hosea 2:19-20 in Hebrew as a discipline to say *alongside* the Shema, explicitly recalling [Episode 21](./1-21-with-all-your-soul-very.md).
 - **Garden / Eden / fruitfulness (creation thread).** Breaking up fallow ground (10:12), the trees and vine of chapter 14, the covenant with the beasts of the field — "We're back in Eden" — God replanting a good garden.
 - **Acknowledging guilt *and* seeking God's face (repentance thread).** The A1+A2 structure as the shape of genuine return — resisting both cheap self-flagellation and a face-seeking that skips repentance.
 
@@ -65,11 +65,11 @@ A sequential walkthrough of every teaching beat, in order. Used to verify full c
 12. **Hosea 11:1-4 read.** "When Israel was a child, I loved him... I taught Ephraim to walk." God's love was always there and never earned — balanced by the "OnlyFans / college fund" analogy that love still calls for change.
 13. **Hosea 14 read — the Western-style resolution (A2 fulfilled).** Return, healing, blossoming "like the lily," dwelling "beneath my shadow," flourishing "as a garden."
 14. **Part B: Hosea 2:14-23 read — God's *yasha*/solution.** The sevenfold **transformation**: (1) **allure**/relationship first; (2) **free gifts** (vineyards); (3) **Valley of Achor → door of hope** (*Achor* = "roiling trouble"; NIV footnote; NET "Valley of Trouble" — read multiple translations); (4) **first love restored** ("days of her youth... out of Egypt"); (5) ***Ba'al* → "my husband"** (master/slave frame removed; "the biggest lie... that God is like Satan"); (6) **creation's suffering ended / bow, sword, war abolished** (covenant with the beasts — "back in Eden"; echo of 1:5 "I will break the bow"; Isaiah's swords refashioned; "Guns to Gardens"); (7) **identity renewed** ("Not Pitied" / "Not My People" → "You are my people" / "Thou art my God") — "the last is the first."
-15. **Spiritual discipline.** Say Hosea 2:19-20 in Hebrew alongside the Shema (Episode 21) — the betrothal verses: "I will betroth you to me forever..."
+15. **Spiritual discipline.** Say Hosea 2:19-20 in Hebrew alongside the Shema ([Episode 21](./1-21-with-all-your-soul-very.md)) — the betrothal verses: "I will betroth you to me forever..."
 16. **The prophet's one-word image.** Brent proposes *transformation* (replacing the original "prostitute"); Elle prefers *garden* (embodied, visual, Edenic). They settle on **"a garden of transformation."**
 17. **Benediction.** "May we be people who are willing to acknowledge our guilt and seek the face of God, that he might do his salvific work and rescue us from the part of our heart which longs for vengeance."
 
-**Coverage verification:** Every teaching beat above is carried below. All pastoral and theological lessons (name = rescue; rescue-from-violence; wait like Avraham/David; God as emotive person; A1+A2; the failed vibe check; the abscess as priests' work; love never earned yet calls for change; divine alchemy/transformation; relationship first; *Ba'al* → husband; empire's rescue vs. God's) appear under **Key Lessons**. Every Hebrew/technical term named (*yasha, yada, Jezreel/Yizreel, Ephraim/pri, Achor, Ba'al/baalim*) appears under **Terminology**. Every illustration (the abscess; the overgrown garden; the "OnlyFans/college fund" marriage; the cloaks-on-the-road *remez*; "What do I have to do with peace?"; "dunk in the comments"; the regrown war trenches) appears under **Illustrations**. Every passage read (1:1-5; 6:1-4; 10:12; 11:1-4; 14:1-9; 2:14-23) and every external reference (2 Kings 9; Isaiah; RSV/NIV/NET; Episode 21) appears under **References** or **Callbacks** with verse links where a text is in view. The surfaced tensions (why Jezreel/the Jehu allusion; A2-without-A1; "aren't we earning grace?"; impassible vs. emotive God; *Achor* untranslated; Part B placed at the front) appear under **Narrative Tensions**. **No chiasm is taught in this episode** — Elle teaches a Part-A/Part-B (problem/solution) structure, not a literary chiasm — so the Chiasms section is omitted; the Episode Flow carries the structure.
+**Coverage verification:** Every teaching beat above is carried below. All pastoral and theological lessons (name = rescue; rescue-from-violence; wait like Avraham/David; God as emotive person; A1+A2; the failed vibe check; the abscess as priests' work; love never earned yet calls for change; divine alchemy/transformation; relationship first; *Ba'al* → husband; empire's rescue vs. God's) appear under **Key Lessons**. Every Hebrew/technical term named (*yasha, yada, Jezreel/Yizreel, Ephraim/pri, Achor, Ba'al/baalim*) appears under **Terminology**. Every illustration (the abscess; the overgrown garden; the "OnlyFans/college fund" marriage; the cloaks-on-the-road *remez*; "What do I have to do with peace?"; "dunk in the comments"; the regrown war trenches) appears under **Illustrations**. Every passage read (1:1-5; 6:1-4; 10:12; 11:1-4; 14:1-9; 2:14-23) and every external reference (2 Kings 9; Isaiah; RSV/NIV/NET; [Episode 21](./1-21-with-all-your-soul-very.md)) appears under **References** or **Callbacks** with verse links where a text is in view. The surfaced tensions (why Jezreel/the Jehu allusion; A2-without-A1; "aren't we earning grace?"; impassible vs. emotive God; *Achor* untranslated; Part B placed at the front) appear under **Narrative Tensions**. **No chiasm is taught in this episode** — Elle teaches a Part-A/Part-B (problem/solution) structure, not a literary chiasm — so the Chiasms section is omitted; the Episode Flow carries the structure.
 
 ## Narrative Tensions
 
@@ -118,16 +118,25 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **2 Kings 9** — Jehu's anointing and bloody rampage (the slaughter at Jezreel) that God references in Hosea 1 as "the blood of Jezreel." [2 Kings 9 (NIV)](https://www.biblegateway.com/passage/?search=2%20Kings%209&version=NIV)
 - **Isaiah — swords into plowshares.** The weapons of war refashioned "into instruments of peace, of agriculture." [Isaiah 2:4 (NIV)](https://www.biblegateway.com/passage/?search=Isaiah%202%3A4&version=NIV)
 - **RSV, NIV, and NET** — the three translations compared live: the NIV footnotes *Achor* as "trouble," the NET renders it "Valley of Trouble" — "the case for reading multiple translations." (Translations; not web-fetched.)
-- **BEMA Episode 21 — the Shema as a spiritual discipline.** Named as the prior episode where the Shema practice was taught. (Prior BEMA episode; not re-taught here.)
+- **BEMA [Episode 21](./1-21-with-all-your-soul-very.md) — the Shema as a spiritual discipline.** Named as the prior episode where the Shema practice was taught. (Prior BEMA episode; not re-taught here.)
 - **Show-notes links named in the episode (not web-fetched):** domestic-violence statistics; and "Guns to Gardens" (a project literally refashioning weapons).
 
 ## Callbacks & Cross-References
 
 - **The Exodus courtship / "the days of her youth... out of Egypt" (Session 1).** Hosea 2:15 reaches back to the honeymoon of the Exodus. Brent: "that's not even marriage yet... I can just imagine the anticipation as they're making their journey out." Elle: "the first time they see the pillar of fire and pillar of cloud. Red Sea, Sea of Reeds." (Do not re-teach the Exodus material; it is the backdrop God is restoring.)
 - **"A Kingdom of Priests" (Torah / Session 1).** On Hosea 4's "disqualified from the priesthood," Elle asks what Israel was called to be and Brent answers "A Kingdom of Priests" — the Sinai vocation the people have forfeited.
-- **The Shema spiritual discipline — Episode 21.** Elle offers Hosea 2:19-20 in Hebrew to say *alongside* the Shema; Brent confirms "that was back in Episode 21 that we talked about that."
+- **The Shema spiritual discipline — [Episode 21](./1-21-with-all-your-soul-very.md).** Elle offers Hosea 2:19-20 in Hebrew to say *alongside* the Shema; Brent confirms "that was back in [Episode 21](./1-21-with-all-your-soul-very.md) that we talked about that."
 - **Palm Sunday *remez*.** Jehu's followers laying cloaks on the road is "a remez from the story of Palm Sunday... Jesus also rides into town for people who are excited about violence." (A forward-pointing allusion the host names; do not pre-empt a later Gospel episode.)
 - **Avraham and David as the way of *waiting*.** Elle invokes Avraham walking the land "not... a conquistador" and David refusing to kill Saul — Session-1 figures held up as the alternative to Jehu's seizure by force.
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Hosea 11:4** — [Bereshit Rabbah 86:1](https://www.sefaria.org/Bereshit_Rabbah_86%3A1?lang=bi): "I drew them with cords of human kindness, with bands of love" (Hos 11:4) is applied to Joseph being brought down to Egypt. Israel deserved to go down in chains, but God drew them gently through Joseph, a picture of the tenderness Hosea describes.
+- **Hosea 11:3** — [Aggadat Bereshit 5:2](https://www.sefaria.org/Aggadat_Bereshit_5%3A2?lang=bi): "I taught Ephraim to walk, taking them by their arms" is pictured through Jacob taking Ephraim and Manasseh into his arms (Gen 48). God is a parent teaching a child to walk, the image at the center of Hosea 11.
+- **Hosea 2:22** — [Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 7:28](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Vayehi_Beshalach_7%3A28?lang=bi): "I will betroth you to me in faithfulness" (Hos 2:20–22) is cited to teach that the exiles are gathered back in reward for *emunah*, trust. The restored marriage depends on faithfulness, which links Hosea's renewed covenant to the betrothal language of Sinai.
+- **Hosea 1:1** — [Ein Yaakov (Glick Edition), Pesakhim 8:4](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Pesakhim_8%3A4?lang=bi): Why is Jeroboam son of Joash listed alongside the kings of Judah in Hosea 1:1? Because he refused to listen to slander against the prophet Amos. A king who would not silence a prophet earned a place in the prophetic record.
 
 ## Discussion Questions
 
@@ -141,7 +150,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `2-49-hosea-garden.md`
+- Transcript: [2-49-hosea-garden.md](../transcripts/2-49-hosea-garden.md)
 - [Hosea 1:1-5 (the marriage command and "the blood of Jezreel," NIV)](https://www.biblegateway.com/passage/?search=Hosea%201%3A1-5&version=NIV)
 - [Hosea 2:14-23 (God's yasha — allure, door of hope, "my husband," betrothal, "You are my people," NIV)](https://www.biblegateway.com/passage/?search=Hosea%202%3A14-23&version=NIV)
 - [Hosea 6:1-4 (A2 without A1 — "your love is like a morning cloud," NIV)](https://www.biblegateway.com/passage/?search=Hosea%206%3A1-4&version=NIV)
@@ -150,4 +159,4 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - [Hosea 14:1-9 (return and flourish "as a garden," NIV)](https://www.biblegateway.com/passage/?search=Hosea%2014%3A1-9&version=NIV)
 - [2 Kings 9 (Jehu's rampage — the blood of Jezreel, NIV)](https://www.biblegateway.com/passage/?search=2%20Kings%209&version=NIV)
 - [Isaiah 2:4 (swords into plowshares, NIV)](https://www.biblegateway.com/passage/?search=Isaiah%202%3A4&version=NIV)
-- Referenced in the episode (not web-fetched): the RSV / NIV / NET translations compared on *Achor*; BEMA Episode 21 (the Shema discipline); and show-notes links named by Elle — domestic-violence statistics and "Guns to Gardens."
+- Referenced in the episode (not web-fetched): the RSV / NIV / NET translations compared on *Achor*; BEMA [Episode 21](./1-21-with-all-your-soul-very.md) (the Shema discipline); and show-notes links named by Elle — domestic-violence statistics and "Guns to Gardens."

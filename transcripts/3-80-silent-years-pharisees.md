@@ -2,6 +2,8 @@
 
 BEMA 80 · Session 3
 
+Study guide: [3-80-silent-years-pharisees.md](../study-guides/3-80-silent-years-pharisees.md)
+
 ## Speakers
 
 - Marty Solomon

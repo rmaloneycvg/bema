@@ -2,6 +2,8 @@
 
 BEMA 5 · Session 1
 
+Study guide: [1-05-a-misplaced-curse.md](../study-guides/1-05-a-misplaced-curse.md)
+
 ## Speakers
 
 - Brent Billings (co-host)

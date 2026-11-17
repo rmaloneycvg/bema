@@ -1,7 +1,7 @@
 # A Mission Realized
 
 BEMA 12 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-12-a-mission-realized.md`
+Source transcript: [1-12-a-mission-realized.md](../transcripts/1-12-a-mission-realized.md)
 Book: Genesis (center texts Genesis 24:1–27; Genesis 26:1–31; with Genesis 25 and Hebrews 11 referenced)
 Co-host: Brent Billings · Host: Marty Solomon
 
@@ -75,6 +75,15 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **Abraham at Beersheba — altar, calling on the LORD, pitching the tent.** Isaac repeats the pattern. Marty: *"That is absolutely Abraham language."*
 - **The blessing of all nations (the Abrahamic promise).** The outsiders' treaty confession fulfills the expected "next" beat. Marty: *"we have that blessing that we started Abraham's story with. The nations, all families of the earth are being blessed through him."*
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 26:1** — [Midrash Aggadah, Genesis 26:1:1](https://www.sefaria.org/Midrash_Aggadah%2C_Genesis_26%3A1%3A1?lang=bi): The famine in Isaac's day was a test of whether he would complain. He did not, and he went to Abimelech as his father had. Isaac is pictured following Abraham's path step by step, keeping the mission going.
+- **Genesis 26:12** — [Midrash Tanchuma, Miketz 5:2](https://www.sefaria.org/Midrash_Tanchuma%2C_Miketz_5%3A2?lang=bi): A king does not stand in his field while it is plowed and sown, only at harvest. Abraham "hoed" by walking the land, Isaac "sowed" (26:12), and only with Jacob did the King stand beside him (28:13). The mission is pictured passing across generations.
+- **Genesis 26:3** — [Mekhilta DeRabbi Yishmael, Tractate Pischa 17:4](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Pischa_17%3A4?lang=bi): Where did God swear the land to each patriarch? To Abraham at the covenant of the pieces (15:18), to Isaac with "stay in this land" (26:3), and to Jacob at Bethel (28:13). The promise is repeated, not assumed.
+- **Genesis 26:12** — [Midrash Tanchuma Buber, Chayei Sara 6:4](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Chayei_Sara_6%3A4?lang=bi): Isaac's hundredfold harvest is credited to tithing, just as Abraham "gave a tenth of everything" to Melchizedek. The son is blessed for doing what his father did.
+
 ## Discussion Questions
 
 1. Eliezer's test screened not for traits but for *shared spiritual DNA* — radical hospitality to a stranger. If someone watched your household for its defining mark, what would they conclude it is "about"?
@@ -86,7 +95,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `1-12-a-mission-realized.md`
+- Transcript: [1-12-a-mission-realized.md](../transcripts/1-12-a-mission-realized.md)
 - [Genesis 24:1-27 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2024%3A1-27&version=NIV)
 - [Genesis 24:12-14 (Eliezer's prayer, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2024%3A12-14&version=NIV)
 - [Genesis 25 (Isaac and Rebekah married, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2025&version=NIV)

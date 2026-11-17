@@ -1,7 +1,7 @@
 # Are You Talking to Me?
 
 **BEMA 125 · Session 3** — Matthew (Jesus's final week: three parables aimed at the corrupt priesthood — Matthew 21:28–22:14)
-Source transcript: `transcripts/3-125-are-you-talking-to-me.md`
+Source transcript: [3-125-are-you-talking-to-me.md](../transcripts/3-125-are-you-talking-to-me.md)
 
 > **Session 3 arc — the king/Messiah embodying the story.** In Session 1 God found a partner and charged him to bless the world; in Session 2 the partner proved unfaithful and God refused to quit, pursuing with "bottomless patience." Here, in Jesus's final week, that same God shows up *in person* and keeps doing the exact same thing — Marty names it directly: "Jesus looks an awful lot like the God of Session 2, or the God of Session 1... the redemption cycle and this God's never-ending patience." Jesus has spent three years partnering with and deconstructing the Pharisaical world; now he spends one week going on the offensive against the corrupt chief priesthood (the Sadducees), "serenading the priests with parables." The three parables are the Messiah embodying the story and advancing the plot toward the cross: the partner's unfaithfulness has concentrated in a priestly mafia hoarding God's fruit, and the king comes to confront it, foretell its doom, and throw his party open to the outsiders — the mamzer.
 
@@ -144,7 +144,7 @@ The table below also serves as the episode's coverage backbone, walking the text
 
 ## Sources
 
-- Transcript: `3-125-are-you-talking-to-me.md`
+- Transcript: [3-125-are-you-talking-to-me.md](../transcripts/3-125-are-you-talking-to-me.md)
 - [Matthew 21:10-11 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2021%3A10-11&version=NIV)
 - [Matthew 21:28-32 (Parable of Two Sons, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2021%3A28-32&version=NIV)
 - [Matthew 21:33-46 (Parable of the Tenants, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2021%3A33-46&version=NIV)

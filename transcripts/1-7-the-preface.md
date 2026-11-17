@@ -2,6 +2,8 @@
 
 BEMA 7 · Session 1
 
+Study guide: [1-07-the-preface.md](../study-guides/1-07-the-preface.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -71,5 +73,5 @@ Genesis (review of Genesis 1-11)
 
 ## Other Book References and Recommendations
 
-- **J.R.R. Tolkien — _The Lord of the Rings_ / _The Hobbit_** — used as an analogy: Genesis 1-11 functions as the "preface" (backstory) and Genesis 12-50 as the "introduction" to God's larger narrative.
+- **J.R.R. Tolkien — _The Lord of the Rings_ / _The Hobbit_** — used as an analogy: Genesis 1-11 functions as the "preface" (backstory) and Genesis 12-50 as the "introduction" to God's larger narrative. — Buy: *The Lord of the Rings* ([Amazon](https://www.amazon.com/s?k=The+Lord+of+the+Rings+J.+R.+R.+Tolkien&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Lord+of+the+Rings+J.+R.+R.+Tolkien)); *The Hobbit* ([Amazon](https://www.amazon.com/s?k=The+Hobbit+J.+R.+R.+Tolkien&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Hobbit+J.+R.+R.+Tolkien))
 - **Paris Shewey** — Marty's first college student (Washington State University), who first recognized the "chiasm of chiasms" spanning the eight preface stories.

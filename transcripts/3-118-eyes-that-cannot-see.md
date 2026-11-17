@@ -2,6 +2,8 @@
 
 BEMA 118 · Session 3
 
+Study guide: [3-118-eyes-that-cannot-see.md](../study-guides/3-118-eyes-that-cannot-see.md)
+
 ## Speakers
 
 - Marty Solomon

@@ -2,6 +2,8 @@
 
 BEMA 94 · Session 3
 
+Study guide: [3-94-hope-of-the-world.md](../study-guides/3-94-hope-of-the-world.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -281,5 +283,5 @@ Matthew
 - Isaiah 9 (the light to the Gentiles) and the mamzer agenda of Matthew
 - BEMA Episode 35 (shephelah, tels, city gates as courthouse/welfare system) — the city as the poor's hope
 - Jeremiah's Valley of Ben Hinnom (the trash dump) behind Gehenna/"hell"
-- Dallas Willard, *The Divine Conspiracy*; Rob Bell, *Love Wins* (heaven/hell in context)
+- Dallas Willard, *The Divine Conspiracy*; Rob Bell, *Love Wins* (heaven/hell in context) — Buy: *Love Wins* ([Amazon](https://www.amazon.com/s?k=Love+Wins+Rob+Bell&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Love+Wins+Rob+Bell)); *The Divine Conspiracy* ([Amazon](https://www.amazon.com/s?k=The+Divine+Conspiracy+Dallas+Willard&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Divine+Conspiracy+Dallas+Willard))
 - "The church is not the hope of the world, Jesus is" — qualified: Jesus intends to be the hope of the world *through* his people

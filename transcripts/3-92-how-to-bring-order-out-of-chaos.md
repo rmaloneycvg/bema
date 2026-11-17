@@ -2,6 +2,8 @@
 
 BEMA 92 · Session 3
 
+Study guide: [3-92-how-to-bring-order-out-of-chaos.md](../study-guides/3-92-how-to-bring-order-out-of-chaos.md)
+
 ## Speakers
 
 - Marty Solomon

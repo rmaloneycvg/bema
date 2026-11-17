@@ -2,6 +2,8 @@
 
 BEMA 143 · Session 4
 
+Study guide: [4-143-the-epilogue.md](../study-guides/4-143-the-epilogue.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -185,8 +187,8 @@ John 14:12
 
 ## Other Book References and Recommendations
 
-- *Jesus Wants to Save Christians* by **Rob Bell** and **Don Golden** — recommended for its treatment of the biblical narrative as Exodus and liberation.
-- *A New Kind of Christianity* by **Brian McLaren** — source of the line “We have welcomed Jesus as our Savior, but have made Paul our Lord.”
+- *Jesus Wants to Save Christians* by **Rob Bell** and **Don Golden** — recommended for its treatment of the biblical narrative as Exodus and liberation. — Buy: *Jesus Wants to Save Christians* ([Amazon](https://www.amazon.com/s?k=Jesus+Wants+to+Save+Christians+Rob+Bell+Don+Golden&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Jesus+Wants+to+Save+Christians+Rob+Bell+Don+Golden))
+- *A New Kind of Christianity* by **Brian McLaren** — source of the line “We have welcomed Jesus as our Savior, but have made Paul our Lord.” — Buy: *A New Kind of Christianity* ([Amazon](https://www.amazon.com/s?k=A+New+Kind+of+Christianity+Brian+McLaren&i=stripbooks), [Audible](https://www.audible.com/search?keywords=A+New+Kind+of+Christianity+Brian+McLaren))
 - **The BibleProject** / **Tim Mackie** — referenced as a (much larger) peer ministry.
 - **“First Testament”** — Brian (teacher at BEMA Irvine / Trabuco Canyon / BEMA Bridge, featured in **BEMA Messenger #3**) prefers “first testament / second testament” over “old/new testament.”
 - **Impact Campus Ministries** — the ministry umbrella; BEMA's giving page (the episode's funding appeal).

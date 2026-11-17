@@ -1,7 +1,7 @@
 # A Kingdom of What?
 
 BEMA 25 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-25-a-kingdom-of-what.md`
+Source transcript: [1-25-a-kingdom-of-what.md](../transcripts/1-25-a-kingdom-of-what.md)
 Book: Leviticus — a **10,000-foot (or, per Brent, "100-kilometer on Blue Origin") overview** of the whole book in a single episode, not a verse-by-verse study
 Hosts: Marty Solomon & Brent Billings
 
@@ -27,11 +27,11 @@ Hosts: Marty Solomon & Brent Billings
 
 ## Recurring Through-lines
 
-- **Trust the story (the arc itself).** Atonement-first carries "the same energy as Sabbath. Trust the story. Trust that you're loved," and the God-ordained party exists so that "you have to remind yourself that the story is good." Leviticus reinforces the Session 1 partnership arc: God's covenant partner is equipped, loved, and sent. (Condensed at the Session 1 capstone, episode 32.)
+- **Trust the story (the arc itself).** Atonement-first carries "the same energy as Sabbath. Trust the story. Trust that you're loved," and the God-ordained party exists so that "you have to remind yourself that the story is good." Leviticus reinforces the Session 1 partnership arc: God's covenant partner is equipped, loved, and sent. (Condensed at the Session 1 capstone, [episode 32](./1-32-session-1-capstone.md).)
 - **A God of love / grace revealed across the journey (callback to the blood path, the bow, "a thousand to three").** Marty gathers the arc explicitly: *"a God who is a thousand to three, a God who will walk the blood path, a God who will put his bow up in the clouds... a God that's full of grace and love."* The priesthood exists to broadcast exactly this God.
-- **Sabbath / rest (callback to eps. 1, 20, 22, 24).** Returns as the reference energy for atonement ("the same energy as Sabbath") and expands into the Sabbath year and Jubilee (Leviticus 25) — rest extended to land, debts, and people.
+- **Sabbath / rest (callback to [eps. 1](./1-01-trust-the-story.md), 20, 22, 24).** Returns as the reference energy for atonement ("the same energy as Sabbath") and expands into the Sabbath year and Jubilee (Leviticus 25) — rest extended to land, debts, and people.
 - **Creation / Genesis 1 chiasm (callback).** The *moadim* — the center word of the Genesis 1 chiasm (*moed*/"appointed times, sacred times") — reappears as the biblical festivals; the Tabernacle was "a mobile Genesis 1."
-- **Mastering the impulse / grace over performance ("master the beast," ep. 3).** The atonement-first logic directly counters performative, "production based" religion — the same pull to be driven rather than beloved that the arc keeps naming.
+- **Mastering the impulse / grace over performance ("master the beast," [ep. 3](./1-03-master-the-beast.md)).** The atonement-first logic directly counters performative, "production based" religion — the same pull to be driven rather than beloved that the arc keeps naming.
 
 ## Narrative Tensions
 
@@ -102,12 +102,12 @@ flowchart TB
 ## Callbacks
 
 - **Exodus 19:5–6 at Sinai** — the whole episode is the answer to the "kingdom of priests / treasured possession" promise; Brent memorized it on the 2016 trip.
-- **"Under the Chuppah" / the Tabernacle as honeymoon suite** (ep. 22) — the "table of faces," "treasured possession" as marital language, intimacy and communion.
-- **The Tabernacle as a mobile Genesis 1 / "Creating a Space"** (eps. 23–24) — "a retelling of the Creation story... packing up the story and taking it with you."
-- **The blood path, the bow in the clouds, "a thousand to three"** (eps. 4, 10, 20) — gathered as the portrait of the God the priesthood exists to display.
-- **Sabbath / "trust the story"** (eps. 1, 20) — the energy atonement is meant to carry, extended into the Sabbath year and Jubilee.
+- **"Under the Chuppah" / the Tabernacle as honeymoon suite** ([ep. 22](./1-22-under-the-chuppah.md)) — the "table of faces," "treasured possession" as marital language, intimacy and communion.
+- **The Tabernacle as a mobile Genesis 1 / "Creating a Space"** ([eps. 23](./1-23-falling-on-joyful-faces.md)–[24](./1-24-creating-a-space.md)) — "a retelling of the Creation story... packing up the story and taking it with you."
+- **The blood path, the bow in the clouds, "a thousand to three"** ([eps. 4](./1-04-his-bow-in-the-clouds.md), 10, 20) — gathered as the portrait of the God the priesthood exists to display.
+- **Sabbath / "trust the story"** ([eps. 1](./1-01-trust-the-story.md), 20) — the energy atonement is meant to carry, extended into the Sabbath year and Jubilee.
 - **The Genesis 1 chiasm's center word, *moed*** — recalled directly to explain the *moadim*.
-- **"Falling on Joyful Faces"** (ep. 23) — invoked as the picture of people who have "navigated their atonement": they fall on their face and shout "The Lord is good. His love endures forever."
+- **"Falling on Joyful Faces"** ([ep. 23](./1-23-falling-on-joyful-faces.md)) — invoked as the picture of people who have "navigated their atonement": they fall on their face and shout "The Lord is good. His love endures forever."
 
 ## Discussion Questions
 
@@ -120,7 +120,7 @@ flowchart TB
 
 ## Sources
 
-- Transcript: `1-25-a-kingdom-of-what.md`
+- Transcript: [1-25-a-kingdom-of-what.md](../transcripts/1-25-a-kingdom-of-what.md)
 - [Exodus 19:5–6 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019:5-6&version=NIV)
 - [Leviticus 1–7 (NIV)](https://www.biblegateway.com/passage/?search=Leviticus%201-7&version=NIV)
 - [Leviticus 8–10 (NIV)](https://www.biblegateway.com/passage/?search=Leviticus%208-10&version=NIV)

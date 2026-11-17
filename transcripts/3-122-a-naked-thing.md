@@ -2,6 +2,8 @@
 
 BEMA 122 · Session 3
 
+Study guide: [3-122-a-naked-thing.md](../study-guides/3-122-a-naked-thing.md)
+
 ## Speakers
 
 - Marty Solomon

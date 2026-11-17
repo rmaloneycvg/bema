@@ -1,7 +1,7 @@
 # The Prophetic Table
 
 BEMA 71 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-71-the-prophetic-table.md`
+Source transcript: [2-71-the-prophetic-table.md](../transcripts/2-71-the-prophetic-table.md)
 Book: N/A — a synthesis/wrap episode on the prophets; no single passage is worked. Drawn from Walter Brueggemann, *Out of Babylon*.
 Hosts: Marty Solomon (host) · Brent Billings (co-host)
 
@@ -154,7 +154,7 @@ flowchart TB
 
 ## Sources
 
-- Transcript: `~/workspace/bema/transcripts/2-71-the-prophetic-table.md`
+- Transcript: [2-71-the-prophetic-table.md](../transcripts/2-71-the-prophetic-table.md)
 - Walter Brueggemann, *Out of Babylon* (named in the episode; no scripture reading)
 - [Jeremiah 29 (NIV)](https://www.biblegateway.com/passage/?search=Jeremiah%2029&version=NIV)
 - [Deuteronomy 30:11-14 (NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%2030%3A11-14&version=NIV)

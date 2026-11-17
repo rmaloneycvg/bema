@@ -2,6 +2,8 @@
 
 BEMA 52 · Session 2
 
+Study guide: [2-52-jonah-potential.md](../study-guides/2-52-jonah-potential.md)
+
 ## Speakers
 
 - Brent Billings
@@ -436,7 +438,7 @@ Jonah
 - **Amos, Isaiah, Hosea** — their soaring prophetic oratory ("let justice roll down like waters"; "on this mountain God will swallow up death forever"; "I will allure her... and speak tenderly") contrasted with Jonah's five-word sermon.
 - **1 Kings 18 (Elijah)** — watching the horizon for the small cloud; Brent's parallel for Jonah waiting on the east to see judgment.
 - **Luke 23:34** — "Father, forgive them, for they do not know what they are doing"; linked to "cannot tell their right hand from their left."
-- **Marty Solomon & Reed Dent, *The Gospel of Being Human*** — contains a chapter on Jonah (penned mostly by Reed).
+- **Marty Solomon & Reed Dent, *The Gospel of Being Human*** — contains a chapter on Jonah (penned mostly by Reed). — Buy: *The Gospel of Being Human* ([Amazon](https://www.amazon.com/s?k=The+Gospel+of+Being+Human+Marty+Solomon+Reed+Dent&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Gospel+of+Being+Human+Marty+Solomon+Reed+Dent))
 - **Original BEMA Jonah episode (v1.0)** — Marty's teaching on the book as a *chiasm*, drawing on David Fohrman (worth the extra listen; presentation and Fohrman links in the show notes).
 - **VeggieTales / Phil Vischer** — the famous *Jonah* adaptation ("tales of the veggie variety").
 - **Quartet of the Vulnerable** — orphan, widow, foreigner, and the needy; the recurring object of the pre-Assyrian prophets' warnings.

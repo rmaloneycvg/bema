@@ -197,6 +197,15 @@ Omitted — no chiasm is presented or claimed in this episode.
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Isaiah 5:7** — [Shir HaShirim Rabbah 8:10:1](https://www.sefaria.org/Shir_HaShirim_Rabbah_8%3A10%3A1?lang=bi): "Solomon had a vineyard" is read through Isaiah 5:7, "the vineyard of the LORD of hosts is the house of Israel." The King of peace planted Israel and entrusted it to keepers, and the Song's vineyard and Isaiah's become one image.
+- **Isaiah 5:4** — [Midrash Tanchuma Buber, Appendix to Sh'lach 3:1](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Appendix_to_Sh%27lach_3%3A1?lang=bi): "What more could I have done for my vineyard?" is set beside God's lament in the desert, "how long will this people despise me?" (Num 14:11). God lists the good he has done. Isaiah's song repeats the wilderness complaint.
+- **Isaiah 1:2** — [Mekhilta DeRabbi Yishmael, Tractate Pischa 12:12](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Pischa_12%3A12?lang=bi): "Hear, O heavens, and listen, O earth, for the LORD has spoken": where did he speak? In Deuteronomy 32:1, "Give ear, O heavens." Isaiah opens by calling the same witnesses Moses called to the covenant.
+- **Isaiah 1:1** — [Ein Yaakov (Glick Edition), Pesakhim 8:3](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Pesakhim_8%3A3?lang=bi): Isaiah prophesied through four kings (Uzziah, Jotham, Ahaz, Hezekiah). Rabbi Yochanan: "Woe to authority, for it buries those who hold it." The prophets outlive the kings, which suits Isaiah's theme that human power is passing.
+
 ## Discussion Questions
 
 1. The people of Judah were "doing worship rightly" — offerings, festivals, prayers — yet God found it detestable because "your hands are full of blood." Where might our communities be most tempted to let correct religious practice stand in for actual justice toward the vulnerable?
@@ -209,6 +218,7 @@ Omitted — no chiasm is presented or claimed in this episode.
 
 ## Sources
 
+- Transcript: [2-51-1-isaiah-vineyard.md](../transcripts/2-51-1-isaiah-vineyard.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-51-1-isaiah-vineyard.md` — BEMA Podcast Episode 51, "1 Isaiah — Vineyard," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Isaiah 1](https://www.biblegateway.com/passage/?search=Isaiah+1&version=NIV), [Isaiah 2:6](https://www.biblegateway.com/passage/?search=Isaiah+2%3A6&version=NIV), [Isaiah 3](https://www.biblegateway.com/passage/?search=Isaiah+3&version=NIV), [Isaiah 4](https://www.biblegateway.com/passage/?search=Isaiah+4&version=NIV), [Isaiah 5:1-7](https://www.biblegateway.com/passage/?search=Isaiah+5%3A1-7&version=NIV), [Ezekiel 16](https://www.biblegateway.com/passage/?search=Ezekiel+16&version=NIV), [Genesis 18–19](https://www.biblegateway.com/passage/?search=Genesis+18-19&version=NIV) (NIV links; the transcript reads from NET and NIV).
 - **Cited within the episode:** Walter Brueggemann, *Out of Babylon*; Abraham Heschel (ethos/pathos of God); BEMA presentation photos (2008).

@@ -2,6 +2,8 @@
 
 BEMA 90 · Session 3
 
+Study guide: [3-90-a-gospel-of-two-kingdoms.md](../study-guides/3-90-a-gospel-of-two-kingdoms.md)
+
 ## Speakers
 
 - Marty Solomon

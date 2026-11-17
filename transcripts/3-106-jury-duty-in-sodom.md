@@ -2,6 +2,8 @@
 
 BEMA 106 · Session 3
 
+Study guide: [3-106-jury-duty-in-sodom.md](../study-guides/3-106-jury-duty-in-sodom.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -365,8 +367,8 @@ Matthew; Ezekiel; Exodus; Numbers; Jeremiah
 - Exodus 33:14 ("I will give you rest") — Jesus claiming to be God
 - Numbers 12:3 (Moses the humblest man) — Jesus claiming to be the new Moses
 - Jeremiah 6:16 ("ask for the ancient paths... you will find rest for your souls") — Jesus claiming to be Torah/the Way
-- *Through Peasant Eyes* / *Poet and Peasant* by Kenneth Bailey
+- *Through Peasant Eyes* / *Poet and Peasant* by Kenneth Bailey — Buy: *Poet and Peasant* ([Amazon](https://www.amazon.com/s?k=Poet+and+Peasant+Kenneth+Bailey&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Poet+and+Peasant+Kenneth+Bailey)); *Through Peasant Eyes* ([Amazon](https://www.amazon.com/s?k=Through+Peasant+Eyes+Kenneth+Bailey&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Through+Peasant+Eyes+Kenneth+Bailey))
 - Lois Tverberg's books
-- *New Light on the Difficult Words of Jesus* by David Bivin
-- *The Secret Message of Jesus* by Brian McLaren
+- *New Light on the Difficult Words of Jesus* by David Bivin — Buy: *New Light on the Difficult Words of Jesus* ([Amazon](https://www.amazon.com/s?k=New+Light+on+the+Difficult+Words+of+Jesus+David+Bivin&i=stripbooks), [Audible](https://www.audible.com/search?keywords=New+Light+on+the+Difficult+Words+of+Jesus+David+Bivin))
+- *The Secret Message of Jesus* by Brian McLaren — Buy: *The Secret Message of Jesus* ([Amazon](https://www.amazon.com/s?k=The+Secret+Message+of+Jesus+Brian+McLaren&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Secret+Message+of+Jesus+Brian+McLaren))
 - The BibleProject (Jesus as the new Moses)

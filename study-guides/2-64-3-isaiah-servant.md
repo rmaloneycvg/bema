@@ -194,6 +194,16 @@ Omitted — no chiasm is presented or claimed in this episode.
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Isaiah 40:1** — [Pesikta Rabbati 29:17](https://www.sefaria.org/Pesikta_Rabbati_29%3A17?lang=bi): "Comfort, comfort my people" is read with "if only you were like a brother to me" (Song 8:1). God wants to be a brother like Joseph to his brothers, who comforted them despite all the evil they had done. God's comfort comes after betrayal.
+- **Isaiah 41:9** — [Bereshit Rabbah 44:3](https://www.sefaria.org/Bereshit_Rabbah_44%3A3?lang=bi): "You, Israel my servant, Jacob whom I have chosen, offspring of Abraham my friend, whom I took from the ends of the earth" (Isa 41:8–9) is applied to Abram's "fear not." The servant's calling starts with Abraham called out of Mesopotamia.
+- **Isaiah 41:8** — [Sifrei Devarim 32:19](https://www.sefaria.org/Sifrei_Devarim_32%3A19?lang=bi): Rabbi Meir: love God with all your heart like Abraham, whom God calls "my friend" (*ohavi*, Isa 41:8). The servant passage is grounded in a relationship of love, not only duty.
+- **Isaiah 42:8** — [Pesikta DeRav Kahana 7:2](https://www.sefaria.org/Pesikta_DeRav_Kahana_7%3A2?lang=bi): "I am the LORD, that is my name; my glory I will not give to another" (42:8). Rabbi Acha: it is the name Adam first called God. God's faithfulness to his name is the basis for the servant's mission to the nations.
+- **Isaiah 40:5** — [Mekhilta DeRabbi Yishmael, Tractate Pischa 12:13](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Pischa_12%3A13?lang=bi): "The glory of the LORD will be revealed and all flesh will see it together" (40:5): where did God speak it? "See now that I, I am he" (Deut 32:39). The comfort of exile rests on a promise from the Song of Moses.
+
 ## Discussion Questions
 
 1. God re-names the exiled, failed partner "my servant... whom I have chosen and have not rejected." Where in your own life or community is it hardest to believe that God refuses to quit on a partner who has clearly failed?
@@ -206,6 +216,7 @@ Omitted — no chiasm is presented or claimed in this episode.
 
 ## Sources
 
+- Transcript: [2-64-3-isaiah-servant.md](../transcripts/2-64-3-isaiah-servant.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-64-3-isaiah-servant.md` — BEMA Podcast Episode 64, "3 Isaiah — Servant," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Isaiah 40:1-5](https://www.biblegateway.com/passage/?search=Isaiah+40%3A1-5&version=NIV), [Isaiah 41:8-10](https://www.biblegateway.com/passage/?search=Isaiah+41%3A8-10&version=NIV), [Isaiah 43:8-10](https://www.biblegateway.com/passage/?search=Isaiah+43%3A8-10&version=NIV), [Isaiah 44:1-2](https://www.biblegateway.com/passage/?search=Isaiah+44%3A1-2&version=NIV), [Isaiah 53:1-5](https://www.biblegateway.com/passage/?search=Isaiah+53%3A1-5&version=NIV) (NIV links; the transcript reads from NET and NIV).
 - **Cited within the episode:** Walter Brueggemann, *Out of Babylon*; the Letter to the Hebrews (Session 4 preview); Torah (one-word summary "partner").

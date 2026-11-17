@@ -256,6 +256,7 @@ Related text: [Ezekiel 34](https://www.biblegateway.com/passage/?search=Ezekiel%
 
 ## Sources
 
+- Transcript: [3-121-the-key-to-your-own-prison.md](../transcripts/3-121-the-key-to-your-own-prison.md)
 - BEMA 121: "The Key to Your Own Prison," Session 3 — hosts Marty Solomon & Brent Billings. Transcript (speaker-attributed quotes above).
 - Scripture texts cited in the transcript: [Matthew 18:1–35](https://www.biblegateway.com/passage/?search=Matthew%2018%3A1-35&version=NIV); [Luke 15:4–7](https://www.biblegateway.com/passage/?search=Luke%2015%3A4-7&version=NIV); [1 Corinthians 3:10–15](https://www.biblegateway.com/passage/?search=1%20Corinthians%203%3A10-15&version=NIV); [Genesis 4:23–24](https://www.biblegateway.com/passage/?search=Genesis%204%3A23-24&version=NIV); [Ezekiel 34](https://www.biblegateway.com/passage/?search=Ezekiel%2034&version=NIV); [Esther](https://www.biblegateway.com/passage/?search=Esther&version=NIV).
 - Resources named in the episode: *The Queen You Thought You Knew* (David Fohrman); *Love Wins* (Rob Bell); *Erasing Hell* (Francis Chan); Reed Dent's sermon on the unforgiving servant (Truman State / CCF); Kenneth Bailey (on the Good Shepherd).

@@ -2,6 +2,8 @@
 
 BEMA 128 · Session 3
 
+Study guide: [3-128-faithful-and-wise-steward.md](../study-guides/3-128-faithful-and-wise-steward.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -291,4 +293,4 @@ Matthew; Jeremiah; 2 Kings; Ezekiel
 - 2 Kings 22:3–7 (temple workers so honest they needn't give account) — remez for the talents
 - Ezekiel 34:17–19 (judging between sheep and goats; the shepherds who muddy the water) — remez for the sheep and goats
 - Luke 19 (the ten minas; Herod Antipas's history as the parable's backdrop)
-- *The Last Week* by Borg and Crossan
+- *The Last Week* by Borg and Crossan — Buy: *The Last Week* ([Amazon](https://www.amazon.com/s?k=The+Last+Week+Marcus+Borg+John+Dominic+Crossan&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Last+Week+Marcus+Borg+John+Dominic+Crossan))

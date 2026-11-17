@@ -2,6 +2,8 @@
 
 BEMA 115 · Session 3
 
+Study guide: [3-115-5-loaves-2-fish-and-1-big-lesson.md](../study-guides/3-115-5-loaves-2-fish-and-1-big-lesson.md)
+
 ## Speakers
 
 - Marty Solomon

@@ -2,6 +2,8 @@
 
 BEMA 93 · Session 3
 
+Study guide: [3-93-blessed.md](../study-guides/3-93-blessed.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -269,5 +271,5 @@ Matthew
 - Matthew 4:12-25 (Jesus to Capernaum; calling Peter, Andrew, James, John; crowds from Galilee, the Decapolis, Jerusalem, Judea, beyond the Jordan) and Matthew 5:1-10 (the Beatitudes)
 - Isaiah 9:1-7 ("the people walking in darkness have seen a great light... to us a child is born") — the remez behind Jesus settling in Zebulun and Naphtali
 - Bruce Chilton, *Rabbi Jesus* (Jesus as mamzer); John the Baptist as Jesus's informal rabbi (via Ray Vander Laan)
-- Dallas Willard, *The Divine Conspiracy* (the Beatitudes as pronouncements of blessing, not a to-do list)
+- Dallas Willard, *The Divine Conspiracy* (the Beatitudes as pronouncements of blessing, not a to-do list) — Buy: *The Divine Conspiracy* ([Amazon](https://www.amazon.com/s?k=The+Divine+Conspiracy+Dallas+Willard&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Divine+Conspiracy+Dallas+Willard))
 - The diversity of the crowd as fuel for Matthew's "no outsiders" agenda; Jesus taking up John's message, "Repent, for the kingdom of heaven has come near"

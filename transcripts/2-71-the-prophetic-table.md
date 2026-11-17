@@ -2,6 +2,8 @@
 
 BEMA 71 · Session 2
 
+Study guide: [2-71-the-prophetic-table.md](../study-guides/2-71-the-prophetic-table.md)
+
 ## Speakers
 
 - Brent Billings
@@ -103,7 +105,7 @@ N/A (synthesis/capstone episode on the prophets — no single scripture reading)
 
 ## Other Book References and Recommendations
 
-- **Walter Brueggemann, *Out of Babylon*** — the source for the whole "prophetic table" idea and the "accommodation and resistance" (Esther–Daniel) reading for the contemporary church.
+- **Walter Brueggemann, *Out of Babylon*** — the source for the whole "prophetic table" idea and the "accommodation and resistance" (Esther–Daniel) reading for the contemporary church. — Buy: *Out of Babylon* ([Amazon](https://www.amazon.com/s?k=Out+of+Babylon+Walter+Brueggemann&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Out+of+Babylon+Walter+Brueggemann))
 - **Peter Rollins** — the parable of the two arguing rabbis who refuse to let God settle their debate.
 - **Samuel–Kings (Source A) and Chronicles (Source B)** — the earlier Session 2 framework of two accurate-but-different perspectives held in tension.
 - **The whole Session 2 prophetic cast** — Isaiah (1–4), Jeremiah, Zephaniah, Ezekiel, Habakkuk, Job (Babylonian table); Ezra, Nehemiah, Haggai, Zechariah, Malachi, Esther, Daniel (Persian table).

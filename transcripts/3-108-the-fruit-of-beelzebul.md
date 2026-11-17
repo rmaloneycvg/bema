@@ -2,6 +2,8 @@
 
 BEMA 108 · Session 3
 
+Study guide: [3-108-the-fruit-of-beelzebul.md](../study-guides/3-108-the-fruit-of-beelzebul.md)
+
 ## Speakers
 
 - Marty Solomon

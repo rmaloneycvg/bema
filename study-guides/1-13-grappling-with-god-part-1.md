@@ -1,7 +1,7 @@
 # Grappling with God, Part 1
 
 BEMA 13 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-13-grappling-with-god-part-1.md`
+Source transcript: [1-13-grappling-with-god-part-1.md](../transcripts/1-13-grappling-with-god-part-1.md)
 Book: Genesis (Genesis 25:19–34; 28:10–22; 31:43–55; walking through chs. 25–31)
 
 > **Session 1 overarching arc: partnership.** This is **part one of a two-part, deliberately open-ended survey of the life of Jacob** — the third of four patriarchs. The hosts refuse "thunderous conclusions" and leave Jacob "hanging" at a cliffhanger (part two follows; a deeper character study is promised in Session 6). The driving question is a partnership question: *why does God keep choosing to work through this chaotic, deceptive mess of a man?* The answer the episode gropes toward — God would rather partner with a Jacob who has fire than an Esau who has no care — is the arc in miniature: partnership turns not on having it all together, but on wanting in.
@@ -94,11 +94,20 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Callbacks
 
-- **Episode 1-12, "A Mission Realized" (Isaac).** Directly invoked as Jacob's foil: *"the last episode we talked about the mission realized... Isaac realized the promise... Boy, the Jacob story is in a different place."* Isaac brings *shalom* to quarreling herdsmen and blesses outsiders; Jacob leaves pure chaos.
+- **[Episode 1](./1-01-trust-the-story.md)-[12](./1-12-a-mission-realized.md), "A Mission Realized" (Isaac).** Directly invoked as Jacob's foil: *"the last episode we talked about the mission realized... Isaac realized the promise... Boy, the Jacob story is in a different place."* Isaac brings *shalom* to quarreling herdsmen and blesses outsiders; Jacob leaves pure chaos.
 - **Abraham and chutzpah.** *"We've talked about it with Abraham"* — Jacob's fire is continuous with Abraham's holy audacity earlier in the patriarch arc.
 - **Abraham's refusal to send Isaac back to Nahor's house.** Marty recalls Eliezer's question and Abraham's "Absolutely not," reading it as foresight that Laban's household drags its gods along — borne out when Rachel steals Laban's idols.
 - **Forward pointer: part two and Session 6.** The episode is explicitly a cliffhanger; the wrestling and a Fohrman-driven deep dive are promised ahead. Reed's "he's not ready for wrestling yet" is the hinge into part two.
 - **Forward pointer: Jesus eating with sinners and tax collectors.** Marty flags the table-fellowship theme as something *"we're going to see throughout the biblical story,"* tying the Galeed meal forward to the Gospels.
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 25:27** — [Midrash Tanchuma Buber, Toldot 2:1](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Toldot_2%3A1?lang=bi): Esau and Jacob went to school together and were alike until thirteen, like a myrtle and a thornbush growing side by side. After that one went to the house of study and the other to idolatry. Their characters grow out of their choices, not just their birth.
+- **Genesis 25:30** — [Midrash Tanchuma Buber, Toldot 4:1](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Toldot_4%3A1?lang=bi): Esau's "let me gulp down some of this red red stuff" is read as a crude, open-mouthed demand. The doubled "red" hints at the name Edom and at a pattern of demands that will continue, showing how little the birthright meant to him.
+- **Genesis 25:20** — [Shir HaShirim Rabbah 2:2:1](https://www.sefaria.org/Shir_HaShirim_Rabbah_2%3A2%3A1?lang=bi): "Like a lily among thorns" is applied to Rebecca. Daughter of Bethuel and sister of Laban, both called "the Aramean," she grew up among schemers and stayed upright. It sets up the family Jacob will later live with.
+- **Genesis 28:14** — [Sifra, Bechukotai, Chapter 1 2](https://www.sefaria.org/Sifra%2C_Bechukotai%2C_Chapter_1_2?lang=bi): "All the families of the earth will be blessed through you" (28:14) is pictured as the nations coming to Jacob's land for food in a time of famine, which is what happens later in the Joseph story.
 
 ## Discussion Questions
 
@@ -112,7 +121,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `1-13-grappling-with-god-part-1.md`
+- Transcript: [1-13-grappling-with-god-part-1.md](../transcripts/1-13-grappling-with-god-part-1.md)
 - [Genesis 25:19-34 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2025%3A19-34&version=NIV)
 - [Genesis 25:23 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2025%3A23&version=NIV)
 - [Genesis 25:26 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2025%3A26&version=NIV)

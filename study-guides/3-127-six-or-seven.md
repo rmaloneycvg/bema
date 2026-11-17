@@ -1,7 +1,7 @@
 # Six or Seven?
 
 BEMA 127 · Session 3
-Source transcript: `~/workspace/bema/transcripts/3-127-six-or-seven.md`
+Source transcript: [3-127-six-or-seven.md](../transcripts/3-127-six-or-seven.md)
 Book: Matthew (Matthew 23:1-39) with Isaiah (Isaiah 5:8-23)
 Host: Marty Solomon · Co-host: Brent Billings
 
@@ -122,6 +122,14 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **Forward pointer — the plot and the crucifixion.** Jesus's "some of them you will kill and crucify" and the desolate-house lament point ahead to the betrayal, trial, and cross of this same last week. [Matthew 23:34 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2023%3A34&version=NIV)
 - **"Blessed is he who comes in the name of the Lord."** The lament closes pointing beyond the week to a future turning. [Matthew 23:39 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2023%3A39&version=NIV) · [Psalm 118:26 (NIV)](https://www.biblegateway.com/passage/?search=Psalm%20118%3A26&version=NIV)
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Isaiah 5:16** — [Midrash Tanchuma, Kedoshim 1:1](https://www.sefaria.org/Midrash_Tanchuma%2C_Kedoshim_1%3A1?lang=bi): "The LORD of hosts is exalted in justice, and the holy God shows himself holy in righteousness" (Isa 5:16) is linked to "you shall be holy, for I am holy" (Lev 19:2). God is honored when his people practice justice, which is the point of Isaiah's woes.
+- **Isaiah 5:11** — [Midrash Tanchuma Buber, Shmini 7:4](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Shmini_7%3A4?lang=bi): "Woe to those who rise early to chase strong drink" (5:11): Isaiah shows the evil end of those who live for wine, and the midrash ties this to why priests were forbidden wine in God's service. Excess dulls people to what God is doing.
+- **Isaiah 5:17** — [Ein Yaakov (Glick Edition), Pesakhim 6:3](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Pesakhim_6%3A3?lang=bi): "Lambs will graze as in their pasture, and strangers will eat among the ruins of the rich" (5:17). The rabbis debate who the lambs and the strangers are and read it as a reversal: the land taken by the greedy goes to others.
+
 ## Discussion Questions
 
 1. Jesus affirms the Pharisees' devotion to Scripture *before* he condemns them — "do what they say, just don't do what they do." Where in your own faith community do you need to separate *good teaching of the Text* from a *way of walking it out* that burdens or displays? What would honoring the first while refusing the second look like?
@@ -133,7 +141,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `3-127-six-or-seven.md`
+- Transcript: [3-127-six-or-seven.md](../transcripts/3-127-six-or-seven.md)
 - [Matthew 23:1-39 (the seven woes; Jerusalem lament, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2023%3A1-39&version=NIV)
 - [Matthew 23:2-3 (Moses' seat — do what they say, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2023%3A2-3&version=NIV)
 - [Matthew 23:5 (deeds done "to be seen" — phylacteries and tassels, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2023%3A5&version=NIV)

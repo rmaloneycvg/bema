@@ -2,6 +2,8 @@
 
 BEMA 158 · Session 4
 
+Study guide: [4-158-ephesians-family-membership.md](../study-guides/4-158-ephesians-family-membership.md)
+
 ## Speakers
 
 - Marty Solomon

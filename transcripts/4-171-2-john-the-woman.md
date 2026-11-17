@@ -2,6 +2,8 @@
 
 BEMA 171 · Session 4
 
+Study guide: [4-171-2-john-the-woman.md](../study-guides/4-171-2-john-the-woman.md)
+
 ## Speakers
 
 - Marty Solomon

@@ -2,6 +2,8 @@
 
 BEMA 3 · Session 1
 
+Study guide: [1-03-master-the-beast.md](../study-guides/1-03-master-the-beast.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -141,7 +143,7 @@ Genesis
 
 ## Other Book References and Recommendations
 
-- **_The Beast That Crouches at the Door_** by Rabbi David Fohrman — strongly recommended as one of the best treatments of the Adam/Eve and Cain/Abel material.
+- **_The Beast That Crouches at the Door_** by Rabbi David Fohrman — strongly recommended as one of the best treatments of the Adam/Eve and Cain/Abel material. — Buy: *The Beast That Crouches at the Door* ([Amazon](https://www.amazon.com/s?k=The+Beast+That+Crouches+at+the+Door+David+Fohrman&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Beast+That+Crouches+at+the+Door+David+Fohrman))
 - **Rabbi David Fohrman** — the "acquisition" reading of Eve's naming of Cain and the Edison/light-bulb illustration.
 - **Josh Bossé** (BEMA team teacher) — teaching on Cain missing the chance to reconcile before "going out to the field."
 - **Psalm 139** — cited in passing ("You knit me together in my mother's womb") on God's role in forming life.

@@ -2,6 +2,8 @@
 
 BEMA 151 · Session 4
 
+Study guide: [4-151-romans-buried-alive.md](../study-guides/4-151-romans-buried-alive.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -172,8 +174,8 @@ Romans 5:6-21; Romans 6:1-23
 
 ## Other Book References and Recommendations
 
-- *The Evolution of Adam* by **Peter Enns** — recommended on Romans 5 and whether “Adam” is a literal individual or a representative type.
-- *Elementary Principles* by **Thomas Lancaster** (same author as the Galatians commentary) — recommended on baptism, focused on a passage in Hebrews.
+- *The Evolution of Adam* by **Peter Enns** — recommended on Romans 5 and whether “Adam” is a literal individual or a representative type. — Buy: *The Evolution of Adam* ([Amazon](https://www.amazon.com/s?k=The+Evolution+of+Adam+Peter+Enns&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Evolution+of+Adam+Peter+Enns))
+- *Elementary Principles* by **Thomas Lancaster** (same author as the Galatians commentary) — recommended on baptism, focused on a passage in Hebrews. — Buy: *Elementary Principles* ([Amazon](https://www.amazon.com/s?k=Elementary+Principles+Thomas+Lancaster&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Elementary+Principles+Thomas+Lancaster))
 - **The Didache** (early-church teaching manual — not canonical/inspired) — its baptism instructions pairing the rite with forsaking old pagan idolatry.
 - **Augustine** (and “Constantinian/creedal” Christianity) — the later lens Marty warns against reading Romans 5 through.
 - The **persistent widow (Luke 18)** and **Luke 11** — Jesus's own *kal va'chomer* teachings.

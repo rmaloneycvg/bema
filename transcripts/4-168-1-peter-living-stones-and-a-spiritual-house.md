@@ -2,6 +2,8 @@
 
 BEMA 168 · Session 4
 
+Study guide: [4-168-1-peter-living-stones-and-a-spiritual-house.md](../study-guides/4-168-1-peter-living-stones-and-a-spiritual-house.md)
+
 ## Speakers
 
 - Marty Solomon

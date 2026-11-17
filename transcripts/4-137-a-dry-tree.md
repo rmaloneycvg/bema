@@ -2,6 +2,8 @@
 
 BEMA 137 · Session 4
 
+Study guide: [4-137-a-dry-tree.md](../study-guides/4-137-a-dry-tree.md)
+
 ## Speakers
 
 - Marty Solomon

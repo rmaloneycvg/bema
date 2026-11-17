@@ -134,7 +134,7 @@ Marty: "22, 22 66, 22, 22... You got like an A, A, B, A, A thing going on here..
 - **Song of Songs** — the two-voice poetic parallel (beloved/groom).
 - **Ecclesiastes 3** — "a time and a season for everything," Brent's connection to lament.
 - **The imprecatory Psalms** — the Bible's other sanctioned space for honest rage.
-- **Rob Bell, *The RobCast*, Episodes 92-96 ("learning to lament")** — Marty's strong recommendation: "a phenomenal study through the book of Lamentations. I really recommend listening to it." (Linked in the show notes.)
+- **Rob Bell, *The RobCast*, [Episodes 92](./3-92-how-to-bring-order-out-of-chaos.md)-[96](./3-96-but-i-say-unto-you.md) ("learning to lament")** — Marty's strong recommendation: "a phenomenal study through the book of Lamentations. I really recommend listening to it." (Linked in the show notes.)
 - **Peter Enns** — a posted discussion of the dark material in Deuteronomy 28.
 - **Blue Letter Bible** — to verify the Hebrew alphabet acrostic yourself.
 
@@ -152,6 +152,16 @@ Marty: "22, 22 66, 22, 22... You got like an A, A, B, A, A thing going on here..
 - The center's logic — God "does not cast off forever" and rises against injustice — foreshadows the Session 2 trajectory of a God who will not quit on his unfaithful partner and whose redemption is "coming."
 
 ---
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Lamentations 1:2** — [Yalkut Shimoni on Nach 1026:14](https://www.sefaria.org/Yalkut_Shimoni_on_Nach_1026%3A14?lang=bi): When Israel left Egypt they broke out in song (Exod 15:1). When they left Jerusalem they broke out in tears (Lam 1:2). Lamentations is the Exodus run in reverse.
+- **Lamentations 1:3** — [Eikhah Rabbah 1:28](https://www.sefaria.org/Eikhah_Rabbah_1%3A28?lang=bi): "Judah has gone into exile": don't the nations also go into exile? Their exile is not truly exile, because they are not torn from God's presence. Judah "found no rest," because its exile is separation from its partner.
+- **Lamentations 1:2** — [Eikhah Rabbah 1:22](https://www.sefaria.org/Eikhah_Rabbah_1%3A22?lang=bi): "She weeps bitterly in the night" is paired with "my tears have been my bread day and night" (Ps 42:3). Grief becomes daily food, and the midrash dwells on the weeping instead of hurrying to resolve it.
+- **Lamentations 1:1** — [Pesikta Rabbati 29:30](https://www.sefaria.org/Pesikta_Rabbati_29%3A30?lang=bi): Everything Jeremiah tore open, Isaiah healed. "She has become like a widow" (Lam 1:1) is answered by "as a young man marries a maiden, your Builder will marry you" (Isa 62:5). The lament is held alongside the hope that follows.
+- **Lamentations 3:39** — [Pesikta DeRav Kahana 17:3](https://www.sefaria.org/Pesikta_DeRav_Kahana_17%3A3?lang=bi): "Why should a living person complain?" (Lam 3:39). Rabbi Aba bar Yodan: it is enough that he lives. The rabbis wrestle with the hinge of Lamentations 3, where complaint turns toward "let us examine our ways and return."
 
 ## Discussion Questions
 
@@ -178,7 +188,7 @@ Motifs genuinely surfaced by this episode (each with a cited anchor):
 
 ## Sources
 
-- Transcript: *BEMA 57 — Lamentations: Lament and Hope* (Session 2), hosts Marty Solomon and Brent Billings.
+- Transcript: [2-57-lamentations-lament-and-hope.md](../transcripts/2-57-lamentations-lament-and-hope.md) — *BEMA 57 — Lamentations: Lament and Hope* (Session 2), hosts Marty Solomon and Brent Billings.
 - Biblical passages cited in the episode (NIV links):
   - [Lamentations 1](https://www.biblegateway.com/passage/?search=Lamentations+1&version=NIV)
   - [Lamentations 2:20-22](https://www.biblegateway.com/passage/?search=Lamentations+2%3A20-22&version=NIV)
@@ -186,4 +196,4 @@ Motifs genuinely surfaced by this episode (each with a cited anchor):
   - [Deuteronomy 28](https://www.biblegateway.com/passage/?search=Deuteronomy+28&version=NIV)
   - [Song of Songs](https://www.biblegateway.com/passage/?search=Song+of+Songs&version=NIV)
   - [Ecclesiastes 3](https://www.biblegateway.com/passage/?search=Ecclesiastes+3&version=NIV)
-- External recommendation named in the episode: Rob Bell, *The RobCast*, Episodes 92-96 ("learning to lament").
+- External recommendation named in the episode: Rob Bell, *The RobCast*, [Episodes 92](./3-92-how-to-bring-order-out-of-chaos.md)-[96](./3-96-but-i-say-unto-you.md) ("learning to lament").

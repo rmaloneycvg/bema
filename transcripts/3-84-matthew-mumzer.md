@@ -2,6 +2,8 @@
 
 BEMA 84 · Session 3
 
+Study guide: [3-84-matthew-mumzer.md](../study-guides/3-84-matthew-mumzer.md)
+
 ## Speakers
 
 - Marty Solomon

@@ -1,7 +1,7 @@
 # The Preface
 
 BEMA 7 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-07-the-preface.md`
+Source transcript: [1-7-the-preface.md](../transcripts/1-7-the-preface.md)
 Book: Genesis (review of Genesis 1–11; center text Genesis 5:28–29)
 Hosts: Marty Solomon (host), Brent Billings (co-host)
 
@@ -27,7 +27,7 @@ Hosts: Marty Solomon (host), Brent Billings (co-host)
 
 ## Recurring Through-lines
 
-- **Trust the story (the arc itself).** This episode names the thread explicitly and makes it the thesis of the entire preface. Marty: *"the preface of God's story really is an invitation to what we're going to say over and over again: Trust the Story."* The phrase is first named in `1-01-trust-the-story`; here it is shown to be the center of the whole Genesis 1–11 structure. Recurs across Session 1; condensed again at the Session 1 capstone (episode 32).
+- **Trust the story (the arc itself).** This episode names the thread explicitly and makes it the thesis of the entire preface. Marty: *"the preface of God's story really is an invitation to what we're going to say over and over again: Trust the Story."* The phrase is first named in `1-01-trust-the-story`; here it is shown to be the center of the whole Genesis 1–11 structure. Recurs across Session 1; condensed again at the Session 1 capstone ([episode 32](./1-32-session-1-capstone.md)).
 - **Knowing when to say "enough" / the goodness of creation.** Explicitly present as the recurring content of the chiasms: creation = *"a God who knew when to stop, when to say enough,"* and the flood = *"a God who knew how to stop, stop destroying."* Anchored in `1-02-knowing-when-to-say-enough`; flagged here as the repeated motif, not re-explained.
 - **Sabbath / rest.** The center text resolves into rest: Brent — *"Sounds like rest"*; Marty — *"sounds like Sabbath, sounds like rest."* Genuinely present as the payload of the chiasm of chiasms.
 - **The tragedy/obsession/mistrust pattern (failure to trust).** Marty traces it across the fallen stories: *"Instead of a good story, it was about tragedy. Instead of stopping, there was an obsession... Instead of rest, there was mistrust."* The dark mirror of trusting the story; recurs through the Adam-and-Eve, Cain-and-Abel, Noah's-curse, and Babel episodes.
@@ -103,6 +103,13 @@ Prose: the two "good" stories (creation, flood) echo each other — both about t
 - **"The writers of Scripture had help" (a former teacher's joke).** A wry nod to the design evident in the nested structure. Marty: *"it's almost like the writers of Scripture had help, which is always supposed to be a little funny."*
 - **God pleading with Cain (the loving God from the opening pages).** Cited as evidence the OT God is not merely wrathful. Marty: *"this was a God that sat with Cain and pled with him... 'sin is crouching at your door, but my position on you hasn't changed.'"* (Draws on the Cain narrative handled in `1-03-master-the-beast`.)
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 5:29** — [Bereshit Rabbah 25:2](https://www.sefaria.org/Bereshit_Rabbah_25%3A2?lang=bi): Rabbi Yochanan notices that the name Noah (*noach*, rest) does not match the explanation "this one will comfort us" (*yenachamenu*). The rabbis then link Noah to relief from the curse on the ground, picking up on the very wordplay that ties Genesis 5:29 back to Genesis 3.
+- **Genesis 5:29** — [Midrash Tanchuma, Bereshit 11:5](https://www.sefaria.org/Midrash_Tanchuma%2C_Bereshit_11%3A5?lang=bi): How did Lamech know this son would bring relief? The midrash says that before Noah the ground yielded thorns where wheat was sown, and with Noah came tools to work the earth. Noah is presented as the first hint that the curse of Genesis 3 can be eased.
+
 ## Discussion Questions
 
 1. Marty frames Genesis 1–11 as a "preface" that reframes the world before the plot starts. What assumptions did *you* bring to the opening chapters of Genesis — and how does reading them as a reframing preface (rather than a literal account of mechanics) change what you look for?
@@ -114,7 +121,7 @@ Prose: the two "good" stories (creation, flood) echo each other — both about t
 
 ## Sources
 
-- Transcript: `1-07-the-preface.md`
+- Transcript: [1-7-the-preface.md](../transcripts/1-7-the-preface.md)
 - [Genesis 5:28–29 (center text, NIV)](https://www.biblegateway.com/passage/?search=Genesis%205%3A28-29&version=NIV)
 - [Genesis 1–11 (the full "preface", NIV)](https://www.biblegateway.com/passage/?search=Genesis%201-11&version=NIV)
 - [Genesis 6–9 (the flood, NIV)](https://www.biblegateway.com/passage/?search=Genesis%206-9&version=NIV)

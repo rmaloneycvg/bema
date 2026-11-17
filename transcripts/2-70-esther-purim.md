@@ -2,6 +2,8 @@
 
 BEMA 70 · Session 2
 
+Study guide: [2-70-esther-purim.md](../study-guides/2-70-esther-purim.md)
+
 ## Speakers
 
 - Brent Billings
@@ -149,7 +151,7 @@ Esther
 
 ## Other Book References and Recommendations
 
-- **Rabbi David Fohrman, *The Queen You Thought You Knew: Unmasking Esther's Hidden Story*** — the central (strongly recommended) source for this episode; raises dozens of questions and answers them systematically.
+- **Rabbi David Fohrman, *The Queen You Thought You Knew: Unmasking Esther's Hidden Story*** — the central (strongly recommended) source for this episode; raises dozens of questions and answers them systematically. — Buy: *The Queen You Thought You Knew* ([Amazon](https://www.amazon.com/s?k=The+Queen+You+Thought+You+Knew+David+Fohrman&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Queen+You+Thought+You+Knew+David+Fohrman))
 - **Genesis (Joseph in Egypt)** — the extensive parallels: harem/palace, winning favor, charge over the household, robes and crown, exaltation to power.
 - **Numbers** — the passage Fohrman links to Mordecai's phrasing ("doing nothing is condoning").
 - **The Gospels** — Jesus' "innocent as doves, shrewd as serpents," exemplified by Esther.

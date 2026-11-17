@@ -2,6 +2,8 @@
 
 BEMA 45 · Session 2
 
+Study guide: [2-45-wisdom-and-meaning.md](../study-guides/2-45-wisdom-and-meaning.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -283,8 +285,8 @@ Proverbs 2:21-22; 10:3; 20:21; 15:22; 19:21; 26:4-5; 3:5-6; Ecclesiastes 7:13-14
 
 ## Other Book References and Recommendations
 
-- *As Kingfishers Catch Fire* by **Eugene Peterson** (sermons; a section “preaching in the company of Solomon” on Proverbs) — “religious people get disinterested in their jobs/families … Proverbs shows God cares about the daily stuff.”
-- *Inspired* by **Rachel Held Evans** — the wisdom-lit chapter; “wisdom is not knowing *what* is true, but *when* it's true.” Also (from the original episode) her *A Year of Biblical Womanhood* chapter on **Proverbs 31**.
+- *As Kingfishers Catch Fire* by **Eugene Peterson** (sermons; a section “preaching in the company of Solomon” on Proverbs) — “religious people get disinterested in their jobs/families … Proverbs shows God cares about the daily stuff.” — Buy: *As Kingfishers Catch Fire* ([Amazon](https://www.amazon.com/s?k=As+Kingfishers+Catch+Fire+Eugene+Peterson&i=stripbooks), [Audible](https://www.audible.com/search?keywords=As+Kingfishers+Catch+Fire+Eugene+Peterson))
+- *Inspired* by **Rachel Held Evans** — the wisdom-lit chapter; “wisdom is not knowing *what* is true, but *when* it's true.” Also (from the original episode) her *A Year of Biblical Womanhood* chapter on **Proverbs 31**. — Buy: *Inspired* ([Amazon](https://www.amazon.com/s?k=Inspired+Rachel+Held+Evans&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Inspired+Rachel+Held+Evans)); *A Year of Biblical Womanhood* ([Amazon](https://www.amazon.com/s?k=A+Year+of+Biblical+Womanhood+Rachel+Held+Evans&i=stripbooks), [Audible](https://www.audible.com/search?keywords=A+Year+of+Biblical+Womanhood+Rachel+Held+Evans))
 - **Robert Alter**'s translation (“dolt” for “fool”) of Proverbs 26:4-5.
 - **The Bible Project / Tim Mackie** — the video on **hevel** (smoke/mist).
 - **Rob Bell**'s Ecclesiastes talk *Introduction to Joy* (the spray-bottle “hevel” illustration).

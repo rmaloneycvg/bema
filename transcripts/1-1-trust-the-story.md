@@ -2,6 +2,8 @@
 
 BEMA 1 · Session 1
 
+Study guide: [1-01-trust-the-story.md](../study-guides/1-01-trust-the-story.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -181,7 +183,7 @@ Genesis
 - **Rob Bell — "Everything Is Spiritual"** (live presentation, first tour, 2006, the Black Sheep, Colorado Springs) — a major influence on the first two-thirds of this lesson.
 - **Rabbi David Fohrman** — recurring teacher; the artist/sculptor illustration (knowing when to stop — Michelangelo's David, Da Vinci's Mona Lisa).
 - **Kenneth Bailey** — scholar referenced on the varieties of chiasmus.
-- **_Sabbath as Resistance_** by Walter Brueggemann — recommended on Sabbath.
-- **_The Sabbath_** by Abraham Joshua Heschel — recommended as a dense Jewish classic (~120 pages).
+- **_Sabbath as Resistance_** by Walter Brueggemann — recommended on Sabbath. — Buy: *Sabbath as Resistance* ([Amazon](https://www.amazon.com/s?k=Sabbath+as+Resistance+Walter+Brueggemann&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Sabbath+as+Resistance+Walter+Brueggemann))
+- **_The Sabbath_** by Abraham Joshua Heschel — recommended as a dense Jewish classic (~120 pages). — Buy: *The Sabbath* ([Amazon](https://www.amazon.com/s?k=The+Sabbath+Abraham+Joshua+Heschel&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Sabbath+Abraham+Joshua+Heschel))
 
 Note: The hosts describe their citations as "referenced resources" rather than blanket "recommended resources" — take what is useful, leave the rest.

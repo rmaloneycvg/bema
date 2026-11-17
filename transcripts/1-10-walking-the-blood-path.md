@@ -2,6 +2,8 @@
 
 BEMA 10 · Session 1
 
+Study guide: [1-10-walking-the-blood-path.md](../study-guides/1-10-walking-the-blood-path.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -222,7 +224,7 @@ Genesis
 
 - **Rabbi David Fohrman** (Aleph Beta) — the blood-path/betrothal reading of Genesis 15, the Genesis 17 chiasm (names changed, exaltedness/possession removed, circumcision at the center), and the "standing naked, all equal" point about circumcision.
 - **Elle Grover Fricks** — the "count/tell the stars" Hebrew teaching.
-- **_Epic of Eden_** by Sandra Richter — on evidence for circumcision in Egypt (as a rite of passage done in groups), contrasted with Israel's unique circumcision of eight-day-old infants.
+- **_Epic of Eden_** by Sandra Richter — on evidence for circumcision in Egypt (as a rite of passage done in groups), contrasted with Israel's unique circumcision of eight-day-old infants. — Buy: *The Epic of Eden* ([Amazon](https://www.amazon.com/s?k=The+Epic+of+Eden+Sandra+Richter&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Epic+of+Eden+Sandra+Richter))
 - **George DeYoung — Under the Fig Tree** — ministry leading trips to Egypt; possible material on circumcision.
 - **Anchor Bible Dictionary, Vol. 1** — article on circumcision by Robert G. Hall.
 - **Wikipedia — history of male circumcision** — offered as an overview resource.

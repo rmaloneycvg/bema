@@ -2,6 +2,8 @@
 
 BEMA 68 · Session 2
 
+Study guide: [2-68-zechariah-apocalyptic-literature.md](../study-guides/2-68-zechariah-apocalyptic-literature.md)
+
 ## Speakers
 
 - Brent Billings

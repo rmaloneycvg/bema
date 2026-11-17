@@ -2,6 +2,8 @@
 
 BEMA 127 · Session 3
 
+Study guide: [3-127-six-or-seven.md](../study-guides/3-127-six-or-seven.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -193,5 +195,5 @@ Matthew; Isaiah
 - Isaiah 5:8–23 (the six woes against greed, following the vineyard song)
 - The synagogue's "seven elements" (incl. the Moses' seat) — BEMA's synagogue episode
 - BEMA's Pharisees episode
-- *The Last Week* by Marcus Borg and John Dominic Crossan
+- *The Last Week* by Marcus Borg and John Dominic Crossan — Buy: *The Last Week* ([Amazon](https://www.amazon.com/s?k=The+Last+Week+Marcus+Borg+John+Dominic+Crossan&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Last+Week+Marcus+Borg+John+Dominic+Crossan))
 - Abel to Zechariah son of Barachiah (the span of murdered righteous blood)

@@ -2,6 +2,8 @@
 
 BEMA 82 · Session 3
 
+Study guide: [3-82-the-text-when-where-who-and-why.md](../study-guides/3-82-the-text-when-where-who-and-why.md)
+
 ## Speakers
 
 - Marty Solomon

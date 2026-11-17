@@ -2,6 +2,8 @@
 
 BEMA 29 · Session 1
 
+Study guide: [1-29-images-of-the-desert-wadi-and-en-gedi.md](../study-guides/1-29-images-of-the-desert-wadi-and-en-gedi.md)
+
 ## Speakers
 
 - Marty Solomon

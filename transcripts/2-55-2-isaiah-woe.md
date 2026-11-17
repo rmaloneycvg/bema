@@ -2,6 +2,8 @@
 
 BEMA 55 · Session 2
 
+Study guide: [2-55-2-isaiah-woe.md](../study-guides/2-55-2-isaiah-woe.md)
+
 ## Speakers
 
 - Brent Billings

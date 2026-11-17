@@ -1,7 +1,7 @@
 # Remember Where You Came From
 
 BEMA 31 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-31-remember-where-you-came-from.md`
+Source transcript: [1-31-remember-where-you-came-from.md](../transcripts/1-31-remember-where-you-came-from.md)
 Book: Deuteronomy — the closing teaching of Moses; "a second giving of the law," read as a call to remember Israel's story.
 Host: Marty Solomon · Co-host: Brent Billings · Guest: Reed Dent
 Core image leaned on throughout: Deuteronomy as *remembering* — the twinned Hebrew drumbeat **zakar** ("remember," ×14) and **shakach** ("do not forget," ×9) — "Remember that you were slaves in Egypt... that is why I command you to do this." Remembering who you *were* makes you see the foreigner, the orphan, and the widow who *are*.
@@ -36,12 +36,12 @@ Core image leaned on throughout: Deuteronomy as *remembering* — the twinned He
 
 - **Partnership (Session 1 arc).** Deuteronomy is the covenant's closing charge; the loyalty runs between God and His people, and the partnership is explicitly mutual — "even God remembers." Marty frames the whole book as "defining their partnership, defining their relationship together."
 - **Empire vs. Shalom.** Marty retells the arc: "God takes His people out of empire, and then He has to get empire out of His people." You tell Shalom from Empire by where you find the weak — in Shalom "they will be inside the community, which has come around them to make sure they're taken care of."
-- **Trust the story (Episode 1).** Genesis "set the stage... invitation to trust"; the whole remembering project is Israel learning to trust the story it has been given, and to keep telling it.
+- **Trust the story ([Episode 1](./1-01-trust-the-story.md)).** Genesis "set the stage... invitation to trust"; the whole remembering project is Israel learning to trust the story it has been given, and to keep telling it.
 - **Knowing when to say "enough" / the margins (restraint and the AOW).** Gleaning laws — leave grain, olives, grapes for the foreigner, orphan, and widow — are a learned restraint; "it's not their olive trees... and yet I'm supposed to leave some."
 - **The desert / honeymoon in the wilderness (Numbers callback).** Marty recaps "the honeymoon in the desert... living water, and shade, and rotem bushes, and acacia trees, and tamarisk trees... this long learning transformative process of living with God and being shaped in the desert."
 - **"Circle the wagons" — where you find the weak (callback to the Images of the Desert).** Marty: *"We talked in the book of Numbers study in the images of the desert — circle the wagons. You know whether or not it's a community of Shalom or a community of Empire based on where you find the weak."*
-- **Striking the rock / Moses not the demigod (callback to Episode 30).** The epitaph conversation grows out of "the last episode... Moses striking the rock"; Fohrman connects it — Moses must not "stand in as this demigod figure." "Don't do my job for me."
-- **Kingdom of priests / the Sinai wedding (callback to Episodes 22–25).** Marty names the wedding at Sinai and "you're going to be for me a kingdom of priests" as part of the same partnership Deuteronomy now seals.
+- **Striking the rock / Moses not the demigod (callback to [Episode 30](./1-30-lead-with-your-voice.md)).** The epitaph conversation grows out of "the last episode... Moses striking the rock"; Fohrman connects it — Moses must not "stand in as this demigod figure." "Don't do my job for me."
+- **Kingdom of priests / the Sinai wedding (callback to [Episodes 22](./1-22-under-the-chuppah.md)–[25](./1-25-a-kingdom-of-what.md)).** Marty names the wedding at Sinai and "you're going to be for me a kingdom of priests" as part of the same partnership Deuteronomy now seals.
 
 ## Episode Flow (coverage backbone)
 
@@ -130,12 +130,20 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Callbacks & Cross-References
 
-- **Episode 30 — "Lead with Your Voice" / striking the rock (Moses).** The epitaph conversation grows directly out of the previous episode; Fohrman links striking the rock to Moses wrongly trying to be a demigod stand-in. (Flag for cross-reference; do not re-explain there.)
-- **Episode 1 — "Trust the Story."** Marty's review names Genesis as the stage-setting "invitation to trust"; the remembering project is how Israel keeps trusting and re-telling the story.
-- **Episodes 22–25 — the Sinai "wedding" / "kingdom of priests."** Marty recaps the covenant marriage at Sinai as the partnership Deuteronomy now seals.
-- **The Numbers "Images of the Desert" set (Episodes 26–29) — "circle the wagons."** Marty explicitly recalls the desert images and the "circle the wagons" teaching: Shalom vs. Empire is told by "where you find the weak."
+- **[Episode 30](./1-30-lead-with-your-voice.md) — "Lead with Your Voice" / striking the rock (Moses).** The epitaph conversation grows directly out of the previous episode; Fohrman links striking the rock to Moses wrongly trying to be a demigod stand-in. (Flag for cross-reference; do not re-explain there.)
+- **[Episode 1](./1-01-trust-the-story.md) — "Trust the Story."** Marty's review names Genesis as the stage-setting "invitation to trust"; the remembering project is how Israel keeps trusting and re-telling the story.
+- **[Episodes 22](./1-22-under-the-chuppah.md)–[25](./1-25-a-kingdom-of-what.md) — the Sinai "wedding" / "kingdom of priests."** Marty recaps the covenant marriage at Sinai as the partnership Deuteronomy now seals.
+- **The Numbers "Images of the Desert" set ([Episodes 26](./1-26-images-of-the-desert-shepherd.md)–[29](./1-29-images-of-the-desert-wadi-and-en-gedi.md)) — "circle the wagons."** Marty explicitly recalls the desert images and the "circle the wagons" teaching: Shalom vs. Empire is told by "where you find the weak."
 - **Leviticus — priesthood / "a kingdom of priests."** Marty: Leviticus is where "God says, 'This is what priesthood means'" — part of the same partnership arc. [Leviticus (NIV)](https://www.biblegateway.com/passage/?search=Leviticus&version=NIV)
-- **Episode 32 — Session 1 Capstone (forward pointer).** Marty: "we're going to review big time in the capstone, the next episode" — "we still have a capstone, but that's a pretty good way to wrap up Session 1."
+- **[Episode 32](./1-32-session-1-capstone.md) — Session 1 Capstone (forward pointer).** Marty: "we're going to review big time in the capstone, the next episode" — "we still have a capstone, but that's a pretty good way to wrap up Session 1."
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Deuteronomy 34:10** — [Sifrei Devarim 357:40](https://www.sefaria.org/Sifrei_Devarim_357%3A40?lang=bi): "No prophet arose in Israel like Moses" is read as "in Israel none arose, but among the nations one did: Balaam." The Sifrei then contrasts them, noting that Moses did not know who was speaking to him from the burning bush. Even Moses's greatness began with humility and surprise.
+- **Deuteronomy 34:10** — [Bamidbar Rabbah 14:20](https://www.sefaria.org/Bamidbar_Rabbah_14%3A20?lang=bi): God raised a prophet like Moses among the nations so the nations could not say, "If we had a prophet like Moses, we too would have served God." The midrash shows how Moses's legacy was understood across peoples.
+- **Deuteronomy 34:11** — [Sifrei Devarim 357:42](https://www.sefaria.org/Sifrei_Devarim_357%3A42?lang=bi): The signs Moses performed "against Pharaoh, all his servants and his whole land" were each matched to the deeds of the one receiving them. Deuteronomy's closing look back remembers the Exodus as justice.
 
 ## Discussion Questions
 
@@ -148,7 +156,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `1-31-remember-where-you-came-from.md`
+- Transcript: [1-31-remember-where-you-came-from.md](../transcripts/1-31-remember-where-you-came-from.md)
 - [Deuteronomy 34:10-12 (Moses's epitaph — "face to face", NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%2034%3A10-12&version=NIV)
 - [Deuteronomy 5:15 (remember you were slaves → Sabbath, NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%205%3A15&version=NIV)
 - [Deuteronomy 8:2-3 (remember the wilderness way, NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%208%3A2-3&version=NIV)

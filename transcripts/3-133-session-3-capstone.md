@@ -2,6 +2,8 @@
 
 BEMA 133 · Session 3
 
+Study guide: [3-133-session-3-capstone.md](../study-guides/3-133-session-3-capstone.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -155,7 +157,7 @@ Review — Genesis through the Gospels
 
 ## Other Book References and Recommendations
 
-- *How to Survive a Shipwreck* by Jonathan Martin ("we may fail, but our faith doesn't have to")
+- *How to Survive a Shipwreck* by Jonathan Martin ("we may fail, but our faith doesn't have to") — Buy: *How to Survive a Shipwreck* ([Amazon](https://www.amazon.com/s?k=How+to+Survive+a+Shipwreck+Jonathan+Martin&i=stripbooks), [Audible](https://www.audible.com/search?keywords=How+to+Survive+a+Shipwreck+Jonathan+Martin))
 - M. D. Goulder (Luke as a parashah/lectionary companion)
 - Roger Schmidgall's graphic biblical-timeline representation of the BEMA material (listener-made)
 - BEMA Episode 0 (Eastern vs. Western view of truth)

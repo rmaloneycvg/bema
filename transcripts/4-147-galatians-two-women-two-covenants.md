@@ -2,6 +2,8 @@
 
 BEMA 147 · Session 4
 
+Study guide: [4-147-galatians-two-women-two-covenants.md](../study-guides/4-147-galatians-two-women-two-covenants.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -214,7 +216,7 @@ Galatians 4:8-31
 
 ## Other Book References and Recommendations
 
-- *The Epic of Eden* by **Sandra Richter** — recommended for its treatment of biblical covenants.
+- *The Epic of Eden* by **Sandra Richter** — recommended for its treatment of biblical covenants. — Buy: *The Epic of Eden* ([Amazon](https://www.amazon.com/s?k=The+Epic+of+Eden+Sandra+Richter&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Epic+of+Eden+Sandra+Richter))
 - **Genesis 15–17** — Paul's running proof text: Abraham justified by faith (15:6) *before* his circumcision (17); the promise precedes the law given “430 years later.”
 - The **Sarah/Hagar** narrative (Genesis 16, 21) — the source story Paul turns into his allegory; “get rid of the slave woman and her son” (Gen 21:10).
 - **Isaiah 54:1** — “Be glad, barren woman …” quoted in Gal 4:27 for the “desolate woman” with more children.

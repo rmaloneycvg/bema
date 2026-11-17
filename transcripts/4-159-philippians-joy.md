@@ -2,6 +2,8 @@
 
 BEMA 159 · Session 4
 
+Study guide: [4-159-philippians-joy.md](../study-guides/4-159-philippians-joy.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -127,7 +129,7 @@ Philippians 1:3-11; 1:18-20; 1:27-28; 4:8; 4:10-20
 
 ## Other Book References and Recommendations
 
-- *Kingdom, Grace, Judgment* (a one-volume trilogy) by **Robert Farrar Capon** (former Episcopal priest, d. 2013) — recommended for its wrestling with the humanity of Christ (chs. 5–6); Marty loves his writing even where he disagrees with the conclusions.
+- *Kingdom, Grace, Judgment* (a one-volume trilogy) by **Robert Farrar Capon** (former Episcopal priest, d. 2013) — recommended for its wrestling with the humanity of Christ (chs. 5–6); Marty loves his writing even where he disagrees with the conclusions. — Buy: *Kingdom, Grace, Judgment* ([Amazon](https://www.amazon.com/s?k=Kingdom%2C+Grace%2C+Judgment+Robert+Farrar+Capon&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Kingdom%2C+Grace%2C+Judgment+Robert+Farrar+Capon))
 - **Timothy** — co-sender of Philippians (“Paul and Timothy, servants of Christ Jesus”); Marty assumes Paul wrote all 13 traditionally attributed letters, including the Pastoral Epistles, and wonders when Timothy was placed as pastor in Ephesus.
 - **Epaphroditus** — the one who carried the Philippians' gift to Paul.
 - The contrast with **Corinth** — a wealthier church that failed to support Paul (he had to work), vs. poor-but-generous **Philippi**, who “shared with me in the matter of giving and receiving” even from **Thessalonica/Macedonia**.

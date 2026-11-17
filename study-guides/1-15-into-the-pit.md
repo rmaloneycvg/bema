@@ -1,7 +1,7 @@
 # Into the Pit
 
 BEMA 15 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-15-into-the-pit.md`
+Source transcript: [1-15-into-the-pit.md](../transcripts/1-15-into-the-pit.md)
 Book: Genesis (Genesis 37; 38; 39; 40 — the opening of the Joseph narrative, with the Judah/Tamar story embedded)
 Co-host: Brent Billings · Host: Marty Solomon · Guest: Elle Grover Fricks (BEMA teaching team; Hebrew / ancient Near East)
 
@@ -118,6 +118,16 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **Isaac and Ishmael mocking — a possible role-reversal.** Marty wonders whether the chosen son is now the one "mocking" the brothers, inverting the earlier Isaac/Ishmael dynamic. (Callback to the Abraham/Hagar material.)
 - **Forward pointer: part two / redemption and reconciliation.** The explicit cliffhanger — whether "redemption, reconciliation is possible" and God is "up to something new." Resolution deferred to next week's episode.
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 38:2** — [Midrash Tanchuma Buber, Vayeshev 9:2](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Vayeshev_9%3A2?lang=bi): Judah meets the Canaanite woman "when he had separated from his brothers." His downward path in Genesis 38 begins with going down and away from the family, right after the sale of Joseph.
+- **Genesis 37:35** — [Midrash Tanchuma, Miketz 4:3](https://www.sefaria.org/Midrash_Tanchuma%2C_Miketz_4%3A3?lang=bi): A mourner is normally comforted within days, yet Jacob "refused to be comforted." The rabbis explain that comfort comes only for the dead and not for the living, so Jacob's grief would not heal because Joseph was still alive.
+- **Genesis 39:1** — [Midrash Tanchuma, Vayeshev 4:1](https://www.sefaria.org/Midrash_Tanchuma%2C_Vayeshev_4%3A1?lang=bi): "Joseph was brought down to Egypt" is read with "God acts circuitously toward the children of men" (Ps 66:5). Even the frightening events are God's roundabout way of bringing his plan about, which is the Joseph story in miniature.
+- **Genesis 37:28** — [Bamidbar Rabbah 4:10](https://www.sefaria.org/Bamidbar_Rabbah_4%3A10?lang=bi): The firstborn redemption price of five shekels per person (Num 3:47) is tied to the twenty silver pieces the brothers got for Joseph. Israel keeps paying, generation after generation, for selling Rachel's firstborn.
+- **Genesis 39:12** — [Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 4:19](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Vayehi_Beshalach_4%3A19?lang=bi): Joseph "left his garment in her hand and fled," and later "the sea saw and fled" (Ps 114:3). In the merit of Joseph's integrity, the sea splits for his descendants. This is another coat-and-flight link in the Joseph story.
+
 ## Discussion Questions
 
 1. Marty insists Joseph is no flawless superhero but a self-focused son "giving Jacob." Where do you most easily cast yourself (or someone you admire) as the hero of a story the text is actually telling more honestly — and what changes if you let the character stay flawed?
@@ -129,7 +139,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `1-15-into-the-pit.md`
+- Transcript: [1-15-into-the-pit.md](../transcripts/1-15-into-the-pit.md)
 - [Genesis 37 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2037&version=NIV)
 - [Genesis 37:2 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2037%3A2&version=NIV)
 - [Genesis 37:3-4 (the robe, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2037%3A3-4&version=NIV)

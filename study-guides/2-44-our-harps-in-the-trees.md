@@ -1,7 +1,7 @@
 # Our Harps in the Trees
 
 BEMA 44 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-44-our-harps-in-the-trees.md`
+Source transcript: [2-44-our-harps-in-the-trees.md](../transcripts/2-44-our-harps-in-the-trees.md)
 Book: Psalms (overview) — Psalm 104; 19; 136; 13; 22; 88; 137; 30; 40 (plus 1–2, 8, 51, 82, 119, 139, and the Songs of Ascent 120–134, all named in passing).
 Co-host: Brent Billings · Guest co-host: Reed Dent (the Psalms / wisdom-literature specialist) · (Marty Solomon does **not** appear in this episode; this is a reboot/expanded re-recording)
 Core frame leaned on throughout: Walter Brueggemann's three movements — **Psalms of Orientation, Disorientation, and New Orientation** — and Reed's closing thesis that *to bring anything honestly to God — even rage or lament — is itself an act of praise.*
@@ -136,6 +136,15 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **A later-season Psalm 139 episode (forward pointer).** Reed and Brent note the harder wrestling with Psalm 139 happens "in a later season" — and warn listeners "don't be skipping ahead" to the deeper Psalms content coming in Sessions 8/9. (Do not pre-empt.)
 - **Jesus quoting Psalm 22 (forward pointer).** Reed flags Psalm 22 as "a famous one because Jesus quoted it" — a thread the Gospels will later pick up. (Named only; not developed here.)
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Psalms 137:1** — [Ein Yaakov (Glick Edition), Gittin 5:15](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Gittin_5%3A15?lang=bi): "By the rivers of Babylon we sat and wept": Rav teaches that God showed David the destruction of the first Temple in advance. The rabbis explain how a psalm of exile could carry David's name.
+- **Psalms 137:1** — [Pesikta Rabbati 29:6](https://www.sefaria.org/Pesikta_Rabbati_29%3A6?lang=bi): Why two weepings, "we sat and wept... when we remembered Zion"? One is over Jerusalem and one over the rivers of Babylon, including grief at being separated from Jeremiah. Lament is given room to repeat itself.
+- **Psalms 137:5** — [Pesikta Rabbati 29:2](https://www.sefaria.org/Pesikta_Rabbati_29%3A2?lang=bi): "If I forget you, O Jerusalem" is put in God's own mouth, paired with Jeremiah's "my soul remembers and is bowed down within me." God laments with his people. The psalm of disorientation becomes shared grief.
+- **Psalms 22:29** — [Esther Rabbah 1:13](https://www.sefaria.org/Esther_Rabbah_1%3A13?lang=bi): "Dominion belongs to the LORD; he rules over the nations" (Ps 22:28) is set against Ahasuerus "on his royal throne." Earthly kingship is borrowed, and the lament psalm ends by declaring whose kingdom it really is.
+
 ## Discussion Questions
 
 1. Brueggemann's three movements are Orientation, Disorientation, and New Orientation. Which one best describes your season right now — and can you name a specific psalm that gives it words?
@@ -148,7 +157,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `2-44-our-harps-in-the-trees.md`
+- Transcript: [2-44-our-harps-in-the-trees.md](../transcripts/2-44-our-harps-in-the-trees.md)
 - [Psalm 104:1-5 (orientation — Creation, NIV)](https://www.biblegateway.com/passage/?search=Psalm%20104%3A1-5&version=NIV)
 - [Psalm 19:7-8 (orientation — the Law, NIV)](https://www.biblegateway.com/passage/?search=Psalm%2019%3A7-8&version=NIV)
 - [Psalm 136:1 (orientation — "His love endures forever," NIV)](https://www.biblegateway.com/passage/?search=Psalm%20136%3A1&version=NIV)

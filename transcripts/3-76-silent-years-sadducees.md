@@ -2,6 +2,8 @@
 
 BEMA 76 · Session 3
 
+Study guide: [3-76-silent-years-sadducees.md](../study-guides/3-76-silent-years-sadducees.md)
+
 ## Speakers
 
 - Marty Solomon

@@ -1,7 +1,7 @@
 # Knowing When to Say "Enough"
 
 **BEMA 2 · Session 1** — Genesis (Garden of Eden: Genesis 2:4–3:24)
-Source transcript: `transcripts/1-02-knowing-when-to-say-enough.md`
+Source transcript: [1-2-knowing-when-to-say-enough.md](../transcripts/1-2-knowing-when-to-say-enough.md)
 
 > **Session 1 arc — partnership.** God is building a covenant partnership with humanity. This episode reads the Eden story not as a tidy fall narrative but as a portrait of what the divine partner is like (a God who knows when to say "enough") and what the human partner is invited to become (an image-bearer who can master desire). The "problems" in the text are the invitation to keep reading.
 
@@ -41,11 +41,11 @@ The "problems" in Eden are not errors to resolve; they are intentional signposts
 
 ## Recurring Through-lines
 
-- **Trust the story (the backbone arc).** The constancy of God's priority — self-restraint / knowing when to say enough — is presented as something God embodies from creation forward. Cited: *Marty* — "We met this God last week—the God who knows when to say enough." Explicitly linking creation (episode 1) to Eden (this episode) shows the priority does not shift; this is the arc the whole corpus keeps returning to.
+- **Trust the story (the backbone arc).** The constancy of God's priority — self-restraint / knowing when to say enough — is presented as something God embodies from creation forward. Cited: *Marty* — "We met this God last week—the God who knows when to say enough." Explicitly linking creation ([episode 1](./1-01-trust-the-story.md)) to Eden (this episode) shows the priority does not shift; this is the arc the whole corpus keeps returning to.
 
 - **Sin as failing to master the animal instinct (the "master the beast" motif).** This episode is a primary feeder for that motif. The text works deliberately to blur human and beast — the serpent talks, reasons, relates, and walks — so the dividing line becomes *mastery of desire*. Cited: *Marty* — "The story is working really hard to make it difficult to distinguish between the snake and humanity... an animal acts on their desires. It's what it means to be a beast. But we—humanity—we are not beasts." Link to arc: being God's image = saying "enough" to the beast within. Recurs: this directly sets up the Cain/Abel "sin crouching at the door, you must master it" teaching in the next episode.
 
-- **Human being vs. human doing (identity motif).** Adam first names his companion for *who she is* ("woman… bone of my bone"), then after the fall for *what she does* ("Havah / mother of all the living"). Cited: *Marty* — "on the front end of the story, it's about who she is. On the back end of the story, it's about what she can do... the invitation to realize that you are a human being, not a human doing." Carried over explicitly from episode 1.
+- **Human being vs. human doing (identity motif).** Adam first names his companion for *who she is* ("woman… bone of my bone"), then after the fall for *what she does* ("Havah / mother of all the living"). Cited: *Marty* — "on the front end of the story, it's about who she is. On the back end of the story, it's about what she can do... the invitation to realize that you are a human being, not a human doing." Carried over explicitly from [episode 1](./1-01-trust-the-story.md).
 
 - **Noticing problems / the "lullaby effect" (method motif).** Reading for problems rather than resolving them is the recurring interpretive practice of the series. Cited: *Marty* — "he talks about this thing he calls the lullaby effect. When we've heard a story so much that we just kind of slip into a trance."
 
@@ -120,7 +120,7 @@ flowchart TB
 
 **Illustrations used in the episode:**
 
-- **The sculptor / Michelangelo's *David*** — an artist must know when to stop; the oversized hands and feet of *David* prove Michelangelo stopped at "enough." Cited: *Brent* — "the defining characteristic of it is how large the hands and feet are on the statue." / *Marty* — "Michelangelo knew when to stop." (Callback to the sculptor image from episode 1.)
+- **The sculptor / Michelangelo's *David*** — an artist must know when to stop; the oversized hands and feet of *David* prove Michelangelo stopped at "enough." Cited: *Brent* — "the defining characteristic of it is how large the hands and feet are on the statue." / *Marty* — "Michelangelo knew when to stop." (Callback to the sculptor image from [episode 1](./1-01-trust-the-story.md).)
 - **Cancer as unending creation** — destructive precisely because it never says "enough." Cited: *Marty* — "cancer is destructive because it doesn't stop creating... Ongoing creation with no ability of saying enough is destructive."
 - **The knife-block in the living room** — Marty's parenting metaphor for the scandal of the forbidden tree left in reach. Cited: *Marty* — "What if I would have taken my three-year-old son... set it down in the middle of the living room... What kind of a parent would do that?"
 - **The *Aladdin* parade** — Brent's image for the "parade" of animals brought before Adam. Cited: *Brent* — "it's like, 'Oh, it's not good for Jasmine to be alone...' So we're going to have this giant parade."
@@ -139,13 +139,22 @@ flowchart TB
 
 ## Callbacks
 
-- **To episode 1 (Trust the Story):** the method of *noticing problems* rather than resolving them. Cited: *Marty* — "one of the things that we looked at last episode... we noticed the chiasm because we noticed the problems in the text."
-- **To episode 1:** the **sculptor who knows when to stop** reused to explain *El Shaddai*. Cited: *Marty* — "We met them last week in last week's episode... Do you remember us talking about the sculptor?"
-- **To episode 1:** ***ruach*** (breath/wind/spirit) carried forward into "the breeze of the day." Cited: *Marty* — "We're talking about the idea of ruach in the last episode."
-- **To episode 1:** **human being vs. human doing**, now seen in Eve's two namings. Cited: *Marty* — "we talked last episode about the invitation to realize that you are a human being, not a human doing."
-- **Forward to episode 3 (Master the Beast):** the blurred human/beast line and mastery of desire set up Cain and Abel directly. Cited: *Marty* — "an animal acts on their desires. It's what it means to be a beast. But we—humanity—we are not beasts."
+- **To [episode 1](./1-01-trust-the-story.md) (Trust the Story):** the method of *noticing problems* rather than resolving them. Cited: *Marty* — "one of the things that we looked at last episode... we noticed the chiasm because we noticed the problems in the text."
+- **To [episode 1](./1-01-trust-the-story.md):** the **sculptor who knows when to stop** reused to explain *El Shaddai*. Cited: *Marty* — "We met them last week in last week's episode... Do you remember us talking about the sculptor?"
+- **To [episode 1](./1-01-trust-the-story.md):** ***ruach*** (breath/wind/spirit) carried forward into "the breeze of the day." Cited: *Marty* — "We're talking about the idea of ruach in the last episode."
+- **To [episode 1](./1-01-trust-the-story.md):** **human being vs. human doing**, now seen in Eve's two namings. Cited: *Marty* — "we talked last episode about the invitation to realize that you are a human being, not a human doing."
+- **Forward to [episode 3](./1-03-master-the-beast.md) (Master the Beast):** the blurred human/beast line and mastery of desire set up Cain and Abel directly. Cited: *Marty* — "an animal acts on their desires. It's what it means to be a beast. But we—humanity—we are not beasts."
 
 ---
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 3:21** — [Kohelet Rabbah 7:2:3](https://www.sefaria.org/Kohelet_Rabbah_7%3A2%3A3?lang=bi): God making garments of skin for Adam and Eve is read as the first of God's acts of kindness: he adorns the bride, blesses the groom, visits the sick, buries the dead and comforts mourners. Even after the failure in the garden, God keeps caring for his partners.
+- **Genesis 3:22** — [Shemot Rabbah 2:4](https://www.sefaria.org/Shemot_Rabbah_2%3A4?lang=bi): A wordplay on *haya* ("was/became") in "the man has become like one of us": everyone described with this word was fated for what followed. Here it signals death entering the world once humans reach for what is not theirs.
+- **Genesis 2:4** — [Mekhilta DeRabbi Yishmael, Tractate Pischa 1:4](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Pischa_1%3A4?lang=bi): Genesis 1:1 says "heavens and earth" while 2:4 says "earth and heaven." The rabbis conclude the two were created together and neither takes precedence, an early example of reading the two creation accounts side by side instead of as a contradiction.
+- **Genesis 3:24** — [Midrash Tanchuma Buber, Appendix to Vaetchanan 4:4](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Appendix_to_Vaetchanan_4%3A4?lang=bi): The cherubim guard the garden on its east side, and Cain later settles "east of Eden." The midrash notes that "all murderers flee eastward," so eastward movement becomes a sign of moving away from God's presence in Genesis.
 
 ## Discussion Questions
 
@@ -159,7 +168,7 @@ flowchart TB
 
 ## Sources
 
-- Transcript: `1-02-knowing-when-to-say-enough.md`
+- Transcript: [1-2-knowing-when-to-say-enough.md](../transcripts/1-2-knowing-when-to-say-enough.md)
 - [Genesis 2:4-7](https://www.biblegateway.com/passage/?search=Genesis%202%3A4-7&version=NIV)
 - [Genesis 2:8-9](https://www.biblegateway.com/passage/?search=Genesis%202%3A8-9&version=NIV)
 - [Genesis 2:10-14](https://www.biblegateway.com/passage/?search=Genesis%202%3A10-14&version=NIV)

@@ -169,6 +169,14 @@ The hosts gesture at a chiasm but do **not** lay out a labeled, paired structure
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Deuteronomy 18:15** — [Sifrei Devarim 175:2](https://www.sefaria.org/Sifrei_Devarim_175%3A2?lang=bi): "To him you shall listen" (Deut 18:15): listen to a true prophet even if he tells you to set aside a commandment for the moment, as Elijah did on Carmel. The authority of "the prophet like Moses" is the claim behind "listen to him!" at the Transfiguration.
+- **Deuteronomy 18:15** — [Sifrei Devarim 175:1](https://www.sefaria.org/Sifrei_Devarim_175%3A1?lang=bi): "A prophet from among you, from your brothers": the Sifrei narrows the promise to Israel and the land, then wrestles with Jeremiah being "a prophet to the nations." The rabbis debate who the prophet like Moses would be.
+- **Isaiah 42:1** — [Midrash Tehillim 2:9](https://www.sefaria.org/Midrash_Tehillim_2%3A9?lang=bi): "You are my son" (Ps 2:7) is read together with "here is my servant, my chosen one, in whom my soul delights" (Isa 42:1), the same two verses the heavenly voice combines at the Transfiguration.
+
 ## Discussion Questions
 
 1. Marty refuses to reduce the Transfiguration to a single "takeaway" and admits he can't "land the plane." Where in your own reading do you feel pressure to force a lesson out of a story — and what might change if you let the story simply echo earlier stories instead?
@@ -182,6 +190,7 @@ The hosts gesture at a chiasm but do **not** lay out a labeled, paired structure
 
 ## Sources
 
+- Transcript: [3-120-truth-and-light.md](../transcripts/3-120-truth-and-light.md)
 - **Transcript:** BEMA 120, "Truth and Light" (Marty Solomon & Brent Billings), covering Matthew 17:1–27. All quotations above are drawn directly from this transcript.
 - **Primary passages cited:** Matthew 17; Psalm 2:7; Isaiah 42:1; Deuteronomy 18:15; Psalm 42–43; Deuteronomy 5:22–31; Deuteronomy 32; Exodus 32; 2 Peter 1:18 (the "holy mountain").
 - Scripture links point to Bible Gateway (NIV).

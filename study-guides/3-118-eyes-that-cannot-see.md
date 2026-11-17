@@ -220,5 +220,6 @@ This points ahead to the demanding journey (Caesarea Philippi) in the next episo
 
 ## Sources
 
+- Transcript: [3-118-eyes-that-cannot-see.md](../transcripts/3-118-eyes-that-cannot-see.md)
 - BEMA 118: "Eyes That Cannot See," Session 3 — hosts Marty Solomon & Brent Billings. Transcript (speaker-attributed quotes above).
 - Scripture texts cited in the transcript: [Matthew 15:29–39](https://www.biblegateway.com/passage/?search=Matthew%2015%3A29-39&version=NIV); [Matthew 16:1–12](https://www.biblegateway.com/passage/?search=Matthew%2016%3A1-12&version=NIV); [Mark 8:14–26](https://www.biblegateway.com/passage/?search=Mark%208%3A14-26&version=NIV); [Joshua 3:10](https://www.biblegateway.com/passage/?search=Joshua%203%3A10&version=NIV); [Exodus 18–19](https://www.biblegateway.com/passage/?search=Exodus%2018-19&version=NIV); [Jonah](https://www.biblegateway.com/passage/?search=Jonah&version=NIV).

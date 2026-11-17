@@ -2,6 +2,8 @@
 
 BEMA 56 · Session 2
 
+Study guide: [2-56-jeremiah-weeping.md](../study-guides/2-56-jeremiah-weeping.md)
+
 ## Speakers
 
 - Brent Billings
@@ -278,7 +280,7 @@ Jeremiah (with 2 Chronicles 36)
 - **Exodus / Numbers** — the bride/desert-honeymoon imagery Jeremiah reuses for God and Israel (Session 1).
 - **Leviticus** — the Sabbath years, *shmitah*, and Jubilee behind Chronicles' "Sabbath rest" reading.
 - **The Gospels** — "den of robbers" (temple cleansing) and Jesus' *gehenna* teaching, both rooted in Jeremiah (Session 3 preview).
-- **Alan Rabinowitz, *The Disciple Scroll*** — a ~300-page historical-fiction (ebook, ~$4) that Marty recommends for grasping Jeremiah's period.
-- **Rob Bell, *Love Wins*** and **Francis Chan, *Erasing Hell*** — the two sides of the modern hell debate, both linked for the full conversation.
+- **Alan Rabinowitz, *The Disciple Scroll*** — a ~300-page historical-fiction (ebook, ~$4) that Marty recommends for grasping Jeremiah's period. — Buy: *The Disciple Scroll* ([Amazon](https://www.amazon.com/s?k=The+Disciple+Scroll+Alan+Rabinowitz&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Disciple+Scroll+Alan+Rabinowitz))
+- **Rob Bell, *Love Wins*** and **Francis Chan, *Erasing Hell*** — the two sides of the modern hell debate, both linked for the full conversation. — Buy: *Love Wins* ([Amazon](https://www.amazon.com/s?k=Love+Wins+Rob+Bell&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Love+Wins+Rob+Bell)); *Erasing Hell* ([Amazon](https://www.amazon.com/s?k=Erasing+Hell+Francis+Chan&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Erasing+Hell+Francis+Chan))
 - **Habakkuk** — noted as another nature-image prophet ("the feet of a deer"); Jeremiah is the prophet most devoted to images from nature.
 - Review of images: Amos = plumb line / ripe fruit, Hosea = prostitute, Micah = judge, 1 Isaiah = vineyard, Jonah = potential, Nahum = diyn, Zephaniah = t'shuvah (return/repent), 2 Isaiah = woe, and now Jeremiah = weeping.

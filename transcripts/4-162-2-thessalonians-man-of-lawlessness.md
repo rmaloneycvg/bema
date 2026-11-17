@@ -2,6 +2,8 @@
 
 BEMA 162 · Session 4
 
+Study guide: [4-162-2-thessalonians-man-of-lawlessness.md](../study-guides/4-162-2-thessalonians-man-of-lawlessness.md)
+
 ## Speakers
 
 - Marty Solomon

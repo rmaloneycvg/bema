@@ -2,6 +2,8 @@
 
 BEMA 163 · Session 4
 
+Study guide: [4-163-pastoral-epistles-timid-timothy-tough-titus.md](../study-guides/4-163-pastoral-epistles-timid-timothy-tough-titus.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -190,8 +192,8 @@ BEMA 163 · Session 4
 
 ## Other Book References and Recommendations
 
-- **Ray Vander Laan**, *That the World May Know* **Volume 7: Walk as Jesus Walked**, Faith Lesson 3, “An Unlikely Disciple” — the Timothy lesson Marty credits as deeply formative (and saves for the Turkey trip).
-- *Kingdom, Grace, Judgment* by **Robert Farrar Capon** — recommended again for “right-handed vs. left-handed power” and the upside-down (losing) nature of the Kingdom.
+- **Ray Vander Laan**, *That the World May Know* **Volume 7: Walk as Jesus Walked**, Faith Lesson 3, “An Unlikely Disciple” — the Timothy lesson Marty credits as deeply formative (and saves for the Turkey trip). — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
+- *Kingdom, Grace, Judgment* by **Robert Farrar Capon** — recommended again for “right-handed vs. left-handed power” and the upside-down (losing) nature of the Kingdom. — Buy: *Kingdom, Grace, Judgment* ([Amazon](https://www.amazon.com/s?k=Kingdom%2C+Grace%2C+Judgment+Robert+Farrar+Capon&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Kingdom%2C+Grace%2C+Judgment+Robert+Farrar+Capon))
 - **Lystra** — Timothy's hometown; an unexcavated tel (identified only by a plowed-up “welcome to Lystra” stone), like Colossae; where Paul was stoned and left for dead (Acts) — which the young Timothy witnessed.
 - **Titus** — the uncircumcised Gentile convert from Antioch who was the “test case” in **Galatians 2** (Paul's return to Jerusalem after 14 years); stationed on **Crete**.
 - **Ephesus** — the ~0.5–1.5 million-person second-largest city in the empire and headquarters of the Asian church (after Antioch), where **Timothy** is posted.

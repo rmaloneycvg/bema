@@ -1,7 +1,7 @@
 # Micah - Judge
 
 BEMA 50 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-50-micah-judge.md`
+Source transcript: [2-50-micah-judge.md](../transcripts/2-50-micah-judge.md)
 Book: Micah 1:1-16; 2:1-13; 5:2-6; 6:1-8; 7:8-12. The transcript prints the NET; Brent reads aloud from the NIV.
 Host: Marty Solomon · Co-host: Brent Billings
 Core move throughout: Micah's governing image is **God as judge** — not a robed figure making abstract pronouncements, but a *shofet* like Deborah or Gideon who both declares the right verdict *and enacts* it, bringing the restoration (*mishpat*) to pass. Reading Micah, the series' running "Source A (immorality/idolatry) vs. Source B (empire/injustice)" question comes out near a tie, and Micah 6:8 is the synthesis: God wants not empty obedience, nor correct worship void of justice, but "correct worship that's full of justice."
@@ -123,6 +123,15 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **Forward teaser — Micah 2:13 "returns in Session 3."** Marty explicitly flags the "one who breaks open the way" as reappearing later (extra credit). (Do not pre-empt the later episode.)
 - **Forward resonance — the Davidic ruler from Bethlehem.** The shepherd-king cluster points ahead (secondarily) to a coming ruler, within the Session-2 arc of God's refusal to quit the unfaithful partner. (Do not pre-empt later episodes by collapsing Micah 5 into a Christmas text.)
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Micah 6:3** — [Midrash Tanchuma Buber, Emor 13:1](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Emor_13%3A1?lang=bi): "My people, what have I done to you? How have I wearied you? Testify against me": Rabbi Aha reads God's challenge as "prove me wrong by keeping the commandments." The covenant lawsuit is God inviting his partner back.
+- **Micah 6:7** — [Bereshit Rabbah 55:5](https://www.sefaria.org/Bereshit_Rabbah_55%3A5?lang=bi): "Shall I give my firstborn for my transgression?" is linked to Mesha king of Moab, who sacrificed his son (2 Kings 3:27), and set against Abraham at Moriah. Micah's "do justice, love kindness, walk humbly" rejects that kind of religion.
+- **Micah 6:4** — [Shemot Rabbah 15:14](https://www.sefaria.org/Shemot_Rabbah_15%3A14?lang=bi): "I sent Moses, Aaron and Miriam before you" is matched to "send your light and your truth; let them lead me" (Ps 43:3). God's reminder in the lawsuit is that he gave his people leaders as gifts.
+- **Micah 6:2** — [Sifrei Devarim 306:1](https://www.sefaria.org/Sifrei_Devarim_306%3A1?lang=bi): Rabbi Meir: when Israel was worthy they testified against themselves (Josh 24:22). When they were not, God called on heaven and earth as witnesses, as in Micah 6:2, "hear, you mountains, the LORD's case." The courtroom setting of Micah 6 comes from Deuteronomy 32.
+
 ## Discussion Questions
 
 1. Marty says the biblical judge is like Deborah or Gideon — one who both pronounces *and enacts* the verdict, "bringing about the execution of Shalom." How does picturing God as that kind of judge (rather than a gavel-and-wig figure) change the way you hear "judgment" in Scripture?
@@ -135,7 +144,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `2-50-micah-judge.md`
+- Transcript: [2-50-micah-judge.md](../transcripts/2-50-micah-judge.md)
 - [Micah 1:1-16 (the superscription and judgment on Samaria and Judah, NIV)](https://www.biblegateway.com/passage/?search=Micah%201%3A1-16&version=NIV)
 - [Micah 2:1-13 (woe to the land-grabbers; the hope of 2:12-13, NIV)](https://www.biblegateway.com/passage/?search=Micah%202%3A1-13&version=NIV)
 - [Micah 5:2-6 (the ruler from Bethlehem; shepherd; "seven... even eight," NIV)](https://www.biblegateway.com/passage/?search=Micah%205%3A2-6&version=NIV)

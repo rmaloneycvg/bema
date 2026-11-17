@@ -2,6 +2,8 @@
 
 BEMA 135 · Session 4
 
+Study guide: [4-135-uncut-corners.md](../study-guides/4-135-uncut-corners.md)
+
 ## Speakers
 
 - Marty Solomon

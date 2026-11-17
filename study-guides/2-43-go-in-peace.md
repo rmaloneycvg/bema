@@ -1,7 +1,7 @@
 # Go in Peace
 
 BEMA 43 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-43-go-in-peace.md`
+Source transcript: [2-43-go-in-peace.md](../transcripts/2-43-go-in-peace.md)
 Book: 2 Kings 5:1-19 — Naaman the Aramean commander, his leprosy, and Elisha's "Go in peace"
 Hosts: Marty Solomon & Brent Billings
 
@@ -28,10 +28,10 @@ Hosts: Marty Solomon & Brent Billings
 ## Recurring Through-lines
 
 - **Trust the story / the one meta-narrative (the arc itself).** The episode is framed as a deliberate review: *"Let's do a little review. We have a story, and it starts in the book of Genesis."* Marty rehearses Preface → Introduction → Two Kingdoms → Exodus/Sinai → Leviticus → Numbers → Deuteronomy → Joshua → Judges/Ruth → the kings, so Naaman lands as one more beat of the single story.
-- **Empire vs. Shalom / A Tale of Two Kingdoms (callback to ep. 18).** Named directly in the recap: *"We call the story A Tale of Two Kingdoms: Empire vs. Shalom... Empire, which is a world of force, of coercion, of right-handed power... and another kingdom, Shalom... invitation and wholeness and forgiveness."* Naaman arrives as Empire's great man — motorcade, gold, pomp — and is met by Shalom's refusal to be impressed.
+- **Empire vs. Shalom / A Tale of Two Kingdoms (callback to [ep. 18](./1-18-a-tale-of-two-kingdoms.md)).** Named directly in the recap: *"We call the story A Tale of Two Kingdoms: Empire vs. Shalom... Empire, which is a world of force, of coercion, of right-handed power... and another kingdom, Shalom... invitation and wholeness and forgiveness."* Naaman arrives as Empire's great man — motorcade, gold, pomp — and is met by Shalom's refusal to be impressed.
 - **A kingdom of priests / bless all nations (callback to Sinai).** The recap re-sounds the vocation: *"God just told them that they would be a kingdom of priests."* Naaman is the mission in miniature — a foreigner from Aram brought to Adonai through Israel's God and Israel's prophet.
 - **The redemption cycle, not the sin cycle (callback to Judges/Ruth).** Brent: *"the redemption cycle, where Israel has problems. They make bad choices, but every single time God comes back around and brings them back into His arms."* Marty: *"a lot of people might call that the sin cycle, but we don't. We call it the redemption cycle."* The same patience frames God's grace to Naaman.
-- **Remember where you came from (callback to Deuteronomy, ep. 31).** Recapped as God's refrain: *"I need you to remember... that you were aliens, and you were orphans, and you were widows... look out for those same groups of people."* The nameless alien slave girl is exactly the person Deuteronomy told Israel to see — and she becomes the hinge of the whole deliverance.
+- **Remember where you came from (callback to Deuteronomy, [ep. 31](./1-31-remember-where-you-came-from.md)).** Recapped as God's refrain: *"I need you to remember... that you were aliens, and you were orphans, and you were widows... look out for those same groups of people."* The nameless alien slave girl is exactly the person Deuteronomy told Israel to see — and she becomes the hinge of the whole deliverance.
 - **Elijah → Elisha / the first rabbi–disciple pair (callback to the previous episode).** *"the disciple of Elijah. The great Elijah in the last episode made a disciple in Elisha."* The continuity sets up who the "man of God in Samaria" turns out to be.
 - **Good eye / bad eye (foreshadowing to Session 3).** Marty flags the king's robe-tearing as the bad eye and quotes Jesus ahead of time: *"how blessed are you when your eye is good... But if your eye is bad, it fills your body with darkness."*
 
@@ -76,7 +76,7 @@ Hosts: Marty Solomon & Brent Billings
 
 ## Callbacks
 
-- **"A Tale of Two Kingdoms" (ep. 18)** — Empire vs. Shalom / right-handed vs. left-handed power, re-narrated as the frame for the whole kings arc and for Naaman's grand arrival.
+- **"A Tale of Two Kingdoms" ([ep. 18](./1-18-a-tale-of-two-kingdoms.md))** — Empire vs. Shalom / right-handed vs. left-handed power, re-narrated as the frame for the whole kings arc and for Naaman's grand arrival.
 - **The Sinai wedding & "a kingdom of priests"** — the ketubah (Ten Commandments), the tabernacle "honeymoon suite," Leviticus "in the glove box" — recapped as the covenant vocation now in view behind a foreigner meeting Adonai.
 - **Leviticus / caring for the alien, orphan, widow (Deuteronomy's "remember")** — invoked in the recap and quietly embodied by the alien slave girl who drives the deliverance.
 - **The redemption cycle (Judges) and the book of Ruth** — Brent and Marty re-state the cycle and name Ruth as proof that "there always is something that God's doing" amid the chaos.
@@ -84,6 +84,14 @@ Hosts: Marty Solomon & Brent Billings
 - **Elijah of the previous episode** — "fire and passion and chutzpah," whose disciple Elisha now carries the story.
 - **Foreshadowing: good eye / bad eye (Session 3)** — Jesus's teaching quoted ahead of time to read the king's insecurity.
 - **Foreshadowing: the wisdom literature ("the tools")** — the next movement Marty points toward as the episode closes.
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **II Kings 5:15** — [Mekhilta DeRabbi Yishmael, Tractate Amalek 3:42](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Amalek_3%3A42?lang=bi): Jethro said "the LORD is greater than all the gods," but Naaman went further: "Now I know there is no God in all the earth except in Israel." The midrash ranks Naaman, alongside Rahab, among the outsiders whose confession of faith outdid Israel's own.
+- **II Kings 5:18** — [Otzar Midrashim, Keri & K'tiv, Midrash Ketiv V'lo Keri 4](https://www.sefaria.org/Otzar_Midrashim%2C_Keri_%26_K%27tiv%2C_Midrash_Ketiv_V%27lo_Keri_4?lang=bi): A missing word in Naaman's request to be pardoned for bowing in the house of Rimmon is read as a sign the request was improper. Elisha still answers "go in peace," leaving the newly faithful foreigner room to work it out.
+- **II Kings 5:1** — [Pirkei DeRabbi Eliezer 36:9](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_36%3A9?lang=bi): "Through Naaman the LORD had given victory to Aram": God rewards Aram's ancestors for kindness once shown to Jacob. God is pictured as working through a pagan general long before Naaman knows God.
 
 ## Discussion Questions
 
@@ -97,7 +105,7 @@ Hosts: Marty Solomon & Brent Billings
 
 ## Sources
 
-- Transcript: `2-43-go-in-peace.md`
+- Transcript: [2-43-go-in-peace.md](../transcripts/2-43-go-in-peace.md)
 - [2 Kings 5:1-19 (full passage, NIV)](https://www.biblegateway.com/passage/?search=2%20Kings%205:1-19&version=NIV)
 - [2 Kings 5:1 — Naaman the ish gadol (NIV)](https://www.biblegateway.com/passage/?search=2%20Kings%205:1&version=NIV)
 - [2 Kings 5:2-3 — the captive girl (NIV)](https://www.biblegateway.com/passage/?search=2%20Kings%205:2-3&version=NIV)

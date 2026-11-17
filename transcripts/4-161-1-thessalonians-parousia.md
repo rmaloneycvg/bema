@@ -2,6 +2,8 @@
 
 BEMA 161 · Session 4
 
+Study guide: [4-161-1-thessalonians-parousia.md](../study-guides/4-161-1-thessalonians-parousia.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -91,8 +93,8 @@ BEMA 161 · Session 4
 
 ## Other Book References and Recommendations
 
-- *In Search of Paul* by **John Dominic Crossan** (and Jonathan Reed) — recommended for first-century Roman context (Crossan: “super liberal, Jesus Seminar member, great scholar — read him critically”).
-- *Surprised by Hope* by **N. T. Wright** — again recommended on resurrection/second-coming theology against escapism.
+- *In Search of Paul* by **John Dominic Crossan** (and Jonathan Reed) — recommended for first-century Roman context (Crossan: “super liberal, Jesus Seminar member, great scholar — read him critically”). — Buy: *In Search of Paul* ([Amazon](https://www.amazon.com/s?k=In+Search+of+Paul+John+Dominic+Crossan+Jonathan+Reed&i=stripbooks), [Audible](https://www.audible.com/search?keywords=In+Search+of+Paul+John+Dominic+Crossan+Jonathan+Reed))
+- *Surprised by Hope* by **N. T. Wright** — again recommended on resurrection/second-coming theology against escapism. — Buy: *Surprised by Hope* ([Amazon](https://www.amazon.com/s?k=Surprised+by+Hope+N.+T.+Wright&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Surprised+by+Hope+N.+T.+Wright))
 - Scholarship on the imperial **parousia** / *eis apantēsin*: **N. T. Wright**, **Ethelbert Stauffer**, and early-church commentary work by **Roland Worth**.
 - **Ray Vander Laan**'s story of the Turkish village near **Lystra**: Young Life leaders left ~$3,000 with Mayor **Ally Ultentop** (“Golden Head/Dome”) for a one-room schoolhouse; years later the village had Turkey's top-ranked school district and the mayor ran across a field to take Ray by the hand and show what they'd done — Ray's picture of the *parousia*.
 - **Professor Vance Russell** — a Greek professor who listens to the podcast (shout-out re: the parousia/parOOsia pronunciation).

@@ -2,6 +2,8 @@
 
 BEMA 42 · Session 2
 
+Study guide: [2-42-the-fire-of-elijah.md](../study-guides/2-42-the-fire-of-elijah.md)
+
 ## Speakers
 
 - Marty Solomon (host)

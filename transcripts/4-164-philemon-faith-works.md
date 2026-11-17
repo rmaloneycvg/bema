@@ -2,6 +2,8 @@
 
 BEMA 164 · Session 4
 
+Study guide: [4-164-philemon-faith-works.md](../study-guides/4-164-philemon-faith-works.md)
+
 ## Speakers
 
 - Marty Solomon

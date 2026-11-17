@@ -173,7 +173,7 @@ Surfaced problems, each classified, cited, verse-linked where relevant, and reso
 - **Song of Solomon 7:9–13** — "new and old... I have stored up for you" (the Matthew 13:52 remez). [NIV](https://www.biblegateway.com/passage/?search=Song+of+Solomon+7%3A9-13&version=NIV)
 - **Rabbi Akiva's midrash** — "153 kinds of fish" = the 153 pagan nations; cf. the 153 fish in [John 21](https://www.biblegateway.com/passage/?search=John+21&version=NIV).
 - **The midrash of Abraham, Nimrod, and Haran** — academic article linked in the episode's show notes (per Marty: "We are actually going to put a link to this... An article that's going to show you this midrash").
-- **BEMA Episode 106 — "Jury Duty in Sodom"** — the prior Sodom episode referenced as a callback.
+- **BEMA [Episode 106](./3-106-jury-duty-in-sodom.md) — "Jury Duty in Sodom"** — the prior Sodom episode referenced as a callback.
 - **The BibleProject** — their teaching on the "five books" of Matthew, cited as the structural frame placing this discourse in Matthew's third book.
 
 ---
@@ -193,7 +193,7 @@ Surfaced problems, each classified, cited, verse-linked where relevant, and reso
   > **Marty:** "Oh, bingo."
 - **New and old wineskins** — echoed by "new treasures as well as old."
   > **Marty:** "Old and new wineskins, that whole same idea."
-- **BEMA 106 "Jury Duty in Sodom"** — Capernaum/Sodom judgment theme explicitly recalled.
+- **[BEMA 106](./3-106-jury-duty-in-sodom.md) "Jury Duty in Sodom"** — Capernaum/Sodom judgment theme explicitly recalled.
 
 **Foreshadowing:**
 - **Rapture theology, deferred** — Marty flags a fuller treatment to come.
@@ -234,6 +234,14 @@ Motifs that run through BEMA's one-story arc, each captured from *this* episode 
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Ezekiel 47:9** — [Pirkei DeRabbi Eliezer 51:11](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_51%3A11?lang=bi): In the age to come, fields and vineyards that bore nothing are watered by the stream from the Temple and bear fruit: "everywhere the river goes, every living creature will live" (Ezek 47:9). Ezekiel's river, where fishermen spread nets, is read as renewal for all creation.
+- **Ezekiel 47:12** — [Pirkei DeRabbi Eliezer 51:12](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_51%3A12?lang=bi): Trees on both banks bear new fruit every month, "their fruit for food and their leaves for healing" (47:12). The future the rabbis describe is a world healed, the image behind the dragnet parable's catch of "every kind."
+- **Ezekiel 47:12** — [Shir HaShirim Rabbah 4:12:4](https://www.sefaria.org/Shir_HaShirim_Rabbah_4%3A12%3A4?lang=bi): "Your branches are an orchard of pomegranates": God will turn your desolation into an orchard. The midrash says the stream of Ezekiel 47 will do it, with "leaves for healing." Exile becomes a garden.
+
 ## Discussion Questions
 
 1. The parable deliberately withholds what makes a fish "good" or "bad," and Marty calls it a "trick question" — "We're not supposed to know." How does being released from the job of sorting change the way you relate to people you'd be tempted to judge as "bad fish"?
@@ -250,6 +258,7 @@ Motifs that run through BEMA's one-story arc, each captured from *this* episode 
 
 ## Sources
 
+- Transcript: [3-114-fish-in-a-net.md](../transcripts/3-114-fish-in-a-net.md)
 - **Transcript:** BEMA Podcast Episode 114, "Fish in a Net" (Session 3). Hosts Marty Solomon and Brent Billings with guest Corey Knadler. All quotations above are drawn directly from this transcript.
 - **Primary biblical texts:** Matthew 13:47–52; Ezekiel 47:6–12; Song of Solomon 7:9–13; with supporting references to Daniel 3, Genesis 11:28, Genesis 18–19, and John 21 (scripture links to Bible Gateway, NIV).
-- **Referenced within the episode:** Rabbi Akiva's midrash (153 kinds of fish); the midrash of Abraham, Nimrod, and Haran (academic article in the episode's show notes); The BibleProject's teaching on the "five books" of Matthew; BEMA Episode 106, "Jury Duty in Sodom."
+- **Referenced within the episode:** Rabbi Akiva's midrash (153 kinds of fish); the midrash of Abraham, Nimrod, and Haran (academic article in the episode's show notes); The BibleProject's teaching on the "five books" of Matthew; BEMA [Episode 106](./3-106-jury-duty-in-sodom.md), "Jury Duty in Sodom."

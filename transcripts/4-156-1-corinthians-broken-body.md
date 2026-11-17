@@ -2,6 +2,8 @@
 
 BEMA 156 · Session 4
 
+Study guide: [4-156-1-corinthians-broken-body.md](../study-guides/4-156-1-corinthians-broken-body.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -219,7 +221,7 @@ BEMA 156 · Session 4
 
 ## Other Book References and Recommendations
 
-- *Paul Through Middle Eastern Eyes* by **Kenneth Bailey** — recommended for 1 Corinthians (literary/cultural scholarship); also his *Poet & Peasant*, *Through Peasant Eyes*, and *Jesus Through Middle Eastern Eyes*.
+- *Paul Through Middle Eastern Eyes* by **Kenneth Bailey** — recommended for 1 Corinthians (literary/cultural scholarship); also his *Poet & Peasant*, *Through Peasant Eyes*, and *Jesus Through Middle Eastern Eyes*. — Buy: *Poet and Peasant* ([Amazon](https://www.amazon.com/s?k=Poet+and+Peasant+Kenneth+Bailey&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Poet+and+Peasant+Kenneth+Bailey)); *Through Peasant Eyes* ([Amazon](https://www.amazon.com/s?k=Through+Peasant+Eyes+Kenneth+Bailey&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Through+Peasant+Eyes+Kenneth+Bailey)); *Paul Through Mediterranean Eyes* ([Amazon](https://www.amazon.com/s?k=Paul+Through+Mediterranean+Eyes+Kenneth+Bailey&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Paul+Through+Mediterranean+Eyes+Kenneth+Bailey)); *Jesus Through Middle Eastern Eyes* ([Amazon](https://www.amazon.com/s?k=Jesus+Through+Middle+Eastern+Eyes+Kenneth+Bailey&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Jesus+Through+Middle+Eastern+Eyes+Kenneth+Bailey))
 - **Corinth's context** — a hugely diverse port city; chief goddess **Aphrodite** (its *neokoros*), plus **Hera, Athena, Artemis, Demeter** — a center of goddess worship driving rampant sexual immorality (“Las Vegas multiplied”). Older/pre-Greek Corinth associated with **Poseidon**.
 - **Roman guild system** — vocational guilds (like a fraternity + labor union), each with its own patron god and monthly “guild feasts” of drunken debauchery; leftover sacrificial meat sold cheap in the **agora** meat market — the backdrop for the “food sacrificed to idols” dilemma (1 Cor 8, 10).
 - The tiered idolatry of Rome: empire god (**Caesar**), city god (**Aphrodite** in Corinth), guild god, and family god.

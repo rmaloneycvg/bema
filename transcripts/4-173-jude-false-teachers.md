@@ -2,6 +2,8 @@
 
 BEMA 173 · Session 4
 
+Study guide: [4-173-jude-false-teachers.md](../study-guides/4-173-jude-false-teachers.md)
+
 ## Speakers
 
 - Marty Solomon

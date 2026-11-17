@@ -2,6 +2,8 @@
 
 BEMA 167 · Session 4
 
+Study guide: [4-167-james-mitzvoth.md](../study-guides/4-167-james-mitzvoth.md)
+
 ## Speakers
 
 - Marty Solomon

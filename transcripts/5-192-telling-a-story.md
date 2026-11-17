@@ -2,6 +2,8 @@
 
 BEMA 192 · Session 5
 
+Study guide: [5-192-telling-a-story.md](../study-guides/5-192-telling-a-story.md)
+
 ## Speakers
 
 - Brent Billings
@@ -189,8 +191,8 @@ BEMA 192 · Session 5
 
 - **2 Peter 3:11-13** — the only passage read; "speed its coming," the eschatological hinge for Session 5.
 - **Samuel–Kings (Prophets) vs. Chronicles (Writings)** — the Session 2 model that history is prophetic storytelling, not neutral record.
-- **James Carroll, *Constantine's Sword*** — recommended for critical engagement with church history (large).
-- **Bruce Shelley, *Church History in Plain Language*** — comprehensive and accessible (~500 pp); Brent's current read.
+- **James Carroll, *Constantine's Sword*** — recommended for critical engagement with church history (large). — Buy: *Constantine's Sword* ([Amazon](https://www.amazon.com/s?k=Constantine%27s+Sword+James+Carroll&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Constantine%27s+Sword+James+Carroll))
+- **Bruce Shelley, *Church History in Plain Language*** — comprehensive and accessible (~500 pp); Brent's current read. — Buy: *Church History in Plain Language* ([Amazon](https://www.amazon.com/s?k=Church+History+in+Plain+Language+Bruce+Shelley&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Church+History+in+Plain+Language+Bruce+Shelley))
 - **Justo González, *A History of Christian Thought*** (3 volumes) — on the development of Christian thought/theology (drier).
 - **The Christian History Project** — a lavish multi-volume (intended ~12) illustrated history; hard to find later volumes.
 - **Patrick Wyman, *The Fall of Rome* (podcast)** — Brent's recommendation; Wyman's PhD work on communication/travel in the Roman world, relevant to the first several centuries of church history.

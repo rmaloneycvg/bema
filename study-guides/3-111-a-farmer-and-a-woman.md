@@ -52,7 +52,7 @@ The transcript's teaching, in order. Coverage verification follows.
 9. **Mustard seed — drash.** The Kingdom is a small, counterintuitive, unstoppable movement that blesses outsiders; the disciple who knows the Text deduces generosity and love toward the Gentile. Matthew's agenda (the mamzer / outsider) fits perfectly.
 10. **Leaven — reading the parable (Matthew 13:33–35).** The woman hides yeast in "about 60 pounds" (three measures) of flour until it is all leavened.
 11. **Leaven — p'shat tested against the mustard-seed takeaways.** Small (a little yeast), counterintuitive (leaven = sin in Scripture; removed at Passover; sacrifices must be unleavened), unstoppable (yeast can't be undone), and a blessing (60 lbs feeds far more than herself).
-12. **Leaven — remez to Sarah.** The "three measures" / 60 pounds echoes Genesis 18 and Sarah baking three seahs for the three visitors (BEMA Episode 11). The hosts lament the new NIV translating "three measures" as "60 pounds," which obscures the remez.
+12. **Leaven — remez to Sarah.** The "three measures" / 60 pounds echoes Genesis 18 and Sarah baking three seahs for the three visitors (BEMA [Episode 11](./1-11-here-i-am.md)). The hosts lament the new NIV translating "three measures" as "60 pounds," which obscures the remez.
 13. **Radical hospitality and the miracle of the bread.** The rabbis treat Sarah's baking as a miracle and teach that God miraculously blesses radical efforts at hospitality.
 14. **The visitors as outsiders.** The three visitors are foreigners / the alien, orphan, widow; Abraham does anything for them. This story is immediately juxtaposed (Genesis 19) with Sodom's *failure* to welcome the visitors.
 15. **Leaven — drash.** Exactly parallel to the mustard seed: small, counterintuitive, unstoppable, radical acts of hospitality toward outsiders will start something the world cannot understand or stop. Matthew's Kingdom bends toward the mamzer.
@@ -169,7 +169,7 @@ Surface problems the episode raises, each with a classification tag, a cited quo
 - **Genesis 19** — Sodom's failure to welcome the same visitors, juxtaposed with Genesis 18. *(Brent: "Sodom and Gomorrah." / Marty: "What does Sodom do with the visitors?")*
 - **1 Corinthians** — Paul on leaven as sin ("a little leaven"). *(Marty: "Leaven always represents — Paul will say in Corinthians...")*
 - **Leviticus** — the requirement that sacrifices and Passover bread be unleavened, grounding leaven = sin. *(Marty: "God in Leviticus saying, 'Every sacrifice you bring to me has to be [unleavened]'.")*
-- **BEMA Episode 11 ("Here I Am")** — the earlier teaching on Abraham, Sarah, and radical hospitality that supplies the leaven remez. *(Marty: "This is going to be at the beginning of our Here I Am podcast." / Brent: "Episode 11.")*
+- **BEMA [Episode 11](./1-11-here-i-am.md) ("Here I Am")** — the earlier teaching on Abraham, Sarah, and radical hospitality that supplies the leaven remez. *(Marty: "This is going to be at the beginning of our Here I Am podcast." / Brent: "[Episode 11](./1-11-here-i-am.md).")*
 - **CCF (Campus Christian Fellowship), Truman State University** — Reed Dent's wife's sermon on the parable of leaven, and the CCF sermons podcast, recommended by Marty. *(Marty: "His wife did a sermon for their ministry recently on the parable of leaven. Super great, wonderful takeaways.")*
 
 ---
@@ -180,7 +180,7 @@ Surface problems the episode raises, each with a classification tag, a cited quo
 - **The previous episode's PaRDeS teaching.** The whole method of this episode applies the four levels learned last time. *(Marty: "Today we're going to put to use the mechanics we learned in the last episode. We learned all about PaRDeS.")*
 - **Session 1 — the call to bless all nations.** The Ezekiel tree is explicitly tied to Abraham's mission. *(Marty: "The mission we saw in Session 1, to bless all nations.")*
 - **Session 2 — story A / story B, justice and idolatry.** The tree represents God's people finally doing what they were sent to do. *(Marty: "When we talk about story A and story B and justice and idolatry and that whole thing of Session 2, what does this tree represent?")*
-- **BEMA Episode 11 — Sarah's sixty pounds of flour.** The leaven remez calls back directly to the Here I Am episode. *(Marty: "I feel like we talked once about 60 pounds of flour being a lot of flour... This was Sarah.")*
+- **BEMA [Episode 11](./1-11-here-i-am.md) — Sarah's sixty pounds of flour.** The leaven remez calls back directly to the Here I Am episode. *(Marty: "I feel like we talked once about 60 pounds of flour being a lot of flour... This was Sarah.")*
 - **"Fishers of men."** Ezekiel's fishermen on the riverbank connect back to Jesus's call of the fishermen. *(Marty: "Clear reference to Ezekiel because Ezekiel said, 'There's going to come a day where I'm going to call many fishermen.'")*
 - **The sower.** The reason Jesus teaches in parables echoes the earlier sower discussion. *(Marty: "If we go back to the sower, 'Why do you teach people like this?'")*
 
@@ -223,6 +223,6 @@ Motifs this episode shares with the larger BEMA arc, each captured from the epis
 
 ## Sources
 
-- Transcript: *BEMA 111 — A Farmer and a Woman* (Marty Solomon, Brent Billings).
+- Transcript: [3-111-a-farmer-and-a-woman.md](../transcripts/3-111-a-farmer-and-a-woman.md) — *BEMA 111 — A Farmer and a Woman* (Marty Solomon, Brent Billings).
 - Scripture quotations as read on-air (NET in the transcript's printed passages for Matthew 13:31–35 and Ezekiel 17:22–24; NIV in the hosts' live reading).
 - All claims, terminology, illustrations, callbacks, and tensions above are drawn directly from the episode transcript and cited by speaker and quote. Verse links point to Bible Gateway (NIV).

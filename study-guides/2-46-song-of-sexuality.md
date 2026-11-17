@@ -1,7 +1,7 @@
 # Song of Sexuality
 
 BEMA 46 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-46-song-of-sexuality.md`
+Source transcript: [2-46-song-of-sexuality.md](../transcripts/2-46-song-of-sexuality.md)
 Book: Song of Songs 1:1-2 (read); 1 Corinthians 7:8-9; 1 Timothy 4:1-5 (brought in from the New Testament). The transcript prints the NET; Brent reads aloud from the NIV.
 Host: Marty Solomon · Co-host: Brent Billings · (A **reboot** of the 2017 original episode — Marty revisits and "grounds" his earlier take.)
 Core move throughout: Song of Songs is wisdom literature not because *sex* is the wisdom, but because of *everything behind* sex — **intimacy** — "everything that sex can teach us, not just in those relationships, but about all relationships."
@@ -132,6 +132,12 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **The 2017 original episode (OG).** This is a reboot; Marty revisits his earlier "untouched oasis of misunderstanding" phrase, his earlier flat "it's only about sex" emphasis, and the original NOOMA recommendation — "This is why we do the reboot." (Treat as the same episode's prior take, not a separate guide.)
 - **Forward resonance — God's covenant romance with his people.** The rabbinic allegory of Song of Songs ("God's relationship between himself and his people") and the prophets' marriage imagery point ahead within the Session-2 arc of God's refusal to quit the unfaithful partner. (Do not pre-empt later prophetic episodes.)
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Song of Songs 1:1** — [Shir HaShirim Rabbah 1:1:1](https://www.sefaria.org/Shir_HaShirim_Rabbah_1%3A1%3A1?lang=bi): The prologue opens by praising Solomon's diligent craft (Prov 22:29) to explain why this book is called the "Song of Songs," the most sacred of songs. Elsewhere in this midrash Rabbi Akiva calls it the "holy of holies." The rabbis treat a love poem as among the holiest texts.
+
 ## Discussion Questions
 
 1. Marty says the wisdom of Song of Songs "is not the act of sex... It's everything that lies behind that... the place of intimacy." Where in your own relationships (not only romantic) has intimacy taught you something you couldn't have learned any other way?
@@ -144,7 +150,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `2-46-song-of-sexuality.md`
+- Transcript: [2-46-song-of-sexuality.md](../transcripts/2-46-song-of-sexuality.md)
 - [Song of Songs 1:1-2 (the opening read, NIV)](https://www.biblegateway.com/passage/?search=Song%20of%20Songs%201%3A1-2&version=NIV)
 - [1 Corinthians 7:8-9 (singleness and marriage affirmed, NIV)](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A8-9&version=NIV)
 - [1 Timothy 4:1-5 ("teachings of demons" — everything God created is good, NIV)](https://www.biblegateway.com/passage/?search=1%20Timothy%204%3A1-5&version=NIV)

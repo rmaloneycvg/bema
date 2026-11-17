@@ -2,6 +2,8 @@
 
 BEMA 27 · Session 1
 
+Study guide: [1-27-images-of-the-desert-rotem-and-acacia.md](../study-guides/1-27-images-of-the-desert-rotem-and-acacia.md)
+
 ## Speakers
 
 - Marty Solomon

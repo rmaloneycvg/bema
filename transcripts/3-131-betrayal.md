@@ -2,6 +2,8 @@
 
 BEMA 131 · Session 3
 
+Study guide: [3-131-betrayal.md](../study-guides/3-131-betrayal.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -186,6 +188,6 @@ Zechariah; Mark (a thematic study of Judas and Peter)
 - Mark 16:4–8 ("tell his disciples and Peter") — the "real" ending of Mark
 - Luke 8:3 (Joanna, wife of Chuza, Herod's steward, funding Jesus's ministry)
 - John's Gospel (the only one that records Peter's reinstatement)
-- *The Fidelity of Betrayal* by Peter Rollins
+- *The Fidelity of Betrayal* by Peter Rollins — Buy: *The Fidelity of Betrayal* ([Amazon](https://www.amazon.com/s?k=The+Fidelity+of+Betrayal+Peter+Rollins&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Fidelity+of+Betrayal+Peter+Rollins))
 - BEMA Episode 79 (Zealots); Episode 76 (Sadducees / the trial setting)
 - Genesis echoes: Cain and Abel, Lamech (70-times-7)

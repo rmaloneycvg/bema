@@ -2,6 +2,8 @@
 
 BEMA 95 · Session 3
 
+Study guide: [3-95-abolish-or-fulfill.md](../study-guides/3-95-abolish-or-fulfill.md)
+
 ## Speakers
 
 - Marty Solomon

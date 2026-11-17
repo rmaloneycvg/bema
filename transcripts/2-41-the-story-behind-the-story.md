@@ -2,6 +2,8 @@
 
 BEMA 41 · Session 2
 
+Study guide: [2-41-the-story-behind-the-story.md](../study-guides/2-41-the-story-behind-the-story.md)
+
 ## Speakers
 
 - Marty Solomon (host)
@@ -168,7 +170,7 @@ BEMA 41 · Session 2
 
 ## Other Book References and Recommendations
 
-- *Jesus Wants to Save Christians* by **Rob Bell and Don Golden** — recommended again on David, Solomon, Empire, and the biblical narrative.
+- *Jesus Wants to Save Christians* by **Rob Bell and Don Golden** — recommended again on David, Solomon, Empire, and the biblical narrative. — Buy: *Jesus Wants to Save Christians* ([Amazon](https://www.amazon.com/s?k=Jesus+Wants+to+Save+Christians+Rob+Bell+Don+Golden&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Jesus+Wants+to+Save+Christians+Rob+Bell+Don+Golden))
 - **Deuteronomy 17:14-17** — the king “checklist” (no many horses/Egypt, no many wives, no amassed silver/gold) measured against Solomon.
 - The paired census passages **2 Samuel 24** and **1 Chronicles 21** (Lord vs. Satan; “guilt on Israel”; Dan→Beersheba vs. Beersheba→Dan, reflecting each source's vantage).
 - Solomon's forced labor: **1 Kings 5:13; 9:15; 9:21; 2 Chronicles 8:8**.

@@ -1,7 +1,7 @@
 # Walking the Blood Path
 
 BEMA 10 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-10-walking-the-blood-path.md`
+Source transcript: [1-10-walking-the-blood-path.md](../transcripts/1-10-walking-the-blood-path.md)
 Book: Genesis (Genesis 15:1–21; Genesis 16 [summarized]; Genesis 17:1–21)
 
 > Abram, a little cranky, demands collateral: "how can I know?" God answers with a betrothal — a **blood path covenant** — in which the lesser party is supposed to walk first. Abram won't put a toe in it, because he knows he'll fail. So God alone (the smoking firepot and flaming torch) walks the path *twice*, taking the penalty for both parties: "When you fail, Avram, I got you." The partnership is pure grace. Then, after the tragic consequences of Hagar and Ishmael, Genesis 17's chiasm shows God *sanctifying* that partner — removing exaltedness and possession, circumcising everyone equal before him, one mistake at a time.
@@ -143,6 +143,15 @@ Prose: Fohrman notes the repetition that made Brent's eyes glaze over is the tel
 - **Altars/tents vs. towers (character review).** Abram's mobility over settling, carried in from the Babel contrast, is the proof of character that sets up Genesis 15. Marty: *"build altars and pitch tents rather than build towers and settle down."*
 - **Forward-pointing nods.** "A huge verse for us New Testament followers" (Gen 15:6 → Galatians, "about 200 episodes from now"); the sacrifice of Isaac ("God made a promise to always provide"); and "the God who sees me" as a recurring Genesis theme.
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 15:17** — [Mekhilta DeRabbi Yishmael, Tractate Bachodesh 9:5](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Bachodesh_9%3A5?lang=bi): Rabbi Nathan reads the smoking furnace, the flaming torch and the path "between the pieces" as God showing Abraham Gehenna, the fire of Sinai and the splitting of the Red Sea. The covenant ceremony already contains the whole Exodus story.
+- **Genesis 15:12** — [Mekhilta DeRabbi Yishmael, Tractate Bachodesh 9:7](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Bachodesh_9%3A7?lang=bi): Each word of the "great dark dread" that falls on Abram during his sleep is matched to one of the four empires that will rule his children: Babylon, Media, Greece and Rome. The covenant is made knowing that exile is coming.
+- **Genesis 15:1** — [Midrash Tanchuma, Lech Lecha 11:1](https://www.sefaria.org/Midrash_Tanchuma%2C_Lech_Lecha_11%3A1?lang=bi): "After these things the word of the LORD came to Abram" is connected to "He is a shield to those who walk in integrity" (Prov 2:7). God's "I am your shield" is tied to Abraham's walking blamelessly, the call God repeats in Genesis 17:1.
+- **Genesis 15:13** — [Shir HaShirim Rabbah 2:11:1](https://www.sefaria.org/Shir_HaShirim_Rabbah_2%3A11%3A1?lang=bi): "The winter is past" is read as the 400 years foretold in Genesis 15:13. The rabbis count only 210 years of actual exile and 86 of bitter slavery, so God shortens the decreed suffering for his covenant partner.
+
 ## Discussion Questions
 
 1. Marty argues God sometimes withholds answers because having them would let us "screw our own story up." When has an *unanswered* prayer or an unresolved question turned out to protect you? How do you tell the difference between God's silence and God's absence?
@@ -155,7 +164,7 @@ Prose: Fohrman notes the repetition that made Brent's eyes glaze over is the tel
 
 ## Sources
 
-- Transcript: `1-10-walking-the-blood-path.md`
+- Transcript: [1-10-walking-the-blood-path.md](../transcripts/1-10-walking-the-blood-path.md)
 - [Genesis 15:1-21 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2015%3A1-21&version=NIV)
 - [Genesis 15:1-3 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2015%3A1-3&version=NIV)
 - [Genesis 15:5-6 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2015%3A5-6&version=NIV)

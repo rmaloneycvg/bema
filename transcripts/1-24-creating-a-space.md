@@ -2,6 +2,8 @@
 
 BEMA 24 · Session 1
 
+Study guide: [1-24-creating-a-space.md](../study-guides/1-24-creating-a-space.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -280,13 +282,13 @@ This is a practical episode on spiritual practices and does not work through a s
 
 ## Other Book References and Recommendations
 
-- Ray Vander Laan (RVL), *That the World May Know* — the "Creating a Space" lesson
-- Brother Lawrence, *The Practice of the Presence of God*
+- Ray Vander Laan (RVL), *That the World May Know* — the "Creating a Space" lesson — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
+- Brother Lawrence, *The Practice of the Presence of God* — Buy: *The Practice of the Presence of God* ([Amazon](https://www.amazon.com/s?k=The+Practice+of+the+Presence+of+God+Brother+Lawrence&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Practice+of+the+Presence+of+God+Brother+Lawrence))
 - Walter Brueggemann (video teaching on Sabbath, The Work of the People)
-- Chris McNaught, *Less Is More Than Enough* (simplicity) — first discussed in Episode 45
-- Ann Voskamp, *One Thousand Gifts* (gratitude)
-- Brian McLaren, *Finding Our Way Again* (fasting)
-- Scot McKnight, *Fasting*
+- Chris McNaught, *Less Is More Than Enough* (simplicity) — first discussed in Episode 45 — Buy: *Less Is More Than Enough* ([Amazon](https://www.amazon.com/s?k=Less+Is+More+Than+Enough+Chris+McNaught&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Less+Is+More+Than+Enough+Chris+McNaught))
+- Ann Voskamp, *One Thousand Gifts* (gratitude) — Buy: *One Thousand Gifts* ([Amazon](https://www.amazon.com/s?k=One+Thousand+Gifts+Ann+Voskamp&i=stripbooks), [Audible](https://www.audible.com/search?keywords=One+Thousand+Gifts+Ann+Voskamp))
+- Brian McLaren, *Finding Our Way Again* (fasting) — Buy: *Finding Our Way Again* ([Amazon](https://www.amazon.com/s?k=Finding+Our+Way+Again+Brian+McLaren&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Finding+Our+Way+Again+Brian+McLaren))
+- Scot McKnight, *Fasting* — Buy: *Fasting* ([Amazon](https://www.amazon.com/s?k=Fasting+Scot+McKnight&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Fasting+Scot+McKnight))
 - Lectio Divina; the centering/Jesus Prayer ("Lord Jesus Christ, Son of God, have mercy on me, a sinner"); fixed-hour prayer / the daily office; the Ninefold Prayer
 - The Christian church calendar (Advent, Lent, Ash Wednesday)
 - Impact Campus Ministries' definition of success; Josh Bossé's Olam ministry

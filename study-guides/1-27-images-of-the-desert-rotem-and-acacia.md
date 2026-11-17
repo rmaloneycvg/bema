@@ -1,7 +1,7 @@
 # Images of the Desert — Rotem and Acacia
 
 BEMA 27 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-27-images-of-the-desert-rotem-and-acacia.md`
+Source transcript: [1-27-images-of-the-desert-rotem-and-acacia.md](../transcripts/1-27-images-of-the-desert-rotem-and-acacia.md)
 Hosts: Marty Solomon & Brent Billings
 Book: Numbers (the desert / wilderness) — an **image-driven devotional episode** in the "Images of the Desert" mini-series, drawing on scattered shade/tree references (Judges 9; Psalms 80, 121, 1; Song of Songs 2; Isaiah 4, 25, 30, 32; Jeremiah 17).
 
@@ -26,9 +26,9 @@ Book: Numbers (the desert / wilderness) — an **image-driven devotional episode
 ## Recurring Through-lines
 
 - **Trust the story.** Both trees are "trust the story" images for the desert: trust that God is your just-enough shade at your right hand, and trust that faithful waiting through drought will bear fruit in its season. God's priorities — presence, provision, fruitfulness — don't change even when your life "can look quite dead on the outside." Marty: *"Do not lose heart."*
-- **Kingdom of priests (callback to the Sinai covenant, eps. 18 & 22).** Isaiah 32's "one King / plural rulers who each become shade" is explicitly flagged as the kingdom-of-priests idea — Marty: *"Oh, a kingdom of priests throwback. Woo!"* God's people are deputized to *be* God's refuge to the world.
+- **Kingdom of priests (callback to the Sinai covenant, [eps. 18](./1-18-a-tale-of-two-kingdoms.md) & 22).** Isaiah 32's "one King / plural rulers who each become shade" is explicitly flagged as the kingdom-of-priests idea — Marty: *"Oh, a kingdom of priests throwback. Woo!"* God's people are deputized to *be* God's refuge to the world.
 - **Master the beast (redirected animal instinct).** The *hagah* image carries the same ravenous animal drive seen in "master the beast," now *redirected* toward devouring God's word rather than one's own appetite — "a lion hunched over its prey, wanting to devour." Isaiah 30's warning (running to "Pharaoh's shade" / empire for refuge instead of God) is the same un-mastered impulse to secure yourself the wrong way. Flag for cross-reference; do not re-explain here.
-- **Just enough / daily provision (callback to the shepherd image, ep. 26, and manna, ep. 20).** The rotem's shade is explicitly tied back to the shepherd episode's "just enough": Marty — *"What's the word we talked about with the shepherds in our last episode, Brent?... Just enough."* God provides sufficiency for *this* moment, not stockpiled abundance.
+- **Just enough / daily provision (callback to the shepherd image, [ep. 26](./1-26-images-of-the-desert-shepherd.md), and manna, [ep. 20](./1-20-with-all-your-heart.md)).** The rotem's shade is explicitly tied back to the shepherd episode's "just enough": Marty — *"What's the word we talked about with the shepherds in our last episode, Brent?... Just enough."* God provides sufficiency for *this* moment, not stockpiled abundance.
 
 ## Narrative Tensions
 
@@ -76,9 +76,9 @@ No chiasm or narrative structure — this is a two-image devotional. The organiz
 
 ## Callbacks & Connections
 
-- **"Just enough" (the shepherd image, ep. 26).** Marty explicitly reaches back: *"What's the word we talked about with the shepherds in our last episode, Brent?"* → "Just enough." The rotem's shade is the same provision principle.
-- **Kingdom of priests (Sinai, eps. 18 & 22).** Isaiah 32's plural rulers who each become shade is called out as "a kingdom of priests throwback."
-- **"Creating a Space" (ep. 24).** Marty guards against misreading *hagah*: he affirms meditation, contemplation, Sabbath, solitude, and silence from that earlier episode — *"I'm a big fan of meditation"* — then distinguishes *hagah*'s ravenous intensity from a calm quiet time.
+- **"Just enough" (the shepherd image, [ep. 26](./1-26-images-of-the-desert-shepherd.md)).** Marty explicitly reaches back: *"What's the word we talked about with the shepherds in our last episode, Brent?"* → "Just enough." The rotem's shade is the same provision principle.
+- **Kingdom of priests (Sinai, [eps. 18](./1-18-a-tale-of-two-kingdoms.md) & 22).** Isaiah 32's plural rulers who each become shade is called out as "a kingdom of priests throwback."
+- **"Creating a Space" ([ep. 24](./1-24-creating-a-space.md)).** Marty guards against misreading *hagah*: he affirms meditation, contemplation, Sabbath, solitude, and silence from that earlier episode — *"I'm a big fan of meditation"* — then distinguishes *hagah*'s ravenous intensity from a calm quiet time.
 - **Wadi (looking ahead).** Marty flags the wadi as a desert image the series will take up directly "in a couple episodes."
 - **Song of Songs (looking ahead).** On the "shade" of the beloved: *"we will talk about Song of Songs later, and we'll talk about lovers and fruit."*
 
@@ -93,7 +93,7 @@ No chiasm or narrative structure — this is a two-image devotional. The organiz
 
 ## Sources
 
-- Transcript: `1-27-images-of-the-desert-rotem-and-acacia.md`
+- Transcript: [1-27-images-of-the-desert-rotem-and-acacia.md](../transcripts/1-27-images-of-the-desert-rotem-and-acacia.md)
 - [Judges 9:15 (NIV)](https://www.biblegateway.com/passage/?search=Judges%209%3A15&version=NIV)
 - [Psalm 80:8-11 (NIV)](https://www.biblegateway.com/passage/?search=Psalm%2080%3A8-11&version=NIV)
 - [Psalm 121:5 (NIV)](https://www.biblegateway.com/passage/?search=Psalm%20121%3A5&version=NIV)

@@ -2,6 +2,8 @@
 
 BEMA 19 · Session 1
 
+Study guide: [1-19-a-strengthened-heart.md](../study-guides/1-19-a-strengthened-heart.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -183,7 +185,7 @@ Exodus
 
 ## Other Book References and Recommendations
 
-- *The Exodus You Almost Passed Over* by Rabbi David Fohrman
+- *The Exodus You Almost Passed Over* by Rabbi David Fohrman — Buy: *The Exodus You Almost Passed Over* ([Amazon](https://www.amazon.com/s?k=The+Exodus+You+Almost+Passed+Over+David+Fohrman&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Exodus+You+Almost+Passed+Over+David+Fohrman))
 - Genesis Rabbah 5:8 (midrash on the name Shaddai)
 - Tefillin (the leather straps and black boxes worn in prayer, containing the Shema, the Ve'ahavta, and the law of the firstborn donkey)
 - Blue Letter Bible (word studies on *kavod* and *chazak* across the plague narrative)

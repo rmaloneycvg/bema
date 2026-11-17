@@ -2,6 +2,8 @@
 
 BEMA 98 · Session 3
 
+Study guide: [3-98-a-good-eye.md](../study-guides/3-98-a-good-eye.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -296,7 +298,7 @@ Matthew
 
 ## Other Book References and Recommendations
 
-- *Walking in the Dust of Rabbi Jesus* by Lois Tverberg
-- *Sitting at the Feet of Rabbi Jesus* by Lois Tverberg
-- *The Divine Conspiracy* by Dallas Willard
+- *Walking in the Dust of Rabbi Jesus* by Lois Tverberg — Buy: *Walking in the Dust of Rabbi Jesus* ([Amazon](https://www.amazon.com/s?k=Walking+in+the+Dust+of+Rabbi+Jesus+Lois+Tverberg&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Walking+in+the+Dust+of+Rabbi+Jesus+Lois+Tverberg))
+- *Sitting at the Feet of Rabbi Jesus* by Lois Tverberg — Buy: *Sitting at the Feet of Rabbi Jesus* ([Amazon](https://www.amazon.com/s?k=Sitting+at+the+Feet+of+Rabbi+Jesus+Lois+Tverberg&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Sitting+at+the+Feet+of+Rabbi+Jesus+Lois+Tverberg))
+- *The Divine Conspiracy* by Dallas Willard — Buy: *The Divine Conspiracy* ([Amazon](https://www.amazon.com/s?k=The+Divine+Conspiracy+Dallas+Willard&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Divine+Conspiracy+Dallas+Willard))
 - Rob Bell ("What you look for you will find")

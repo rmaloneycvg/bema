@@ -2,6 +2,8 @@
 
 BEMA 105 · Session 3
 
+Study guide: [3-105-an-explosive-kingdom.md](../study-guides/3-105-an-explosive-kingdom.md)
+
 ## Speakers
 
 - Marty Solomon

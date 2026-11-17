@@ -1,7 +1,7 @@
 # A Strengthened Heart
 
 BEMA 19 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-19-a-strengthened-heart.md`
+Source transcript: [1-19-a-strengthened-heart.md](../transcripts/1-19-a-strengthened-heart.md)
 Book: Exodus (Exodus 5–13 — the Passover and its ten plagues, God's contest with Pharaoh, the hardening of Pharaoh's heart, and the call of Israel to be God's firstborn)
 Co-host: Brent Billings · Host: Marty Solomon
 Primary source leaned on throughout: Rabbi David Fohrman, *The Exodus You Almost Passed Over*
@@ -32,7 +32,7 @@ Primary source leaned on throughout: Rabbi David Fohrman, *The Exodus You Almost
 ## Recurring Through-lines
 
 - **Partnership (Session 1 arc) — God recruits a *national* partner, His bechor.** The episode is explicitly the moment God moves from an individual partner to a people: *"He found a partner in Abraham, but now He's found a partner in an entire... nation of people... Israel becomes the bechor of God."* The partnership is vocational: be the message to the world.
-- **The God who knows when to say "enough" (*El Shaddai* / Episode 2 callback).** The patriarchs' name for God — the God of restraint who "said to his world, enough" — is now contrasted with the active, redeeming YHWH. Marty ties it straight back to the series' beginning: "The God who knows when to say enough, we said in Episode 2."
+- **The God who knows when to say "enough" (*El Shaddai* / [Episode 2](./1-02-knowing-when-to-say-enough.md) callback).** The patriarchs' name for God — the God of restraint who "said to his world, enough" — is now contrasted with the active, redeeming YHWH. Marty ties it straight back to the series' beginning: "The God who knows when to say enough, we said in [Episode 2](./1-02-knowing-when-to-say-enough.md)."
 - **bechor — chosen/firstborn as calling, double responsibility.** The firstborn motif carried through the patriarch arc returns as the organizing key of the whole Passover: the plague of the firstborn, the firstborn donkey in the tefillin, Israel as God's firstborn.
 - **God's pursuit of the outsider / the enemy's heart.** God chasing Pharaoh belongs with the series' repeated insistence that God loves those outside His people — "this is how much God loves even our enemies."
 - **Being born again / water and spirit (forward pointer to the Gospel of John).** The Red-Sea-as-birth-canal and "water and spirit" explicitly reach ahead to Jesus and Nicodemus in Session 6.
@@ -46,7 +46,7 @@ A sequential walkthrough of every teaching beat in the episode, in order. Used t
 2. **The source: Fohrman's *The Exodus You Almost Passed Over*.** Marty recounts hunting Fohrman's scattered YouTube videos (pre-Aleph Beta, "22 parts," out of order), their disappearance, and their becoming the book he can't recommend enough. He will summarize, not plagiarize, and sends listeners to the book.
 3. **Fohrman's method: a wall of questions.** Marty describes the signature "10 to 20 questions" opening that makes the Western mind "freak out," then the slow reverse-tying of them.
 4. **Question 1 — Why "Passover"?** Of ten plagues, why name the holiday after the final one and not "Freedom Day" / "Independence Day"? Brent's hymn-title parallel (songs named after their first line).
-5. **Question 2 — Why the firstborn?** The 10th plague, Exodus 11–12, then the jarring Exodus 13 interruption about consecrating the firstborn (sons and animals) at the cliffhanger. Callback to Episode 2's "awkward" nakedness motif.
+5. **Question 2 — Why the firstborn?** The 10th plague, Exodus 11–12, then the jarring Exodus 13 interruption about consecrating the firstborn (sons and animals) at the cliffhanger. Callback to [Episode 2](./1-02-knowing-when-to-say-enough.md)'s "awkward" nakedness motif.
 6. **The tefillin and the broken-neck donkey.** Fohrman's observation: of 613 commands, the three in the tefillin boxes are Shema, Ve'ahavta, and — strangely — the law of the firstborn (broken-neck) donkey (Exodus 13). Why *that* obscure law? The firstborn keeps surfacing.
 7. **Israel "is not" God's firstborn.** Fohrman's puzzle: Israel will be *called* God's firstborn though Abraham was chosen and many nations exist. Feels "weird."
 8. **Question 3 — Why ten plagues?** It "feels almost sick" to drag out a rescue; why not one plague?
@@ -56,7 +56,7 @@ A sequential walkthrough of every teaching beat in the episode, in order. Used t
 12. **The Tale of Two Speeches (Fohrman, ch. 4).** Reading Exodus 5:1–3. Fohrman's thought-experiment: as Moses, how do you respond to Pharaoh's flat "I don't know the LORD"? Two options — retreat, or up the ante. Moses' second speech ("He may strike us with plagues") seems destined to backfire; Pharaoh accuses the people of laziness and piles on work.
 13. **Question 7 — Why does God suddenly care about His name?** Up to now God accepted names people gave Him (Hagar's "God who sees," Abraham's "God who provides") and refused to give His name (to Jacob at the wrestling). Now, in Exodus 6, God insists on His name, and later tells Moses to remember the "names" conversation.
 14. **Reading Exodus 6:2–8.** God: known to the patriarchs as *El Shaddai*, now revealed as YHWH; the "I will" covenant promises (bring out, free, redeem, take as a people, bring to the land).
-15. **El Shaddai unpacked.** Shaddai "means nothing" literally (not quite *shaddah*, "breast"); the sages (Genesis Rabbah 5:8) read it as *Mi She'amar Leolamo Dai* — "the one who said to his world, enough." Episode 2 callback: the God of restraint. Now God wants to be known for what He *does*.
+15. **El Shaddai unpacked.** Shaddai "means nothing" literally (not quite *shaddah*, "breast"); the sages (Genesis Rabbah 5:8) read it as *Mi She'amar Leolamo Dai* — "the one who said to his world, enough." [Episode 2](./1-02-knowing-when-to-say-enough.md) callback: the God of restraint. Now God wants to be known for what He *does*.
 16. **YHWH and timelessness.** Yod-Heh-Vav-Heh is "confounding"; "Jehovah" is debunked as a manuscript-vowel misnomer; the focus is God's timelessness ("I am that I am").
 17. **The Monopoly image (Fohrman).** God is like Parker Brothers to a game piece — you can see His name on the board but can't comprehend Him from inside it. Monotheism = God intimately *on the board*; this is why precision (not power) unsettles Pharaoh.
 18. **Why Moses has two speeches, explained.** Speech 1 ("let us go love and worship Yahweh") is a foreign concept to Pharaoh; Speech 2 meets Pharaoh on polytheistic terms ("God will be angry and crush us"). Pharaoh refuses.
@@ -92,7 +92,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 ## Terminology
 
 - **El Shaddai** (אֵל שַׁדַּי) — the name by which the patriarchs knew God, usually rendered "God Almighty." *Shaddai* "really means nothing" literally; the sages read it as a contraction of *Mi She'amar Leolamo Dai*, "the one who said to his world, enough." Marty: *"the God that the patriarchs knew... was a God that knew how to practice restraint."*
-- **Mi She'amar Leolamo Dai** — the sages' phrase behind *Shaddai*: "the one who said to his world, enough" (Genesis Rabbah 5:8). The God of restraint from Episode 2.
+- **Mi She'amar Leolamo Dai** — the sages' phrase behind *Shaddai*: "the one who said to his world, enough" (Genesis Rabbah 5:8). The God of restraint from [Episode 2](./1-02-knowing-when-to-say-enough.md).
 - **YHWH** (יהוה, Yod-Heh-Vav-Heh) — the timeless, personal covenant name revealed in Exodus 6, emphasizing God's timelessness ("I am that I am"); rendered LORD in English. Marty: *"Jehovah is a total misnomer... It's not a biblical name at all."*
 - **Adonai** (אֲדֹנָי) — the spoken substitute read in place of YHWH (the "capital LORD" of English Bibles); the intimate name Pharaoh does not recognize. Marty: *"Whenever it says the LORD in your English translation, that's the word Adonai."*
 - **Elohim** (אֱלֹהִים) — the generic word for God/gods, with a plural feel (*ha-Elohim*, "the gods"); the concept of deity Pharaoh *does* recognize, contrasted with the covenant name. Marty: *"Elohim would be the generic word that Pharaoh knows, the gods."*
@@ -127,14 +127,24 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Callbacks & Cross-References
 
-- **Episode 2 — "Knowing When to Say Enough" (*El Shaddai* as the God of restraint).** The *Mi She'amar Leolamo Dai* reading is tied directly back to the series' second episode. Marty: *"The God who knows when to say enough, we said in Episode 2."* (Flag for cross-reference; do not re-explain there.)
-- **Episode 2 (again) — the "awkward" nakedness motif as interpretive method.** Marty parallels the oddly insistent firstborn theme to the oddly insistent nakedness theme in the Adam-and-Eve conversation: *"back in like Episode 2, when we talked about Adam and Eve... the one thing we're told about them is that they're naked."*
+- **[Episode 2](./1-02-knowing-when-to-say-enough.md) — "Knowing When to Say Enough" (*El Shaddai* as the God of restraint).** The *Mi She'amar Leolamo Dai* reading is tied directly back to the series' second episode. Marty: *"The God who knows when to say enough, we said in [Episode 2](./1-02-knowing-when-to-say-enough.md)."* (Flag for cross-reference; do not re-explain there.)
+- **[Episode 2](./1-02-knowing-when-to-say-enough.md) (again) — the "awkward" nakedness motif as interpretive method.** Marty parallels the oddly insistent firstborn theme to the oddly insistent nakedness theme in the Adam-and-Eve conversation: *"back in like [Episode 2](./1-02-knowing-when-to-say-enough.md), when we talked about Adam and Eve... the one thing we're told about them is that they're naked."*
 - **Hagar — "the God who sees me."** Cited as an example of God formerly accepting the names people gave Him. [Genesis 16:13 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2016%3A13&version=NIV)
 - **Abraham — "the God who provides" (YHWH-Yireh).** Another prior name God accepted without insisting on His own. [Genesis 22:14 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2022%3A14&version=NIV)
 - **Jacob wrestling the man — "Why do you ask my name?"** The precedent where God declined to give His name, now reversed in Exodus 6. [Genesis 32:29 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2032%3A29&version=NIV)
 - **The patriarch-to-nation partnership arc.** God's move from "a partner in Abraham" to "a national partner" — the whole people as bechor — connects this episode to the Abraham/Jacob material of Session 1. (Callback to the patriarch arc.)
 - **"A kingdom of priests" (forward pointer).** Marty previews Israel being called "a kingdom of priests, who can be a bechor" — pointing ahead to Sinai later in Session 1. [Exodus 19:5-6 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV)
 - **Forward pointer — Zipporah and the stop in the desert ("remember the names conversation").** Marty flags the strange roadside episode where God tells Moses to remember their talk about names. [Exodus 4:24-26 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%204%3A24-26&version=NIV)
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Exodus 7:19** — [Midrash Tanchuma, Vaera 13:1](https://www.sefaria.org/Midrash_Tanchuma%2C_Vaera_13%3A1?lang=bi): Why does the first plague strike the water? Because Pharaoh worshiped the Nile and claimed it as his own. God starts by striking Egypt's god, setting the pattern of the plagues as a contest between God and Egypt's powers.
+- **Exodus 7:17** — [Midrash Lekach Tov, Exodus 7:17:5](https://www.sefaria.org/Midrash_Lekach_Tov%2C_Exodus_7%3A17%3A5?lang=bi): The ten plagues were engraved on Moses's staff as the acronym *Detzach, Adash, Be'achav*. Because Egypt spilled Israel's blood like water in the Nile, the first plague turns the Nile to blood, measure for measure.
+- **Exodus 9:18** — [Shemot Rabbah 12:2](https://www.sefaria.org/Shemot_Rabbah_12%3A2?lang=bi): Before the hail, Moses scratched a mark on the wall and said, "When the sun reaches here tomorrow, the hail will fall." Each plague comes with warning and an exact time, which gives Pharaoh and his servants room to respond.
+- **Exodus 7:10** — [Midrash Tanchuma Buber, Vaera 13:3](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Vaera_13%3A3?lang=bi): Aaron's staff came first, then one plague, then another. Moses and Aaron did everything before him, "yet he paid no attention." The midrash traces Pharaoh's hardening as a steady refusal to look.
+- **Exodus 7:9** — [Midrash Tanchuma Buber, Vaera 12:1](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Vaera_12%3A1?lang=bi): "When Pharaoh says to you, 'perform a wonder'" is paired with "a fool vents all his anger, but a wise man quietly holds it back" (Prov 29:11). The midrash contrasts Moses's restraint with Pharaoh's rage.
 
 ## Discussion Questions
 
@@ -147,7 +157,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `1-19-a-strengthened-heart.md`
+- Transcript: [1-19-a-strengthened-heart.md](../transcripts/1-19-a-strengthened-heart.md)
 - [Exodus 5:1-3 (the two speeches, NIV)](https://www.biblegateway.com/passage/?search=Exodus%205%3A1-3&version=NIV)
 - [Exodus 5:3 (the three-day request, NIV)](https://www.biblegateway.com/passage/?search=Exodus%205%3A3&version=NIV)
 - [Exodus 6:2-8 (El Shaddai and the name YHWH; the "I will" promises, NIV)](https://www.biblegateway.com/passage/?search=Exodus%206%3A2-8&version=NIV)

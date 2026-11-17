@@ -2,6 +2,8 @@
 
 BEMA 77 · Session 3
 
+Study guide: [3-77-silent-years-herodians.md](../study-guides/3-77-silent-years-herodians.md)
+
 ## Speakers
 
 - Marty Solomon

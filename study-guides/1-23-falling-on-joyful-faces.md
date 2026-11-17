@@ -1,7 +1,7 @@
 # Falling on Joyful Faces
 
 BEMA 23 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-23-falling-on-joyful-faces.md`
+Source transcript: [1-23-falling-on-joyful-faces.md](../transcripts/1-23-falling-on-joyful-faces.md)
 Book: Exodus (Exodus 24–40 covered; with Genesis 2, Leviticus 9, 2 Chronicles 7, Acts 2)
 
 > A "twist the gem" episode: the hosts refuse to skim the long, "boring" Tabernacle section (Exodus 24–40) and instead show it is a deliberate **retelling of the Genesis Creation story** — seven sayings, a seventh-day Sabbath, finished-and-blessed work, cherubim guarding the Tree of Life. The whole structure is a chiasm whose center is "my presence will go with you, and I will give you rest." The payoff: at the Tabernacle's grand opening, fire falls and the people fall on their faces — not in fear, but in **joy**. The convicting question for the "new temple" (us): are we known for that?
@@ -26,11 +26,11 @@ Book: Exodus (Exodus 24–40 covered; with Genesis 2, Leviticus 9, 2 Chronicles 
 
 ## Recurring Through-lines
 
-- **Trust the story / say no to fear.** The climax reverses the expected fear-response: fire falls and the people shout for *joy*, because they have come to know God's goodness. Marty: *"That's not fear. That's joy."* This is the Session-1 arc (fear vs trust) landing on the Tabernacle. Recurs across the corpus; condensed at the Session 1 capstone (episode 32).
+- **Trust the story / say no to fear.** The climax reverses the expected fear-response: fire falls and the people shout for *joy*, because they have come to know God's goodness. Marty: *"That's not fear. That's joy."* This is the Session-1 arc (fear vs trust) landing on the Tabernacle. Recurs across the corpus; condensed at the Session 1 capstone ([episode 32](./1-32-session-1-capstone.md)).
 - **Sabbath / rest (callback to the Creation chiasm and the manna test).** The seventh saying is Sabbath; the chiasm's center is "I will give you rest"; the Tabernacle is a *"call to be a place of rest."* Same rest first met in Genesis 1 and the manna of Exodus 16. Flag for cross-reference; do not re-explain.
 - **The Genesis 1 chiasm and *moed* (callback to the BEMA Genesis 1 episode).** Brent names it directly: *"It should remind everyone of our favorite episode on Genesis 1"* — the Tent of *moed* is the center of that chiasm.
 - **God desires relationship / presence over mechanics.** Across Session 1 the "boring" machinery (law, cubits, curtains) keeps resolving into relationship; here all 50 chapters of Tabernacle detail resolve into "my presence will go with you." The partnership arc of Session 1.
-- **The wedding / Sinai covenant (callback to ep. 22).** Marty opens by reviewing the Sinai "wedding" and "kingdom of priests," placing this Tabernacle episode inside that just-consummated covenant.
+- **The wedding / Sinai covenant (callback to [ep. 22](./1-22-under-the-chuppah.md)).** Marty opens by reviewing the Sinai "wedding" and "kingdom of priests," placing this Tabernacle episode inside that just-consummated covenant.
 
 ## Episode Flow (coverage backbone)
 
@@ -104,6 +104,15 @@ Prose: the arms mirror in reverse (glory→glory, Tabernacle/garments→Tabernac
 - Blue Letter Bible / Bible Hub — recommended tools for the suggested *moed* word study on "Tent of Meeting."
 - The grand openings of the Tabernacle (Lev 9), the Temple (2 Chron 7), and the new temple at Pentecost (Acts 2).
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Exodus 24:7** — [Mekhilta DeRabbi Yishmael, Tractate Bachodesh 3:3](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Bachodesh_3%3A3?lang=bi): Moses "took the book of the covenant and read it." Rabbi Yishmael ben Yossi says he read from the beginning of creation up to that moment. The covenant at Sinai is grounded in the whole story God has told so far.
+- **Exodus 24:18** — [Midrash Tanchuma, Beshalach 10:10](https://www.sefaria.org/Midrash_Tanchuma%2C_Beshalach_10%3A10?lang=bi): Moses spent forty days and nights on the mountain because he longed for the Torah, so the Torah is called by his name, "the law of Moses my servant" (Mal 4:4). His desire for God's presence becomes his legacy.
+- **Exodus 24:1** — [Ein Yaakov (Glick Edition), Rosh Hashanah 2:3](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Rosh_Hashanah_2%3A3?lang=bi): Why are the seventy elders on the mountain not named? So that no one asks, "Is so-and-so like Moses and Aaron?" Each generation's leaders are to be respected as the leaders God gave that generation.
+- **Leviticus 9:23** — [Midrash Tanchuma Buber, V'Zot HaBerachah 1:2](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_V%27Zot_HaBerachah_1%3A2?lang=bi): Moses and Aaron's blessing when they came out of the tent (Lev 9:23) is counted among the blessings Moses gave Israel. Here the blessing is followed at once by fire from God's presence and the people falling on their faces.
+
 ## Discussion Questions
 
 1. Marty reads the Tabernacle's exhaustive detail as God's *delight* ("don't you just love picking out the polished silver?"), not tedium. Where have you treated a "boring" part of Scripture as something to endure rather than a place where God is lovingly present?
@@ -115,7 +124,7 @@ Prose: the arms mirror in reverse (glory→glory, Tabernacle/garments→Tabernac
 
 ## Sources
 
-- Transcript: `1-23-falling-on-joyful-faces.md`
+- Transcript: [1-23-falling-on-joyful-faces.md](../transcripts/1-23-falling-on-joyful-faces.md)
 - [Exodus 25:1 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2025%3A1&version=NIV)
 - [Exodus 30:11 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2030%3A11&version=NIV)
 - [Exodus 30:17 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2030%3A17&version=NIV)

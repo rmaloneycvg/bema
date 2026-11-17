@@ -2,6 +2,8 @@
 
 BEMA 14 · Session 1
 
+Study guide: [1-14-grappling-with-god-part-2.md](../study-guides/1-14-grappling-with-god-part-2.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -290,4 +292,4 @@ Genesis
 - **Ray Vander Laan** — the reading of Jacob blaming himself for Rachel's death via his rash curse over Laban's idols.
 - **Midrash** — the tradition that Jacob wrestled the "spirit of Esau" / his own demons in the night.
 - **_Uncut Gems_** (film, Adam Sandler as Howard Ratner) — Reed's analogy for Jacob's constant scheming to cover previous schemes.
-- **J.R.R. Tolkien — _The Two Towers_** — Reed's Gandalf allusion ("I did not pass through fire and death to bandy crooked words...").
+- **J.R.R. Tolkien — _The Two Towers_** — Reed's Gandalf allusion ("I did not pass through fire and death to bandy crooked words..."). — Buy: *The Two Towers* ([Amazon](https://www.amazon.com/s?k=The+Two+Towers+J.+R.+R.+Tolkien&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Two+Towers+J.+R.+R.+Tolkien))

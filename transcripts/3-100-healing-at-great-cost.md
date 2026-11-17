@@ -2,6 +2,8 @@
 
 BEMA 100 · Session 3
 
+Study guide: [3-100-healing-at-great-cost.md](../study-guides/3-100-healing-at-great-cost.md)
+
 ## Speakers
 
 - Marty Solomon

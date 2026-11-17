@@ -2,6 +2,8 @@
 
 BEMA 38 · Session 2
 
+Study guide: [2-38-a-donkey-herder-to-lead-us.md](../study-guides/2-38-a-donkey-herder-to-lead-us.md)
+
 ## Speakers
 
 - Marty Solomon (host)
@@ -193,8 +195,8 @@ Deuteronomy 17:14-15; 1 Samuel 8:4-7; 1 Samuel 8:19-22
 
 ## Other Book References and Recommendations
 
-- *A Tale of Three Kings* by **Gene Edwards** — traces David waiting on God (“I will not kill the Lord's anointed”), refusing to seize what God will give; a polarizing but recommended read.
-- *Leap Over a Wall* by **Eugene Peterson** — a longtime favorite on the life of David.
+- *A Tale of Three Kings* by **Gene Edwards** — traces David waiting on God (“I will not kill the Lord's anointed”), refusing to seize what God will give; a polarizing but recommended read. — Buy: *A Tale of Three Kings* ([Amazon](https://www.amazon.com/s?k=A+Tale+of+Three+Kings+Gene+Edwards&i=stripbooks), [Audible](https://www.audible.com/search?keywords=A+Tale+of+Three+Kings+Gene+Edwards))
+- *Leap Over a Wall* by **Eugene Peterson** — a longtime favorite on the life of David. — Buy: *Leap Over a Wall* ([Amazon](https://www.amazon.com/s?k=Leap+Over+a+Wall+Eugene+Peterson&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Leap+Over+a+Wall+Eugene+Peterson))
 - The 2025 **David** animated film — Brent's recommendation for engaging the story with kids.
 - **Elle Grover Fricks**'s prior Ruth episode is referenced in the recap.
 - Deuteronomy 17:14-15 (the king “the Lord chooses”) as proof that monarchy itself wasn't the sin.

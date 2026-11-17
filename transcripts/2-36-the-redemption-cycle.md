@@ -2,6 +2,8 @@
 
 BEMA 36 · Session 2
 
+Study guide: [2-36-the-redemption-cycle.md](../study-guides/2-36-the-redemption-cycle.md)
+
 ## Speakers
 
 - Marty Solomon (host)
@@ -162,7 +164,7 @@ Judges 2:10-19; Judges 3:7-15; Judges 4:1-5; Judges 6:1-10
 
 - **Elle Grover Fricks** — her deep-dive on the **Jephthah** story (Session 6, with her intro at **Episode 232**).
 - **Rob Bell** — the *Forgiving Flow* series on his Robcast, part 2 “Drop the Jawbone” (the Samson/forgiveness teaching Marty first heard in person at Mars Hill; he's careful to credit it after a past plagiarism accusation).
-- *Make Your Mark* by **Brad Gray** — a deeper study of the life of Samson (building on **Ray Vander Laan**'s teaching).
+- *Make Your Mark* by **Brad Gray** — a deeper study of the life of Samson (building on **Ray Vander Laan**'s teaching). — Buy: *Make Your Mark* ([Amazon](https://www.amazon.com/s?k=Make+Your+Mark+Brad+Gray&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Make+Your+Mark+Brad+Gray))
 - The **Danites settling in Laish** (Judges 18) tied to the previous episode's “Dan abandons its post” point.
 - **Exodus 34** (“Adonai, Adonai … a thousand … but three”) as the lens for God's patience.
 - Reflection: read Judges as *historical solidarity* (the human experience, continual forgiveness) rather than “those silly Israelites.”

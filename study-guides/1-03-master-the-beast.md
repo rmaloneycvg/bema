@@ -1,7 +1,7 @@
 # Master the Beast
 
 **BEMA 3 · Session 1** — Genesis (Cain and Abel: Genesis 4:1-12)
-Source transcript: `transcripts/1-03-master-the-beast.md`
+Source transcript: [1-3-master-the-beast.md](../transcripts/1-3-master-the-beast.md)
 
 > **Session 1 arc — partnership.** Session 1 is the story of God seeking a *partnership* with humanity: a God who walks with people, keeps showing up, and keeps inviting them to image him. This episode advances that arc by insisting God's posture toward Cain is unchanged — God is still partnering with humanity outside the garden, still expecting Cain to be who he was made to be.
 
@@ -74,7 +74,7 @@ Motifs genuinely present in this episode (explicitly cited or genuinely implied)
 
 - **Sin as failing to master the animal instinct (the "master the beast" motif) — THIS IS THE ANCHOR EPISODE.** Here the motif gets its name and clearest statement: the beast crouches at the door and must be ruled. Cited: *Marty* — "you must master this beast. You have to master this desire... you are more than a beast." Link to arc: imaging God (and thus partnering with God) means saying "enough" to the animal within. Recurrence: picks up directly from Eden's "desire" and "knowing when to say enough" (`1-02-knowing-when-to-say-enough.md`) — Marty explicitly ties them: "the same invitation, the same theme." Fohrman's *The Beast That Crouches at the Door* is the named anchor text.
 
-- **Trust the story (the arc / partnership).** The episode restates the arc almost verbatim — God's constancy against human shame/fear, and God still *present* in the story. Cited: *Marty* — "if he trusts the story, if he trusts that it's a good creation, that there will be enough... he'll know that there's enough." Recurrence: builds directly on episode 1 ("trusts the story") and episode 2 (God unchanged while humanity's self-view shifts under shame).
+- **Trust the story (the arc / partnership).** The episode restates the arc almost verbatim — God's constancy against human shame/fear, and God still *present* in the story. Cited: *Marty* — "if he trusts the story, if he trusts that it's a good creation, that there will be enough... he'll know that there's enough." Recurrence: builds directly on [episode 1](./1-01-trust-the-story.md) ("trusts the story") and [episode 2](./1-02-knowing-when-to-say-enough.md) (God unchanged while humanity's self-view shifts under shame).
 
 - **Shame and fear distort the self (feeds the arc).** Carried over from the Eden study: nakedness/shame changed humanity, not God. Cited: *Marty* — "The same thing we noticed in the last story about shame. They now had shame. God's position hadn't changed." Recurs from `1-02-knowing-when-to-say-enough.md`.
 
@@ -132,14 +132,24 @@ No clear chiastic or mirrored structure is identified in this episode (unlike th
 
 ## Callbacks & Foreshadowing
 
-- **Callback to Episode 1 — "trust the story."** The whole trust-vs-fear reading of Cain hangs on episode 1's lesson. Cited: *Marty* — "if he's somebody that—episode one—trusts the story, if he trusts that it's a good creation, that there will be enough rain and sunshine to go around."
-- **Callback to Episode 2 — "knowing when to say enough" / shame.** Marty explicitly binds this episode's "master the beast" to Eden's invitation. Cited: *Marty* — "notice the same invitation, the same theme... part of what it means to be human—is that you know when to say enough." And on shame: "The same thing we noticed in the last story about shame."
+- **Callback to [Episode 1](./1-01-trust-the-story.md) — "trust the story."** The whole trust-vs-fear reading of Cain hangs on [episode 1](./1-01-trust-the-story.md)'s lesson. Cited: *Marty* — "if he's somebody that—episode one—trusts the story, if he trusts that it's a good creation, that there will be enough rain and sunshine to go around."
+- **Callback to [Episode 2](./1-02-knowing-when-to-say-enough.md) — "knowing when to say enough" / shame.** Marty explicitly binds this episode's "master the beast" to Eden's invitation. Cited: *Marty* — "notice the same invitation, the same theme... part of what it means to be human—is that you know when to say enough." And on shame: "The same thing we noticed in the last story about shame."
 - **Callback to Eden's "Where are you?"** God's "Where is your brother Abel?" mirrors the relational probe from `1-2`. Cited (text, *Brent*): "'Where is your brother Abel?'"
 - **Foreshadowing — the *bechor* (firstborn) theme.** Flagged as something the series will return to. Cited: *Marty* — "this word that we use called the bechor in the Hebrew... we're going to talk a lot more about that. Not too far away into the distant future."
 - **Foreshadowing — genealogies as buried treasure.** The hosts promise to return to genealogies with new tools. Cited: *Brent* — "we will get to genealogies eventually... hopefully by the time we get there, you'll be excited about it."
 - **Foreshadowing — Josh Bossé joining the BEMA team.** Cited: *Marty* — "there's going to be a teacher that we're going to meet here very soon that we have on the BEMA team. His name is Josh Bossé."
 
 ---
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 4:8** — [Bereshit Rabbah 22:7](https://www.sefaria.org/Bereshit_Rabbah_22%3A7?lang=bi): What did Cain and Abel argue about in the field? The brothers try to "divide the world": one takes the land, the other the movable goods, until each claims the other is trespassing. The first murder starts as a quarrel over acquiring and possessing.
+- **Genesis 4:3** — [Bereshit Rabbah 22:4](https://www.sefaria.org/Bereshit_Rabbah_22%3A4?lang=bi): "After some time" is used to date the offerings to a festival season. The rabbis calculate that Abel lived no more than about fifty days, which shows how short the gap between the first worship and the first murder is.
+- **Genesis 4:9** — [Pirkei DeRabbi Eliezer 21:9](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_21%3A9?lang=bi): Cain hides the body in the field, thinking God cannot see. His "Am I my brother's keeper?" becomes "You made me keeper of a field, not of my brother." God answers with Elijah's charge to Ahab: "Have you murdered and also taken possession?"
+- **Genesis 4:9** — [Midrash Tanchuma, Bereshit 9:5](https://www.sefaria.org/Midrash_Tanchuma%2C_Bereshit_9%3A5?lang=bi): Cain throws the question back at God: "You are the guardian of all, yet You seek him from me!" The midrash compares him to a thief blaming the watchman. Cain refuses responsibility, as his parents did in the garden.
+- **Genesis 4:8** — [Shir HaShirim Rabbah 8:1:1](https://www.sefaria.org/Shir_HaShirim_Rabbah_8%3A1%3A1?lang=bi): "If only you were like a brother to me" prompts a search through Genesis for a good brother: Cain and Abel, Ishmael and Isaac, Esau and Jacob, Joseph's brothers. The midrash lays out sibling rivalry as a thread running through the whole book.
 
 ## Discussion Questions
 
@@ -154,7 +164,7 @@ No clear chiastic or mirrored structure is identified in this episode (unlike th
 
 ## Sources
 
-- Transcript: `1-03-master-the-beast.md`
+- Transcript: [1-3-master-the-beast.md](../transcripts/1-3-master-the-beast.md)
 - [Genesis 4:1](https://www.biblegateway.com/passage/?search=Genesis%204%3A1&version=NIV)
 - [Genesis 4:3-5](https://www.biblegateway.com/passage/?search=Genesis%204%3A3-5&version=NIV)
 - [Genesis 4:6](https://www.biblegateway.com/passage/?search=Genesis%204%3A6&version=NIV)

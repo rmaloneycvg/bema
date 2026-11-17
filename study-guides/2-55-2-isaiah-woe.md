@@ -142,6 +142,16 @@ Marty: "Most of the scholars you're going to read are going to talk about the wo
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Isaiah 14:14** — [Midrash Tanchuma Buber, Vaera 16:2](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Vaera_16%3A2?lang=bi): "I will ascend above the clouds; I will make myself like the Most High" (Isa 14:14) is applied to Nebuchadnezzar making himself a god. God reminds him he is flesh and blood: "you will be driven away from people" (Dan 4:32).
+- **Isaiah 14:15** — [Mekhilta DeRabbi Yishmael, Tractate Shirah 2:16](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Shirah_2%3A16?lang=bi): What Babylon's king boasted of is how he is punished: "I will ascend" becomes "you are brought down to Sheol" (14:15). Isaiah's taunt over the king of Babylon is read as measure-for-measure justice.
+- **Isaiah 14:4** — [Vayikra Rabbah 15:9](https://www.sefaria.org/Vayikra_Rabbah_15%3A9?lang=bi): "How the oppressor has ceased, the *madhevah* ended!" (14:4). Rabbi Abba bar Kahana reads *madhevah* as "measure and bring," the empire that measured out and demanded tribute. Isaiah's woe is aimed at an economy of extraction.
+- **Isaiah 24:21** — [Midrash Tanchuma, Mishpatim 18:10](https://www.sefaria.org/Midrash_Tanchuma%2C_Mishpatim_18%3A10?lang=bi): "The LORD will punish the host of heaven on high and the kings of the earth below" (24:21): God first judges the nations' guardian angels and then their kings. Isaiah's apocalypse is read as judgment reaching every level of power.
+- **Isaiah 24:5** — [Midrash Tanchuma Buber, Re'eh 11:1](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Re%27eh_11%3A1?lang=bi): "The earth is defiled under its inhabitants, for they transgressed the *torot*" (24:5). The midrash ties the land's ruin to how its people live, the same link between faithfulness and the land's fruit that runs through the prophets.
+
 ## Discussion Questions
 
 1. Marty insists we read the prophets as "prophetic tweets" — compiled bits and pieces, not a continuous essay. How does that change the way you handle the jarring shifts from woe to praise and back? Where have you felt "whiplash" reading Scripture that this principle might explain?
@@ -154,7 +164,7 @@ Marty: "Most of the scholars you're going to read are going to talk about the wo
 
 ## Sources
 
-- Transcript: BEMA 55 — "2 Isaiah – Woe" (Brent Billings & Marty Solomon), Session 2.
+- Transcript: [2-55-2-isaiah-woe.md](../transcripts/2-55-2-isaiah-woe.md) — BEMA 55 — "2 Isaiah – Woe" (Brent Billings & Marty Solomon), Session 2.
 - Primary text passages read/discussed in the episode (NIV, with the transcript's NET readings provided for ch. 13, 14:3–15, 24:21–23, 25:1–12, 32:1–14):
   - [Isaiah 13](https://www.biblegateway.com/passage/?search=Isaiah+13&version=NIV)
   - [Isaiah 14:3-15](https://www.biblegateway.com/passage/?search=Isaiah+14%3A3-15&version=NIV)

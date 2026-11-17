@@ -2,6 +2,8 @@
 
 BEMA 146 · Session 4
 
+Study guide: [4-146-galatians-the-curse.md](../study-guides/4-146-galatians-the-curse.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -166,7 +168,7 @@ Galatians 3:1-29; Galatians 4:1-7
 
 ## Other Book References and Recommendations
 
-- *The Holy Epistle to the Galatians* by **Thomas Lancaster** — cited again for its chapter on the *paidagogos*/pedagogue.
+- *The Holy Epistle to the Galatians* by **Thomas Lancaster** — cited again for its chapter on the *paidagogos*/pedagogue. — Buy: *The Holy Epistle to the Galatians* ([Amazon](https://www.amazon.com/s?k=The+Holy+Epistle+to+the+Galatians+Thomas+Lancaster&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Holy+Epistle+to+the+Galatians+Thomas+Lancaster))
 - **Hillel vs. Shammai** on justification; Paul uses a classic *Hillel* argument from **Genesis 15** (Abraham “credited as righteous”) — justified by trust two chapters *before* his circumcision (Genesis 17).
 - The **“forivolous/foolish Galatians”** trope — ancient literature mocked Galatians as backwater and barbaric; Paul's “you foolish Galatians” is a pointed jab at a highly educated Shammai community that settled there to stay unbothered.
 - The **Jewish exception** (Herod the Great's arrangement) — why excluded Gentile believers faced capital-offense emperor-worship.

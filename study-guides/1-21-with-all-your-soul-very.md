@@ -1,7 +1,7 @@
 # With All Your Soul & "Very"
 
 BEMA 21 · Session 1
-Source transcript: `transcripts/1-21-with-all-your-soul-very.md`
+Source transcript: [1-21-with-all-your-soul-very.md](../transcripts/1-21-with-all-your-soul-very.md)
 
 ## Overview
 
@@ -47,11 +47,11 @@ Marty Solomon, Brent Billings, and returning guest Reed Dent continue the three 
 
 - **The two kingdoms: Empire vs. Shalom.** Carried forward and sharpened into a concrete diagnostic: where the weak and marginalized sit. Marty: *"Are they on the fringes?... Are they on the bottom?... That's Empire. Or are they in the middle?... then I know I have the community of God's Shalom."* The Amalekites (who attack the weak at the back) are Empire; the tribe of Dan guarding the rear is Shalom.
 
-- **A God who hears the cry (continuing the Episode 17 thread).** Moses' *tsa'aqah* is explicitly named as the oppressed cry of those whose lives are threatened, and God answers it. Marty: *"The tsa'aqah is... the cry of the oppressed... their lives are being threatened. This is a tsa'aqah... Moses cries out before God. And so watch what God says."* The God who heard Israel in Egypt keeps hearing in the desert.
+- **A God who hears the cry (continuing the [Episode 17](./1-17-a-god-who-hears-the-cry.md) thread).** Moses' *tsa'aqah* is explicitly named as the oppressed cry of those whose lives are threatened, and God answers it. Marty: *"The tsa'aqah is... the cry of the oppressed... their lives are being threatened. This is a tsa'aqah... Moses cries out before God. And so watch what God says."* The God who heard Israel in Egypt keeps hearing in the desert.
 
-- **His bow in the clouds / walking the blood path — the consistent, self-giving character of God (callback to Episodes 4 and 10).** The rock scene is explicitly tied to those earlier images of a God who absorbs the cost. Marty: *"It's the God that will put his bow in the clouds. It's the God that will walk the blood path on our behalf. This is who God has always been through Genesis and Exodus. This is not some angry God."*
+- **His bow in the clouds / walking the blood path — the consistent, self-giving character of God (callback to [Episodes 4](./1-04-his-bow-in-the-clouds.md) and 10).** The rock scene is explicitly tied to those earlier images of a God who absorbs the cost. Marty: *"It's the God that will put his bow in the clouds. It's the God that will walk the blood path on our behalf. This is who God has always been through Genesis and Exodus. This is not some angry God."*
 
-- *(Note: the "master the beast" / sin-as-failing-to-master-the-animal motif from `1-03-master-the-beast.md` is not engaged this episode — the struggle is framed through the soul/might tests and communal generosity, not the beast/instinct lens, so the motif is not claimed. The El Shaddai "God who knows when to say enough" motif from Episode 2 is likewise not invoked here.)*
+- *(Note: the "master the beast" / sin-as-failing-to-master-the-animal motif from `1-03-master-the-beast.md` is not engaged this episode — the struggle is framed through the soul/might tests and communal generosity, not the beast/instinct lens, so the motif is not claimed. The El Shaddai "God who knows when to say enough" motif from [Episode 2](./1-02-knowing-when-to-say-enough.md) is likewise not invoked here.)*
 
 ## Narrative Tensions
 
@@ -85,13 +85,13 @@ Marty Solomon, Brent Billings, and returning guest Reed Dent continue the three 
 
 ## Chiasm / Structure
 
-The hosts do not identify a formal chiasm in this episode; none is asserted here. The episode's own organizing structure is the **three-tests-as-the-three-faculties-of-the-Shema** — heart (*vav*/*levav*), soul (*nephesh*), and might (*meod*) — of which this episode covers the **second (soul)** and **third (might)** tests, with the first (heart) having been covered in Episode 20. *(Marty: "love the Lord your God with all your heart, with all your soul and with all your very... the three tests map onto the three faculties of the Shema"; Reed: "all three of these tests... are in some way kind of the same test.")*
+The hosts do not identify a formal chiasm in this episode; none is asserted here. The episode's own organizing structure is the **three-tests-as-the-three-faculties-of-the-Shema** — heart (*vav*/*levav*), soul (*nephesh*), and might (*meod*) — of which this episode covers the **second (soul)** and **third (might)** tests, with the first (heart) having been covered in [Episode 20](./1-20-with-all-your-heart.md). *(Marty: "love the Lord your God with all your heart, with all your soul and with all your very... the three tests map onto the three faculties of the Shema"; Reed: "all three of these tests... are in some way kind of the same test.")*
 
 ## Hebrew / Terms
 
 - **nephesh** (נֶפֶשׁ) — the soul; in the Hebraic mind the whole essence of a person — body and spirit together, emotions, consciousness, "the sum total of that is your soul." Marty: *"your soul is all of you, body and spirit, and your seat of emotions... everything you can think of that makes 'you' you."* The second test is a test of the *nephesh*: *"does God have you or does God only have you when He meets your demands?"*
 - **meod** (מְאֹד) — "very"; translated "might" or "strength." Marty: *"It simply means with all your resources, with whatever you have to offer."* The third test is the test of the *meod* — will you use your strength to protect the weak? (cf. *tov meod*, "very good," Genesis 1 — Brent: "Very good. Tov meod.")
-- **vav / levav** (לֵב / לֵבָב) — the heart, the seat of the will (the first test, from Episode 20). Marty lists it first in the Shema triad: *"Their vav, their nephesh, their meod."*
+- **vav / levav** (לֵב / לֵבָב) — the heart, the seat of the will (the first test, from [Episode 20](./1-20-with-all-your-heart.md)). Marty lists it first in the Shema triad: *"Their vav, their nephesh, their meod."*
 - **tsa'aqah** (צְעָקָה) — the cry of the oppressed, of those whose lives are threatened. Marty: *"the cry of those that are... their lives are being threatened. This is a tsa'aqah. I do not think Moses is being dramatic here."*
 - **paniym** (פָּנִים) — "faces," the word behind "before." Marty: *"The word for 'before' is the word paniym, and paniym is the Hebrew word for faces... He is between Moses and the mountain."*
 - **nakah** (נָכָה) — to strike, to smite in order to kill. Marty: *"That word nakah means to smite, to strike in order to kill."* The same word used when Moses struck down the Egyptian and when God struck the gods of Egypt; now Moses is told to *nakah* the rock — in picture, striking God, who stands *paniym* before it.
@@ -123,14 +123,24 @@ The hosts do not identify a formal chiasm in this episode; none is asserted here
 ## Callbacks & Foreshadowing
 
 - **Callback — the whole Session 1 arc (Genesis, two kingdoms, Exodus, the testing journey).** The opening "flyby review" explicitly re-grounds the episode: Marty: *"We got the book of Genesis... this tale of two Kingdoms... the Exodus... now are in the middle of the story where they're on their way to Mount Sinai."*
-- **Callback — the first test (the heart), Episode 20.** The soul- and might-tests are presented as tests two and three of the three named last episode: Marty: *"in the last episode, we talked about the test of the heart. So the next test... is the test of their nephesh."*
-- **Callback — the manna / "crave" (Episode 20 and Psalm 78).** Reed and Marty revisit the manna episode through Psalm 78's "food they craved," tying the soul-test to the prior heart-test.
-- **Callback — God's bow in the clouds (Episode 4) and walking the blood path (Episode 10).** Marty reaches back to both to establish the rock scene as the same self-giving God: *"It's the God that will put his bow in the clouds. It's the God that will walk the blood path on our behalf."*
+- **Callback — the first test (the heart), [Episode 20](./1-20-with-all-your-heart.md).** The soul- and might-tests are presented as tests two and three of the three named last episode: Marty: *"in the last episode, we talked about the test of the heart. So the next test... is the test of their nephesh."*
+- **Callback — the manna / "crave" ([Episode 20](./1-20-with-all-your-heart.md) and Psalm 78).** Reed and Marty revisit the manna episode through Psalm 78's "food they craved," tying the soul-test to the prior heart-test.
+- **Callback — God's bow in the clouds ([Episode 4](./1-04-his-bow-in-the-clouds.md)) and walking the blood path ([Episode 10](./1-10-walking-the-blood-path.md)).** Marty reaches back to both to establish the rock scene as the same self-giving God: *"It's the God that will put his bow in the clouds. It's the God that will walk the blood path on our behalf."*
 - **Callback — *tsa'aqah*, the cry of the oppressed (earlier in the Exodus arc).** Marty: *"we've talked about the tsa'aqah, I believe, already."*
 - **Callback — *nakah* in Moses' backstory and the plagues.** Reed recalls the word from Moses killing the Egyptian and God striking Egypt's gods, now reused at the rock.
 - **Foreshadowing — Sinai and what Israel is about to be made into.** Reed deliberately withholds the payoff: *"if you think about what... they're going to be made into at Sinai when we get there, it makes perfect sense that God is testing... but I don't want to spoil that. We'll leave it for Sinai."*
 - **Foreshadowing — the Gideon narrative (Judges).** Both the fleece (testing vs. reassurance) and the 300 (men who "fight for us") point ahead to a story "we haven't gotten there yet."
 - **Foreshadowing — the Jesus Shema as ongoing practice.** Marty frames reciting the Jesus Shema as the practice that will open "every class from here on out," pointing beyond this episode into the discipleship rhythm of the whole study.
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Exodus 17:8** — [Midrash Tanchuma, Yitro 3:3](https://www.sefaria.org/Midrash_Tanchuma%2C_Yitro_3%3A3?lang=bi): Rephidim is read as *rafu yadehem*, "their hands grew weak" in keeping the commandments. Amalek attacks when Israel's grip on God has slackened, after they tested God at Massah and Meribah.
+- **Exodus 17:11** — [Mekhilta DeRabbi Yishmael, Tractate Amalek 1:25](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Amalek_1%3A25?lang=bi): Did Moses's raised hands win the war? No. When Israel looked up at them and directed their hearts to the One who commanded Moses, they prevailed. The test is about where the people put their trust.
+- **Exodus 17:4** — [Mekhilta DeRabbi Yishmael, Tractate Vayassa 7:8](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Vayassa_7%3A8?lang=bi): The people quarrel with Moses at Massah, yet "Moses cried out to the LORD" for them. He does not say "since they fight with me I will not pray for them." The midrash praises a leader who intercedes for the people who are attacking him.
+- **Exodus 17:15** — [Midrash Tanchuma, Beshalach 28:5](https://www.sefaria.org/Midrash_Tanchuma%2C_Beshalach_28%3A5?lang=bi): Moses names the altar "The LORD is my banner" (*nissi*, from *nes*, a miracle or banner). The miracle was done for the sake of God's name, since the people were not worthy of it themselves.
+- **Exodus 17:9** — [Shemot Rabbah 26:3](https://www.sefaria.org/Shemot_Rabbah_26%3A3?lang=bi): Why does Moses send Joshua? The midrash says Moses was training him for the conquest he would later lead, so the first battle in the desert prepares the next generation's leader.
 
 ## Discussion Questions
 
@@ -144,6 +154,6 @@ The hosts do not identify a formal chiasm in this episode; none is asserted here
 
 ## Sources
 
-- Transcript: `transcripts/1-21-with-all-your-soul-very.md` (BEMA 21, Session 1; speakers Marty Solomon, Brent Billings, Reed Dent).
+- Transcript: [1-21-with-all-your-soul-very.md](../transcripts/1-21-with-all-your-soul-very.md) (BEMA 21, Session 1; speakers Marty Solomon, Brent Billings, Reed Dent)
 - Biblical passages (NIV links): Exodus 17 — https://www.biblegateway.com/passage/?search=Exodus%2017&version=NIV ; Exodus 17:1-7 — https://www.biblegateway.com/passage/?search=Exodus%2017:1-7&version=NIV ; Exodus 17:8-16 — https://www.biblegateway.com/passage/?search=Exodus%2017:8-16&version=NIV ; Psalm 78:17-31 — https://www.biblegateway.com/passage/?search=Psalm%2078:17-31&version=NIV ; Genesis 1 — https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV ; Deuteronomy 6:4-9 — https://www.biblegateway.com/passage/?search=Deuteronomy%206:4-9&version=NIV ; Deuteronomy 25:17-19 — https://www.biblegateway.com/passage/?search=Deuteronomy%2025:17-19&version=NIV ; Leviticus 19:18 — https://www.biblegateway.com/passage/?search=Leviticus%2019:18&version=NIV ; Judges 6:36-40 — https://www.biblegateway.com/passage/?search=Judges%206:36-40&version=NIV
 - Works and resources referenced in the episode: Ray Vander Laan, *That the World May Know*; the Midrash / rabbinic commentary (the rock scene; the "for us" / Gideon reading); LeAnn Dent, "God Spreads a Table in the Wilderness" (CCF, 2020); BEMA Episode 21B (the Jesus Shema); Impact Campus Ministries and Campus Christian Fellowship (Truman State).

@@ -2,6 +2,8 @@
 
 BEMA 34 · Session 2
 
+Study guide: [2-34-the-hardest-story-in-the-bible-for-me.md](../study-guides/2-34-the-hardest-story-in-the-bible-for-me.md)
+
 ## Speakers
 
 - Marty Solomon (host)
@@ -263,10 +265,10 @@ Joshua 4:1-3; Joshua 11:16-23; Joshua 1:1-18
 ## Other Book References and Recommendations
 
 - **Marty's second book** (just released around this reboot) — a chapter develops the “a thousand to three” idea.
-- *The [Crucifixion] of the Warrior God* and a Greg-Boyd **sermon** on the conquest — a Christocentric/crucicentric reading.
-- *What Is the Bible?* by **Rob Bell** — Marty names it a personal top-five book; strong treatment of how to read conquest.
-- *The Source* by **James Michener** — historical fiction Marty leans on to imagine the era (child sacrifice to Baal — “the smile of Baal,” fertility cults); graphic but illuminating.
-- *The Gifts of the Jews* by **Thomas Cahill** — another vivid (graphic) entry into the ancient world.
+- *The [Crucifixion] of the Warrior God* and a Greg-Boyd **sermon** on the conquest — a Christocentric/crucicentric reading. — Buy: *The Crucifixion of the Warrior God* ([Amazon](https://www.amazon.com/s?k=The+Crucifixion+of+the+Warrior+God+Gregory+Boyd&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Crucifixion+of+the+Warrior+God+Gregory+Boyd))
+- *What Is the Bible?* by **Rob Bell** — Marty names it a personal top-five book; strong treatment of how to read conquest. — Buy: *What Is the Bible?* ([Amazon](https://www.amazon.com/s?k=What+Is+the+Bible%3F+Rob+Bell&i=stripbooks), [Audible](https://www.audible.com/search?keywords=What+Is+the+Bible%3F+Rob+Bell))
+- *The Source* by **James Michener** — historical fiction Marty leans on to imagine the era (child sacrifice to Baal — “the smile of Baal,” fertility cults); graphic but illuminating. — Buy: *The Source* ([Amazon](https://www.amazon.com/s?k=The+Source+James+Michener&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Source+James+Michener))
+- *The Gifts of the Jews* by **Thomas Cahill** — another vivid (graphic) entry into the ancient world. — Buy: *The Gifts of the Jews* ([Amazon](https://www.amazon.com/s?k=The+Gifts+of+the+Jews+Thomas+Cahill&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Gifts+of+the+Jews+Thomas+Cahill))
 - **Elle Grover Fricks** — took the English-language archaeology courses at **Hebrew University**; her **Episode 240** (Season 6) covers conquest archaeology (destruction layers, incoming non-Canaanite pottery), and a later **Season 10** series covers Joshua/Judges in depth. She cautions against *primitivism* (assuming ancient peoples were simply stupid/barbaric) and against assuming our own era is non-violent; and notes fertility-cult “temple prostitute” claims are partly *reception history*, while infant-sacrifice evidence centers on **Carthage** and is somewhat contested.
 - **Exodus 23** — God promises to drive the peoples out *gradually* (lest the land become unstewarded) and forbids covenants with them (lest their gods become “a noose”) — reframing Josh 11:19 (only Gibeon made peace) as Israel *succeeding* at not covenanting, yet “overdoing” God's job by acting in their timing.
 - Historical touchpoints: the **Sennacherib Stele**, Pharaoh vs. the **Hittites** conquest accounts; **Tel Gezer**'s standing stones (visited on BEMA study tours).

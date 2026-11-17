@@ -1,7 +1,7 @@
 # Session 3 Capstone
 
 BEMA 133 · Session 3
-Source transcript: `~/workspace/bema/transcripts/3-133-session-3-capstone.md`
+Source transcript: [3-133-session-3-capstone.md](../transcripts/3-133-session-3-capstone.md)
 Book: Review — Genesis through the Gospels (a capstone/review episode; no single passage is worked)
 Host: Marty Solomon · Co-host: Brent Billings
 
@@ -24,7 +24,7 @@ This episode is a review, so the flow *is* the Genesis→Gospels story thread. E
 11. **The Prophets — warning, woe, hope across four periods (role: calling the partner back).** Pre-Assyrian (Amos, Hosea; Micah, 1 Isaiah), Assyrian (Jonah/potential, Nahum/justice; Zephaniah/*t'shuva*, 2 Isaiah/woes), Babylonian (Jeremiah, Lamentations, Habakkuk, Obadiah, Joel), exilic (Ezekiel/strength, Daniel/son of man, Job/perspective, 3 Isaiah/servant), remnant (Esther/Purim, Ezra–Nehemiah/leadership, Haggai/build, Zechariah/apocalyptic, 4 Isaiah/hope, Malachi/Q&A).
 12. **The contrast of empires (an aside).** Brent's note: *"Assyria wanted to destroy you, Babylon wanted to humiliate you"* — Babylon evolving a sociopolitical strategy of surrender-by-humiliation.
 13. **The Silent Years — synagogue & Hellenism (role: shaping Jesus's world).** The 400-year gap with "no biblical text": the Text-centered synagogue and education system (memorizing from age five) and the five responses to Hellenism (Sadducees, Herodians, Essenes, Pharisees, Zealots).
-14. **"Our capstones keep getting longer" — truth unfolds (meta-observation).** Marty notes the reviews lengthen as the story grows; Brent ties it to Episode 0: *"truth is unfolding and we're being revealed more and more truth as we go."*
+14. **"Our capstones keep getting longer" — truth unfolds (meta-observation).** Marty notes the reviews lengthen as the story grows; Brent ties it to [Episode 0](./1-00-introductory-lesson.md): *"truth is unfolding and we're being revealed more and more truth as we go."*
 15. **The Gospels — four tellings of the one king (role: the Messiah embodying the story).** Matthew = *mumzer* (Jewish author → Jewish audience; Matthew himself a tax-collector *mamzer*); Mark = Roman (Jewish author → Roman audience); Luke = "order," a possible *parashah* companion (proselyte author, per M. D. Goulder); John = "grafted"/"blended family" (Greek–Jewish).
 16. **Hand-off to Session 4 and Session 5 (role: forward-pointing, carefully bounded).** Acts will be the *Epilogue* to the narrative, then every New Testament letter, then (Session 5) church history. Marty: *"Acts is going to serve as that epilogue to that narrative."*
 17. **Housekeeping & ministry close.** No more summer schedule (weekly posting), ~67 registered discussion groups and the group map, the "News" link / BEMA Messenger newsletter, Torah should "always be free," and the donation appeal — specifically to one day pay Brent, who serves *"completely pro bono."*
@@ -41,7 +41,7 @@ This episode is a review, so the flow *is* the Genesis→Gospels story thread. E
 - **The monarchy is where the partner's unfaithfulness crystallizes (the Session 2 pivot restated).** Brent: *"with the rest of the Kings, you see how they mistrust the story and the kingdom divides."* Solomon's *"lust for empire"* — counting everything, returning to Egypt — is the partner choosing Empire over Shalom, the failure the prophets then address and the king will finally answer.
 - **Wisdom literature exists to get a dark-struggling people through.** Marty: *"How are you going to make it when it appears that the story is so dark? Well, God gives us lots of tools... the light of song... a little bit of wisdom... meaning and purpose... intimacy and relationships."* Endurance is a theological gift, not an afterthought.
 - **The silent years are not silent — they build the stage for the king.** Brent and Marty insist the 400-year gap is full of formative history: *"they're really not silent at all, all kinds of things are happening."* Synagogue/Text-centered education and the five Hellenism responses are exactly *"the world that Jesus is going to be born into."*
-- **Truth unfolds — which is why the capstones keep getting longer.** Brent: *"the idea of truth in the Eastern world is that truth is unfolding and we're being revealed more and more truth as we go."* The growing review is itself an enactment of the Eastern view of truth from Episode 0.
+- **Truth unfolds — which is why the capstones keep getting longer.** Brent: *"the idea of truth in the Eastern world is that truth is unfolding and we're being revealed more and more truth as we go."* The growing review is itself an enactment of the Eastern view of truth from [Episode 0](./1-00-introductory-lesson.md).
 - **Point only as far as the evidence reaches — Acts is the coming Epilogue, not yet told.** Marty names the next stage without claiming it: *"Acts is going to serve as that epilogue to that narrative,"* then the letters (Session 4), then church history (Session 5). The arc moves forward responsibly, one session at a time.
 
 ## East/West Lens
@@ -165,21 +165,21 @@ Each entry records the one-line point the hosts draw as they rehearse the arc. (
 - **parashah** — the synagogue Torah-reading cycle; Luke proposed (per M. D. Goulder) as a lectionary/*parashah* companion. Brent: *"Luke: a Gospel of 'order.' A potential parashah companion to the reading of the Torah."*
 - **grafted / blended family / shephelah** — the several labels for John's Greco-Jewish blend. Marty: *"They all work."*
 - **discipleship (rabbinic sense)** — following a rabbi *"24 hours a day, seven days a week, 365 days a year... an all-or-nothing commitment,"* distinguished by Marty from evangelism, church assimilation, and spiritual formation.
-- **the Eastern view of truth** — truth unfolds and is revealed progressively (Episode 0). Brent: *"truth is unfolding and we're being revealed more and more truth as we go."*
+- **the Eastern view of truth** — truth unfolds and is revealed progressively ([Episode 0](./1-00-introductory-lesson.md)). Brent: *"truth is unfolding and we're being revealed more and more truth as we go."*
 
 ## References & Resources
 
 - **Jonathan Martin, *How to Survive a Shipwreck*** — the book Marty is reading and recommending; source of *"we may fail but our faith doesn't have to."*
 - **M. D. Goulder** (Harvard) — his theory of an "Evangelist's Calendar," used to frame Luke as a possible *parashah*/lectionary companion. Marty: *"We used MD Goulder from Harvard, his theory book, Evangelist Calendar."*
 - **Roger Schmidgall** (listener, Peoria, Illinois) — his listener-made graphic biblical-timeline representation of the BEMA material, linked in the show notes.
-- **BEMA Episode 0** — the Eastern vs. Western view of truth, invoked to explain the unfolding/growing capstones. Brent: *"as we talked about in our episode, zero..."*
+- **BEMA [Episode 0](./1-00-introductory-lesson.md)** — the Eastern vs. Western view of truth, invoked to explain the unfolding/growing capstones. Brent: *"as we talked about in our episode, zero..."*
 - **BEMA groups + map, the "News" link, and the BEMA Messenger newsletter** — the ministry's community and communication resources named in the close.
 
 ## Callbacks & Foreshadowing
 
 - **Backward — the entire Genesis→Gospels arc (callback to all of Sessions 1–3).** The episode is one sustained callback, rehearsing every prior stage: *"let's go back and take a look at the whole story."*
 - **Backward — the previous episode "Go" / discipleship.** Marty explicitly reopens the prior episode to clarify it: *"in our last episode titled 'Go.' We chatted about discipleship, and in passing, I made these big grandiose claims."*
-- **Backward — Episode 0's unfolding view of truth.** Brent reaches back to the series' first lesson to explain the growing reviews.
+- **Backward — [Episode 0](./1-00-introductory-lesson.md)'s unfolding view of truth.** Brent reaches back to the series' first lesson to explain the growing reviews.
 - **Backward — the Lamentations chiastic center.** The review recalls the earlier structural insight: hope *"buried at its chiastic center... this alphabetic-chiastic-acrostic."*
 - **Forward — Session 4: Acts as the Epilogue, then the letters.** Marty points ahead without claiming the ground: *"Acts is going to serve as that epilogue to that narrative... we're going to take a look at all the rest of those letters in the New Testament."*
 - **Forward — Session 5: church history.** Marty: *"in Session 5, we'll be able to talk about church history."*
@@ -205,7 +205,7 @@ Each entry records the one-line point the hosts draw as they rehearse the arc. (
 
 ## Sources
 
-- Transcript: `3-133-session-3-capstone.md`
+- Transcript: [3-133-session-3-capstone.md](../transcripts/3-133-session-3-capstone.md)
 - [Genesis 1-11](https://www.biblegateway.com/passage/?search=Genesis%201-11&version=NIV)
 - [Genesis 12-50](https://www.biblegateway.com/passage/?search=Genesis%2012-50&version=NIV)
 - [Exodus 1-20](https://www.biblegateway.com/passage/?search=Exodus%201-20&version=NIV)

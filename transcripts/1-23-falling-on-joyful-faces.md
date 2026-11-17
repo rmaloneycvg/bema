@@ -2,6 +2,8 @@
 
 BEMA 23 · Session 1
 
+Study guide: [1-23-falling-on-joyful-faces.md](../study-guides/1-23-falling-on-joyful-faces.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -232,7 +234,7 @@ Exodus
 
 ## Other Book References and Recommendations
 
-- Ray Vander Laan (RVL), *That the World May Know* (Focus on the Family), Vol. 10 — "Build Me a Sanctuary" and "Making Space for God"
+- Ray Vander Laan (RVL), *That the World May Know* (Focus on the Family), Vol. 10 — "Build Me a Sanctuary" and "Making Space for God" — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
 - Rabbi David Fohrman (the Exodus 24-40 Tabernacle chiasm)
 - JPS *Tanakh* / *Tree of Life* edition
 - The seven "The LORD said to Moses" sayings (Exodus 25-31) echoing the seven sayings of Creation

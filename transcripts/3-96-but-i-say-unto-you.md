@@ -2,6 +2,8 @@
 
 BEMA 96 · Session 3
 
+Study guide: [3-96-but-i-say-unto-you.md](../study-guides/3-96-but-i-say-unto-you.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -270,9 +272,9 @@ Matthew; Leviticus
 
 ## Other Book References and Recommendations
 
-- *The Divine Conspiracy* by Dallas Willard
-- *Jesus for President* by Shane Claiborne
-- *The Irresistible Revolution* by Shane Claiborne
+- *The Divine Conspiracy* by Dallas Willard — Buy: *The Divine Conspiracy* ([Amazon](https://www.amazon.com/s?k=The+Divine+Conspiracy+Dallas+Willard&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Divine+Conspiracy+Dallas+Willard))
+- *Jesus for President* by Shane Claiborne — Buy: *Jesus for President* ([Amazon](https://www.amazon.com/s?k=Jesus+for+President+Shane+Claiborne&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Jesus+for+President+Shane+Claiborne))
+- *The Irresistible Revolution* by Shane Claiborne — Buy: *The Irresistible Revolution* ([Amazon](https://www.amazon.com/s?k=The+Irresistible+Revolution+Shane+Claiborne&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Irresistible+Revolution+Shane+Claiborne))
 - Rabbi David Fohrman
 - The Dead Sea Scrolls (writings of the Essenes)
 - *The West Wing* (TV series)

@@ -1,7 +1,7 @@
 # Trust the Story
 
 BEMA 1 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-01-trust-the-story.md`
+Source transcript: [1-1-trust-the-story.md](../transcripts/1-1-trust-the-story.md)
 Book: Genesis (Genesis 1:1–2:3)
 
 > **Session 1 overarching arc: partnership.** This is the **anchor episode for the phrase "trust the story" itself** — it is coined here. The hosts read Genesis 1 not as a science report but as a chiastic poem whose center-word (*moadim*, Sabbath/festival) delivers God's very first lesson to a people fresh out of slavery: your worth is in who you are, not what you produce. God's good creation invites humanity into partnership — to rest in it, enjoy it, and "take it somewhere."
@@ -95,10 +95,19 @@ Note: The hosts describe their citations as *"referenced resources"* rather than
 
 ## Callbacks & Forward Pointers
 
-- **Episode 0 / Episode -1 (prefatory).** Brent points new listeners back to Episode 0 (East/West cultural groundwork) and Episode -1 (the hosts' history). Brent: *"There is an Episode 0 that kind of lays out the broad cultural differences... Episode -1 is going to walk through a little bit of Marty's history and my history."*
-- **The East/West framework from Episode 0.** Marty explicitly leans on it: *"we talked about this in episode zero, Brent, the Western mind always wants to focus on what happened and how it happened."*
+- **[Episode 0](./1-00-introductory-lesson.md) / Episode -1 (prefatory).** Brent points new listeners back to [Episode 0](./1-00-introductory-lesson.md) (East/West cultural groundwork) and Episode -1 (the hosts' history). Brent: *"There is an [Episode 0](./1-00-introductory-lesson.md) that kind of lays out the broad cultural differences... Episode -1 is going to walk through a little bit of Marty's history and my history."*
+- **The East/West framework from [Episode 0](./1-00-introductory-lesson.md).** Marty explicitly leans on it: *"we talked about this in episode zero, Brent, the Western mind always wants to focus on what happened and how it happened."*
 - **Forward pointer: "we're going to study a lot of chiasms before we're done."** Marty: *"We're going to study a lot of chiasms before we're done. Brent, lots of them."* — this episode trains the reading tool used across the corpus.
 - **Forward pointer: Sabbath "will be [about Judaism] later in the story."** Marty: *"this is not about Judaism yet. It will be later in the story."*
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 1:1** — [Midrash Aggadah, Genesis 1:1:11](https://www.sefaria.org/Midrash_Aggadah%2C_Genesis_1%3A1%3A11?lang=bi): Genesis 1 uses *Elohim*, the name tied to judgment. The midrash says God first meant to create the world by judgment alone, saw it could not survive that, and joined judgment with mercy (the divine name used in 2:4). Creation is held together by both.
+- **Genesis 1:8** — [Bereshit Rabbah 4:7](https://www.sefaria.org/Bereshit_Rabbah_4%3A7?lang=bi): *Shamayim* (heavens) is read as *esh* (fire) plus *mayim* (water). God took two opposites and blended them into one, so the order of creation is pictured as peace made between elements that would otherwise fight.
+- **Genesis 1:16** — [Ein Yaakov (Glick Edition), Chullin 3:11](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Chullin_3%3A11?lang=bi): "Two great lights" then "the greater and the lesser": the moon objects that two kings cannot share one crown, so God makes her smaller. The rabbis notice the tension inside one verse and tell a story to explain it, instead of smoothing it over.
+- **Genesis 1:2** — [Bereshit Rabbah 2:1](https://www.sefaria.org/Bereshit_Rabbah_2%3A1?lang=bi): Rabbi Berekhya applies "even a child is known by his deeds" (Prov 20:11) to the *tohu vavohu* of Genesis 1:2. While the world was still in its infancy, its chaotic beginning already hinted at the deeds of the people who would live in it.
 
 ## Discussion Questions
 
@@ -112,7 +121,7 @@ Note: The hosts describe their citations as *"referenced resources"* rather than
 
 ## Sources
 
-- Transcript: `1-01-trust-the-story.md`
+- Transcript: [1-1-trust-the-story.md](../transcripts/1-1-trust-the-story.md)
 - [Genesis 1 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV)
 - [Genesis 1:5 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%201%3A5&version=NIV)
 - [Genesis 1:1-19 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%201%3A1-19&version=NIV)

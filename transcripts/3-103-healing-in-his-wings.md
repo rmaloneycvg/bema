@@ -2,6 +2,8 @@
 
 BEMA 103 · Session 3
 
+Study guide: [3-103-healing-in-his-wings.md](../study-guides/3-103-healing-in-his-wings.md)
+
 ## Speakers
 
 - Marty Solomon

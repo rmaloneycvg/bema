@@ -2,6 +2,8 @@
 
 BEMA 165 · Session 4
 
+Study guide: [4-165-hebrews-running-a-better-race.md](../study-guides/4-165-hebrews-running-a-better-race.md)
+
 ## Speakers
 
 - Marty Solomon

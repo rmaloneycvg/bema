@@ -2,6 +2,8 @@
 
 BEMA 13 · Session 1
 
+Study guide: [1-13-grappling-with-god-part-1.md](../study-guides/1-13-grappling-with-god-part-1.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -275,5 +277,5 @@ Genesis
 ## Other Book References and Recommendations
 
 - **Rabbi David Fohrman** (Aleph Beta; the Parsha Companion) — material on the life of Jacob that reshaped Marty's reading (deeper dive promised in Session 6).
-- **_God Was in This Place & I, I Did Not Know_** by Harold Kushner — recommended, taking its title from Genesis 28:16.
+- **_God Was in This Place & I, I Did Not Know_** by Harold Kushner — recommended, taking its title from Genesis 28:16. — Buy: *God Was in This Place and I, I Did Not Know* ([Amazon](https://www.amazon.com/s?k=God+Was+in+This+Place+and+I%2C+I+Did+Not+Know+Harold+Kushner&i=stripbooks), [Audible](https://www.audible.com/search?keywords=God+Was+in+This+Place+and+I%2C+I+Did+Not+Know+Harold+Kushner))
 - **Matthew 21:28-32 (parable of the two sons)** — Reed connects it: God prefers the reluctant son who eventually goes ("tax collectors and sinners are entering the kingdom ahead of you") — the Jacob with fire over the dutiful Esau without it.

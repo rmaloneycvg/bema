@@ -1,7 +1,7 @@
 # Here I Am
 
 BEMA 11 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-11-here-i-am.md`
+Source transcript: [1-11-here-i-am.md](../transcripts/1-11-here-i-am.md)
 Book: Genesis (Genesis 18:1–15; 21:1–21; 22:1–14; with Genesis 19–20 summarized)
 
 > A huge sweep of the Abraham story in one episode: the radical Eastern hospitality at Mamre, Abraham's *chutzpah* bartering over Sodom, the births and partings of Isaac and Ishmael, and the Akedah (binding of Isaac). Rabbi Fohrman's reading of the deliberately-paralleled Hagar (Gen 21) and Isaac (Gen 22) stories, and the thrice-repeated **Hineni ("Here I am")** chiasm, reveal a God who sees, who provides, and who will *not abandon* — and a partner, Abraham, who learns to be *seen* rather than to run and mask.
@@ -124,6 +124,16 @@ Prose: *Hineni* bookends the account (to God) and sits at its very center (to Is
 - **The three "stories of wrath" (flood, Sodom, Exodus)** — flagged forward for a dedicated later treatment; Sodom and Gomorrah deferred here.
 - **Jesus' "before Abraham was, I am"** — Marty's forward link: *"before Abraham decided to be present on the mountain, I was present on the mountain"* and the garden arrest ("Hineni").
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 18:6** — [Midrash Tanchuma, Vayera 4:4](https://www.sefaria.org/Midrash_Tanchuma%2C_Vayera_4%3A4?lang=bi): Abraham offers "a morsel of bread" and then serves three calves and fine flour. The sages draw the lesson that the righteous "say little and do much," the core of the Eastern hospitality the episode describes.
+- **Genesis 18:1** — [Midrash Tanchuma Buber, Vayera 4:5](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Vayera_4%3A5?lang=bi): "In the heat of the day": God made that day as hot as the day of judgment (Mal 4:1) so no travelers would bother the recovering Abraham. Abraham sat at the tent door anyway, looking for guests.
+- **Genesis 22:3** — [Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 2:26](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Vayehi_Beshalach_2%3A26?lang=bi): Abraham had many servants, yet he "rose early and saddled his donkey" himself for the journey to Moriah. The midrash says love for God overrode his dignity, and it lists him among four people who "harnessed with joy."
+- **Genesis 22:3** — [Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 4:8](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Vayehi_Beshalach_4%3A8?lang=bi): "He split the wood for the burnt offering" (22:3) is matched to "the waters were split" (Exod 14:21). In the merit of Abraham's obedience at the Akedah, God splits the sea for his children.
+- **Genesis 21:9** — [Midrash Tanchuma, Shemot 1:2](https://www.sefaria.org/Midrash_Tanchuma%2C_Shemot_1%3A2?lang=bi): Ishmael's "mocking/playing" (*metzachek*, the same root as Isaac's name) is read as idolatry, linked to the golden calf's "rose up to play." It is one rabbinic attempt to explain why Sarah reacted so sharply.
+
 ## Discussion Questions
 
 1. God argues *with* Abraham over Sodom and seems to *want* the pushback. Where in your life have you offered God "chutzpah" — and where have you defaulted to silent, "blind" compliance instead?
@@ -135,7 +145,7 @@ Prose: *Hineni* bookends the account (to God) and sits at its very center (to Is
 
 ## Sources
 
-- Transcript: `1-11-here-i-am.md`
+- Transcript: [1-11-here-i-am.md](../transcripts/1-11-here-i-am.md)
 - [Genesis 18:1-15 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2018%3A1-15&version=NIV)
 - [Genesis 18:16-33 — Abraham bargains for Sodom (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2018%3A16-33&version=NIV)
 - [Genesis 19 — Sodom and Lot (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2019&version=NIV)

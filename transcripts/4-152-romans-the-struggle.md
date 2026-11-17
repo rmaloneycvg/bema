@@ -2,6 +2,8 @@
 
 BEMA 152 · Session 4
 
+Study guide: [4-152-romans-the-struggle.md](../study-guides/4-152-romans-the-struggle.md)
+
 ## Speakers
 
 - Marty Solomon

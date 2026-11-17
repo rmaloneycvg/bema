@@ -2,6 +2,8 @@
 
 BEMA 17 · Session 1
 
+Study guide: [1-17-a-god-who-hears-the-cry.md](../study-guides/1-17-a-god-who-hears-the-cry.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -216,7 +218,7 @@ Exodus (with references to Genesis 18-19)
 
 ## Other Book References and Recommendations
 
-- **Ray Vander Laan — _That the World May Know_, Volume 8: "God Heard Their Cry"** (Focus on the Family), lessons 1-3 — strongly recommended for *seeing* Egypt; a major source for Marty's teaching.
+- **Ray Vander Laan — _That the World May Know_, Volume 8: "God Heard Their Cry"** (Focus on the Family), lessons 1-3 — strongly recommended for *seeing* Egypt; a major source for Marty's teaching. — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
 - **BibleProject** — videos on *mishpat* / restorative justice, offered as a resource.
 - **Acts 7 (Stephen's speech)** — cited: Moses was "eloquent / powerful in speech," arguing against the "speech impediment" reading.
 - **Genesis 18-19 (Sodom and Gomorrah)** — the companion "story of wrath" revisited; God shows up because he has *heard the cry*, not merely to punish sin.

@@ -199,6 +199,14 @@ The podcast repeatedly contrasts a Hebraic (Eastern) reading with the Greek-West
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 2:24** — [Pirkei DeRabbi Eliezer 32:10](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_32%3A10?lang=bi): Isaac mourned his mother for three years and was comforted only when he married Rebekah: until a man marries, his love is centered on his parents, and then it moves to his wife, "therefore a man leaves his father and mother" (Gen 2:24).
+- **Genesis 2:24** — [Bereshit Rabbah 18:5](https://www.sefaria.org/Bereshit_Rabbah_18%3A5?lang=bi): "A man shall leave... and cling to his wife" is used to apply marriage law to non-Israelites as well. The rabbis read Genesis 2:24 as God's design for marriage for all people, the same appeal Jesus makes to "the beginning."
+- **Deuteronomy 24:1** — [Sifrei Devarim 269:14](https://www.sefaria.org/Sifrei_Devarim_269%3A14?lang=bi): "He puts it in her hand and sends her from his house" (Deut 24:1–2): the Sifrei works through when exactly a divorce takes effect. This is the kind of legal detail the Hillel and Shammai debate over "some indecency" grew out of, the debate Jesus is drawn into.
+
 ## Discussion Questions
 
 1. Jesus adopts Shammai's *strict* position on divorce but for Hillel's *merciful* reason — protecting the woman. Where in your own life or community do you see rules enforced with the right letter but the wrong heart? What would it look like to keep the rule *for the sake of the vulnerable* instead?
@@ -215,6 +223,7 @@ The podcast repeatedly contrasts a Hebraic (Eastern) reading with the Greek-West
 
 ## Sources
 
+- Transcript: [3-122-a-naked-thing.md](../transcripts/3-122-a-naked-thing.md)
 - **Transcript:** BEMA Podcast Episode 122, "A Naked Thing" (Marty Solomon & Brent Billings), Session 3. All quotations above are drawn from this transcript.
 - **Primary biblical text:** Matthew 19:1–30; with Genesis 2:24 and Deuteronomy 24:1 (and allusions to Genesis 24; Genesis 26). Verse links point to Bible Gateway (NIV).
 - **Referenced resources (per the episode):** Rabbi David Fohrman / Aleph Beta (Ten Commandments as two parallel tablets); The Bible Project (Matthew's discourse structure).

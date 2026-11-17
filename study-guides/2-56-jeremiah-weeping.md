@@ -1,7 +1,7 @@
 # Jeremiah - Weeping
 
 BEMA 56 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-56-jeremiah-weeping.md`
+Source transcript: [2-56-jeremiah-weeping.md](../transcripts/2-56-jeremiah-weeping.md)
 Book: Jeremiah 2:1-3, 2:13, 2:20-37; 3:14-18; 7:1-11; 7:30–8:3; 19:10-15; 25:1-14 (with 2 Chronicles 36:20-21). The transcript prints the NET; Brent reads aloud from the NIV.
 Host: Marty Solomon · Co-host: Brent Billings
 Core move throughout: Jeremiah opens the **Babylonian prophets** with the image of **weeping**. The time for repentance has passed — there will be "no Hezekiah moment" — so Jeremiah must carry a message no one wants to hear: God's discipline (Babylon) is here, it cannot be turned back, and the wisest, least bloody response is to lay down weapons and go peacefully into captivity. More than that, Jeremiah reads the whole crisis through the lens of **broken covenant relationship** — God the husband, Israel the once-devoted bride — and finally retires the series' running "Source A (idolatry) vs. Source B (injustice)" game by refusing to let the two be separated: *idolatry feeds injustice and injustice feeds idolatry.*
@@ -137,6 +137,13 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **The Session-1 charge to protect the foreigner, fatherless, and widow (Deuteronomy).** The temple-gate sermon makes that charge the test of true religion; its violation is the indictment.
 - **Forward teaser — "a den of robbers" and *gehenna* (Session 3 / the Gospels).** Both are explicitly set up as Jesus connections to be developed later. (Do not pre-empt the later episodes.)
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Jeremiah 7:9** — [Mekhilta DeRabbi Yishmael, Tractate Bachodesh 8:19](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Bachodesh_8%3A19?lang=bi): The Ten Commandments are read across the two tablets, so "do not take the name in vain" sits opposite "do not steal." Jeremiah's temple sermon (7:9) proves the point: people who steal and murder end up swearing falsely in God's house, treating the temple as a hideout.
+- **Jeremiah 2:3** — [Midrash Tanchuma Buber, Bereshit 10:2](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Bereshit_10%3A2?lang=bi): "Israel was holy to the LORD, the firstfruits of his harvest" (Jer 2:3) is read as the reason the world was made: for the sake of the partner God chose. That makes Jeremiah's memory of the honeymoon in the wilderness (2:2) more painful.
+
 ## Discussion Questions
 
 1. Jeremiah's image is *weeping*, and he accuses God, "You seduced me... and I was seduced." Where in your own life has a genuine calling turned out to be a far harder, lonelier thing than you signed up for — and what does it mean that God weeps alongside the one who carries it?
@@ -149,6 +156,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
+- Transcript: [2-56-jeremiah-weeping.md](../transcripts/2-56-jeremiah-weeping.md)
 - Primary: BEMA Episode 56 transcript, `~/workspace/bema/transcripts/2-56-jeremiah-weeping.md` (Marty Solomon and Brent Billings). All quotations, lessons, lenses, tensions, terms, illustrations, references, and callbacks above are drawn from this transcript.
 - Scripture texts quoted in the episode: the transcript prints the NET; Brent reads aloud from the NIV. Verse links above point to the NIV on Bible Gateway for consistency.
 - Named resources (not independently fetched): Alan Rabinowitz, *The Disciple Scroll*; Rob Bell, *Love Wins*; Francis Chan, *Erasing Hell*.

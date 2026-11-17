@@ -2,6 +2,8 @@
 
 BEMA 160 · Session 4
 
+Study guide: [4-160-colossians-gnostic-heresy.md](../study-guides/4-160-colossians-gnostic-heresy.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -150,7 +152,7 @@ Colossians 1:9-20; Colossians 2:1-23
 ## Other Book References and Recommendations
 
 - **“The Cave: An Adaptation of Plato's Allegory in Clay”** (a ~3-minute claymation YouTube video) — recommended to understand Plato's theory of the forms (abstract/concrete, shadows, the enlightened escapee).
-- *Surprised by Hope* by **N. T. Wright** (quoted around p. 88) — describing Plato/Gnosticism (matter as illusion/evil, creation as the fall) and how the Platonic strain crept into Christian thinking; “closely parodies… yet deeply diverges from” Christianity.
+- *Surprised by Hope* by **N. T. Wright** (quoted around p. 88) — describing Plato/Gnosticism (matter as illusion/evil, creation as the fall) and how the Platonic strain crept into Christian thinking; “closely parodies… yet deeply diverges from” Christianity. — Buy: *Surprised by Hope* ([Amazon](https://www.amazon.com/s?k=Surprised+by+Hope+N.+T.+Wright&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Surprised+by+Hope+N.+T.+Wright))
 - **Colossae** — a small city off the main road (near **Hierapolis** and **Laodicea**), leveled by the AD 60s earthquakes and never successfully rebuilt; still an unexcavated tel in the Turkish countryside (as is **Lystra**). Colossians mirrors Ephesians structurally; most scholars pin them together.
 - Forward reference: **Session 5** will deal at length with how much Gnosticism/Platonism crept into Christian theology.
 - The BEMA **Turkey trip (2022+)** — to visit the unexcavated mounds of Colossae and Lystra.

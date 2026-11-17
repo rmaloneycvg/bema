@@ -2,6 +2,8 @@
 
 BEMA 121 · Session 3
 
+Study guide: [3-121-the-key-to-your-own-prison.md](../study-guides/3-121-the-key-to-your-own-prison.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -345,7 +347,7 @@ Matthew; Luke; 1 Corinthians; Genesis
 - Genesis 4:23–24 (Lamech's seventy-sevenfold vengeance) — the remez behind "77 times"
 - Ezekiel 34 (shepherds) — suggested remez for the lost-sheep parable
 - Book of Esther / the 10,000 talents (Haman) and the Joseph story (forgiveness) — remez for the unforgiving-servant parable
-- *The Queen You Thought You Knew* by Rabbi David Fohrman
-- *Love Wins* by Rob Bell; *Erasing Hell* by Francis Chan
+- *The Queen You Thought You Knew* by Rabbi David Fohrman — Buy: *The Queen You Thought You Knew* ([Amazon](https://www.amazon.com/s?k=The+Queen+You+Thought+You+Knew+David+Fohrman&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Queen+You+Thought+You+Knew+David+Fohrman))
+- *Love Wins* by Rob Bell; *Erasing Hell* by Francis Chan — Buy: *Love Wins* ([Amazon](https://www.amazon.com/s?k=Love+Wins+Rob+Bell&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Love+Wins+Rob+Bell)); *Erasing Hell* ([Amazon](https://www.amazon.com/s?k=Erasing+Hell+Francis+Chan&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Erasing+Hell+Francis+Chan))
 - Reed Dent's sermon on the unforgiving servant (Truman State / CCF)
 - Kenneth Bailey (on the Good Shepherd)

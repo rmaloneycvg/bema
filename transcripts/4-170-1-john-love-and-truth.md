@@ -2,6 +2,8 @@
 
 BEMA 170 · Session 4
 
+Study guide: [4-170-1-john-love-and-truth.md](../study-guides/4-170-1-john-love-and-truth.md)
+
 ## Speakers
 
 - Marty Solomon

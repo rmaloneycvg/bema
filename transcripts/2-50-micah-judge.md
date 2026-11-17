@@ -2,6 +2,8 @@
 
 BEMA 50 · Session 2
 
+Study guide: [2-50-micah-judge.md](../study-guides/2-50-micah-judge.md)
+
 ## Speakers
 
 - Brent Billings

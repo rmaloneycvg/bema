@@ -2,6 +2,8 @@
 
 BEMA 8 · Session 1
 
+Study guide: [1-08-buried-in-a-genealogy.md](../study-guides/1-08-buried-in-a-genealogy.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -255,7 +257,7 @@ Genesis
 
 ## Other Book References and Recommendations
 
-- **_Epic of Eden_** by Sandra Richter — recommended as an introductory treatment of suzerain-vassal covenants and the *beit av*.
+- **_Epic of Eden_** by Sandra Richter — recommended as an introductory treatment of suzerain-vassal covenants and the *beit av*. — Buy: *The Epic of Eden* ([Amazon](https://www.amazon.com/s?k=The+Epic+of+Eden+Sandra+Richter&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Epic+of+Eden+Sandra+Richter))
 - **Ibn Ezra** — medieval Jewish commentator; the Aramaic reading of "Iscah" as princess, identifying Iscah with Sarai.
 - **Talmud / rabbinic Midrash** — the tradition identifying Iscah as Sarai (seer/prophetess).
 - **Jewish Women's Archive** — recommended resource for women characters in the Bible and the Midrash about them.

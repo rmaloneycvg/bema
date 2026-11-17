@@ -2,6 +2,8 @@
 
 BEMA 124 · Session 3
 
+Study guide: [3-124-statement-of-triumph.md](../study-guides/3-124-statement-of-triumph.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -389,4 +391,4 @@ Matthew; Zechariah; Psalms; Luke; Proverbs
 - Luke 19:41–42 (Jesus weeps over Jerusalem)
 - Proverbs 27:18 (guarding a fig tree / serving one's master) — why the fig tree = leadership
 - Leviticus 14 (two-stage inspection of a house for mold) — the two temple cleansings
-- *Rabbi Jesus* by Bruce Chilton (Jesus as mamzer)
+- *Rabbi Jesus* by Bruce Chilton (Jesus as mamzer) — Buy: *Rabbi Jesus* ([Amazon](https://www.amazon.com/s?k=Rabbi+Jesus+Bruce+Chilton&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Rabbi+Jesus+Bruce+Chilton))

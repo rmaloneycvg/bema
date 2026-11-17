@@ -132,6 +132,13 @@ Motifs genuinely engaged in this episode (each with a cited quote):
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Judges 2:17** — [Ruth Rabbah 1:1](https://www.sefaria.org/Ruth_Rabbah_1%3A1?lang=bi): "In the days when the judges judged": woe to the generation that judged its judges. When a judge told someone to remove the splinter from his eye, he was told to remove the beam from his own. The midrash describes the Judges era as one where no one would accept correction, the people who "would not listen to their judges" (Judg 2:17).
+- **Judges 2:15** — [Ruth Rabbah 2:19](https://www.sefaria.org/Ruth_Rabbah_2%3A19?lang=bi): Rabbi Levi: wherever "the hand of the LORD" is against someone, it means pestilence, as in "the hand of the LORD was against them for evil" (Judg 2:15). The cycle's oppression is read as God's own hand, the discipline that drives Israel to cry out.
+
 ## Discussion Questions
 
 1. Why do you think the Western, Bible-college tradition instinctively names this the "sin cycle" rather than the "redemption cycle"? What changes in your reading when the title changes but the data stays the same?
@@ -144,5 +151,6 @@ Motifs genuinely engaged in this episode (each with a cited quote):
 
 ## Sources
 
+- Transcript: [2-36-the-redemption-cycle.md](../transcripts/2-36-the-redemption-cycle.md)
 - BEMA 36 transcript: *The Redemption Cycle* (Session 2), hosts Marty Solomon and Brent Billings. Primary texts read on-air: Judges 2:10–19; 3:7–15; 4:1–5; 6:1–10. Additional passages referenced: Exodus 34:6–7; the Levite and concubine (Judges 19); the Danites at Laish (Judges 18).
 - All quotations above are drawn directly from the episode transcript (speaker-attributed).

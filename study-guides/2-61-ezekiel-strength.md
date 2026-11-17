@@ -219,6 +219,13 @@ Omitted — no chiasm is presented or claimed for Ezekiel in this episode.
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Ezekiel 1:6** — [Otzar Midrashim, Midrash Shnei Ketuvim 1:7](https://www.sefaria.org/Otzar_Midrashim%2C_Midrash_Shnei_Ketuvim_1%3A7?lang=bi): Isaiah saw seraphim with six wings, and Ezekiel saw living creatures with four. The difference is explained by history: Isaiah saw them while the Temple stood, and Ezekiel after it was destroyed and Israel was in exile. The vision fits the moment.
+- **Ezekiel 1:3** — [Mekhilta DeRabbi Yishmael, Tractate Pischa 1:13](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Pischa_1%3A13?lang=bi): God speaks to prophets outside the land only by a clean place of water: Daniel at the Ulai and the Tigris, Ezekiel "by the river Kebar" (Ezek 1:3). The point of the chapter is that God's presence comes to his people in exile.
+
 ## Discussion Questions
 
 1. The exiles assumed God was *located* in the temple — so its destruction felt like the end of God. Where do we quietly tie God's presence to a building, an institution, or a season of life, and what would it mean to discover that his glory "has wheels"?
@@ -231,6 +238,7 @@ Omitted — no chiasm is presented or claimed for Ezekiel in this episode.
 
 ## Sources
 
+- Transcript: [2-61-ezekiel-strength.md](../transcripts/2-61-ezekiel-strength.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-61-ezekiel-strength.md` — BEMA Podcast Episode 61, "Ezekiel — Strength," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Ezekiel 1](https://www.biblegateway.com/passage/?search=Ezekiel+1&version=NIV), [Ezekiel 1:28](https://www.biblegateway.com/passage/?search=Ezekiel+1%3A28&version=NIV), [Ezekiel 4](https://www.biblegateway.com/passage/?search=Ezekiel+4&version=NIV), [Ezekiel 10](https://www.biblegateway.com/passage/?search=Ezekiel+10&version=NIV), [Ezekiel 16–17](https://www.biblegateway.com/passage/?search=Ezekiel+16-17&version=NIV), [Ezekiel 40](https://www.biblegateway.com/passage/?search=Ezekiel+40&version=NIV); [Exodus](https://www.biblegateway.com/passage/?search=Exodus&version=NIV), [Joshua 1](https://www.biblegateway.com/passage/?search=Joshua+1&version=NIV), [Isaiah 6](https://www.biblegateway.com/passage/?search=Isaiah+6&version=NIV), [Genesis 11](https://www.biblegateway.com/passage/?search=Genesis+11&version=NIV), [Psalm 137](https://www.biblegateway.com/passage/?search=Psalm+137&version=NIV), [Daniel](https://www.biblegateway.com/passage/?search=Daniel&version=NIV), [Zechariah](https://www.biblegateway.com/passage/?search=Zechariah&version=NIV), [Revelation](https://www.biblegateway.com/passage/?search=Revelation&version=NIV) (NIV links; the transcript reads Ezekiel 1 from NET and NIV).
 - **Cited within the episode:** the *chazak* / *kavod* word study (from the Exodus teaching on Pharaoh's heart and Joshua's *chazak va'amatz*); Marty's definition of apocalyptic literature; the prophet-image review from prior BEMA episodes (Jeremiah = weeping, Lamentations = lament and hope, Habakkuk = watchtower, Obadiah = Petra, Joel = locusts, Ezekiel = strength); Marty Solomon & Brent Billings, hosts.

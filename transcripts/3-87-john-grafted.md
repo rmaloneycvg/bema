@@ -2,6 +2,8 @@
 
 BEMA 87 · Session 3
 
+Study guide: [3-87-john-grafted.md](../study-guides/3-87-john-grafted.md)
+
 ## Speakers
 
 - Marty Solomon

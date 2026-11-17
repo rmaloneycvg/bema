@@ -2,6 +2,8 @@
 
 BEMA 9 · Session 1
 
+Study guide: [1-09-letting-go.md](../study-guides/1-09-letting-go.md)
+
 ## Speakers
 
 - Brent Billings (co-host)

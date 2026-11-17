@@ -1,7 +1,7 @@
 # Wisdom and Meaning
 
 BEMA 45 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-45-wisdom-and-meaning.md`
+Source transcript: [2-45-wisdom-and-meaning.md](../transcripts/2-45-wisdom-and-meaning.md)
 Book: Proverbs 2:21-22; 10:3; 20:21; 15:22; 19:21; 26:4-5; 3:5-6 · Ecclesiastes 7:13-14; 7:15; 7:1-4
 Co-host: Brent Billings · Guest co-host: Reed Dent · (Marty Solomon does **not** appear in this episode)
 Core question leaned on throughout: *what does it mean to live well — moment to moment — and does any of it mean anything?* A "flyover" of the wisdom literature, pairing Proverbs' confident baseline ("wise sayings that are generally true") with Ecclesiastes' honest "post-wisdom," landing on **satisfaction and meaning** as the aim of wisdom.
@@ -35,7 +35,7 @@ Core question leaned on throughout: *what does it mean to live well — moment t
 *(Motifs genuinely surfaced by this episode — explicit callbacks the hosts name, plus genuinely-implied threads. No motif forced. Registry not consulted per task overrides.)*
 
 - **The partner's slide into "anti-story" / God's refusal to quit (Session 2 arc).** Reed's recap narrates Solomon's "lust for empire" and the split into "full-on... anti-story" — "the situation that the prophets are going to show up and speak into" — yet frames the whole Judges era through "God's long suffering, patience, lovingkindness." The wisdom literature is God still equipping a failing partner to live.
-- **"Trust the story" (Session 1, Episode 1).** Holding grief and hope together, refusing to resolve the tension prematurely, and "faithfully living before and loving the God who is there... through it all" is trust-the-story applied to the quotidian and to loss.
+- **"Trust the story" (Session 1, [Episode 1](./1-01-trust-the-story.md)).** Holding grief and hope together, refusing to resolve the tension prematurely, and "faithfully living before and loving the God who is there... through it all" is trust-the-story applied to the quotidian and to loss.
 - **The "redemption cycle" over the "sin cycle" (Session 2, Judges).** Reed explicitly recasts Judges "not of what the people are getting wrong, but... through the lens of God's long suffering" — the same generous reading of a failing partner that undergirds this pause for wisdom.
 - **Spirituality is embodied and ordinary, not escapist.** The Peterson line — religious people "get proportionately disinterested in their jobs and families" — pushes against head-in-the-clouds piety, echoing the series' recurring Hebraic insistence that faith is lived in the body and the day.
 - **The crossroads calling / "a people for them to be" (Session 2, Joshua).** Reed's recap keeps the vocation in view — God "putting his people strategically at the crossroads of the earth, because he has a job for them to do" — the backdrop against which the quotidian "how do you do your job?" questions of Proverbs land.
@@ -127,6 +127,14 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **Forward pointer — the prophets.** Reed: the collapse is "the situation that the prophets are going to show up and speak into, which is what's coming in a little while." (Do not pre-empt the prophets material.)
 - **Forward pointer — Josh Bossé on Ecclesiastes.** "A whole bunch of stuff further ahead... Josh's lovely voice and wisdom just pouring forth about Ecclesiastes." (Do not pre-empt.)
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Ecclesiastes 7:4** — [Kohelet Rabbah 7:2:1](https://www.sefaria.org/Kohelet_Rabbah_7%3A2%3A1?lang=bi): Why is the house of mourning better than the house of feasting? Because "the heart of the wise is in the house of mourning": facing the end of every life teaches the living to take it to heart, the reversal of expectations that Ecclesiastes is built on.
+- **Ecclesiastes 7:14** — [Vayikra Rabbah 34:5](https://www.sefaria.org/Vayikra_Rabbah_34%3A5?lang=bi): "In the day of prosperity be joyful, in the day of adversity consider": if misfortune strikes another, consider how you can help him. Rabbi Tanchum, when buying for his household, would buy for the poor too. Wisdom literature is applied to ordinary practice.
+- **Ecclesiastes 7:1** — [Midrash Tanchuma, Vayakhel 1:7](https://www.sefaria.org/Midrash_Tanchuma%2C_Vayakhel_1%3A7?lang=bi): "A good name is better than precious oil": Nadab and Abihu were anointed and still died at the altar, while people with a good name walked into places of death and came out alive. Character outlasts status.
+
 ## Discussion Questions
 
 1. Reed says the wisdom literature zooms from the grand communal epic down to "the family's caravan along the way" — your work, money, speech, and the people who annoy you. Where have you treated the "quotidian" as *less* spiritual than prayer or worship, and what would change if you didn't?
@@ -139,7 +147,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `2-45-wisdom-and-meaning.md`
+- Transcript: [2-45-wisdom-and-meaning.md](../transcripts/2-45-wisdom-and-meaning.md)
 - [Proverbs 2:21-22 (upright dwell / wicked cut off, NIV)](https://www.biblegateway.com/passage/?search=Proverbs%202%3A21-22&version=NIV)
 - [Proverbs 10:3 (the righteous and hunger, NIV)](https://www.biblegateway.com/passage/?search=Proverbs%2010%3A3&version=NIV)
 - [Proverbs 20:21 (a quickly-gained inheritance, NIV)](https://www.biblegateway.com/passage/?search=Proverbs%2020%3A21&version=NIV)

@@ -2,6 +2,8 @@
 
 BEMA 48 · Session 2
 
+Study guide: [2-48-amos-plumb-line.md](../study-guides/2-48-amos-plumb-line.md)
+
 ## Speakers
 
 - Marty Solomon (host)
@@ -194,7 +196,7 @@ Amos 1:1-2:16; 4:1; 5:4-15; 5:21-27; 6:1-7; 7:1-9; 8:1-6
 
 ## Other Book References and Recommendations
 
-- *The Prophets* by **Abraham Joshua Heschel** — recommended again (~900 pp.; not comprehensive but covers a good handful of prophets).
+- *The Prophets* by **Abraham Joshua Heschel** — recommended again (~900 pp.; not comprehensive but covers a good handful of prophets). — Buy: *The Prophets* ([Amazon](https://www.amazon.com/s?k=The+Prophets+Abraham+Joshua+Heschel&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Prophets+Abraham+Joshua+Heschel))
 - The **Golan Heights / Bashan** cattle, used by Marty's Israel tour guide to unpack “cows of Bashan.”
 - The **Septuagint** rendering of Amos 5:26 (Molek/Rephan vs. the Hebrew Sakkuth/Kaiwan) — a translation updated for its audience.
 - **Reed Dent** — noted as the friend who (pre-co-host) pushed back on the Source-A/Source-B “make me pick” game, insisting A and B are connected.

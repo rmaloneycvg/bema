@@ -2,6 +2,8 @@
 
 BEMA 141 · Session 4
 
+Study guide: [4-141-mathetes-or-talmidim.md](../study-guides/4-141-mathetes-or-talmidim.md)
+
 ## Speakers
 
 - Marty Solomon

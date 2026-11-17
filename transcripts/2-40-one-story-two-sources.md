@@ -2,6 +2,8 @@
 
 BEMA 40 · Session 2
 
+Study guide: [2-40-one-story-two-sources.md](../study-guides/2-40-one-story-two-sources.md)
+
 ## Speakers
 
 - Marty Solomon (host)

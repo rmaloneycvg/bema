@@ -2,6 +2,8 @@
 
 BEMA 154 · Session 4
 
+Study guide: [4-154-romans-therefore.md](../study-guides/4-154-romans-therefore.md)
+
 ## Speakers
 
 - Marty Solomon

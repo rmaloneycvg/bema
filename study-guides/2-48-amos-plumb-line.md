@@ -1,7 +1,7 @@
 # Amos - Plumb Line
 
 BEMA 48 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-48-amos-plumb-line.md`
+Source transcript: [2-48-amos-plumb-line.md](../transcripts/2-48-amos-plumb-line.md)
 Book: Amos 1:1-2:16; 4:1; 5:4-15; 5:21-27; 6:1-7; 7:1-9; 8:1-6. The transcript prints the NET; Brent reads aloud from the NIV.
 Host: Marty Solomon · Co-host: Brent Billings · (A **reboot** of the 2017 original episode — Marty revisits the OG take, including the "angry emails" it drew.)
 Core move throughout: the **first of the pre-Assyrian prophets** arrives when "everything's going great" and warns that "this empire you've built is not the kingdom of Shalom" — and the thing he is cranked up about is overwhelmingly **Source B** (justice), stated right on the surface.
@@ -150,6 +150,12 @@ Marty names the shape loosely: *"Amos has these images. He first sees kind of li
 - **Forward — why the Septuagint changes things.** Brent: *"we'll talk about that another time, why the Septuagint might change things."*
 - **Forward — each prophet's review-image.** Marty: *"every prophet often has an image... who are they written to, what time period, and what was the image."* Amos = plumb line (and ripe fruit).
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Amos 5:25** — [Sifrei Bamidbar 67:1](https://www.sefaria.org/Sifrei_Bamidbar_67%3A1?lang=bi): "Did you bring me sacrifices and offerings in the wilderness forty years?" (Amos 5:25) is read as a rebuke: Israel offered only one Passover in all the desert years. The Sifrei uses Amos to say Israel's worship was thin from the start, which supports the prophet's charge that ritual without justice means nothing.
+
 ## Discussion Questions
 
 1. Amos spends six oracles letting Israel cheer the condemnation of their neighbors before turning the same standard on them. Where do you most easily cheer judgment on "them" — and what would it feel like for Amos to say "now it's us"?
@@ -162,7 +168,7 @@ Marty names the shape loosely: *"Amos has these images. He first sees kind of li
 
 ## Sources
 
-- Transcript: `2-48-amos-plumb-line.md`
+- Transcript: [2-48-amos-plumb-line.md](../transcripts/2-48-amos-plumb-line.md)
 - [Amos 1:1 (NIV)](https://www.biblegateway.com/passage/?search=Amos%201%3A1&version=NIV)
 - [Amos 1:3 (NIV)](https://www.biblegateway.com/passage/?search=Amos%201%3A3&version=NIV)
 - [Amos 1:3-2:3 (NIV)](https://www.biblegateway.com/passage/?search=Amos%201%3A3-2%3A3&version=NIV)

@@ -2,6 +2,8 @@
 
 BEMA 74 · Session 3
 
+Study guide: [3-74-silent-years-synagogue.md](../study-guides/3-74-silent-years-synagogue.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -295,7 +297,7 @@ This is a historical-context episode on the synagogue and the Jewish education s
 
 ## Other Book References and Recommendations
 
-- Ray Vander Laan, *That the World May Know* (the rabbi/talmidim education system)
+- Ray Vander Laan, *That the World May Know* (the rabbi/talmidim education system) — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
 - Rob Bell, NOOMA "Dust" (a concise presentation of discipleship and "may you be covered in the dust of your rabbi")
 - The goal of discipleship: "to know what the rabbi knows, in order to do what the rabbi does, for the reasons the rabbi does them, in order to be just like the rabbi in his walk with God"
 - First-century rabbis named: Jesus, Hillel, Shammai, Gamaliel the Elder, Gamaliel the Younger

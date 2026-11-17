@@ -154,6 +154,15 @@ Motifs genuinely engaged in this episode (each with a cited quote):
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Isaiah 55:1** — [Shir HaShirim Rabbah 1:2:8](https://www.sefaria.org/Shir_HaShirim_Rabbah_1%3A2%3A8?lang=bi): "Come, everyone who thirsts, come to the waters" (Isa 55:1). Torah is compared to water, oil, honey and milk. Like water it reaches from one end of the earth to the other and is free to all, which is the open invitation of Isaiah 55.
+- **Isaiah 58:7** — [Vayikra Rabbah 34:14](https://www.sefaria.org/Vayikra_Rabbah_34%3A14?lang=bi): "When you see the naked, clothe him" (Isa 58:7): you may check a claim of need before giving clothing, but you do not investigate before giving food to someone hungry. Isaiah's true fast is turned into specific practice.
+- **Isaiah 58:13** — [Midrash Tanchuma, Bereshit 2:2](https://www.sefaria.org/Midrash_Tanchuma%2C_Bereshit_2%3A2?lang=bi): "Call the Sabbath a delight" (Isa 58:13): fasting is forbidden on the Sabbath, which is honored with food, drink and clean clothes. Sabbath is rest and joy, not grim duty.
+- **Isaiah 58:14** — [Ein Yaakov (Glick Edition), Shabbat 16:9](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Shabbat_16%3A9?lang=bi): "I will feed you with the heritage of Jacob your father" (Isa 58:14): whoever delights in the Sabbath receives an inheritance without limits. Jacob's blessing, unlike Abraham's or Isaac's, had no boundaries (Gen 28:14).
+
 ## Discussion Questions
 
 1. Marty insists "my ways are not your ways" is about **scandalous grace**, not divine mysteriousness. How have you heard (or used) that verse? Does reading it as forgiveness-that-makes-no-sense change anything for you?
@@ -167,6 +176,7 @@ Motifs genuinely engaged in this episode (each with a cited quote):
 
 ## Sources
 
+- Transcript: [2-65-4-isaiah-hope.md](../transcripts/2-65-4-isaiah-hope.md)
 - BEMA 65 transcript: *4 Isaiah — Hope* (Session 2), hosts Marty Solomon and Brent Billings. Primary texts read on-air: Isaiah 55:1–9 and Isaiah 58 (read by Brent). Structural/thematic references: 1 Isaiah's vineyard (Isaiah 5) returning as "Repairer of Broken Walls"; Genesis 1 and 2 Chronicles 36 as the Sabbath bookends of the Tanakh; 3 Isaiah's servant (Israel/Jacob).
 - Hebrew terms cited by the hosts: *tzedakah* (righteousness) vs. *tze'akah* (the cry of the oppressed); *remnant*; *Sabbath*.
 - Recommended resources named on-air: Rachel Held Evans, *Evolving in Monkey Town* / *Faith Unraveled* (the "my ways" corrective); Walter Brueggemann, *Sabbath as Resistance* (and the exilic/remnant framework); the 1 Isaiah vineyard presentation linked in the show notes.

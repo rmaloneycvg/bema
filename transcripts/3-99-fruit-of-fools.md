@@ -2,6 +2,8 @@
 
 BEMA 99 · Session 3
 
+Study guide: [3-99-fruit-of-fools.md](../study-guides/3-99-fruit-of-fools.md)
+
 ## Speakers
 
 - Marty Solomon

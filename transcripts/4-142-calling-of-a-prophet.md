@@ -2,6 +2,8 @@
 
 BEMA 142 · Session 4
 
+Study guide: [4-142-calling-of-a-prophet.md](../study-guides/4-142-calling-of-a-prophet.md)
+
 ## Speakers
 
 - Marty Solomon

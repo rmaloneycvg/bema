@@ -3,7 +3,7 @@
 **Session 3 (The Gospels) · Episode 123**
 **Speakers:** Marty Solomon, Brent Billings
 **Primary texts:** Matthew 20:1–34; Isaiah 61:1–7
-**Source transcript:** `~/workspace/bema/transcripts/3-123-the-heat-of-the-day.md`
+**Source transcript:** [3-123-the-heat-of-the-day.md](../transcripts/3-123-the-heat-of-the-day.md)
 
 ---
 
@@ -178,6 +178,12 @@ Minor strays parked here so the coverage backbone stays clean:
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Isaiah 61:1** — [Mekhilta DeRabbi Yishmael, Tractate Bachodesh 9:16](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Bachodesh_9%3A16?lang=bi): Moses entered the thick darkness because of his humility. Whoever is truly humble brings God's presence to rest on earth, because God dwells "with the contrite and lowly in spirit" (Isa 57:15). It fits Isaiah 61's good news for the poor and brokenhearted.
+
 ## Discussion Questions
 
 1. Marty insists "God is not fair... horribly unfair in a beautifully, generous, and benevolent way." Where have you quietly assumed the Kingdom runs on fairness, and what in you resists a God who lavishes generosity on people "who don't deserve it"?
@@ -193,7 +199,7 @@ Minor strays parked here so the coverage backbone stays clean:
 
 ## Sources
 
-- Transcript: `3-123-the-heat-of-the-day.md`
+- Transcript: [3-123-the-heat-of-the-day.md](../transcripts/3-123-the-heat-of-the-day.md)
 - [Matthew 20 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2020&version=NIV)
 - [Matthew 20:1-16 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2020%3A1-16&version=NIV)
 - [Matthew 20:8-12 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2020%3A8-12&version=NIV)

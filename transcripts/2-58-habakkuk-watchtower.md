@@ -2,6 +2,8 @@
 
 BEMA 58 · Session 2
 
+Study guide: [2-58-habakkuk-watchtower.md](../study-guides/2-58-habakkuk-watchtower.md)
+
 ## Speakers
 
 - Brent Billings

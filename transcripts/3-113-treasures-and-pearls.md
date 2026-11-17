@@ -2,6 +2,8 @@
 
 BEMA 113 · Session 3
 
+Study guide: [3-113-treasures-and-pearls.md](../study-guides/3-113-treasures-and-pearls.md)
+
 ## Speakers
 
 - Marty Solomon

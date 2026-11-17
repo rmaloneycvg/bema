@@ -2,6 +2,8 @@
 
 BEMA 202 · Session 5
 
+Study guide: [5-202-ad-1925-to-today.md](../study-guides/5-202-ad-1925-to-today.md)
+
 ## Speakers
 
 - Brent Billings

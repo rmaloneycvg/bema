@@ -199,6 +199,13 @@ Omitted — no chiasm is presented or claimed for Joel in this episode. (The hos
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Joel 2:11** — [Midrash Tanchuma, Vayishlach 2:1](https://www.sefaria.org/Midrash_Tanchuma%2C_Vayishlach_2%3A1?lang=bi): "The LORD utters his voice before his army; his camp is very great... the day of the LORD is great and very terrible; who can endure it?" (Joel 2:11). The midrash connects God's army in Joel with the angelic camps Jacob meets before facing Esau.
+- **Joel 1:18** — [Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 2:6](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Vayehi_Beshalach_2%3A6?lang=bi): Joel's "how the cattle groan; the herds are *navochu*" (1:18) is used to define Pharaoh's "they are *nevuchim* in the land" (Exod 14:3), wandering in confusion. The plague imagery of Joel echoes the Exodus.
+
 ## Discussion Questions
 
 1. Marty insists that even in the worst devastation "God has not left their side... God is at work right here in their midst of this horrible metaphor of a locust plague." Where in your own hardest season is it most difficult to believe God has not deserted you — and what would it change to read that season as discipline oriented toward restoration?
@@ -211,6 +218,7 @@ Omitted — no chiasm is presented or claimed for Joel in this episode. (The hos
 
 ## Sources
 
+- Transcript: [2-60-joel-locusts.md](../transcripts/2-60-joel-locusts.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-60-joel-locusts.md` — BEMA Podcast Episode 60, "Joel — Locusts," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Joel 1](https://www.biblegateway.com/passage/?search=Joel+1&version=NIV), [Joel 2](https://www.biblegateway.com/passage/?search=Joel+2&version=NIV), [Joel 3](https://www.biblegateway.com/passage/?search=Joel+3&version=NIV) (the whole book, read in the episode from NET and NIV); [Acts 2](https://www.biblegateway.com/passage/?search=Acts+2&version=NIV), [Exodus 34](https://www.biblegateway.com/passage/?search=Exodus+34&version=NIV), [Matthew 27:51](https://www.biblegateway.com/passage/?search=Matthew+27%3A51&version=NIV), [Isaiah 2:4](https://www.biblegateway.com/passage/?search=Isaiah+2%3A4&version=NIV), [Micah 4:3](https://www.biblegateway.com/passage/?search=Micah+4%3A3&version=NIV) (NIV links).
 - **Cited within the episode:** the locust-plague science and the Pacific-Northwest cricket-infestation parallel; Ray's story of garment-rending; the temple-curtain PS; Marty's wine-tasting image; the parent-disciplining-a-child analogy; the series' running catalog of prophetic images (warning → woes → hope); the Session 1 acacia; the Sabeans left unidentified on air.

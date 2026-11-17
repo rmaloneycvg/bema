@@ -2,6 +2,8 @@
 
 BEMA 67 · Session 2
 
+Study guide: [2-67-haggai-build.md](../study-guides/2-67-haggai-build.md)
+
 ## Speakers
 
 - Brent Billings

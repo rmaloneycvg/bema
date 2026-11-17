@@ -219,15 +219,15 @@ Surfaced problems, each classified, cited, verse-linked where relevant, and reso
 - **M. D. Goulder** — scholar who paired Luke's portions with the Torah reading cycle (lectionary companion).
 - **Dr. Christopher Gambino's parashah blog** — sustainingnow.com, matching Luke portions to Torah portions parashah by parashah (linked in the episode's show notes).
 - **"Ray"** — Marty's teacher in Israel, source of the "all the demons believe" provocation.
-- **BEMA episode 0** — the earlier teaching on numbers as symbols, explicitly recalled.
+- **BEMA [episode 0](./1-00-introductory-lesson.md)** — the earlier teaching on numbers as symbols, explicitly recalled.
 
 ---
 
 ## Callbacks & Foreshadowing
 
 **Callbacks (within the series and the Text):**
-- **Episode 0 — numbers as symbols** — the number-symbolism framework is explicitly rooted in the very first episode.
-  > **Marty:** "If we go all the way back to episode 0, we went through the fact that numbers are important to the Eastern mind."
+- **[Episode 0](./1-00-introductory-lesson.md) — numbers as symbols** — the number-symbolism framework is explicitly rooted in the very first episode.
+  > **Marty:** "If we go all the way back to [episode 0](./1-00-introductory-lesson.md), we went through the fact that numbers are important to the Eastern mind."
 - **The earlier Luke / M. D. Goulder podcast** — the parashah/haftarah cycle discussion is recalled.
   > **Marty:** "If you go back to that Luke podcast that we had, we talked about parashah and haftarah."
 - **The synagogue podcast** — the rabbi's reading role and the dereshah.
@@ -309,6 +309,7 @@ Motifs that run through BEMA's one-story arc, each captured from *this* episode 
 
 ## Sources
 
+- Transcript: [3-115-5-loaves-2-fish-and-1-big-lesson.md](../transcripts/3-115-5-loaves-2-fish-and-1-big-lesson.md)
 - **Transcript:** BEMA Podcast Episode 115, "5 Loaves, 2 Fish, and 1 Big Lesson" (Session 3). Hosts Marty Solomon and Brent Billings with guest Dr. Christopher Gambino. All quotations above are drawn directly from this transcript.
 - **Primary biblical texts:** Matthew 13:53–58; Luke 4:14–30; Matthew 14:1–21; John 6:5–6; with supporting references to Isaiah 61:1–2, 1 Kings 17, 2 Kings 5, Leviticus 18, and Joshua 3:10 (scripture links to Bible Gateway, NIV).
-- **Referenced within the episode:** M. D. Goulder (Luke as a lectionary companion to the Torah cycle); Dr. Christopher Gambino's parashah blog (sustainingnow.com); "Ray" (Marty's teacher in Israel); BEMA episode 0 (numbers as symbols).
+- **Referenced within the episode:** M. D. Goulder (Luke as a lectionary companion to the Torah cycle); Dr. Christopher Gambino's parashah blog (sustainingnow.com); "Ray" (Marty's teacher in Israel); BEMA [episode 0](./1-00-introductory-lesson.md) (numbers as symbols).

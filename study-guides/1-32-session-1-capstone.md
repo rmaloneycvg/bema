@@ -1,7 +1,7 @@
 # Session 1 Capstone
 
 BEMA 32 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-32-session-1-capstone.md`
+Source transcript: [1-32-session-1-capstone.md](../transcripts/1-32-session-1-capstone.md)
 Book: Torah (Genesis–Deuteronomy) — a capstone/review episode; no single passage is worked
 Hosts: Marty Solomon (host) · Brent Billings (co-host)
 
@@ -150,7 +150,7 @@ flowchart LR
 
 ## Sources
 
-- Transcript: `~/workspace/bema/transcripts/1-32-session-1-capstone.md`
+- Transcript: [1-32-session-1-capstone.md](../transcripts/1-32-session-1-capstone.md)
 - [Genesis (NIV)](https://www.biblegateway.com/passage/?search=Genesis&version=NIV)
 - [Exodus 1 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%201&version=NIV)
 - [Exodus 19 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019&version=NIV)

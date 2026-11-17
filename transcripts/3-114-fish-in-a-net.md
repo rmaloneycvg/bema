@@ -2,6 +2,8 @@
 
 BEMA 114 · Session 3
 
+Study guide: [3-114-fish-in-a-net.md](../study-guides/3-114-fish-in-a-net.md)
+
 ## Speakers
 
 - Marty Solomon

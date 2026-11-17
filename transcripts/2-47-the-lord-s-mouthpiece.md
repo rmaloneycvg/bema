@@ -2,6 +2,8 @@
 
 BEMA 47 · Session 2
 
+Study guide: [2-47-the-lord-s-mouthpiece.md](../study-guides/2-47-the-lord-s-mouthpiece.md)
+
 ## Speakers
 
 - Marty Solomon (host)
@@ -102,8 +104,8 @@ N/A (overview episode — introduces the prophets; no passage read verbatim)
 
 ## Other Book References and Recommendations
 
-- *Asking Better Questions of the Bible* by **Marty Solomon** — his first book, a journey through the biblical library (chapters on history and on the prophets).
-- *The Prophets* by **Abraham Joshua Heschel** — the ~900-page tome; part one defines “what is a prophet” (not a future-teller; more than a mouthpiece — sharing God's *pathos*). Also his short, dense *The Sabbath*.
-- *Out of Babylon* by **Walter Brueggemann** — referenced throughout the rest of Session 2 (recommended to read later, nearer the end of the session).
+- *Asking Better Questions of the Bible* by **Marty Solomon** — his first book, a journey through the biblical library (chapters on history and on the prophets). — Buy: *Asking Better Questions of the Bible* ([Amazon](https://www.amazon.com/s?k=Asking+Better+Questions+of+the+Bible+Marty+Solomon&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Asking+Better+Questions+of+the+Bible+Marty+Solomon))
+- *The Prophets* by **Abraham Joshua Heschel** — the ~900-page tome; part one defines “what is a prophet” (not a future-teller; more than a mouthpiece — sharing God's *pathos*). Also his short, dense *The Sabbath*. — Buy: *The Sabbath* ([Amazon](https://www.amazon.com/s?k=The+Sabbath+Abraham+Joshua+Heschel&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Sabbath+Abraham+Joshua+Heschel)); *The Prophets* ([Amazon](https://www.amazon.com/s?k=The+Prophets+Abraham+Joshua+Heschel&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Prophets+Abraham+Joshua+Heschel))
+- *Out of Babylon* by **Walter Brueggemann** — referenced throughout the rest of Session 2 (recommended to read later, nearer the end of the session). — Buy: *Out of Babylon* ([Amazon](https://www.amazon.com/s?k=Out+of+Babylon+Walter+Brueggemann&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Out+of+Babylon+Walter+Brueggemann))
 - Note: a later, separate **Isaiah series** by Marty uses a *different* framework than this four-voice mini-series — the Session 2 breakdown is a helpful handle, not the only way.
 - Overview/context episode: a presentation chart (empty, then filled) maps the prophets into the five periods; no passage is read verbatim.

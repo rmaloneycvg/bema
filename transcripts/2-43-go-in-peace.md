@@ -2,6 +2,8 @@
 
 BEMA 43 · Session 2
 
+Study guide: [2-43-go-in-peace.md](../study-guides/2-43-go-in-peace.md)
+
 ## Speakers
 
 - Marty Solomon (host)

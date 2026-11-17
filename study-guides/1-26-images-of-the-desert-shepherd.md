@@ -1,7 +1,7 @@
 # Images of the Desert - Shepherd
 
 BEMA 26 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-26-images-of-the-desert-shepherd.md`
+Source transcript: [1-26-images-of-the-desert-shepherd.md](../transcripts/1-26-images-of-the-desert-shepherd.md)
 Book: Numbers (the desert / wilderness; read passage: Psalm 23)
 Co-host: Brent Billings · Host: Marty Solomon · Guest: Elle Grover Fricks (BEMA teaching team; Hebrew / ancient Near East)
 
@@ -106,6 +106,12 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **The Christmas shepherds of Bethlehem.** Used twice — to date the field-grazing season and to reconsider whether the shepherds were male or female. [Luke 2 (NIV)](https://www.biblegateway.com/passage/?search=Luke%202&version=NIV)
 - **Forward pointer: strength in the desert.** Marty flags the "goat = strength" insight as a theme that "is going to come up more than a couple times in our images of the desert." (Forward pointer to the coming desert episodes.)
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Psalms 23:1** — [Ein Yaakov (Glick Edition), Pesakhim 10:13](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Pesakhim_10%3A13?lang=bi): Some sages said Psalm 23, "The LORD is my shepherd," should be recited before the fourth cup of the Passover seder. The shepherd psalm becomes part of telling the Exodus, God leading his flock through the wilderness.
+
 ## Discussion Questions
 
 1. Marty rereads Psalm 23 as a psalm of "just enough" rather than abundance. Where in your life have you confused God's provision with American-style comfort — and how would "just enough" change the way you pray or wait?
@@ -117,7 +123,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `~/workspace/bema/transcripts/1-26-images-of-the-desert-shepherd.md`
+- Transcript: [1-26-images-of-the-desert-shepherd.md](../transcripts/1-26-images-of-the-desert-shepherd.md)
 - [Psalm 23 (NIV)](https://www.biblegateway.com/passage/?search=Psalm%2023&version=NIV)
 - [Numbers (NIV)](https://www.biblegateway.com/passage/?search=Numbers&version=NIV)
 - [Deuteronomy 8 (NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%208&version=NIV)

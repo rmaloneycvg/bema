@@ -242,6 +242,15 @@ flowchart TB
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Daniel 7:9** — [Shemot Rabbah 30:18](https://www.sefaria.org/Shemot_Rabbah_30%3A18?lang=bi): The thrones set up and the court seated before the Ancient of Days are read as a heavenly Sanhedrin. Israel's elders judging below are meant to mirror God's justice above, which frames Daniel 7 as a courtroom scene and not only a battle.
+- **Daniel 7:9** — [Midrash Tanchuma, Mishpatim 5:11](https://www.sefaria.org/Midrash_Tanchuma%2C_Mishpatim_5%3A11?lang=bi): "Until thrones were placed" is read as God waiting until the vineyard is ripe before treading the winepress. God delays judgment on the nations until their deeds are complete, the same patience the hosts point to in Daniel.
+- **Daniel 7:11** — [Midrash Tanchuma Buber, Chukat 27:5](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Chukat_27%3A5?lang=bi): The beast slain and given to the fire in Daniel 7:11 is identified with Rome. This is the same move Revelation makes when it reuses Daniel's beasts for the empire of John's day.
+- **Daniel 7:10** — [Pirkei DeRabbi Eliezer 4:6](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_4%3A6?lang=bi): The "river of fire" flowing from the throne is pictured as rising from the sweat of the living creatures who stand in awe before God. It ties Daniel's throne vision to Ezekiel's chariot and Isaiah's seraphim.
+
 ## Discussion Questions
 
 1. Daniel's message is "a persistent and sometimes hidden message of perseverance." Where in your own season of "exile" — a place you did not choose and cannot yet leave — is the call simply to *stand strong* rather than to escape?
@@ -254,6 +263,7 @@ flowchart TB
 
 ## Sources
 
+- Transcript: [2-62-daniel-son-of-man.md](../transcripts/2-62-daniel-son-of-man.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-62-daniel-son-of-man.md` — BEMA Podcast Episode 62, "Daniel — Son of Man," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Daniel 4:37](https://www.biblegateway.com/passage/?search=Daniel+4%3A37&version=NIV) (center of Chiasm A), [Daniel 7:13-14](https://www.biblegateway.com/passage/?search=Daniel+7%3A13-14&version=NIV) (center of the whole book), [Daniel 9:25-27](https://www.biblegateway.com/passage/?search=Daniel+9%3A25-27&version=NIV) (center of Chiasm B), read in the episode from NET and NIV; also [Daniel 1](https://www.biblegateway.com/passage/?search=Daniel+1&version=NIV) and the whole book [Daniel 1-12](https://www.biblegateway.com/passage/?search=Daniel+1-12&version=NIV); [Ezekiel](https://www.biblegateway.com/passage/?search=Ezekiel&version=NIV) and [Genesis 1](https://www.biblegateway.com/passage/?search=Genesis+1&version=NIV) (NIV links).
 - **Cited within the episode:** the two-language structure (Hebrew / Aramaic); the double chiasm (Chiasms A, B, and C) and the Genesis-preface chiasm parallel; the historicity debate over Belshazzar and the 2nd-century-BC dating argument; the Hebrew names Hananiah, Mishael, and Azariah; Jesus' use of "Son of Man" (Session 3 preview); the "double rainbow" YouTube gag.

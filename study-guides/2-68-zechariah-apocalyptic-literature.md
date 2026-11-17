@@ -208,6 +208,12 @@ Omitted — no chiasm is presented or claimed for Zechariah in this episode.
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Zechariah 9:9** — [Shir HaShirim Rabbah 1:4:7](https://www.sefaria.org/Shir_HaShirim_Rabbah_1%3A4%3A7?lang=bi): Israel is given ten words for joy, and the first, *gila*, comes from "rejoice greatly, daughter of Zion... your king comes to you, humble and riding on a donkey" (Zech 9:9). The humble king's arrival is a cause for the fullest joy.
+
 ## Discussion Questions
 
 1. Zechariah tells a weary remnant that deliverance will come on *God's* timetable, "full of a lot of waiting and a lot of perseverance and a lot of struggle." Where in your life are you being asked to stay faithful on a long, slow path rather than force a quick resolution?
@@ -221,6 +227,7 @@ Omitted — no chiasm is presented or claimed for Zechariah in this episode.
 
 ## Sources
 
+- Transcript: [2-68-zechariah-apocalyptic-literature.md](../transcripts/2-68-zechariah-apocalyptic-literature.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-68-zechariah-apocalyptic-literature.md` — BEMA Podcast Episode 68, "Zechariah — Apocalyptic Literature," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Zechariah 9:9–10](https://www.biblegateway.com/passage/?search=Zechariah+9%3A9-10&version=NIV), [Zechariah 9:10](https://www.biblegateway.com/passage/?search=Zechariah+9%3A10&version=NIV), [Zechariah](https://www.biblegateway.com/passage/?search=Zechariah&version=NIV); [Haggai](https://www.biblegateway.com/passage/?search=Haggai&version=NIV), [Ezekiel](https://www.biblegateway.com/passage/?search=Ezekiel&version=NIV), [1 Samuel 16](https://www.biblegateway.com/passage/?search=1+Samuel+16&version=NIV), [Isaiah 53](https://www.biblegateway.com/passage/?search=Isaiah+53&version=NIV), [Micah 5](https://www.biblegateway.com/passage/?search=Micah+5&version=NIV), [Isaiah](https://www.biblegateway.com/passage/?search=Isaiah&version=NIV), [Jeremiah](https://www.biblegateway.com/passage/?search=Jeremiah&version=NIV), [Revelation](https://www.biblegateway.com/passage/?search=Revelation&version=NIV) (NIV links; the transcript prints Zechariah 9:9–10 in NET and Brent reads it in NIV).
 - **Cited within the episode:** the definition of apocalyptic literature carried over from the Ezekiel episode; the recurring humble-king theme (David, the suffering servant of 3 Isaiah, Micah's Bethlehem Ephrathah); the Zechariah→Revelation image catalog (myrtle trees/lampstands, horns/trumpets, measuring line/rod, clean garments/white robes, scrolls, woman in a basket/on a beast, four horses and chariots); Marty Solomon & Brent Billings, hosts.

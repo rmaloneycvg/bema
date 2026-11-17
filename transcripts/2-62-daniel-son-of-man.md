@@ -2,6 +2,8 @@
 
 BEMA 62 · Session 2
 
+Study guide: [2-62-daniel-son-of-man.md](../study-guides/2-62-daniel-son-of-man.md)
+
 ## Speakers
 
 - Brent Billings

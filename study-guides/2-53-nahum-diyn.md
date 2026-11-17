@@ -1,7 +1,7 @@
 # Nahum — Diyn (The Other Side of the Mishpat Coin)
 
 BEMA 53 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-53-nahum-diyn.md`
+Source transcript: [2-53-nahum-diyn.md](../transcripts/2-53-nahum-diyn.md)
 Book: Nahum (with Exodus 34:6-7 as the controlling cross-reference)
 Hosts: Brent Billings (co-host) · Marty Solomon
 
@@ -96,7 +96,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## References & Resources (named in the episode, not web-fetched)
 
-- **Jonah** (previous episode, BEMA 52) — the paired prophet; God's patience and *potential* toward Assyria, the other side of the coin from Nahum's *diyn*.
+- **Jonah** (previous episode, [BEMA 52](./2-52-jonah-potential.md)) — the paired prophet; God's patience and *potential* toward Assyria, the other side of the coin from Nahum's *diyn*.
 - **Exodus 34:6-7** — the source of the 1000:3 ratio: loyal love to a thousand generations, sin repaid to the third generation.
 - **Joshua** — the earlier Session 2 conversation that framed God's commitment to protect the people he loves and to confront oppression: *"We definitely talk about that in our first conversation about Joshua."*
 - **Isaiah / 2 Kings — Hezekiah & Sennacherib** — Hezekiah's reforms stay God's hand so Judah survives Assyria while the northern kingdom falls.
@@ -117,6 +117,14 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **The images review.** Plumb line (Amos), garden (Hosea), judge (Micah), vineyard (1 Isaiah), potential (Jonah) — gathered and extended with *diyn* (Nahum).
 - **Foreshadowing — the ongoing restoration project.** *"I've got to put the world back together"* / *"you'll be restored"* points past judgment to the story's continuing arc of God refusing to quit on his people.
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Nahum 1:5** — [Pirkei DeRabbi Eliezer 41:12](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_41%3A12?lang=bi): At the first commandment "the heavens and earth trembled... the mountains moved" (cf. Nah 1:5). Creation shakes at God's voice. Nahum's quaking mountains are the same God who spoke at Sinai, now speaking judgment.
+- **Nahum 1:6** — [Otzar Midrashim, The Garden of Eden; Gehinnom, The Book of Gehinnom 3](https://www.sefaria.org/Otzar_Midrashim%2C_The_Garden_of_Eden%3B_Gehinnom%2C_The_Book_of_Gehinnom_3?lang=bi): "Who can stand before his indignation?" (Nah 1:6) opens a sermon on judgment. The rabbis take Nahum's question seriously as a statement that God's justice is real and will come.
+- **Nahum 1:2** — [Learning to Read Midrash, Chapter 6; Mashal as Dialectic; Questioning God About the Akeda 149](https://www.sefaria.org/Learning_to_Read_Midrash%2C_Chapter_6%3B_Mashal_as_Dialectic%3B_Questioning_God_About_the_Akeda_149?lang=bi): A modern study of midrash cites "the LORD is a jealous and avenging God" (Nah 1:2) in a section on rabbis questioning God. It is a guide to how the tradition wrestles with God's wrath instead of explaining it away.
+
 ## Discussion Questions
 
 1. Marty says we must *"hold Jonah in one hand and Nahum in the other."* Which hand do you naturally grip tighter — the patient God or the God who finally acts — and what does that reveal about your picture of God?
@@ -129,7 +137,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `2-53-nahum-diyn.md`
+- Transcript: [2-53-nahum-diyn.md](../transcripts/2-53-nahum-diyn.md)
 - [Nahum 1 (full chapter, NIV)](https://www.biblegateway.com/passage/?search=Nahum%201&version=NIV)
 - [Nahum 1:1-6 — a jealous and avenging God (NIV)](https://www.biblegateway.com/passage/?search=Nahum%201%3A1-6&version=NIV)
 - [Nahum 1:7-9 — a refuge in trouble; the end of Nineveh (NIV)](https://www.biblegateway.com/passage/?search=Nahum%201%3A7-9&version=NIV)
@@ -138,4 +146,4 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - [Nahum 3:1-4 — the city of blood (NIV)](https://www.biblegateway.com/passage/?search=Nahum%203%3A1-4&version=NIV)
 - [Nahum 3:5-7 — "I am against you"; shame and spectacle (NIV)](https://www.biblegateway.com/passage/?search=Nahum%203%3A5-7&version=NIV)
 - [Exodus 34:6-7 — the LORD's self-revelation (the 1000:3 ratio) (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2034%3A6-7&version=NIV)
-- Referenced resources named in the episode (not web-fetched): Jonah (previous episode, BEMA 52); Marty Solomon & Reed Dent, *The Gospel of Being Human* (Moses chapter on the 1000:3 ratio; Jonah chapter by Reed); Abraham Joshua Heschel on the *pathos* of the prophet; the Joshua and Isaiah/Hezekiah conversations earlier in Session 2.
+- Referenced resources named in the episode (not web-fetched): Jonah (previous episode, [BEMA 52](./2-52-jonah-potential.md)); Marty Solomon & Reed Dent, *The Gospel of Being Human* (Moses chapter on the 1000:3 ratio; Jonah chapter by Reed); Abraham Joshua Heschel on the *pathos* of the prophet; the Joshua and Isaiah/Hezekiah conversations earlier in Session 2.

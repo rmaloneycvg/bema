@@ -2,6 +2,8 @@
 
 BEMA 49 · Session 2
 
+Study guide: [2-49-hosea-garden.md](../study-guides/2-49-hosea-garden.md)
+
 ## Speakers
 
 - Brent Billings

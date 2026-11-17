@@ -2,6 +2,8 @@
 
 BEMA 91 · Session 3
 
+Study guide: [3-91-tavilah-tshuvah.md](../study-guides/3-91-tavilah-tshuvah.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -290,6 +292,6 @@ Matthew
 - Matthew 3:1-12 (John the Baptist: "Repent, for the kingdom of heaven has come near"; "you brood of vipers... produce fruit in keeping with repentance"; the ax at the root, the winnowing fork, baptism with Spirit and fire)
 - 2 Kings 1:5-8 (Elijah's hairy garment and leather belt) — the costume John wears
 - Isaiah 40:3 ("a voice calling in the wilderness") — the Essene (and John) text
-- David Stern, *The Complete Jewish Bible* and *The Jewish New Testament Commentary* ("John the Immerser")
+- David Stern, *The Complete Jewish Bible* and *The Jewish New Testament Commentary* ("John the Immerser") — Buy: *The Complete Jewish Bible* ([Amazon](https://www.amazon.com/s?k=The+Complete+Jewish+Bible+David+Stern&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Complete+Jewish+Bible+David+Stern)); *Jewish New Testament Commentary* ([Amazon](https://www.amazon.com/s?k=Jewish+New+Testament+Commentary+David+Stern&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Jewish+New+Testament+Commentary+David+Stern))
 - Elijah's lesson (fire and zeal have a place, but don't transform the human heart) — the open question of whether John has his theology (Messiah bringing judgment) fully right, to be revisited when Jesus corrects his rabbi
 - Zephaniah (the word *t'shuvah*); the flood and Sodom (water and fire as judgment); Qumran/the Essenes

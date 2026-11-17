@@ -2,6 +2,8 @@
 
 BEMA 130 · Session 3
 
+Study guide: [3-130-the-plot-to-kill-jesus.md](../study-guides/3-130-the-plot-to-kill-jesus.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -271,5 +273,5 @@ Matthew; John (a thematic study of the characters behind Jesus's execution)
 - Matthew 27:19 (Pilate's wife's dream warning)
 - John 19:12–16 ("no friend of Caesar"; "we have no king but Caesar"; Pilate hands Jesus over)
 - BEMA Episode 76 (the Sadducees / the chief priests)
-- *The Last Week* by Borg and Crossan (first-century Roman context)
+- *The Last Week* by Borg and Crossan (first-century Roman context) — Buy: *The Last Week* ([Amazon](https://www.amazon.com/s?k=The+Last+Week+Marcus+Borg+John+Dominic+Crossan&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Last+Week+Marcus+Borg+John+Dominic+Crossan))
 - Josephus (the two Sanhedrins)

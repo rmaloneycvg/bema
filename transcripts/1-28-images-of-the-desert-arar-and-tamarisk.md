@@ -2,6 +2,8 @@
 
 BEMA 28 · Session 1
 
+Study guide: [1-28-images-of-the-desert-arar-and-tamarisk.md](../study-guides/1-28-images-of-the-desert-arar-and-tamarisk.md)
+
 ## Speakers
 
 - Marty Solomon

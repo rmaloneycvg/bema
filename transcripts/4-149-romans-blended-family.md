@@ -2,6 +2,8 @@
 
 BEMA 149 · Session 4
 
+Study guide: [4-149-romans-blended-family.md](../study-guides/4-149-romans-blended-family.md)
+
 ## Speakers
 
 - Marty Solomon

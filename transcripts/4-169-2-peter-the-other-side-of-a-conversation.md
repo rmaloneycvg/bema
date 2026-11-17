@@ -2,6 +2,8 @@
 
 BEMA 169 · Session 4
 
+Study guide: [4-169-2-peter-the-other-side-of-a-conversation.md](../study-guides/4-169-2-peter-the-other-side-of-a-conversation.md)
+
 ## Speakers
 
 - Marty Solomon

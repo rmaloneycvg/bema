@@ -114,7 +114,7 @@ Each tension: the surfaced problem, a classification tag, the cited quote, a ver
 
 - **Callback — the entire Session 1 meta-narrative.** The episode's opening review walks the whole arc: Preface (Gen 1–11) → Introduction (Gen 12–50) → Tale of Two Kingdoms (Exodus/Sinai/Leviticus/Numbers/Deuteronomy) → Joshua → Judges → Ruth. Marty: *"we're gonna review real quick. First of all, we have Genesis."*
 - **Callback — the previous episode's David and Goliath.** Used as the proof that Samuel/Kings is prophetic: *"the story of David Goliath happened and it tells me the history, but it tells me the story in such a way that I'm provoked."*
-- **Callback — the redemption cycle (BEMA 36).** The Judges cycle is named rather than re-taught: *"We prefer to call it the redemption cycle... God's redemption is always better than our sin is bad."*
+- **Callback — the redemption cycle ([BEMA 36](./2-36-the-redemption-cycle.md)).** The Judges cycle is named rather than re-taught: *"We prefer to call it the redemption cycle... God's redemption is always better than our sin is bad."*
 - **Foreshadowing — the historical/dating debates deferred.** *"There's lots of debates... about history, literature, when this stuff was written... And we're not going to get into that. We'll kind of get into it later in the podcast... Even by the time we get out of Session 2, we're gonna have some fun conversations."*
 - **Foreshadowing — Chronicles' different shaping, next episode.** *"It makes some different points. We're gonna look at this in the next episode."* The whole purpose of today is to set the stage for a side-by-side comparison to come.
 - **Foreshadowing — future-telling prophets later in Session 2.** *"We'll do that later. We're going to talk about that later in Session 2"* — distinguishing today's "present-oriented" prophet from the predictive sense to be addressed.
@@ -146,6 +146,7 @@ Motifs genuinely engaged in this episode (each with a cited quote):
 
 ## Sources
 
+- Transcript: [2-40-one-story-two-sources.md](../transcripts/2-40-one-story-two-sources.md)
 - BEMA 40 transcript: *One Story, Two Sources* (Session 2), hosts Marty Solomon and Brent Billings. No passage read verbatim; the episode discusses 1–2 Samuel, 1–2 Kings, and 1–2 Chronicles, and the structure of the TaNaKh (Torah / Nevi'im / Ketuvim).
 - Passages linked above (1 Chronicles 10; 2 Kings 17:7–23; 2 Chronicles 36:22–23; 1 Samuel 9) are referenced here to anchor the tensions discussed; they were not read on-air.
 - All quotations above are drawn directly from the episode transcript (speaker-attributed).

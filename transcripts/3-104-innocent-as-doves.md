@@ -2,6 +2,8 @@
 
 BEMA 104 · Session 3
 
+Study guide: [3-104-innocent-as-doves.md](../study-guides/3-104-innocent-as-doves.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -241,7 +243,7 @@ Matthew; Micah
 ## Other Book References and Recommendations
 
 - The BibleProject (bibleproject.com) — Matthew overview video (ch. 1–13) and poster; Tim Mackie
-- *Zealot* by Reza Aslan (named but **not** recommended)
+- *Zealot* by Reza Aslan (named but **not** recommended) — Buy: *Zealot* ([Amazon](https://www.amazon.com/s?k=Zealot+Reza+Aslan&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Zealot+Reza+Aslan))
 - Micah 6:8 ("act justly, love mercy, walk humbly") — echoing Hosea 6:6 ("mercy, not sacrifice")
 - BEMA's own Micah episode (Session 2)
 - Sodom and Gomorrah (their sin as a failure of hospitality)

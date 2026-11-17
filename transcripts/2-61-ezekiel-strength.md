@@ -2,6 +2,8 @@
 
 BEMA 61 · Session 2
 
+Study guide: [2-61-ezekiel-strength.md](../study-guides/2-61-ezekiel-strength.md)
+
 ## Speakers
 
 - Brent Billings

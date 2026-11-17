@@ -2,6 +2,8 @@
 
 BEMA 66 · Session 2
 
+Study guide: [2-66-ezra-nehemiah-passionate-leadership.md](../study-guides/2-66-ezra-nehemiah-passionate-leadership.md)
+
 ## Speakers
 
 - Brent Billings

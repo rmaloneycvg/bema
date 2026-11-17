@@ -2,6 +2,8 @@
 
 BEMA 51 · Session 2
 
+Study guide: [2-51-1-isaiah-vineyard.md](../study-guides/2-51-1-isaiah-vineyard.md)
+
 ## Speakers
 
 - Brent Billings
@@ -242,6 +244,6 @@ Isaiah (1 Isaiah / Proto-Isaiah, chapters 1-11)
 - **Numbers / Exodus desert imagery** — the pillar of cloud and fire, the canopy of shelter and shade behind Isaiah 4.
 - **Deuteronomy** — the command to care for the foreigner, the orphan, and the widow, echoed in Isaiah 1:17.
 - **Leviticus** — the Jubilee and the prohibition on permanently selling family land, behind the terraced-vineyard image.
-- **Walter Brueggemann, *Out of Babylon*** — Marty's source for the multiple-voices (including a fourth voice) reading of Isaiah.
+- **Walter Brueggemann, *Out of Babylon*** — Marty's source for the multiple-voices (including a fourth voice) reading of Isaiah. — Buy: *Out of Babylon* ([Amazon](https://www.amazon.com/s?k=Out+of+Babylon+Walter+Brueggemann&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Out+of+Babylon+Walter+Brueggemann))
 - **Abraham Heschel** — the prophet experiencing the *ethos/pathos* of God.
 - Presentation photos (2008): a terraced hillside garden near Jerusalem, a watchtower and winepress, and an uncultivated hillside where a vineyard once stood — with Amish fellow travelers rebuilding a small section of broken wall.

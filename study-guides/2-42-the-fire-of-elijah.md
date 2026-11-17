@@ -1,7 +1,7 @@
 # The Fire of Elijah
 
 BEMA 42 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-42-the-fire-of-elijah.md`
+Source transcript: [2-42-the-fire-of-elijah.md](../transcripts/2-42-the-fire-of-elijah.md)
 Book: 1 Kings 17:1-9; Deuteronomy 11:16-18; 1 Kings 18:1-2; 1 Kings 18:16-46; 1 Kings 19:1-18
 Host: Marty Solomon · Co-host: Brent Billings · Guest: Reed Dent
 
@@ -136,6 +136,16 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **The complexity-of-characters discussion.** The extended both-and reflection on Saul, David, Solomon, Jeroboam, and even Jezebel/Elijah — foundational to the lens but a standalone riff before the Elijah narrative proper.
 - **The hosts' childhood relationships with the fire story.** Brent's middle-school music class; Reed's Pentecostal "we loved the fire" — framing devices rather than teaching content.
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **I Kings 18:36** — [Aggadat Bereshit 77:3](https://www.sefaria.org/Aggadat_Bereshit_77%3A3?lang=bi): "At the time of the evening offering": how did Elijah rebuild the altar, dig the trench, pour the water, slaughter the bull and pray in so short a time? The midrash says God stretched the moment for him, so the contest on Carmel happens on God's timing.
+- **I Kings 18:36** — [Aggadat Bereshit 77:2](https://www.sefaria.org/Aggadat_Bereshit_77%3A2?lang=bi): Elijah prays at the time of the offering, paired with David's "my prayer is at an acceptable time" (Ps 69:13). God set a time for everything except prayer, but some moments are especially open to it.
+- **I Kings 19:8** — [Midrash Tanchuma, Shemot 14:2](https://www.sefaria.org/Midrash_Tanchuma%2C_Shemot_14%3A2?lang=bi): Elijah walking forty days and nights to Horeb on one meal is paired with Moses at the same mountain. The rabbis see Elijah's flight to Sinai as a deliberate return to Moses's mountain to meet God where the covenant began.
+- **I Kings 19:18** — [Midrash Tanchuma Buber, Toldot 19:1](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Toldot_19%3A1?lang=bi): The "seven thousand who have not bowed to Baal" are identified with the remnant of Jacob that will be "like dew among many peoples" (Mic 5:7). God's answer to Elijah's despair is that he is not alone, and the remnant becomes a lasting hope.
+- **I Kings 18:46** — [Ein Yaakov (Glick Edition), Zevachim 12:2](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Zevachim_12%3A2?lang=bi): Even after the triumph on Carmel, Elijah "girded up his loins and ran before Ahab." Rabbi Yochanan learns from this that one should always show respect to the king. The prophet honors the office of the very king he has just opposed.
+
 ## Discussion Questions
 
 1. Reed distinguishes right-handed power (the hammer — force that gets compliance) from left-handed power (fresh bread — invitation that changes the heart). Where in your own life or leadership do you default to the hammer, and what would the "fresh bread" alternative actually look like in that exact situation?
@@ -148,7 +158,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `2-42-the-fire-of-elijah.md`
+- Transcript: [2-42-the-fire-of-elijah.md](../transcripts/2-42-the-fire-of-elijah.md)
 - [1 Kings 17:1-9 (Elijah, the drought, ravens, and the widow, NIV)](https://www.biblegateway.com/passage/?search=1%20Kings%2017%3A1-9&version=NIV)
 - [1 Kings 17:1-8 (did God tell Elijah to declare the drought?, NIV)](https://www.biblegateway.com/passage/?search=1%20Kings%2017%3A1-8&version=NIV)
 - [1 Kings 17:4-9 (fed by ravens and the widow, NIV)](https://www.biblegateway.com/passage/?search=1%20Kings%2017%3A4-9&version=NIV)

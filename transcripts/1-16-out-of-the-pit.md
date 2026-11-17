@@ -2,6 +2,8 @@
 
 BEMA 16 · Session 1
 
+Study guide: [1-16-out-of-the-pit.md](../study-guides/1-16-out-of-the-pit.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -228,7 +230,7 @@ Genesis
 ## Other Book References and Recommendations
 
 - **Rabbi David Fohrman** — the "Goats and Coats" teaching (TorahAnytime / Hoffberger Institute / Aleph Beta) on the repeated template (gifts → dream/"listen to me" → stripped of coat → thrown into a pit) across the Joseph, Potiphar, and Pharaoh stories; and the theme that **Judah**, not Joseph, is the hero of the Joseph story.
-- **_Genesis: A Parsha Companion_** by Rabbi David Fohrman — recommended, including the reading of Rebekah defending who Jacob truly is.
+- **_Genesis: A Parsha Companion_** by Rabbi David Fohrman — recommended, including the reading of Rebekah defending who Jacob truly is. — Buy: *Genesis: A Parsha Companion* ([Amazon](https://www.amazon.com/s?k=Genesis%3A+A+Parsha+Companion+David+Fohrman&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Genesis%3A+A+Parsha+Companion+David+Fohrman))
 - **Rabbi Akiva** — the *akhu*/*akh* (reeds/brothers) wordplay.
 - **Jonathan & David; Mordecai & Esther** — Fohrman's examples of Benjaminites later laying down their lives for the line of Judah, mirroring Judah's offer for Benjamin.
 - The hosts flag a Session 2 episode devoted to what forgiveness is and is not.

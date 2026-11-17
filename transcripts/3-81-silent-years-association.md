@@ -2,6 +2,8 @@
 
 BEMA 81 · Session 3
 
+Study guide: [3-81-silent-years-association.md](../study-guides/3-81-silent-years-association.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -253,6 +255,6 @@ This reflection episode revisits the five responses to Hellenism rather than int
 
 - Galatians 4:4 ("when the set time / fullness of time had fully come, God sent his Son") read across the NIV, ESV, Amplified, The Message, and Complete Jewish Bible — the "perfect timing" of the incarnation, set up by the cultural moment of Hellenism
 - Hebrews 13:17 ("have confidence in your leaders and submit to their authority") — affirming God-ordained spiritual leadership alongside the priesthood of all believers
-- Brené Brown, *Rising Strong* (the premise that everyone is doing their best — an invitation to compassion, the one piece the Pharisees lacked)
+- Brené Brown, *Rising Strong* (the premise that everyone is doing their best — an invitation to compassion, the one piece the Pharisees lacked) — Buy: *Rising Strong* ([Amazon](https://www.amazon.com/s?k=Rising+Strong+Brene+Brown&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Rising+Strong+Brene+Brown))
 - Frank Sinatra, "My Way" — the anthem of Hellenism
 - The hosts' recurring diagnosis: American evangelicalism as "spiritually Pharisee, culturally Herodian" — the worst of both

@@ -2,6 +2,8 @@
 
 BEMA 21 · Session 1
 
+Study guide: [1-21-with-all-your-soul-very.md](../study-guides/1-21-with-all-your-soul-very.md)
+
 ## Speakers
 
 - Marty Solomon

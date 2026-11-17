@@ -2,6 +2,8 @@
 
 BEMA 44 · Session 2
 
+Study guide: [2-44-our-harps-in-the-trees.md](../study-guides/2-44-our-harps-in-the-trees.md)
+
 ## Speakers
 
 - Brent Billings (co-host)
@@ -292,10 +294,10 @@ Psalms (overview): 104:1-5; 19:7-8; 136:1; 13:1; 22:1-2; 88:13-18; 137:1-9; 30:2
 
 ## Other Book References and Recommendations
 
-- *The Message of the Psalms* by **Walter Brueggemann** — the primary source (the orientation / disorientation / new-orientation framework); Brueggemann will loom large in the prophets.
-- *Answering God* by **Eugene Peterson** — prayer through the Psalms.
-- *The Art of Biblical Poetry* by **Robert Alter**.
-- *Praying the Psalms* by **Thomas Merton** (“for my mystic friends”).
+- *The Message of the Psalms* by **Walter Brueggemann** — the primary source (the orientation / disorientation / new-orientation framework); Brueggemann will loom large in the prophets. — Buy: *The Message of the Psalms* ([Amazon](https://www.amazon.com/s?k=The+Message+of+the+Psalms+Walter+Brueggemann&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Message+of+the+Psalms+Walter+Brueggemann))
+- *Answering God* by **Eugene Peterson** — prayer through the Psalms. — Buy: *Answering God* ([Amazon](https://www.amazon.com/s?k=Answering+God+Eugene+Peterson&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Answering+God+Eugene+Peterson))
+- *The Art of Biblical Poetry* by **Robert Alter**. — Buy: *The Art of Biblical Poetry* ([Amazon](https://www.amazon.com/s?k=The+Art+of+Biblical+Poetry+Robert+Alter&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Art+of+Biblical+Poetry+Robert+Alter))
+- *Praying the Psalms* by **Thomas Merton** (“for my mystic friends”). — Buy: *Praying the Psalms* ([Amazon](https://www.amazon.com/s?k=Praying+the+Psalms+Thomas+Merton&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Praying+the+Psalms+Thomas+Merton))
 - An older genre-classification **chart** of the Psalms (linked again from the original episode).
 - **Michael Heiser** and **Psalm 82** — noted as an example of drawing (carefully) theological insight from a psalm.
 - **The BibleProject** — on the five-book structure of the Psalter.

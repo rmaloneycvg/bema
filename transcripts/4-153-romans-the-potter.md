@@ -2,6 +2,8 @@
 
 BEMA 153 · Session 4
 
+Study guide: [4-153-romans-the-potter.md](../study-guides/4-153-romans-the-potter.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -276,7 +278,7 @@ Romans 8:28-30; Romans 9:1-33; Romans 10:1-21; Romans 11:1-36
 
 ## Other Book References and Recommendations
 
-- **Ray Vander Laan**, *That the World May Know*, **Volume 6: In the Dust of the Rabbi**, lesson “The Very Words of God” — features the oracle at **Didyma** (Turkey); recommended for understanding first-century “predestination.”
+- **Ray Vander Laan**, *That the World May Know*, **Volume 6: In the Dust of the Rabbi**, lesson “The Very Words of God” — features the oracle at **Didyma** (Turkey); recommended for understanding first-century “predestination.” — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
 - **Calvinism vs. Arminianism / five-point hyper-Calvinism** — the Western debate Marty says reads questions into Romans the text isn't asking (“ask questions the Bible isn't asking, you get the wrong answers”).
 - **Replacement theology (supersessionism)** — explicitly rejected as “garbage theology”; the olive-tree metaphor and the *houtōs* translation both refute it.
 - Heavy Old Testament sourcing (“the case for knowing your Old Testament”): **Hosea 2:23 / 1:10**, **Isaiah 10:22-23**, **Isaiah 1:9**, **Isaiah 8:14 / 28:16** (stone), **Deuteronomy 30** (“the word is near you”), **Isaiah 52:7** (“beautiful feet”), **Isaiah 53:1**, **Psalm 19:4**, **Deuteronomy 32:21**, **Isaiah 65:1-2**, **1 Kings 19 / Elijah's 7,000**, **Deuteronomy 29**, **Isaiah 29:10**, **Psalm 69:22-23**, **Isaiah 59:20-21**.

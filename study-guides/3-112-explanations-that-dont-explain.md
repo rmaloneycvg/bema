@@ -168,7 +168,7 @@ For the Session 3 arc — the king/Messiah embodying Israel's story — this epi
 
 ## Sources
 
-- Transcript: BEMA 112, "Explanations That Don't Explain" (Marty Solomon & Brent Billings), Session 3.
+- Transcript: [3-112-explanations-that-dont-explain.md](../transcripts/3-112-explanations-that-dont-explain.md) — BEMA 112, "Explanations That Don't Explain" (Marty Solomon & Brent Billings), Session 3.
 - Scripture read in-episode: Matthew 13:24–30, 36–43; Genesis 3:15; Judges 12:5–6.
 - Verse links: BibleGateway (NIV).
 - Tools/resources named in-episode: The Orthodox Jewish Bible; BibleGateway.com; YouVersion Bible app; books of Daniel, Jeremiah, Ezekiel, Judges.

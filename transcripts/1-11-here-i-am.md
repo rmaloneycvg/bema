@@ -2,6 +2,8 @@
 
 BEMA 11 · Session 1
 
+Study guide: [1-11-here-i-am.md](../study-guides/1-11-here-i-am.md)
+
 ## Speakers
 
 - Brent Billings (co-host)

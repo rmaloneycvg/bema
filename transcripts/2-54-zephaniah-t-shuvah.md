@@ -2,6 +2,8 @@
 
 BEMA 54 · Session 2
 
+Study guide: [2-54-zephaniah-t-shuvah.md](../study-guides/2-54-zephaniah-t-shuvah.md)
+
 ## Speakers
 
 - Brent Billings

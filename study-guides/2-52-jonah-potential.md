@@ -1,7 +1,7 @@
 # Jonah — Potential (Patient Compassion)
 
 BEMA 52 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-52-jonah-potential.md`
+Source transcript: [2-52-jonah-potential.md](../transcripts/2-52-jonah-potential.md)
 Book: Jonah (with Exodus 34:6-7 as the controlling cross-reference)
 Hosts: Brent Billings (co-host) · Reed Dent (guest teacher)
 
@@ -119,6 +119,15 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **Foreshadowing — Nahum** — flagged as the next conversation, in dialogue with Jonah on Nineveh.
 - **Foreshadowing — the cross (Session 3)** — Brent reads Jesus's "they don't know what they're doing" back onto Nineveh's "right hand from their left."
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Jonah 1:3** — [Pirkei DeRabbi Eliezer 10:2](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_10%3A2?lang=bi): Jonah paid his whole fare in advance, "in the joy of his heart," because he believed he had escaped God. The midrash pictures how eager he was to run from his calling.
+- **Jonah 1:7** — [Pirkei DeRabbi Eliezer 10:5](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_10%3A5?lang=bi): The pagan sailors would not throw Jonah overboard. They cast lots, threw their cargo into the sea and tried to row back. The outsiders show more mercy than the prophet, which is the point of the story.
+- **Jonah 3:1** — [Mekhilta DeRabbi Yishmael, Tractate Pischa 1:18](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Pischa_1%3A18?lang=bi): Jonah "sought the honor of the son but not the honor of the Father": he fled to protect Israel's reputation. God speaks to him "a second time" but not a third. The midrash names the motive behind Jonah's flight.
+- **Jonah 3:1** — [Ein Yaakov (Glick Edition), Yevamot 11:1](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Yevamot_11%3A1?lang=bi): "A second time": the rabbis notice Jonah prophesied before (2 Kings 14:25, Israel's borders restored under Jeroboam II). Jonah had already delivered good news to Israel, which helps explain his anger when God shows mercy to Nineveh.
+
 ## Discussion Questions
 
 1. Reed says the real scandal of Jonah is "that God can be forgiving of our worst enemies." Who is the "Nineveh" you would most struggle to see receive mercy — and what does your reaction reveal?
@@ -131,7 +140,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `2-52-jonah-potential.md`
+- Transcript: [2-52-jonah-potential.md](../transcripts/2-52-jonah-potential.md)
 - [Jonah 1 (full chapter, NIV)](https://www.biblegateway.com/passage/?search=Jonah%201&version=NIV)
 - [Jonah 1:1-4 — the refused call (NIV)](https://www.biblegateway.com/passage/?search=Jonah%201%3A1-4&version=NIV)
 - [Jonah 1:5-6 — the sleeping prophet and the captain (NIV)](https://www.biblegateway.com/passage/?search=Jonah%201%3A5-6&version=NIV)

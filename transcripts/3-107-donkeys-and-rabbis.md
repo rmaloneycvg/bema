@@ -2,6 +2,8 @@
 
 BEMA 107 · Session 3
 
+Study guide: [3-107-donkeys-and-rabbis.md](../study-guides/3-107-donkeys-and-rabbis.md)
+
 ## Speakers
 
 - Marty Solomon

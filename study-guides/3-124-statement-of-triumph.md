@@ -194,6 +194,13 @@ Surface problems the episode raises, each with a classification tag, a cited quo
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Zechariah 9:9** — [Pirkei DeRabbi Eliezer 31:4](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_31%3A4?lang=bi): The donkey Abraham saddled for Moriah is the same one Moses rode to Egypt and the one the son of David will ride: "humble and riding on a donkey" (Zech 9:9). The Triumphal Entry is read through one thread from the Akedah to the Messiah.
+- **Zechariah 9:9** — [Shir HaShirim Rabbah 1:4:7](https://www.sefaria.org/Shir_HaShirim_Rabbah_1%3A4%3A7?lang=bi): Of the ten words for joy given to Israel, the first comes from "rejoice greatly, daughter of Zion! Your king comes to you" (Zech 9:9). The humble king's arrival calls for the fullest joy, the mood of Palm Sunday.
+
 ## Discussion Questions
 
 1. Marty argues the triumphal entry is a political maneuver — a counter-procession to Pilate's. If Pilate enters from the west with power and Jesus from the east with shalom, where do you find yourself standing on a given day, and why? *(Marty: "I think far too much of our American culture has us standing at the west side of Jerusalem, not the east.")*
@@ -206,6 +213,6 @@ Surface problems the episode raises, each with a classification tag, a cited quo
 
 ## Sources
 
-- Transcript: *BEMA 124 — Statement of Triumph* (Marty Solomon, Brent Billings).
+- Transcript: [3-124-statement-of-triumph.md](../transcripts/3-124-statement-of-triumph.md) — *BEMA 124 — Statement of Triumph* (Marty Solomon, Brent Billings).
 - Scripture quotations as read on-air (NET in the transcript's printed passages; NIV in the hosts' live reading).
 - All claims, terminology, illustrations, callbacks, and tensions above are drawn directly from the episode transcript and cited by speaker and quote. Verse links point to Bible Gateway (NIV).

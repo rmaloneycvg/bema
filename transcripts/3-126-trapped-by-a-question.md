@@ -2,6 +2,8 @@
 
 BEMA 126 · Session 3
 
+Study guide: [3-126-trapped-by-a-question.md](../study-guides/3-126-trapped-by-a-question.md)
+
 ## Speakers
 
 - Marty Solomon

@@ -1,7 +1,7 @@
 # Images of the Desert — Ar'ar and Tamarisk
 
 BEMA 28 · Session 1
-Source transcript: `transcripts/1-28-images-of-the-desert-arar-and-tamarisk.md`
+Source transcript: [1-28-images-of-the-desert-arar-and-tamarisk.md](../transcripts/1-28-images-of-the-desert-arar-and-tamarisk.md)
 
 > **Session 1 arc — partnership.** Session 1 traces God forming a people to partner with him. This episode sits in the "honeymoon in the desert" stretch: Sinai was the wedding, the tabernacle the honeymoon suite, and the wilderness is where the bride learns to *yada* (know) her husband. The desert trees are lessons the bride learns about trusting God rather than flesh, and about partnering with God's enduring purposes across generations.
 
@@ -103,6 +103,6 @@ No chiasm is present. The episode's structure is a set of **paired desert images
 
 ## Sources
 
-- Transcript: `transcripts/1-28-images-of-the-desert-arar-and-tamarisk.md` (BEMA 28, Session 1) — speakers Marty Solomon, Brent Billings, Elle Grover Fricks. All lessons, lenses, tensions, terminology, illustrations, references, and callbacks above are drawn from and cited to this transcript.
+- Transcript: [1-28-images-of-the-desert-arar-and-tamarisk.md](../transcripts/1-28-images-of-the-desert-arar-and-tamarisk.md) (BEMA 28, Session 1) — speakers Marty Solomon, Brent Billings, Elle Grover Fricks. All lessons, lenses, tensions, terminology, illustrations, references, and callbacks above are drawn from and cited to this transcript.
 - Scripture quoted/linked in NIV via Bible Gateway: Jeremiah 17:5-8; Genesis 21:32-34; Matthew 23.
 - Named scholarship/sources cited in-episode: Noga (Nogah) Hareuveni (biblical botanist; Neot Kedumim); an Akkadian tamarisk-and-date-palm dialogue poem (c. 18th c. BC); BEMA episode page bemadiscipleship.com/28.

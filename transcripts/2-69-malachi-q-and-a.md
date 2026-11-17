@@ -2,6 +2,8 @@
 
 BEMA 69 · Session 2
 
+Study guide: [2-69-malachi-q-and-a.md](../study-guides/2-69-malachi-q-and-a.md)
+
 ## Speakers
 
 - Brent Billings
@@ -138,7 +140,7 @@ Malachi
 
 ## Other Book References and Recommendations
 
-- **Walter Brueggemann, *Out of Babylon*** — Persia's rule as longer/wider/deeper and more subtle than Babylon's.
+- **Walter Brueggemann, *Out of Babylon*** — Persia's rule as longer/wider/deeper and more subtle than Babylon's. — Buy: *Out of Babylon* ([Amazon](https://www.amazon.com/s?k=Out+of+Babylon+Walter+Brueggemann&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Out+of+Babylon+Walter+Brueggemann))
 - **Rabbi David Fohrman** — the parashah teaching on hope and nostalgia: "Do we imagine new tomorrows, or lie to ourselves about a better past?"
 - **Hosea** — the marriage/unfaithfulness imagery behind Malachi 2:13-14.
 - **Leviticus (Nadab and Abihu / common fire)** — the parallel to offering blemished, apathetic sacrifices.

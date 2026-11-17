@@ -2,6 +2,8 @@
 
 BEMA 26 · Session 1
 
+Study guide: [1-26-images-of-the-desert-shepherd.md](../study-guides/1-26-images-of-the-desert-shepherd.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -194,9 +196,9 @@ Numbers (the desert / wilderness)
 
 ## Other Book References and Recommendations
 
-- Bruce Feiler, *Walking the Bible* ("Because the place is demanding, it builds character...")
-- Kenneth Bailey, *The Good Shepherd*
-- Ray Vander Laan (RVL), *That the World May Know*, Vol. 12 — "Walking with God in the Desert"
+- Bruce Feiler, *Walking the Bible* ("Because the place is demanding, it builds character...") — Buy: *Walking the Bible* ([Amazon](https://www.amazon.com/s?k=Walking+the+Bible+Bruce+Feiler&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Walking+the+Bible+Bruce+Feiler))
+- Kenneth Bailey, *The Good Shepherd* — Buy: *The Good Shepherd* ([Amazon](https://www.amazon.com/s?k=The+Good+Shepherd+Kenneth+Bailey&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Good+Shepherd+Kenneth+Bailey))
+- Ray Vander Laan (RVL), *That the World May Know*, Vol. 12 — "Walking with God in the Desert" — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
 - Deuteronomy 8 ("man does not live by bread alone, but on every word that comes from the mouth of God")
 - The parable of the sheep and the goats
 - Shepherd imagery across Scripture: David, Jacob and Moses at the well, the shepherds of Bethlehem; the early-church image of the young shepherd carrying a sheep

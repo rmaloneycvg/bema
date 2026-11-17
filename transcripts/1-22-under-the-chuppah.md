@@ -2,6 +2,8 @@
 
 BEMA 22 · Session 1
 
+Study guide: [1-22-under-the-chuppah.md](../study-guides/1-22-under-the-chuppah.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -234,9 +236,9 @@ Exodus
 
 - Zondervan Archaeological Study Bible (1984 NIV)
 - NIV Cultural Backgrounds Study Bible
-- *Ancient Israel: Its Life and Institutions* (Roland de Vaux) — referenced, not recommended
-- *Families in Ancient Israel*, ed. Leo Perdue — referenced, not recommended
-- *Jerusalem in the Time of Jesus* by Joachim Jeremias — referenced, not recommended
+- *Ancient Israel: Its Life and Institutions* (Roland de Vaux) — referenced, not recommended — Buy: *Ancient Israel: Its Life and Institutions* ([Amazon](https://www.amazon.com/s?k=Ancient+Israel%3A+Its+Life+and+Institutions+Roland+de+Vaux&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Ancient+Israel%3A+Its+Life+and+Institutions+Roland+de+Vaux))
+- *Families in Ancient Israel*, ed. Leo Perdue — referenced, not recommended — Buy: *Families in Ancient Israel* ([Amazon](https://www.amazon.com/s?k=Families+in+Ancient+Israel+Leo+Perdue&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Families+in+Ancient+Israel+Leo+Perdue))
+- *Jerusalem in the Time of Jesus* by Joachim Jeremias — referenced, not recommended — Buy: *Jerusalem in the Time of Jesus* ([Amazon](https://www.amazon.com/s?k=Jerusalem+in+the+Time+of+Jesus+Joachim+Jeremias&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Jerusalem+in+the+Time+of+Jesus+Joachim+Jeremias))
 - *The Nativity Story* (film) — discussed further in BEMA Episode 310
 - John 14 ("my Father's house has many rooms... I go to prepare a place for you")
 - Mark 13 / Mark 14 and Matthew (the day/hour no one knows; the cup of the new covenant)

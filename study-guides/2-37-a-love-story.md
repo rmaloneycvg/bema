@@ -1,7 +1,7 @@
 # A Love Story
 
 BEMA 37 · Session 2
-Source transcript: `~/workspace/bema/transcripts/2-37-a-love-story.md`
+Source transcript: [2-37-a-love-story.md](../transcripts/2-37-a-love-story.md)
 Book: Ruth 1–4 (the whole scroll). Guest Elle Grover Fricks reads from her own translation (transliterating/translating every Hebrew name); the NET is given in the transcript for reference.
 Co-host: Brent Billings · Guest co-host: Elle Grover Fricks · (Marty Solomon does **not** appear in this episode)
 Core question leaned on throughout: *What do you do when the story doesn't go the way it's supposed to?* — a Moabite outsider from a lineage of shame learns to "flourish in the midst of trauma."
@@ -39,7 +39,7 @@ Core question leaned on throughout: *What do you do when the story doesn't go th
 - **The outsider drawn in / blessing to the nations (callback to Avraham, Genesis 12).** Boaz names Ruth in Avraham's own call-language — *"you left your father, your mother, the land of your birth... that sounds like my people to me."* The Moabitess becomes true family of Avraham.
 - **Chesed / covenant loyalty.** The whole book is lived loyalty — Ruth to Na'ami, Boaz to the dead, God to the family — crowned by Na'ami's confession that God "has not abandoned his compassion."
 - **A legacy of shame redeemed (Moav → the Messianic line).** *Moav* = "from father," the memory of Lot's incest (Genesis 19); yet the woman "carrying that family story... of shame" ends as great-grandmother of King David and an ancestor of Jesus.
-- **"Trust the story" (Session 1, Episode 1).** Elle's repeated counsel to cling, ignore the discouraging voices, and refuse autopilot is trusting-the-story applied to personal trauma: the ending isn't yet in view, so hold on.
+- **"Trust the story" (Session 1, [Episode 1](./1-01-trust-the-story.md)).** Elle's repeated counsel to cling, ignore the discouraging voices, and refuse autopilot is trusting-the-story applied to personal trauma: the ending isn't yet in view, so hold on.
 - **The Shema / "love your neighbor."** Elle's closing "frosting": *Rut* means "neighbor," and "neighbor love... is part of the Jesus Shema, part of what we're called to."
 - **Refuge "under the wings" of God.** Boaz blesses Ruth as one "under whose wings you have come for refuge" (2:12), later echoed when she asks him to "spread your wing over me" (3:9) — human covenant mirroring divine shelter.
 - **Fruitfulness vs. barrenness.** A family "of the tribe of Ephrathah... fruitful" meets famine, disease, weakness, and death — the subverted-fruit motif the series keeps pulling on — until God "enabled her to conceive" and the line continues.
@@ -127,6 +127,16 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **Translating names like *Ya'akov* over Jacob (Season 1, Genesis).** Elle: "Marty touched on this when he talked about Ya'akov over Jacob way back in Genesis, probably Season 1." (Method callback; do not re-explain there.)
 - **Forward pointer — David and the Messianic line.** The genealogy sets up David (and ultimately Jesus); the self-anointing aside ("that's her great-grandson") winks ahead to the monarchy material still to come. (Do not pre-empt the later episodes.)
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Ruth 2:11** — [Ruth Rabbah 5:3](https://www.sefaria.org/Ruth_Rabbah_5%3A3?lang=bi): Boaz answers Ruth: "I have been told everything you did for your mother-in-law... you left your father and mother and the land of your birth." The midrash highlights the echo of Abraham's call (Gen 12:1). Ruth, the Moabite outsider, walks Abraham's path.
+- **Ruth 1:1** — [Bereshit Rabbah 40:3](https://www.sefaria.org/Bereshit_Rabbah_40%3A3?lang=bi): The famine in Ruth's opening verse is listed among ten famines in history, from Adam to a future "famine of hearing the word of the LORD" (Amos 8:11). Ruth's story starts in a crisis that sits in a long line of tests.
+- **Ruth 3:13** — [Sifrei Devarim 33:4](https://www.sefaria.org/Sifrei_Devarim_33%3A4?lang=bi): Boaz's "as the LORD lives, I will redeem you" is grouped with Abraham's and David's oaths against their own impulses. The Sifrei praises Boaz for binding himself with an oath to do right by Ruth in the night at the threshing floor.
+- **Ruth 4:3** — [Midrash Tanchuma Buber, Behar 8:3](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Behar_8%3A3?lang=bi): The redeemer law of Leviticus 25:25 ("his nearest relative shall come and redeem") is identified with Boaz when Naomi sells Elimelech's field (Ruth 4:3). It is *chesed* lived out through the details of the law.
+- **Ruth 4:11** — [Ruth Rabbah 7:13](https://www.sefaria.org/Ruth_Rabbah_7%3A13?lang=bi): The blessing at the gate, "like Rachel and Leah, who together built the house of Israel," places the Moabite Ruth among the mothers of Israel, the founders of the nation.
+
 ## Discussion Questions
 
 1. Elle's four tools for flourishing in trauma are: cling to something good, ignore the other voices, seek a beacon of strength in a context you know, and pursue a changed destiny with chutzpah. Which of the four is hardest for you right now, and why?
@@ -139,7 +149,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `2-37-a-love-story.md`
+- Transcript: [2-37-a-love-story.md](../transcripts/2-37-a-love-story.md)
 - [Ruth 1-4 (the whole scroll, NIV)](https://www.biblegateway.com/passage/?search=Ruth%201-4&version=NIV)
 - [Ruth 1:1-5 (the triple brokenness, NIV)](https://www.biblegateway.com/passage/?search=Ruth%201%3A1-5&version=NIV)
 - [Ruth 1:14-17 (Ruth clings; the vow, NIV)](https://www.biblegateway.com/passage/?search=Ruth%201%3A14-17&version=NIV)

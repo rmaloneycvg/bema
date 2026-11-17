@@ -2,6 +2,8 @@
 
 BEMA 57 · Session 2
 
+Study guide: [2-57-lamentations-lament-and-hope.md](../study-guides/2-57-lamentations-lament-and-hope.md)
+
 ## Speakers
 
 - Brent Billings

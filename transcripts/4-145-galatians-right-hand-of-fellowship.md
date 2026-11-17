@@ -2,6 +2,8 @@
 
 BEMA 145 · Session 4
 
+Study guide: [4-145-galatians-right-hand-of-fellowship.md](../study-guides/4-145-galatians-right-hand-of-fellowship.md)
+
 ## Speakers
 
 - Marty Solomon

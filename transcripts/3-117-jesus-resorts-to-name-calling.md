@@ -2,6 +2,8 @@
 
 BEMA 117 · Session 3
 
+Study guide: [3-117-jesus-resorts-to-name-calling.md](../study-guides/3-117-jesus-resorts-to-name-calling.md)
+
 ## Speakers
 
 - Marty Solomon

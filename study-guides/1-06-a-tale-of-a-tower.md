@@ -1,7 +1,7 @@
 # A Tale of a Tower
 
 BEMA 6 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-06-a-tale-of-a-tower.md`
+Source transcript: [1-6-a-tale-of-a-tower.md](../transcripts/1-6-a-tale-of-a-tower.md)
 Book: Genesis (Genesis 11:1–9; with 10:32 and 10:8–10)
 Guest: Josh Bossé (BEMA teaching team; Impact campus ministry; "Midrash Josh")
 
@@ -137,6 +137,15 @@ Following the episode's running pattern (each story parallels an earlier one), B
 - **The garden / Eden.** Brent: *"What was the garden? What were we trying to accomplish with the garden?"* Marty answers with shalom, stewardship, partnership — the destination God is pulling humanity back toward.
 - **The original (eight-years-ago) episode.** Brent: *"in the original version of this episode, eight years ago, you said the same thing and it continues to be a struggle."*
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 11:2** — [Bereshit Rabbah 38:7](https://www.sefaria.org/Bereshit_Rabbah_38%3A7?lang=bi): "As they traveled *mikedem*" is read as "they moved away from the Ancient One [*Kadmon*] of the world." The journey to Shinar becomes a turning away from God before a single brick is laid.
+- **Genesis 11:4** — [Mekhilta DeRabbi Yishmael, Tractate Kaspa 4:5](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Kaspa_4%3A5?lang=bi): Rabbi Nathan links "let us make a name for ourselves" with "do not mention the name of other gods" (Exod 23:13). Making a name is read as idolatry, the drive to replace God's name with your own.
+- **Genesis 11:4** — [Midrash Tanchuma, Beshalach 12:5](https://www.sefaria.org/Midrash_Tanchuma%2C_Beshalach_12%3A5?lang=bi): The builders said "Come, let us build," and God answers "Come, let us go down... and confuse." They are punished by the very thing they exalted themselves with, a measure-for-measure reading of the story.
+- **Genesis 11:5** — [Midrash Tanchuma Buber, Noach 28:2](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Noach_28%3A2?lang=bi): Everything is known to God, so why does he "come down to see"? To teach people not to judge a case or speak about something they have not seen for themselves. God sets the example of looking before acting.
+
 ## Discussion Questions
 
 1. If the scattering is a "strategic move," not a punishment, how does that change the way you've understood Babel? What is God actually protecting humanity *from* — and *for*?
@@ -148,7 +157,7 @@ Following the episode's running pattern (each story parallels an earlier one), B
 
 ## Sources
 
-- Transcript: `1-06-a-tale-of-a-tower.md`
+- Transcript: [1-6-a-tale-of-a-tower.md](../transcripts/1-6-a-tale-of-a-tower.md)
 - [Genesis 10:8–10 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2010%3A8-10&version=NIV)
 - [Genesis 10:31–11:1 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2010%3A31-11%3A1&version=NIV)
 - [Genesis 11:1–9 (full, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2011%3A1-9&version=NIV)

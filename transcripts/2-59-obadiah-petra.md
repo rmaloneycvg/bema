@@ -2,6 +2,8 @@
 
 BEMA 59 · Session 2
 
+Study guide: [2-59-obadiah-petra.md](../study-guides/2-59-obadiah-petra.md)
+
 ## Speakers
 
 - Brent Billings

@@ -2,6 +2,8 @@
 
 BEMA 148 · Session 4
 
+Study guide: [4-148-galatians-set-free-to-be-free.md](../study-guides/4-148-galatians-set-free-to-be-free.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -238,7 +240,7 @@ Galatians 5:1-26; Galatians 6:1-18
 
 ## Other Book References and Recommendations
 
-- *The Holy Epistle to the Galatians* by **Thomas Lancaster** — cited for the “cut off / emasculate” wordplay reading of Galatians 5:12.
+- *The Holy Epistle to the Galatians* by **Thomas Lancaster** — cited for the “cut off / emasculate” wordplay reading of Galatians 5:12. — Buy: *The Holy Epistle to the Galatians* ([Amazon](https://www.amazon.com/s?k=The+Holy+Epistle+to+the+Galatians+Thomas+Lancaster&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Holy+Epistle+to+the+Galatians+Thomas+Lancaster))
 - **Augustine** — blamed for the later Christian equation of *sarx* (flesh) with “sinful nature.”
 - The **Sermon on the Mount** (“you have heard it said … but I say unto you”; “you will know a tree by its fruit”) — Jesus's correct interpretation of Torah, paralleled by Paul's fruit-of-the-Spirit test.
 - Session 1 framework: **“A Tale of Two Kingdoms: Empire vs. Shalom”** and **BEMA Episode 2** (Adam and Eve — humans are “more than our instincts,” more than *sarx*).

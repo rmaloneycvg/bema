@@ -2,6 +2,8 @@
 
 BEMA 31 · Session 1
 
+Study guide: [1-31-remember-where-you-came-from.md](../study-guides/1-31-remember-where-you-came-from.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -285,9 +287,9 @@ Deuteronomy
 
 ## Other Book References and Recommendations
 
-- Sandra Richter, *The Epic of Eden* (covenant structure)
+- Sandra Richter, *The Epic of Eden* (covenant structure) — Buy: *The Epic of Eden* ([Amazon](https://www.amazon.com/s?k=The+Epic+of+Eden+Sandra+Richter&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Epic+of+Eden+Sandra+Richter))
 - John Walton and Ray Vander Laan (RVL) on suzerain-vassal covenants
 - Rabbi David Fohrman (the Song of Moses, Deuteronomy 32 — failure and the way back; Moses not standing in as a demigod)
-- Frederick Buechner, *Listen to Your Life* (remembering as a spiritual discipline)
+- Frederick Buechner, *Listen to Your Life* (remembering as a spiritual discipline) — Buy: *Listen to Your Life* ([Amazon](https://www.amazon.com/s?k=Listen+to+Your+Life+Frederick+Buechner&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Listen+to+Your+Life+Frederick+Buechner))
 - Levirate marriage and "the Family of the Unsandled" (Deuteronomy 25)
 - The forthcoming BEMA book co-written by Marty Solomon and Reed Dent (chapter on the death of Moses)

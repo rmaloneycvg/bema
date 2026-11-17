@@ -1,7 +1,7 @@
 # With All Your Heart
 
 BEMA 20 · Session 1
-Source transcript: `transcripts/1-20-with-all-your-heart.md`
+Source transcript: [1-20-with-all-your-heart.md](../transcripts/1-20-with-all-your-heart.md)
 
 ## Overview
 
@@ -39,11 +39,11 @@ Marty Solomon, Brent Billings, and returning guest Reed Dent walk through the cr
 
 - **Partnership / Israel as *bechor* (Session 1 overarching arc).** Explicitly named in the recap: *"I need you to be my firstborn son that shares my values with the rest of my kids, that helps me accomplish my goals as the father."* The heart-test is the first concrete formation of that partner — God and Israel learning to live life together, each test "an opportunity to show God... and to grow in God."
 
-- **The two kingdoms: Empire vs. Shalom / fear vs. trust / coercion vs. invitation.** Carried in from Episode 18 and named directly: Marty: *"these two kingdoms, Empire versus Shalom... Pharaoh versus God... fear versus trust, coercion versus invitation, domination versus service."* Reed adds his "right-handed power versus left-handed power" frame. The sea crossing is the hinge where Empire's pursuit ends and Shalom's formation begins.
+- **The two kingdoms: Empire vs. Shalom / fear vs. trust / coercion vs. invitation.** Carried in from [Episode 18](./1-18-a-tale-of-two-kingdoms.md) and named directly: Marty: *"these two kingdoms, Empire versus Shalom... Pharaoh versus God... fear versus trust, coercion versus invitation, domination versus service."* Reed adds his "right-handed power versus left-handed power" frame. The sea crossing is the hinge where Empire's pursuit ends and Shalom's formation begins.
 
-- **A God who hears the cry (continuing the Episode 17 thread).** The manna narrative repeatedly grounds God's provision in his *hearing*: "he has heard your grumbling." Rather than punishing the grumble, God answers it with abundance — Reed: *"instead of any number of reactions that I could imagine, God says, 'Okay, I'll take care of you.'... a very kind and compassionate and long suffering kind of response."* The God who heard Israel in Egypt keeps hearing them in the desert.
+- **A God who hears the cry (continuing the [Episode 17](./1-17-a-god-who-hears-the-cry.md) thread).** The manna narrative repeatedly grounds God's provision in his *hearing*: "he has heard your grumbling." Rather than punishing the grumble, God answers it with abundance — Reed: *"instead of any number of reactions that I could imagine, God says, 'Okay, I'll take care of you.'... a very kind and compassionate and long suffering kind of response."* The God who heard Israel in Egypt keeps hearing them in the desert.
 
-- *(Note: the "master the beast" / sin-as-failing-to-master-the-animal motif from `1-03-master-the-beast.md` is not engaged this episode — Israel's struggle is framed through the heart/will test and communal generosity, not the beast/instinct lens, so the motif is not claimed. The El Shaddai "God who knows when to say enough" motif from Episode 2 is likewise not invoked here.)*
+- *(Note: the "master the beast" / sin-as-failing-to-master-the-animal motif from `1-03-master-the-beast.md` is not engaged this episode — Israel's struggle is framed through the heart/will test and communal generosity, not the beast/instinct lens, so the motif is not claimed. The El Shaddai "God who knows when to say enough" motif from [Episode 2](./1-02-knowing-when-to-say-enough.md) is likewise not invoked here.)*
 
 ## Narrative Tensions
 
@@ -111,13 +111,22 @@ The hosts do not identify a formal chiasm in this episode; none is asserted here
 ## Callbacks & Foreshadowing
 
 - **Callback — the whole Session 1 arc (Genesis preface/intro, two kingdoms, pursuing Pharaoh, *bechor*).** Marty's opening recap explicitly re-grounds the episode in prior episodes: *"We got a preface and an introduction... The narrative of God... begins with a tale of two kingdoms."*
-- **Callback — God pursuing Pharaoh's heart (Episode 19).** Reed marvels: *"the whole thing about God actually wanting to transform Pharaoh... the most mind-blowing 180 that I've maybe ever had Bible reading."*
+- **Callback — God pursuing Pharaoh's heart ([Episode 19](./1-19-a-strengthened-heart.md)).** Reed marvels: *"the whole thing about God actually wanting to transform Pharaoh... the most mind-blowing 180 that I've maybe ever had Bible reading."*
 - **Callback — "the little finger of God" (the plagues / magicians).** Marty reaches back to the plague narrative to illustrate "the finger of God moves."
 - **Callback — narrative "breaks" (A-then-A speech pattern).** Marty: *"remember how we've talked about those breaks before? Somebody says something, and then somebody says something again, but there's nothing in between"* — applied to Moses' manna instructions meeting silence.
 - **Foreshadowing — the two remaining tests (soul and might).** Marty: *"They're gonna be tested three times... test their heart, test their soul, test their might"* — only the heart is covered here; the next tests set up coming episodes.
 - **Foreshadowing — Sinai and the obedient-response piece of the Kingdom.** Marty: *"God's gonna take them from here to that last part of the Kingdom coming... to Sinai."*
 - **Foreshadowing — Elijah "binding God to his word."** Marty flags God honoring Moses' unauthorized meat promise as a preview: *"we talk about Elijah binding God to His word... 'I'll see you upping the ante and I'll call you, Moses.'"*
 - **Foreshadowing — 2 Corinthians 8 / Paul.** Reed plants the communal-generosity thread that reaches forward into the New Testament.
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Exodus 14:4** — [Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 2:8](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Vayehi_Beshalach_2%3A8?lang=bi): "I will strengthen Pharaoh's heart" because it was divided over whether to pursue. Pharaoh started the sin by drowning Israel's sons in the Nile (Exod 1:22), so he is punished by water, measure for measure.
+- **Exodus 14:7** — [Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach 2:28](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Vayehi_Beshalach_2%3A28?lang=bi): Where did Pharaoh get horses for 600 chariots, when the plagues had killed Egypt's livestock? The midrash says they came from Egyptians who "feared the word of the LORD" and sheltered their animals. Those who feared God supplied the army that pursued Israel.
+- **Exodus 14:20** — [Midrash Tanchuma, Bo 3:2](https://www.sefaria.org/Midrash_Tanchuma%2C_Bo_3%3A2?lang=bi): The cloud at the sea was darkness to the Egyptians and light to Israel (14:20), just as during the plague of darkness the Israelites had light. The same presence means opposite things to the two sides.
+- **Exodus 15:1** — [Midrash Lekach Tov, Exodus 15:1:4](https://www.sefaria.org/Midrash_Lekach_Tov%2C_Exodus_15%3A1%3A4?lang=bi): The Song of the Sea is counted as one of ten great songs in Israel's history, from Egypt to the song of the age to come. Israel's first response to rescue is worship, and the song becomes a pattern for later ones.
 
 ## Discussion Questions
 
@@ -130,6 +139,6 @@ The hosts do not identify a formal chiasm in this episode; none is asserted here
 
 ## Sources
 
-- Transcript: `transcripts/1-20-with-all-your-heart.md` (BEMA 20, Session 1; speakers Marty Solomon, Brent Billings, Reed Dent).
+- Transcript: [1-20-with-all-your-heart.md](../transcripts/1-20-with-all-your-heart.md) (BEMA 20, Session 1; speakers Marty Solomon, Brent Billings, Reed Dent)
 - Biblical passages (NIV links): Exodus 14 — https://www.biblegateway.com/passage/?search=Exodus%2014&version=NIV ; Exodus 15 — https://www.biblegateway.com/passage/?search=Exodus%2015&version=NIV ; Exodus 16 — https://www.biblegateway.com/passage/?search=Exodus%2016&version=NIV ; Deuteronomy 8:1-3 — https://www.biblegateway.com/passage/?search=Deuteronomy%208:1-3&version=NIV ; 2 Corinthians 8 — https://www.biblegateway.com/passage/?search=2%20Corinthians%208&version=NIV
 - Works referenced in the episode: Bruce Feiler, *Walking the Bible*; Martin Buber (via W. Gunther Plaut's Torah commentary); Walter Brueggemann; Meir Sternberg, *The Poetics of Biblical Narrative*; Ray Vander Laan, *That the World May Know* (Vols. 8–9); BibleProject (Exodus 14 vs. 15); Exodus Rabbah / Midrash.

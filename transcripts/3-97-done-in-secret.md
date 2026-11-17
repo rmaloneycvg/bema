@@ -2,6 +2,8 @@
 
 BEMA 97 · Session 3
 
+Study guide: [3-97-done-in-secret.md](../study-guides/3-97-done-in-secret.md)
+
 ## Speakers
 
 - Marty Solomon

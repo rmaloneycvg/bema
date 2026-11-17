@@ -1,7 +1,7 @@
 # Betrayal
 
 BEMA 131 · Session 3
-Source transcript: `~/workspace/bema/transcripts/3-131-betrayal.md`
+Source transcript: [3-131-betrayal.md](../transcripts/3-131-betrayal.md)
 Book: Zechariah 11:9–17 and Mark 16:4–8 — a thematic study of two characters (Judas and Peter) in Jesus's final week, not a single linear passage
 Hosts: Marty Solomon (host) · Brent Billings (co-host)
 
@@ -16,7 +16,7 @@ Hosts: Marty Solomon (host) · Brent Billings (co-host)
 5. **The Robin Hood read of the stolen money.** Zealots as *"thieves at heart, believing in a 'Robin Hood mentality.'"* Brent's addition: the ministry is bankrolled by Herod's money (via Chuza), so Judas may be funneling it "back to his brothers."
 6. **The Joanna / Chuza / Luke 8:3 funding backstory.** Three women bankroll Jesus; Joanna is wife of Chuza, Herod Antipas's treasurer — so Herod indirectly funds Jesus. Marty: *"Herod Antipas ends up funding Jesus's ministry."*
 7. **Judas misreads Jesus — and so do the rest.** After a week of Jesus confronting the chief priests, Judas (a Zealot) is "champing at the bit." Marty: *"what he's trying to do in the betrayal of Jesus is Judas is trying to kickstart the revolution ... to force Jesus's hand."* The disciples broadly think Jesus is a Zealot.
-8. **Peter Rollins and *The Fidelity of Betrayal*.** The not-wholly-endorsed theory of a prearranged Jesus–Judas agreement. Marty proposes a *middle ground*: *"Jesus knows where Judas is at."* (Link episode 79 — Zealots.)
+8. **Peter Rollins and *The Fidelity of Betrayal*.** The not-wholly-endorsed theory of a prearranged Jesus–Judas agreement. Marty proposes a *middle ground*: *"Jesus knows where Judas is at."* (Link [episode 79](./3-79-silent-years-zealots.md) — Zealots.)
 9. **Judas's end is scripted by the Text.** Why throw the silver *into the temple* (breaking into a sacred space at night — a very Zealot act)? Because Zechariah 11 says so. Brent reads Zech 11; Marty: *"The story was already written in Zechariah."*
 10. **The point of Judas: how often do *we* misread Jesus?** Marty: *"It makes me wonder how often I misread the intent of Jesus"* — the lens-driven mishearing of a teacher who keeps saying the opposite.
 11. **The second betrayer: Peter.** Hand the story to an Orthodox Jew with labels removed and they name Peter. The denial in Caiaphas's courtyard (an informal, "mafia-style" Sanhedrin at the high priest's house) is a true betrayal: *"a talmid to publicly disassociate with the rabbi ... the truest form of a slap of the face of his teacher."*
@@ -96,14 +96,14 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **Luke 8:3** — Joanna, wife of Chuza (Herod's steward), among the women funding Jesus's ministry.
 - **John's Gospel** — the only Gospel recording Peter's reinstatement.
 - ***The Fidelity of Betrayal* by Peter Rollins** — source of the prearranged-betrayal theory; Marty: *"He's a deconstructionist ... He stretches my mind."*
-- **BEMA Episode 79 (Zealots)** — recommended refresher; Marty: *"link in our show notes ... episode 79 ... the episode of Zealots."*
-- **BEMA Episode 76 (Sadducees / the trial setting)** — the earlier episode with the Caiaphas's-house presentation ("the episode that we linked to the Sadducees").
+- **BEMA [Episode 79](./3-79-silent-years-zealots.md) (Zealots)** — recommended refresher; Marty: *"link in our show notes ... [episode 79](./3-79-silent-years-zealots.md) ... the episode of Zealots."*
+- **BEMA [Episode 76](./3-76-silent-years-sadducees.md) (Sadducees / the trial setting)** — the earlier episode with the Caiaphas's-house presentation ("the episode that we linked to the Sadducees").
 - **Ray** — the teacher Marty credits for the Zechariah-into-the-temple insight: *"until Ray pointed that out to me, I never knew that that was already in the Text."*
 
 ## Callbacks (explicit links the hosts make)
 
-- **Zealots (Session 3 opener, episode 79).** Marty: *"the episode from the beginning of Session 3, episode 79 ... the episode of Zealots."*
-- **The Sadducees / trial setting (episode 76).** Marty: *"That was in the episode that we linked to the Sadducees ... that presentation."* Brent supplies "Caiaphas['s] house."
+- **Zealots (Session 3 opener, [episode 79](./3-79-silent-years-zealots.md)).** Marty: *"the episode from the beginning of Session 3, [episode 79](./3-79-silent-years-zealots.md) ... the episode of Zealots."*
+- **The Sadducees / trial setting ([episode 76](./3-76-silent-years-sadducees.md)).** Marty: *"That was in the episode that we linked to the Sadducees ... that presentation."* Brent supplies "Caiaphas['s] house."
 - **The Matthew "sword" teachings reviewed earlier.** Marty: *"We took time to look at those as we went through Matthew ... usually remezes."*
 - **"A week and a half ago" — Mary Magdalene and the women.** Brent: *"We didn't talk about Mary Magdalene and all the people around her a week and a half ago."*
 - **Session 1 — Genesis / Cain and Abel.** Brent: *"It's Cain and Abel."* Marty: *"It's Abraham, it's Adam and Eve, it's Jacob ... almost any character you can find in Genesis."*
@@ -126,7 +126,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `~/workspace/bema/transcripts/3-131-betrayal.md`
+- Transcript: [3-131-betrayal.md](../transcripts/3-131-betrayal.md)
 - [Zechariah 11:9-17 (NIV)](https://www.biblegateway.com/passage/?search=Zechariah%2011%3A9-17&version=NIV)
 - [Zechariah 11:12-13 (NIV)](https://www.biblegateway.com/passage/?search=Zechariah%2011%3A12-13&version=NIV)
 - [Mark 14:66-72 (NIV)](https://www.biblegateway.com/passage/?search=Mark%2014%3A66-72&version=NIV)

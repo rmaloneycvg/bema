@@ -2,6 +2,8 @@
 
 BEMA 0 · Session 1
 
+Study guide: [1-00-introductory-lesson.md](../study-guides/1-00-introductory-lesson.md)
+
 ## Speakers
 
 - Brent Billings (co-host)

@@ -2,6 +2,8 @@
 
 BEMA 79 · Session 3
 
+Study guide: [3-79-silent-years-zealots.md](../study-guides/3-79-silent-years-zealots.md)
+
 ## Speakers
 
 - Marty Solomon

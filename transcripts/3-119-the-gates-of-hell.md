@@ -2,6 +2,8 @@
 
 BEMA 119 · Session 3
 
+Study guide: [3-119-the-gates-of-hell.md](../study-guides/3-119-the-gates-of-hell.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -227,6 +229,6 @@ Matthew; Joshua; Deuteronomy
 
 - Joshua 3:9–10 (the seven nations; "the living God is among you")
 - Deuteronomy 5:22–29 (hearing the voice of the living God from the fire and surviving)
-- Ray Vander Laan, *That the World May Know* — "In the Dust of the Rabbi" / "On the Early Church: Conquering the Gates of Hell" (DVD, 5 lessons)
+- Ray Vander Laan, *That the World May Know* — "In the Dust of the Rabbi" / "On the Early Church: Conquering the Gates of Hell" (DVD, 5 lessons) — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
 - Jeremiah (the "pro-Babylon" weeping prophet) and Elijah — as popular guesses for Jesus's identity
 - Obadiah (Petra)

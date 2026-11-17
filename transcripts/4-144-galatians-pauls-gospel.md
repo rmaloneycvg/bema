@@ -2,6 +2,8 @@
 
 BEMA 144 · Session 4
 
+Study guide: [4-144-galatians-pauls-gospel.md](../study-guides/4-144-galatians-pauls-gospel.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -206,7 +208,7 @@ Galatians 1:1-24
 
 ## Other Book References and Recommendations
 
-- *The Holy Epistle to the Galatians* by **Thomas Lancaster** (published by **First Fruits of Zion**) — strongly recommended for its first ~80% (five-star, New-Perspective scholarship by a Messianic Jewish author); Marty disagrees with the final chapters' turn back toward Torah-observance.
+- *The Holy Epistle to the Galatians* by **Thomas Lancaster** (published by **First Fruits of Zion**) — strongly recommended for its first ~80% (five-star, New-Perspective scholarship by a Messianic Jewish author); Marty disagrees with the final chapters' turn back toward Torah-observance. — Buy: *The Holy Epistle to the Galatians* ([Amazon](https://www.amazon.com/s?k=The+Holy+Epistle+to+the+Galatians+Thomas+Lancaster&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Holy+Epistle+to+the+Galatians+Thomas+Lancaster))
 - The **“New Perspective on Paul”** scholars whose work underlies Lancaster's bibliography: **Mark D. Nanos**, **James D. G. Dunn**, **N. T. Wright**, and **E. P. Sanders**.
 - The **“Jewish exception”** — the historical arrangement (traced to **Herod the Great**, who offered a daily sacrifice *for* Caesar rather than *to* him) exempting Jews from imperial emperor-worship; being outside the Jewish community left a God-fearing Gentile exposed to this capital demand.
 - Dating note: Marty holds **Galatians is the earliest letter in the New Testament**, written *before* the Jerusalem Council (Acts 15), since Paul never cites that council's ruling.

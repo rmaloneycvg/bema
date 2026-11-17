@@ -2,6 +2,8 @@
 
 BEMA 4 · Session 1
 
+Study guide: [1-04-his-bow-in-the-clouds.md](../study-guides/1-04-his-bow-in-the-clouds.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -261,7 +263,7 @@ Genesis
 ## Other Book References and Recommendations
 
 - The Epic of Gilgamesh (Sumerian/Mesopotamian flood narrative) — contrasted with Genesis: gods annoyed by human "clamor" and losing control of the flood vs. one God grieved by violence and in control, moving to redeem
-- John Walton, *The Lost World of the Flood*
+- John Walton, *The Lost World of the Flood* — Buy: *The Lost World of the Flood* ([Amazon](https://www.amazon.com/s?k=The+Lost+World+of+the+Flood+John+Walton&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Lost+World+of+the+Flood+John+Walton))
 - Rabbi David Fohrman (the Noah chiasm patterned on the creation days; the "middle mentions" of covenant/earth/cloud/bow forming a central phrase)
 - The suzerain-vassal covenant form, and the Amarna letters as a historical example from the region
 - Cultural memory (why many cultures preserve a flood narrative)

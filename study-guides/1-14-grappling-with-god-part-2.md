@@ -1,7 +1,7 @@
 # Grappling with God, Part 2
 
 BEMA 14 · Session 1
-Source transcript: `~/workspace/bema/transcripts/1-14-grappling-with-god-part-2.md`
+Source transcript: [1-14-grappling-with-god-part-2.md](../transcripts/1-14-grappling-with-god-part-2.md)
 Book: Genesis (Genesis 32–35; close readings of 32:22–32; 33:1–17; 34:25–29; 35:1–20)
 Guest: Reed Dent (BEMA teaching team; campus minister)
 
@@ -101,6 +101,15 @@ Marty states the parallel directly: *"The first time Jacob wrestles with God... 
 - **Be fruitful and multiply (Adam/Eve, Noah).** Marty threads the recurring Genesis command and its tragic aftermath forward into Rachel's death and the blaming pattern (Adam/Eve; Noah cursing Canaan).
 - **Forward to the Joseph story.** Marty flags Jacob's "best heroic moment" as still ahead in the Joseph narrative ("We'll let Elle have that one").
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 32:25** — [Bereshit Rabbah 77:1](https://www.sefaria.org/Bereshit_Rabbah_77%3A1?lang=bi): "Jacob was left alone" is read with "there is none like God" (Deut 33:26). Just as God is alone in his world, Jacob is alone, and through the wrestling Jacob is shaped into the one who will carry God's name, Israel.
+- **Genesis 33:1** — [Bereshit Rabbah 78:7](https://www.sefaria.org/Bereshit_Rabbah_78%3A7?lang=bi): As Esau approaches, Rabbi Levi tells a fable of an angry lion and a fox who promises to calm it with a prayer he knows, only to forget it at the crucial moment. It pictures how fragile Jacob's schemes look when he finally faces his brother.
+- **Genesis 33:17** — [Mekhilta DeRabbi Yishmael, Tractate Pischa 14:3](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Pischa_14%3A3?lang=bi): Rabbi Eliezer reads Succoth plainly as "booths," like the shelters Jacob builds for his cattle in 33:17. This links Jacob's stop after the reunion to Israel's later booths in the wilderness.
+- **Genesis 34:25** — [Midrash Tanchuma Buber, Vayigash 6:2](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Vayigash_6%3A2?lang=bi): Years later Judah threatens Joseph by recalling Shechem: "two of us younger ones destroyed a great city." The massacre in Genesis 34 is remembered inside the family as a show of strength, which is exactly what Jacob feared.
+
 ## Discussion Questions
 
 1. The wrestling only starts once "Jacob was left alone" — no family to hide behind, no deal to cut. Where in your life do you most avoid being left alone with God, and what might that avoidance be protecting?
@@ -113,7 +122,7 @@ Marty states the parallel directly: *"The first time Jacob wrestles with God... 
 
 ## Sources
 
-- Transcript: `1-14-grappling-with-god-part-2.md`
+- Transcript: [1-14-grappling-with-god-part-2.md](../transcripts/1-14-grappling-with-god-part-2.md)
 - [Genesis 32 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2032&version=NIV)
 - [Genesis 32:22-32 (the Jabbok wrestling, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2032%3A22-32&version=NIV)
 - [Genesis 33 (reunion with Esau, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2033&version=NIV)

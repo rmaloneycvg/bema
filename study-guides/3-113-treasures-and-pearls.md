@@ -197,6 +197,13 @@ Omitted. Brent floats "a parallelism, if not a chiasm," but Marty explicitly dec
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Proverbs 2:1** — [Midrash Tanchuma, Emor 17:1](https://www.sefaria.org/Midrash_Tanchuma%2C_Emor_17%3A1?lang=bi): "My son, if you receive my words and treasure up my commandments" (Prov 2:1) is read together with "take for yourselves" the festival branches. Receiving wisdom is pictured as taking hold of something precious, the hidden treasure of Proverbs 2 that Jesus's parables draw on.
+- **Proverbs 2:1** — [Vayikra Rabbah 25:1](https://www.sefaria.org/Vayikra_Rabbah_25%3A1?lang=bi): "It is a tree of life to those who grasp it" (Prov 3:18) opens with Proverbs 2's call to receive and store up wisdom. Wisdom is treated as something you search for and hold onto, like a treasure.
+
 ## Discussion Questions
 
 1. Corey's p'shat was that both parables are "weird" and that the characters give up everything. Where in your own life has the kingdom felt counterintuitive or "backwards" — small and hidden rather than loud and arriving "with trumpets"?
@@ -216,6 +223,6 @@ Omitted. Brent floats "a parallelism, if not a chiasm," but Marty explicitly dec
 
 ## Sources
 
-- Transcript: *BEMA 113 — Treasures and Pearls* (Marty Solomon, Brent Billings, guest Corey Knadler).
+- Transcript: [3-113-treasures-and-pearls.md](../transcripts/3-113-treasures-and-pearls.md) — *BEMA 113 — Treasures and Pearls* (Marty Solomon, Brent Billings, guest Corey Knadler).
 - Scripture quotations as read on-air (NET in the transcript's printed passages; NIV in the hosts' live reading; KJV and ESV cited for the Ezekiel 16 translation comparison).
 - All claims, terminology, illustrations, callbacks, tensions, and lenses above are drawn directly from the episode transcript and cited by speaker and quote. Verse links point to Bible Gateway (NIV). The registry (through-lines.md) was intentionally not consulted or modified in this run.

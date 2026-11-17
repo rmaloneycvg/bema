@@ -2,6 +2,8 @@
 
 BEMA 39 · Session 2
 
+Study guide: [2-39-a-king-after-god-s-own-heart.md](../study-guides/2-39-a-king-after-god-s-own-heart.md)
+
 ## Speakers
 
 - Marty Solomon (host)
@@ -270,11 +272,11 @@ BEMA 39 · Session 2
 
 ## Other Book References and Recommendations
 
-- **Ray Vander Laan** — the David/Goliath lesson Marty teaches is “pretty much a direct lesson” from Ray, learned twice in the Valley of Elah; a produced version is on the ***That the World May Know*, “Promised Land” volume**.
+- **Ray Vander Laan** — the David/Goliath lesson Marty teaches is “pretty much a direct lesson” from Ray, learned twice in the Valley of Elah; a produced version is on the ***That the World May Know*, “Promised Land” volume**. — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
 - **Malcolm Gladwell**'s TED Talk on David and Goliath — a secular/contemporary alternate reading (not mutually exclusive).
-- *A Tale of Three Kings* by **Gene Edwards** and *Leap Over a Wall* by **Eugene Peterson** (prior episode) — on the life of David.
-- *Where God Was Born* by **Bruce Feiler** (a secular Jew wrestling with David as hero-yet-mess).
-- *Jesus Wants to Save Christians* by **Rob Bell and Don Golden** — on empire/empire-building in the David–Solomon section.
-- *The Practice of the Presence of God* by **Brother Lawrence** (mentioned in the original episode).
+- *A Tale of Three Kings* by **Gene Edwards** and *Leap Over a Wall* by **Eugene Peterson** (prior episode) — on the life of David. — Buy: *A Tale of Three Kings* ([Amazon](https://www.amazon.com/s?k=A+Tale+of+Three+Kings+Gene+Edwards&i=stripbooks), [Audible](https://www.audible.com/search?keywords=A+Tale+of+Three+Kings+Gene+Edwards)); *Leap Over a Wall* ([Amazon](https://www.amazon.com/s?k=Leap+Over+a+Wall+Eugene+Peterson&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Leap+Over+a+Wall+Eugene+Peterson))
+- *Where God Was Born* by **Bruce Feiler** (a secular Jew wrestling with David as hero-yet-mess). — Buy: *Where God Was Born* ([Amazon](https://www.amazon.com/s?k=Where+God+Was+Born+Bruce+Feiler&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Where+God+Was+Born+Bruce+Feiler))
+- *Jesus Wants to Save Christians* by **Rob Bell and Don Golden** — on empire/empire-building in the David–Solomon section. — Buy: *Jesus Wants to Save Christians* ([Amazon](https://www.amazon.com/s?k=Jesus+Wants+to+Save+Christians+Rob+Bell+Don+Golden&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Jesus+Wants+to+Save+Christians+Rob+Bell+Don+Golden))
+- *The Practice of the Presence of God* by **Brother Lawrence** (mentioned in the original episode). — Buy: *The Practice of the Presence of God* ([Amazon](https://www.amazon.com/s?k=The+Practice+of+the+Presence+of+God+Brother+Lawrence&i=stripbooks), [Audible](https://www.audible.com/search?keywords=The+Practice+of+the+Presence+of+God+Brother+Lawrence))
 - **Reed Dent** — credited for strengthening Marty's wisdom-literature teaching (Psalms/Proverbs coming up).
 - **David as “a mess after God's own heart”** — too much blood on his hands to build the temple, yet with a heart for the oppressed/outsider (the Gibeonite insult → war); the Session-1 **ar'ar vs. rotem/acacia** image for Saul vs. David; **Impact Campus Ministries**' college-student mission.

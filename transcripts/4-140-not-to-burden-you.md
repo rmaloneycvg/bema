@@ -2,6 +2,8 @@
 
 BEMA 140 · Session 4
 
+Study guide: [4-140-not-to-burden-you.md](../study-guides/4-140-not-to-burden-you.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -301,7 +303,7 @@ Acts 15; Amos 9:11-12; Genesis 15:6; Genesis 17:9-14; Matthew 16:19
 
 ## Other Book References and Recommendations
 
-- *In Search of Paul: How Jesus's Apostle Opposed Rome's Empire with God's Kingdom* by John Dominic Crossan and Jonathan L. Reed
+- *In Search of Paul: How Jesus's Apostle Opposed Rome's Empire with God's Kingdom* by John Dominic Crossan and Jonathan L. Reed — Buy: *In Search of Paul* ([Amazon](https://www.amazon.com/s?k=In+Search+of+Paul+John+Dominic+Crossan+Jonathan+Reed&i=stripbooks), [Audible](https://www.audible.com/search?keywords=In+Search+of+Paul+John+Dominic+Crossan+Jonathan+Reed))
 - The **“New Perspective on Paul”** — scholarship by **N. T. Wright**, **E. P. Sanders**, and **James D. G. Dunn**; also **Mark D. Nanos** on Paul within Judaism
 - **Brian McLaren** — the observation that the church “made Jesus our Savior but Paul our Lord”
 - The Dead Sea Scroll **4QMMT (*Miqsat Ma'asay Ha-Torah*)** from Qumran

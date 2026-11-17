@@ -2,6 +2,8 @@
 
 BEMA 30 · Session 1
 
+Study guide: [1-30-lead-with-your-voice.md](../study-guides/1-30-lead-with-your-voice.md)
+
 ## Speakers
 
 - Marty Solomon

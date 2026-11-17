@@ -2,6 +2,8 @@
 
 BEMA 123 · Session 3
 
+Study guide: [3-123-the-heat-of-the-day.md](../study-guides/3-123-the-heat-of-the-day.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -249,4 +251,4 @@ Matthew; Isaiah
 - Genesis 18 (Abraham's hospitality to the three visitors in the heat of the day)
 - Jonah (sitting in the shade) — an alternative suggested remez
 - Philippians 2; Hebrews (Jesus setting aside divine advantage; learning obedience)
-- *Rabbi Jesus* by Bruce Chilton (the case for Jesus being seen as a mamzer)
+- *Rabbi Jesus* by Bruce Chilton (the case for Jesus being seen as a mamzer) — Buy: *Rabbi Jesus* ([Amazon](https://www.amazon.com/s?k=Rabbi+Jesus+Bruce+Chilton&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Rabbi+Jesus+Bruce+Chilton))

@@ -230,6 +230,15 @@ Omitted — no chiasm is presented or claimed for Esther in this episode.
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Esther 4:14** — [Esther Rabbah 8:6](https://www.sefaria.org/Esther_Rabbah_8%3A6?lang=bi): "If you are silent at this time": if Esther stays silent now, she will have no claim later, because she had the chance to do good and passed it up. The midrash insists God will not abandon Israel, but Esther's own part in the story depends on her choice.
+- **Esther 4:3** — [Esther Rabbah 8:2](https://www.sefaria.org/Esther_Rabbah_8%3A2?lang=bi): Why "great mourning"? Normal grief fades over seven days and twelve months, but this grief grew every day, because each day brought the decreed date of the massacre closer.
+- **Esther 2:11** — [Mekhilta DeRabbi Yishmael, Tractate Amalek 2:35](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Amalek_2%3A35?lang=bi): Mordecai pacing the harem courtyard reasons that a righteous woman marrying an uncircumcised king must mean something momentous is coming, and that Israel will be rescued through her. It is a reading of providence hidden in ordinary events.
+- **Esther 2:11** — [Midrash Tanchuma, Beshalach 28:3](https://www.sefaria.org/Midrash_Tanchuma%2C_Beshalach_28%3A3?lang=bi): Mordecai is paired with David: each was given a sign and understood it, David in killing the lion and bear, Mordecai in Esther's rise. Both are read as people who recognized God at work before anyone else did.
+
 ## Discussion Questions
 
 1. Esther is the one book of the Bible that never names God, yet "God is everywhere in the book." Where in your own life has God seemed absent in the moment but recognizable "in disguise" only in hindsight?
@@ -243,6 +252,7 @@ Omitted — no chiasm is presented or claimed for Esther in this episode.
 
 ## Sources
 
+- Transcript: [2-70-esther-purim.md](../transcripts/2-70-esther-purim.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-70-esther-purim.md` — BEMA Podcast Episode 70, "Esther — Purim," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Esther](https://www.biblegateway.com/passage/?search=Esther&version=NIV), [Esther 2:8–11](https://www.biblegateway.com/passage/?search=Esther+2%3A8-11&version=NIV), [Esther 2:15–17](https://www.biblegateway.com/passage/?search=Esther+2%3A15-17&version=NIV), [Esther 5](https://www.biblegateway.com/passage/?search=Esther+5&version=NIV), [Esther 8](https://www.biblegateway.com/passage/?search=Esther+8&version=NIV); [Genesis 39–41](https://www.biblegateway.com/passage/?search=Genesis+39-41&version=NIV), [Numbers](https://www.biblegateway.com/passage/?search=Numbers&version=NIV), [Matthew 10:16](https://www.biblegateway.com/passage/?search=Matthew+10%3A16&version=NIV) (NIV links; the transcript prints Esther 2:8–11 and 2:15–17 in NET and Brent reads them in NIV).
 - **Cited within the episode:** Rabbi David Fohrman, *The Queen You Thought You Knew: Unmasking Esther's Hidden Story* (the central recommended source); Marty's "Story" series sermon on Esther (to be linked in show notes); the Dead Sea Scrolls (Esther's absence); the Joseph-in-Egypt parallels; the two readings ("Take A" critical / "Take B" midrashic); Marty Solomon & Brent Billings, hosts.

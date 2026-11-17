@@ -2,6 +2,8 @@
 
 BEMA 136 · Session 4
 
+Study guide: [4-136-each-one.md](../study-guides/4-136-each-one.md)
+
 ## Speakers
 
 - Marty Solomon

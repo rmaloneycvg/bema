@@ -2,6 +2,8 @@
 
 BEMA 203 · Session 5
 
+Study guide: [5-203-you-are-here.md](../study-guides/5-203-you-are-here.md)
+
 ## Speakers
 
 - Brent Billings
@@ -136,7 +138,7 @@ Isaiah & Ephesians (the series-capstone episode; the two passages referenced are
 - **Genesis / Jacob (Session 1)** — the model of wrestling (Pillar 4); and *b'reisheit bara Elohim*, where the whole journey began.
 - **The four pillars of Hellenism** — the tongue-in-cheek template for the Four Pillars of BEMA.
 - **The Essenes** — the model for a community that seeks and walks the path (Pillar 1/2).
-- **Walter Brueggemann, *Out of Babylon*** and **Emmylou Harris, "Time in Babylon"** — the closing prophetic frame; Empire vs. Shalom still alive today (YouTube link in show notes for copyright reasons).
+- **Walter Brueggemann, *Out of Babylon*** and **Emmylou Harris, "Time in Babylon"** — the closing prophetic frame; Empire vs. Shalom still alive today (YouTube link in show notes for copyright reasons). — Buy: *Out of Babylon* ([Amazon](https://www.amazon.com/s?k=Out+of+Babylon+Walter+Brueggemann&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Out+of+Babylon+Walter+Brueggemann))
 - **The Talmud** — the closing image of Torah study as drops forming mighty rivers.
 - Recurring BEMA vocabulary gathered up: *t'shuvah*, chutzpah, Eucharistic community, the *mamzer*, Sabbath, Herodian consumerism, neo-Hellenism, Trust the Story.
 - Note: the Session 5 Capstone episode still follows — "do not skip it."

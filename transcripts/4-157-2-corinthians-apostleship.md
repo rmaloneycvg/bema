@@ -2,6 +2,8 @@
 
 BEMA 157 · Session 4
 
+Study guide: [4-157-2-corinthians-apostleship.md](../study-guides/4-157-2-corinthians-apostleship.md)
+
 ## Speakers
 
 - Marty Solomon

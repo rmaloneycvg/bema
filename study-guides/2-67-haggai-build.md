@@ -153,6 +153,15 @@ Motifs genuinely engaged in this episode (each with a cited quote):
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Haggai 1:6** — [Midrash Tanchuma, Tetzaveh 13:6](https://www.sefaria.org/Midrash_Tanchuma%2C_Tetzaveh_13%3A6?lang=bi): After the exile Ezra urged the people to go up to the land, but they would not. Haggai's "you have sown much and harvested little" (1:6) is read as the cost of choosing comfort in Babylon over building God's house.
+- **Haggai 2:9** — [Ein Yaakov (Glick Edition), Bava Batra 1:1](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Bava_Batra_1%3A1?lang=bi): "The glory of this latter house will be greater than the former" (2:9): the rabbis debate whether that means the building itself or the years it stood. Haggai's promise is weighed against the modest second Temple.
+- **Haggai 2:8** — [Mekhilta DeRabbi Yishmael, Tractate Shirah 1:17](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Shirah_1%3A17?lang=bi): "The silver is mine and the gold is mine" (Hag 2:8) is listed with "the earth is the LORD's" and "all souls are mine." The returnees' poverty is no obstacle, because the house belongs to the One who owns everything.
+- **Haggai 1:1** — [Aggadat Bereshit 68:1](https://www.sefaria.org/Aggadat_Bereshit_68%3A1?lang=bi): Haggai's first word, in Darius's second year, is paired with "prepare the way of the LORD in the wilderness" (Isa 40:3). The call to rebuild is read as the start of the return Isaiah promised.
+
 ## Discussion Questions
 
 1. Haggai's refrain is **"give careful thought to your ways"** — essentially *how is that working out for you?* Where in your own life have you worked hard, "eaten but never been full," and avoided asking that question honestly?
@@ -166,6 +175,7 @@ Motifs genuinely engaged in this episode (each with a cited quote):
 
 ## Sources
 
+- Transcript: [2-67-haggai-build.md](../transcripts/2-67-haggai-build.md)
 - BEMA 67 transcript: *Haggai — Build!* (Session 2), hosts Marty Solomon and Brent Billings. Primary texts read on-air in full: Haggai 1:1–15 and Haggai 2:1–23.
 - Scripture and figures referenced by the hosts: 2 Samuel 7 (David and the house); 1 Kings / Solomon's temple and its former glory; Deuteronomy (closed-sky / withheld-dew covenant language); Joshua (*chazak*, "be strong"); Leviticus (consecration and defilement); Jesus' teaching on the narrow way; King Darius; Zerubbabel and Joshua the high priest; the signet-ring promise; the coming episode on Zechariah; and the supplementary note on the temple's later grandeur under Herod the Great.
 - Review image for this episode: **Build!** (remnant period, following 4 Isaiah and Ezra/Nehemiah).

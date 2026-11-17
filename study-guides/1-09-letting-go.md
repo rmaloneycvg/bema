@@ -1,7 +1,7 @@
 # Letting Go
 
 **BEMA 9 · Session 1** — Genesis (The call of Abram and his first adventures: Genesis 12:1–14:24)
-Source transcript: `transcripts/1-09-letting-go.md`
+Source transcript: [1-9-letting-go.md](../transcripts/1-9-letting-go.md)
 
 > **Session 1 arc — partnership.** God has found a partner willing to "do the right thing on behalf of others," and now the partnership gets its charter: *lech-lecha*, "Go." This episode watches Abram learn how to be God's partner the hard way — he leaves everything, builds a logical plan, watches it backfire in Egypt, and then has to decide whether a mistake will become his story. The lesson he keeps relearning is the backbone of the whole corpus: do the next right thing and **trust the story** — trust God to make good on God's own promises.
 
@@ -132,12 +132,21 @@ flowchart TB
 
 ## Callbacks
 
-- **To episode 8 (Buried in a Genealogy):** the story of Abram "begins a little earlier than a lot of us would have thought," in Genesis 11, with Abram chosen because he "does the right thing on behalf of others." Cited: *Marty* — "the story of Avram probably begins a little earlier than a lot of us would have thought. It begins all the way back in Genesis 11."
+- **To [episode 8](./1-08-buried-in-a-genealogy.md) (Buried in a Genealogy):** the story of Abram "begins a little earlier than a lot of us would have thought," in Genesis 11, with Abram chosen because he "does the right thing on behalf of others." Cited: *Marty* — "the story of Avram probably begins a little earlier than a lot of us would have thought. It begins all the way back in Genesis 11."
 - **To the Tower of Babel episode (Gen 11):** Babel's drive to *settle* and build a name versus Abram's altars and tents. Cited: *Marty* — "just think of two, three... episodes ago... the story of the Tower of Babel... this idea of settling... God doesn't want them to settle."
-- **To Cain and Abel (episode 3, Master the Beast):** two relatives quarreling in a field — a pattern Abram refuses to let escalate. Cited: *Marty* — "Have we heard a story... about two brothers arguing in a field?" / *Brent*: "that one didn't work out very well."
+- **To Cain and Abel ([episode 3](./1-03-master-the-beast.md), Master the Beast):** two relatives quarreling in a field — a pattern Abram refuses to let escalate. Cited: *Marty* — "Have we heard a story... about two brothers arguing in a field?" / *Brent*: "that one didn't work out very well."
 - **Forward to Lot in Sodom (Gen 19):** Abram's handing Lot back is confirmed by Lot's next appearance "in the gateway of the city." Cited: *Brent* — "The two angels arrived at Sodom in the evening and Lot was sitting in the gateway of the city."
 
 ---
+
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Genesis 12:2** — [Midrash Tanchuma, Lech Lecha 4:1](https://www.sefaria.org/Midrash_Tanchuma%2C_Lech_Lecha_4%3A1?lang=bi): "Be a blessing" is read to mean that Abraham's blessing will come before God's own. In the daily prayer, the blessing that ends "Shield of Abraham" comes first. Abraham is called to be a channel of blessing, not only to receive it.
+- **Genesis 13:14** — [Mekhilta DeRabbi Yishmael, Tractate Amalek 2:17](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Amalek_2%3A17?lang=bi): Abraham was shown the land "from the place where you are" with no effort, while Moses had to climb Mount Nebo. The rabbis read this as Abraham's seeing being "more beloved," a gift given right after he let Lot choose first.
+- **Genesis 14:18** — [Pirkei DeRabbi Eliezer 8:4](https://www.sefaria.org/Pirkei_DeRabbi_Eliezer_8%3A4?lang=bi): Melchizedek is identified with Shem son of Noah, who received the tradition from Noah and served as priest. Abram's meeting with Melchizedek becomes a handoff of the faith from the old world to the new partner.
+- **Genesis 13:5** — [Ein Yaakov (Glick Edition), Bava Kama 8:11](https://www.sefaria.org/Ein_Yaakov_%28Glick_Edition%29%2C_Bava_Kama_8%3A11?lang=bi): "Behind a man of wealth, chips get dragged along" is drawn from Lot, who "also had flocks and herds" because he traveled with Abram. Lot's wealth is pictured as debris trailing Abram's blessing, setting up the quarrel and the parting.
 
 ## Discussion Questions
 
@@ -152,7 +161,7 @@ flowchart TB
 
 ## Sources
 
-- Transcript: `1-09-letting-go.md`
+- Transcript: [1-9-letting-go.md](../transcripts/1-9-letting-go.md)
 - [Genesis 12:1-20 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2012%3A1-20&version=NIV)
 - [Genesis 12:1 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2012%3A1&version=NIV)
 - [Genesis 12:4-5 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2012%3A4-5&version=NIV)

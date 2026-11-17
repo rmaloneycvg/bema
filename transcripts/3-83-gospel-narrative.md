@@ -2,6 +2,8 @@
 
 BEMA 83 · Session 3
 
+Study guide: [3-83-gospel-narrative.md](../study-guides/3-83-gospel-narrative.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -277,6 +279,6 @@ This episode sets up the Gospel study and does not read a scripture passage as a
 
 - The Priene Calendar Inscription (c. 9 BC) proclaiming Caesar Augustus "savior," his birth "the gospel (euangelion) of peace" — extra-biblical proof the term was imperial currency before the Gospels
 - Alexander the Great and Rome's imperial gospel (the four pillars of Hellenism)
-- Robert Gundry, *A Harmony of the Gospels* — the hosts deliberately decline to harmonize, reading each Gospel as its author's intentional narrative
+- Robert Gundry, *A Harmony of the Gospels* — the hosts deliberately decline to harmonize, reading each Gospel as its author's intentional narrative — Buy: *A Harmony of the Gospels* ([Amazon](https://www.amazon.com/s?k=A+Harmony+of+the+Gospels+Robert+Thomas+Stanley+Gundry&i=stripbooks), [Audible](https://www.audible.com/search?keywords=A+Harmony+of+the+Gospels+Robert+Thomas+Stanley+Gundry))
 - N. T. Wright and "Kingdom theology" (the gospel as the announcement of God's reign) vs. the modern-evangelical framing (Timothy Keller, John Piper) of the gospel as substitutionary atonement — the hosts affirm the cross as central while arguing the gospel is bigger
 - The two kingdoms from Session 1: Empire vs. Shalom

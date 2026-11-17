@@ -2,6 +2,8 @@
 
 BEMA 6 · Session 1
 
+Study guide: [1-06-a-tale-of-a-tower.md](../study-guides/1-06-a-tale-of-a-tower.md)
+
 ## Speakers
 
 - Brent Billings (co-host)

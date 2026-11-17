@@ -2,6 +2,8 @@
 
 BEMA 172 · Session 4
 
+Study guide: [4-172-3-john-diotrephes.md](../study-guides/4-172-3-john-diotrephes.md)
+
 ## Speakers
 
 - Marty Solomon

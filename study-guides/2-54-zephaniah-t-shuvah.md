@@ -161,6 +161,13 @@ Each is drawn from the episode's own words; explicit motifs cited, genuinely-imp
 
 ---
 
+## Midrash
+
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+
+- **Zephaniah 1:2** — [Pesikta Rabbati 29:26](https://www.sefaria.org/Pesikta_Rabbati_29%3A26?lang=bi): Zion objects: yesterday you said "I will sweep away everything" (Zeph 1:2), and now "the LORD your God is in your midst" (3:17)? Whom should we believe? The midrash holds Zephaniah's judgment and restoration side by side, which is the *t'shuvah* turn of the book.
+- **Zephaniah 1:17** — [Shemot Rabbah 42:4](https://www.sefaria.org/Shemot_Rabbah_42%3A4?lang=bi): "They will walk like the blind, because they sinned against the LORD" (Zeph 1:17) is applied to the golden calf. Zephaniah's charge is read as the same unfaithfulness Israel showed at Sinai.
+
 ## Discussion Questions
 
 1. Marty argues something is immoral "because of what it does to the wholeness of the human experience," not because of "an arbitrary morality code in the sky." Where do you tend to locate morality — in a code, or in its effect on people — and how would Zephaniah's fusion of worship and justice challenge that?
@@ -173,6 +180,7 @@ Each is drawn from the episode's own words; explicit motifs cited, genuinely-imp
 
 ## Sources
 
+- Transcript: [2-54-zephaniah-t-shuvah.md](../transcripts/2-54-zephaniah-t-shuvah.md)
 - **Transcript:** BEMA 54, "Zephaniah — T'shuvah," hosts Marty Solomon & Brent Billings (podcast discussion, verse-by-verse through Zephaniah 1–3).
 - **Primary text:** [Zephaniah 1](https://www.biblegateway.com/passage/?search=Zephaniah+1&version=NIV), [Zephaniah 2](https://www.biblegateway.com/passage/?search=Zephaniah+2&version=NIV), [Zephaniah 3](https://www.biblegateway.com/passage/?search=Zephaniah+3&version=NIV) (NIV); transcript reads the NET translation.
 - **Cross-references cited in-episode:** [Matthew 5](https://www.biblegateway.com/passage/?search=Matthew+5&version=NIV); [1 Samuel 8](https://www.biblegateway.com/passage/?search=1+Samuel+8&version=NIV); Judges; Jeremiah (Valley of Ben Hinnom); Isaiah; Nahum.

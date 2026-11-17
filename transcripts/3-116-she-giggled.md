@@ -2,6 +2,8 @@
 
 BEMA 116 · Session 3
 
+Study guide: [3-116-she-giggled.md](../study-guides/3-116-she-giggled.md)
+
 ## Speakers
 
 - Marty Solomon
@@ -53,7 +55,7 @@ Matthew
 
 ## Other Book References and Recommendations
 
-- Ray Vander Laan, *That the World May Know*, vol. 6, "In the Dust of the Rabbi" (Focus on the Family / Zondervan)
-- Rob Bell, *Velvet Elvis* (Zondervan, 2005) and the NOOMA video "Dust"
-- *Prototype* by Jonathan Martin
+- Ray Vander Laan, *That the World May Know*, vol. 6, "In the Dust of the Rabbi" (Focus on the Family / Zondervan) — Buy: *That the World May Know (Vander Laan video series)* ([Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+%28Vander+Laan+video+series%29+Ray+Vander+Laan&i=stripbooks))
+- Rob Bell, *Velvet Elvis* (Zondervan, 2005) and the NOOMA video "Dust" — Buy: *Velvet Elvis* ([Amazon](https://www.amazon.com/s?k=Velvet+Elvis+Rob+Bell&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Velvet+Elvis+Rob+Bell))
+- *Prototype* by Jonathan Martin — Buy: *Prototype* ([Amazon](https://www.amazon.com/s?k=Prototype+Jonathan+Martin&i=stripbooks), [Audible](https://www.audible.com/search?keywords=Prototype+Jonathan+Martin))
 - Marty's unpublished books for his children: *When Two-Year-Olds Preach* and *When Five-Year-Olds Preach* (blog posts, 2015)

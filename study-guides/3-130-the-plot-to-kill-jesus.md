@@ -1,7 +1,7 @@
 # The Plot to Kill Jesus
 
 BEMA 130 · Session 3
-Source transcript: `~/workspace/bema/transcripts/3-130-the-plot-to-kill-jesus.md`
+Source transcript: [3-130-the-plot-to-kill-jesus.md](../transcripts/3-130-the-plot-to-kill-jesus.md)
 Book: Matthew; John — a thematic study of the characters behind Jesus's execution (Matthew 27:19; John 19:12-16)
 Host: Marty Solomon · Co-host: Brent Billings
 
@@ -53,7 +53,7 @@ A sequential walkthrough of every teaching beat, in order. Used to verify full c
 9. **Third statement: the chief priests conspired and arranged it.** Three years confronting Pharisees → survives; less than a week confronting the chief priests → killed. This is why Jesus knows he will die in Jerusalem — not "God Goggles" but the logic of confronting a religious mafia.
 10. **Marty's confession of how recent this understanding is.** "Within the last five, six years... this wasn't a part of my teaching."
 11. **What is the Sanhedrin? The two-Sanhedrin distinction (Josephus).** Formal (70-72, half Pharisee/half Sadducee, like a Supreme-Court-ish ruling body) vs. informal (the chief priests, run by the high priest, meeting at his house). The informal body decides; the formal body ratifies — or members "get knocked off the membership list" ("off with your head").
-12. **Where was Jesus tried? At the high priest's house.** Brent reads Matthew 26: Caiaphas's house, teachers of the law and elders, "the whole Sanhedrin," with Peter in the courtyard outside. The model of the house (from the Episode 76 presentation) shows the very courtyard.
+12. **Where was Jesus tried? At the high priest's house.** Brent reads Matthew 26: Caiaphas's house, teachers of the law and elders, "the whole Sanhedrin," with Peter in the courtyard outside. The model of the house (from the [Episode 76](./3-76-silent-years-sadducees.md) presentation) shows the very courtyard.
 13. **A corrupt, rule-breaking trial.** The informal, nighttime trial "breaks over 15 commandments" of proper Jewish procedure because the chief priests "don't care" — though they keep "just enough rules" to stay nominally aligned with Torah.
 14. **Origin of the chief priests' corruption under Herod.** The priests recruited Herod (whose wealth "could match the power of Rome"); Herod "holds the chief priesthood up for the highest bidder." Herod's incompetent sons (Philip, Antipas, Archelaus) — especially Archelaus in Jerusalem — set up the Roman takeover.
 15. **Enter Rome: who is Pilate?** Archelaus fails within ~2 years; Judea is "the most tumultuous region in the Roman empire" because the Jews "refuse to bend the knee to Caesar." Rome sends its "bulldog," Pilate — "imperial wisdom, an iron fist and Roman rule."
@@ -66,7 +66,7 @@ A sequential walkthrough of every teaching beat, in order. Used to verify full c
 22. **The Coptic tradition of Pilate.** Prompted by his wife's dream (Matthew 27:19 / "Matthew 26" as Brent reads it), the Eastern/Coptic legend says Pilate repented, fled to Egypt, and helped found the Coptic Church. "Is that history? No, that's tradition. But boy, do I love that."
 23. **Closing summary & the mustard seed.** "Who killed Jesus? Not the Jews. Chief priests" — the mafia that knew their "system of power is going to crumble." Rome couldn't care less about "a mustard seed." Marty's metaphor "gets out of hand"; Brent sets up the next episode on "the betrayer" (Judas and Peter).
 
-**Coverage verification:** Both printed passages (Matthew 27:19; John 19:12-16) are carried into the sections below. Every named group/term from the transcript — chief priests, the house/rule of Ananus, zealots, the formal vs. informal Sanhedrin, Caiaphas, Pilate, Herod and his three sons, the Antonia Fortress, the Coptic tradition, the "mustard seed" — appears under Terminology or Key Lessons. Every named reference (BEMA Episode 76 on the Sadducees; *The Last Week* by Borg and Crossan; Josephus; the Luke warning about Herod; the Acts 2 "3,000"; the model of the high priest's house) appears under References. The courtyard model, the Antonia Fortress, the two crosses, and the west-gate/east-gate contrast appear under Illustrations. Stated tensions (could they have stoned him?; Acts 2's angry Jewish crowd; Pharisees who both plot and warn; a corrupt trial still "aligned with Torah"; Rome carrying out an execution it doesn't care about; the Coptic legend) appear under Narrative Tensions. **No chiasm is taught in this episode** — Brent floats "the center of the chiasm, perhaps?" as a joke and Marty says "I'm not prepared for that information" — so the Chiasms section is omitted.
+**Coverage verification:** Both printed passages (Matthew 27:19; John 19:12-16) are carried into the sections below. Every named group/term from the transcript — chief priests, the house/rule of Ananus, zealots, the formal vs. informal Sanhedrin, Caiaphas, Pilate, Herod and his three sons, the Antonia Fortress, the Coptic tradition, the "mustard seed" — appears under Terminology or Key Lessons. Every named reference (BEMA [Episode 76](./3-76-silent-years-sadducees.md) on the Sadducees; *The Last Week* by Borg and Crossan; Josephus; the Luke warning about Herod; the Acts 2 "3,000"; the model of the high priest's house) appears under References. The courtyard model, the Antonia Fortress, the two crosses, and the west-gate/east-gate contrast appear under Illustrations. Stated tensions (could they have stoned him?; Acts 2's angry Jewish crowd; Pharisees who both plot and warn; a corrupt trial still "aligned with Torah"; Rome carrying out an execution it doesn't care about; the Coptic legend) appear under Narrative Tensions. **No chiasm is taught in this episode** — Brent floats "the center of the chiasm, perhaps?" as a joke and Marty says "I'm not prepared for that information" — so the Chiasms section is omitted.
 
 ## Narrative Tensions
 
@@ -100,7 +100,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 ## Illustrations & Stories
 
 - **The two crosses as competing agendas (Marty & Brent).** The zealots beside Jesus mock him for not seizing the moment ("maybe he had a chance to do something"), until one "realizes the error of his zealous ways." Marty: *"He's been confronted with two different agendas as he hangs in his final moments... the story I bought into my whole life doesn't win."*
-- **Peter in the courtyard of the high priest's house (Brent, reading Matthew 26).** The physical layout — "They're inside and Peter's sitting right outside" — proves this is the *informal* Sanhedrin at Caiaphas's house, not a formal court. The hosts reference a photographed model of that courtyard from the Episode 76 presentation.
+- **Peter in the courtyard of the high priest's house (Brent, reading Matthew 26).** The physical layout — "They're inside and Peter's sitting right outside" — proves this is the *informal* Sanhedrin at Caiaphas's house, not a formal court. The hosts reference a photographed model of that courtyard from the [Episode 76](./3-76-silent-years-sadducees.md) presentation.
 - **"I'm so glad that we are beyond this in our systems today" (Marty) — met by Brent's throat-clear.** A deadpan bit of irony turning the ancient religious mafia into a mirror on present-day systems. Marty: *"[laughs] That was good... Good way to sneak that in there."*
 - **The west gate vs. the east gate (Marty & Brent).** Pilate enters Jerusalem from the west with Roman power; Jesus enters from the east on a donkey, "not making a big show... no army of chariots behind him" — a staged contrast of two kingdoms (an episode already done).
 - **The Antonia Fortress as Rome's unblinking eye (Marty).** The fortress over the temple courts dramatizes surveillance — "the watchful eye of Rome. That's always seeing you" — and explains why the triumphal entry and table-flipping "got the Romans' attention."
@@ -108,12 +108,12 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## References
 
-- **BEMA Episode 76 — the Sadducees / the chief priests.** Recommended for review of the corrupt priesthood and the model of the high priest's house. Marty: *"we have a podcast on the Sadducees which is Podcast Episode Number 76... go back and review that because it's the Sadducees and the chief priests particularly here."*
+- **BEMA [Episode 76](./3-76-silent-years-sadducees.md) — the Sadducees / the chief priests.** Recommended for review of the corrupt priesthood and the model of the high priest's house. Marty: *"we have a podcast on the Sadducees which is Podcast Episode Number 76... go back and review that because it's the Sadducees and the chief priests particularly here."*
 - **Josephus — the two Sanhedrins.** The historical source for the formal vs. informal Sanhedrin distinction. Marty: *"Josephus tells us very clearly that there were two different Sanhedrin, the formal Sanhedrin and the informal Sanhedrin... Josephus tells us met at the house of the high priest."*
 - **The Luke warning — "Herod wants to kill you."** Evidence that Pharisees tried to protect Jesus. Marty: *"That was in Luke... some group of people are going to come to Jesus, they're going to say, 'Hey, Herod wants to kill you.'"* [Luke 13:31 (NIV)](https://www.biblegateway.com/passage/?search=Luke%2013%3A31&version=NIV)
 - **Acts 2 — the 3,000.** Raised by Brent as a counter-case, deferred to Session 4. Brent: *"Who are the 3,000 people in Acts 2 who are so upset about this one Peter?"* [Acts 2:36-41 (NIV)](https://www.biblegateway.com/passage/?search=Acts%202%3A36-41&version=NIV)
 - ***The Last Week* by Marcus Borg and John Dominic Crossan.** Recommended for first-century Roman context and the "fighting words" of an anti-Rome kingdom. Marty: *"the book that we've been recommending... The Last Week by Crossan and Borg, they do a lot of first-century Roman contextual scholarship... those are fighting words."*
-- **The model of the high priest's house (Episode 76 presentation).** The photographed courtyard where Peter sat. Brent: *"it is the presentation of Episode 76 that we've been referencing where you can find this picture... a model of the high priest house taken from within the ruins of that house."*
+- **The model of the high priest's house ([Episode 76](./3-76-silent-years-sadducees.md) presentation).** The photographed courtyard where Peter sat. Brent: *"it is the presentation of [Episode 76](./3-76-silent-years-sadducees.md) that we've been referencing where you can find this picture... a model of the high priest house taken from within the ruins of that house."*
 - **Stephen's stoning.** Named as the counter-example to "no stoning in Jerusalem." Marty: *"Stephen is stoned. That's a really good question."* [Acts 7:57-60 (NIV)](https://www.biblegateway.com/passage/?search=Acts%207%3A57-60&version=NIV)
 
 ## Callbacks & Cross-References
@@ -137,7 +137,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: `3-130-the-plot-to-kill-jesus.md`
+- Transcript: [3-130-the-plot-to-kill-jesus.md](../transcripts/3-130-the-plot-to-kill-jesus.md)
 - [Matthew 27:19 (Pilate's wife's dream warning, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2027%3A19&version=NIV)
 - [John 19:12-16 ("no friend of Caesar"; "we have no king but Caesar"; Pilate hands Jesus over, NIV)](https://www.biblegateway.com/passage/?search=John%2019%3A12-16&version=NIV)
 - [John 18:36 ("My kingdom is not of this world", NIV)](https://www.biblegateway.com/passage/?search=John%2018%3A36&version=NIV)
@@ -148,4 +148,4 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - [Luke 13:31 (Pharisees warn Jesus that Herod wants to kill him, NIV)](https://www.biblegateway.com/passage/?search=Luke%2013%3A31&version=NIV)
 - [Acts 2:36-41 (the "3,000" — deferred to Session 4, NIV)](https://www.biblegateway.com/passage/?search=Acts%202%3A36-41&version=NIV)
 - [Acts 7:57-60 (the stoning of Stephen, NIV)](https://www.biblegateway.com/passage/?search=Acts%207%3A57-60&version=NIV)
-- Referenced resources named in the episode (not web-fetched): BEMA Episode 76 (the Sadducees / chief priests, with the model of the high priest's house); *The Last Week* by Marcus Borg and John Dominic Crossan; Josephus (the two Sanhedrins).
+- Referenced resources named in the episode (not web-fetched): BEMA [Episode 76](./3-76-silent-years-sadducees.md) (the Sadducees / chief priests, with the model of the high priest's house); *The Last Week* by Marcus Borg and John Dominic Crossan; Josephus (the two Sanhedrins).
