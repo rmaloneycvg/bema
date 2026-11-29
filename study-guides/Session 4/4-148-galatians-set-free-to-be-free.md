@@ -1,6 +1,6 @@
 # Galatians - Set Free to Be Free
 
-BEMA 148 · Session 4 · Source: [4-148-galatians-set-free-to-be-free.md](../transcripts/4-148-galatians-set-free-to-be-free.md)
+BEMA 148 · Session 4 · Source: [4-148-galatians-set-free-to-be-free.md](../Transcripts/4-148-galatians-set-free-to-be-free.md)
 
 Book(s): [Galatians 5:1-26](https://www.biblegateway.com/passage/?search=Galatians%205%3A1-26&version=NIV); [Galatians 6:1-18](https://www.biblegateway.com/passage/?search=Galatians%206%3A1-18&version=NIV). Speakers: Marty Solomon, Brent Billings.
 
@@ -41,14 +41,14 @@ Book(s): [Galatians 5:1-26](https://www.biblegateway.com/passage/?search=Galatia
 
 ## Recurring Through-lines
 
-- **Empire vs. Shalom (fear vs. trust)** (explicit). Marty: "A tale of two kingdoms... Empire and Shalom... self-preservation... self-sacrifice. Paul's just aligned here." *Advances the thread:* [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md) set the two narratives; here they become the test of whether freedom is used for self (Empire) or others (Shalom), the practical close of Galatians.
+- **Empire vs. Shalom (fear vs. trust)** (explicit). Marty: "A tale of two kingdoms... Empire and Shalom... self-preservation... self-sacrifice. Paul's just aligned here." *Advances the thread:* [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md) set the two narratives; here they become the test of whether freedom is used for self (Empire) or others (Shalom), the practical close of Galatians.
 - **Orthopraxy over orthodoxy: "by their fruit"** (explicit). Marty: "You will know a tree by its fruit... Paul says the same thing here about fruit." *Advances the thread:* the Gospel replaces the 613-item checklist with a fruit test, so lived outcomes are the evidence of walking in the Spirit.
 - **Hillel, Shammai, and the rabbinic yoke (love vs. obedience)** (explicit). Marty: "our fundamental beliefs might be structured in a way that more closely resembles Shammai than Hillel, let alone Jesus." *Advances the thread:* [4-145-galatians-right-hand-of-fellowship.md](./4-145-galatians-right-hand-of-fellowship.md) had Paul side with Hillel on justification; here the question is turned on today's church.
 - **A kingdom of priests / be the message** (explicit). Marty: "Our call is to follow Torah so that the world knows what it looks like to walk according to the spirit of God... Gentiles, you have been called to freedom." *Advances the thread:* the priestly calling is now shared, with Jews displaying faithfulness and Gentiles displaying open invitation.
 - **The heart behind the action (Torah is meant to change the heart)** (explicit). Marty: "Is Torah actually trying to teach me to be the kind of person that would eat?" and "Torah showed us how to walk according to the Spirit." *Advances the thread:* the bacon example shows that love is the aim behind the commandment, which is what Jesus and Paul claim "the entire law is fulfilled in."
 - **Radical hospitality / caring for the outsider** (explicit). Marty: the friend "is just trying to serve me out of his hospitality... love supersedes some other obedience." *Advances the thread:* after Peter's failed table in [4-145-galatians-right-hand-of-fellowship.md](./4-145-galatians-right-hand-of-fellowship.md), here is the table done right: the guest receives the host's gift.
 - **Grafted: one family of Jews and Gentiles** (explicit). Marty: "Jew and Gentile together... a new humanity" (Ephesians forward). *Advances the thread:* the letter ends with one family, not two tracks, and claims archaeology supports it.
-- **Master the beast (sin as failing to master the animal instinct)** (implied). Marty: *sarx* is "the beast part of us... we are so much more than our sarx." *Advances the thread:* [1-03-master-the-beast.md](./1-03-master-the-beast.md) said humans must govern the animal; here Paul's flesh/Spirit contrast is the same call, with the Spirit as "the bigness of who we are."
+- **Master the beast (sin as failing to master the animal instinct)** (implied). Marty: *sarx* is "the beast part of us... we are so much more than our sarx." *Advances the thread:* [1-03-master-the-beast.md](../Session%201/1-03-master-the-beast.md) said humans must govern the animal; here Paul's flesh/Spirit contrast is the same call, with the Spirit as "the bigness of who we are."
 - **Trust the story (the arc itself)** (implied). Marty: Paul "is aligned" with the narrative "throughout the whole Scripture," and Torah's point is the same "pre-Jesus, during Jesus, post-Jesus." *Advances the thread:* Galatians closes by showing that the Gospel does not change what God wants; it is the same desire at the same table.
 
 ## Narrative Tensions
@@ -109,12 +109,12 @@ flowchart TD
 - Augustine: Marty blames him for the Christian equation of *sarx* with "sinful nature."
 - The Sermon on the Mount: "you've heard it said, but I say unto you."
 - BEMA's 2022 Turkey trip and BEMA Messenger (Brent): archaeology showing Jew-and-Gentile unity.
-- Session 1: "A Tale of Two Kingdoms" and [episode 2](./1-02-knowing-when-to-say-enough.md) (Adam and Eve, "more than our instincts").
+- Session 1: "A Tale of Two Kingdoms" and [episode 2](../Session%201/1-02-knowing-when-to-say-enough.md) (Adam and Eve, "more than our instincts").
 
 ## Callbacks & Foreshadowing
 
-- Backward: Session 1, "A Tale of Two Kingdoms" ([1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md)); Marty: "if you went all the way back to Session 1, we said there were two narratives."
-- Backward: [episode 2](./1-02-knowing-when-to-say-enough.md), Adam and Eve, "more than our instincts" (the *sarx* discussion; "going way back here").
+- Backward: Session 1, "A Tale of Two Kingdoms" ([1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md)); Marty: "if you went all the way back to Session 1, we said there were two narratives."
+- Backward: [episode 2](../Session%201/1-02-knowing-when-to-say-enough.md), Adam and Eve, "more than our instincts" (the *sarx* discussion; "going way back here").
 - Backward: the Sermon on the Mount and "you will know a tree by its fruit," which "we routinely bring up."
 - Backward: "the pedagogue" (Galatians 3) and Paul's "It's through Torah that I learned that I wasn't under Torah" ([4-145-galatians-right-hand-of-fellowship.md](./4-145-galatians-right-hand-of-fellowship.md)).
 - Backward: "last episode we took a visual look... a diagram" of Paul's covenant argument ([4-147-galatians-two-women-two-covenants.md](./4-147-galatians-two-women-two-covenants.md)).
@@ -139,6 +139,6 @@ flowchart TD
 
 ## Sources
 
-- Transcript: [4-148-galatians-set-free-to-be-free.md](../transcripts/4-148-galatians-set-free-to-be-free.md)
+- Transcript: [4-148-galatians-set-free-to-be-free.md](../Transcripts/4-148-galatians-set-free-to-be-free.md)
 - Verses (NIV, BibleGateway): [Galatians 5](https://www.biblegateway.com/passage/?search=Galatians%205&version=NIV), [Galatians 6](https://www.biblegateway.com/passage/?search=Galatians%206&version=NIV), [Matthew 7:16-20](https://www.biblegateway.com/passage/?search=Matthew%207%3A16-20&version=NIV), plus the per-passage links above.
 - Registry context: `through-lines.md`. No web sources used.

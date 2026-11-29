@@ -1,7 +1,7 @@
 # Our Harps in the Trees
 
 BEMA 44 · Session 2
-Source transcript: [2-44-our-harps-in-the-trees.md](../transcripts/2-44-our-harps-in-the-trees.md)
+Source transcript: [2-44-our-harps-in-the-trees.md](../Transcripts/2-44-our-harps-in-the-trees.md)
 Book: Psalms (overview) — Psalm 104; 19; 136; 13; 22; 88; 137; 30; 40 (plus 1–2, 8, 51, 82, 119, 139, and the Songs of Ascent 120–134, all named in passing).
 Co-host: Brent Billings · Guest co-host: Reed Dent (the Psalms / wisdom-literature specialist) · (Marty Solomon does **not** appear in this episode; this is a reboot/expanded re-recording)
 Core frame leaned on throughout: Walter Brueggemann's three movements — **Psalms of Orientation, Disorientation, and New Orientation** — and Reed's closing thesis that *to bring anything honestly to God — even rage or lament — is itself an act of praise.*
@@ -157,7 +157,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-44-our-harps-in-the-trees.md](../transcripts/2-44-our-harps-in-the-trees.md)
+- Transcript: [2-44-our-harps-in-the-trees.md](../Transcripts/2-44-our-harps-in-the-trees.md)
 - [Psalm 104:1-5 (orientation — Creation, NIV)](https://www.biblegateway.com/passage/?search=Psalm%20104%3A1-5&version=NIV)
 - [Psalm 19:7-8 (orientation — the Law, NIV)](https://www.biblegateway.com/passage/?search=Psalm%2019%3A7-8&version=NIV)
 - [Psalm 136:1 (orientation — "His love endures forever," NIV)](https://www.biblegateway.com/passage/?search=Psalm%20136%3A1&version=NIV)

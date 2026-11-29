@@ -1,7 +1,7 @@
 # Trust the Story
 
 BEMA 1 · Session 1
-Source transcript: [1-1-trust-the-story.md](../transcripts/1-1-trust-the-story.md)
+Source transcript: [1-1-trust-the-story.md](../Transcripts/1-1-trust-the-story.md)
 Book: Genesis (Genesis 1:1–2:3)
 
 > **Session 1 overarching arc: partnership.** This is the **anchor episode for the phrase "trust the story" itself** — it is coined here. The hosts read Genesis 1 not as a science report but as a chiastic poem whose center-word (*moadim*, Sabbath/festival) delivers God's very first lesson to a people fresh out of slavery: your worth is in who you are, not what you produce. God's good creation invites humanity into partnership — to rest in it, enjoy it, and "take it somewhere."
@@ -121,7 +121,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-1-trust-the-story.md](../transcripts/1-1-trust-the-story.md)
+- Transcript: [1-1-trust-the-story.md](../Transcripts/1-1-trust-the-story.md)
 - [Genesis 1 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV)
 - [Genesis 1:5 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%201%3A5&version=NIV)
 - [Genesis 1:1-19 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%201%3A1-19&version=NIV)

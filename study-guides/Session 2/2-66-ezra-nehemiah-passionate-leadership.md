@@ -235,7 +235,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-66-ezra-nehemiah-passionate-leadership.md](../transcripts/2-66-ezra-nehemiah-passionate-leadership.md)
+- Transcript: [2-66-ezra-nehemiah-passionate-leadership.md](../Transcripts/2-66-ezra-nehemiah-passionate-leadership.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-66-ezra-nehemiah-passionate-leadership.md` — BEMA Podcast Episode 66, "Ezra/Nehemiah — Passionate Leadership," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Ezra 7:6–10](https://www.biblegateway.com/passage/?search=Ezra+7%3A6-10&version=NIV), [Nehemiah 13:23–25](https://www.biblegateway.com/passage/?search=Nehemiah+13%3A23-25&version=NIV); [2 Chronicles](https://www.biblegateway.com/passage/?search=2+Chronicles&version=NIV), [Jeremiah](https://www.biblegateway.com/passage/?search=Jeremiah&version=NIV), [Exodus](https://www.biblegateway.com/passage/?search=Exodus&version=NIV), [1 Kings 19](https://www.biblegateway.com/passage/?search=1+Kings+19&version=NIV) (NIV links; the transcript reads Ezra 7 and Nehemiah 13 from the NET).
 - **Cited within the episode:** Jewish tradition reading Ezra/Nehemiah as one book (the Masoretic text); the Persian history of Cyrus and the suzerain-vassal return; the Talmudic midrashic asides about Ezra (compared to Moses; disciple of Baruch, scribe of Jeremiah); the prophet-image review from prior BEMA episodes (3 Isaiah = servant, 4 Isaiah = hope, Ezra/Nehemiah = passionate leadership); the movie *300* (named, not recommended); Marty Solomon & Brent Billings, hosts.

@@ -1,7 +1,7 @@
 # Setting the Stage
 
 BEMA 88 · Session 3
-Source transcript: [3-88-setting-the-stage.md](../transcripts/3-88-setting-the-stage.md)
+Source transcript: [3-88-setting-the-stage.md](../Transcripts/3-88-setting-the-stage.md)
 Book: The Gospels (the geography of the Galilee) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner; Session 2 showed the partner's unfaithfulness and God's refusal to quit. Session 3 has read the world just before the Gospels (Hellenism and five Jewish responses to it) and the four Gospel writers' agendas. This episode puts all of that on one map. The five worldviews are not abstractions. They lived within a 30 to 45 minute walk of each other, and Jesus did most of his ministry in the middle of them. God's priorities have not changed, but where the king sets up shop shows who he came for: Pharisees, Herodians, Zealots, and pagans, all within eyeshot.
@@ -117,7 +117,7 @@ Registry read before analysis (`through-lines.md`). Motifs below have a genuine 
 
 ## Sources
 
-- Transcript: [3-88-setting-the-stage.md](../transcripts/3-88-setting-the-stage.md)
+- Transcript: [3-88-setting-the-stage.md](../Transcripts/3-88-setting-the-stage.md)
 - [Luke 13:31-32](https://www.biblegateway.com/passage/?search=Luke%2013%3A31-32&version=NIV)
 - [Mark 5:1-13](https://www.biblegateway.com/passage/?search=Mark%205%3A1-13&version=NIV)
 - [Mark 5:1-20](https://www.biblegateway.com/passage/?search=Mark%205%3A1-20&version=NIV)

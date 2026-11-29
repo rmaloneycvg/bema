@@ -1,6 +1,6 @@
 # Revelation - Mother and Dragons
 
-BEMA 186 · Session 4 · Source transcript: [4-186-revelation-mother-and-dragons.md](../transcripts/4-186-revelation-mother-and-dragons.md)
+BEMA 186 · Session 4 · Source transcript: [4-186-revelation-mother-and-dragons.md](../Transcripts/4-186-revelation-mother-and-dragons.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 12-13](https://www.biblegateway.com/passage/?search=Revelation%2012-13&version=NIV). (The transcript has no header block; title, number and session come from the filename and the session folder.)
 
@@ -108,7 +108,7 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 12-13](https://www.bi
 - **Backward: the Nicolaitans.** Marty: "You may remember John's letter to Ephesus." See [4-175-revelation-ephesus-and-their-first-love.md](./4-175-revelation-ephesus-and-their-first-love.md).
 - **Backward: the Sardis synagogue in the gymnasium.** Marty: "when we were looking at the synagogue in Sardis... the synagogue was built into... the gymnasium." See [4-179-revelation-waking-up-in-sardis.md](./4-179-revelation-waking-up-in-sardis.md).
 - **Backward: Pergamum and the devil as empire.** Marty: "As we've seen in our study of Pergamum, John has no problem connecting and equating the devil and the empire of Rome." See [4-177-revelation-pergamum-and-satans-throne.md](./4-177-revelation-pergamum-and-satans-throne.md).
-- **Backward: the bride and the earlier "empire" language.** Marty: "As we've noted before, Israel is very often referred to as a bride"; "to go back to our earlier language." See [2-49-hosea-garden.md](./2-49-hosea-garden.md).
+- **Backward: the bride and the earlier "empire" language.** Marty: "As we've noted before, Israel is very often referred to as a bride"; "to go back to our earlier language." See [2-49-hosea-garden.md](../Session%202/2-49-hosea-garden.md).
 - **Backward: 1,260.** Marty: "This is the same reference to 1,260 that we saw before." Unspecified reference; the episode is not named.
 - **Backward: the Nephilim in Genesis.** Marty: "back in Genesis when I skipped the conversation about the Nephilim." Unspecified reference.
 - **Backward: this hermeneutic across Revelation.** Brent: "The same hermeneutic we've used throughout Revelation." See [4-181-revelation-lukewarm-laodicea.md](./4-181-revelation-lukewarm-laodicea.md).
@@ -133,6 +133,6 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 12-13](https://www.bi
 
 ## Sources
 
-- Transcript: [4-186-revelation-mother-and-dragons.md](../transcripts/4-186-revelation-mother-and-dragons.md)
+- Transcript: [4-186-revelation-mother-and-dragons.md](../Transcripts/4-186-revelation-mother-and-dragons.md)
 - Verse links: [Revelation 12:1-6](https://www.biblegateway.com/passage/?search=Revelation%2012%3A1-6&version=NIV); [Revelation 12:7-12](https://www.biblegateway.com/passage/?search=Revelation%2012%3A7-12&version=NIV); [Revelation 12:13-17](https://www.biblegateway.com/passage/?search=Revelation%2012%3A13-17&version=NIV); [Revelation 13:1-10](https://www.biblegateway.com/passage/?search=Revelation%2013%3A1-10&version=NIV); [Revelation 13:11-18](https://www.biblegateway.com/passage/?search=Revelation%2013%3A11-18&version=NIV); [Revelation 2:6](https://www.biblegateway.com/passage/?search=Revelation%202%3A6&version=NIV); [Genesis 3:15](https://www.biblegateway.com/passage/?search=Genesis%203%3A15&version=NIV); [Isaiah 11:1](https://www.biblegateway.com/passage/?search=Isaiah%2011%3A1&version=NIV); [Exodus 19:4](https://www.biblegateway.com/passage/?search=Exodus%2019%3A4&version=NIV); [Exodus 14](https://www.biblegateway.com/passage/?search=Exodus%2014&version=NIV); [Jeremiah 2:2](https://www.biblegateway.com/passage/?search=Jeremiah%202%3A2&version=NIV); [Genesis 6-9](https://www.biblegateway.com/passage/?search=Genesis%206-9&version=NIV).
 - No web sources used.

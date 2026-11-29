@@ -1,7 +1,7 @@
 # The Other Side
 
 BEMA 101 · Session 3
-Source transcript: [3-101-the-other-side.md](../transcripts/3-101-the-other-side.md)
+Source transcript: [3-101-the-other-side.md](../Transcripts/3-101-the-other-side.md)
 Book: Mark 4:35-5:20 (standing in for Matthew's narrative), Psalms 107 and 89, Joshua 3:10 · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner to bless the nations; Session 2 showed the partner's unfaithfulness and God's refusal to quit. In Session 3 the King arrives and starts carrying the story to the people the partner had written off. Here Jesus walks his disciples into the pagan Decapolis, heals the most thoroughly cast-out man in the Gospels, and sends him home with nothing but his story. What God wants has not changed: he has always wanted the outsider included, and now the Kingdom is physically crossing the lake to do it.
@@ -133,6 +133,6 @@ Book: Mark 4:35-5:20 (standing in for Matthew's narrative), Psalms 107 and 89, J
 
 ## Sources
 
-- Transcript: [3-101-the-other-side.md](../transcripts/3-101-the-other-side.md)
+- Transcript: [3-101-the-other-side.md](../Transcripts/3-101-the-other-side.md)
 - Verse links: [Mark 4:35-5:20](https://www.biblegateway.com/passage/?search=Mark%204%3A35-5%3A20&version=NIV); [Psalm 107:23-32](https://www.biblegateway.com/passage/?search=Psalm%20107%3A23-32&version=NIV); [Psalm 89:5-9](https://www.biblegateway.com/passage/?search=Psalm%2089%3A5-9&version=NIV); [Joshua 3:10](https://www.biblegateway.com/passage/?search=Joshua%203%3A10&version=NIV); [Genesis 1](https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV). The Jonah and Luke references are flagged as unspecified.
 - No web sources used.

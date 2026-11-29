@@ -1,7 +1,7 @@
 # Jonah — Potential (Patient Compassion)
 
 BEMA 52 · Session 2
-Source transcript: [2-52-jonah-potential.md](../transcripts/2-52-jonah-potential.md)
+Source transcript: [2-52-jonah-potential.md](../Transcripts/2-52-jonah-potential.md)
 Book: Jonah (with Exodus 34:6-7 as the controlling cross-reference)
 Hosts: Brent Billings (co-host) · Reed Dent (guest teacher)
 
@@ -140,7 +140,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-52-jonah-potential.md](../transcripts/2-52-jonah-potential.md)
+- Transcript: [2-52-jonah-potential.md](../Transcripts/2-52-jonah-potential.md)
 - [Jonah 1 (full chapter, NIV)](https://www.biblegateway.com/passage/?search=Jonah%201&version=NIV)
 - [Jonah 1:1-4 — the refused call (NIV)](https://www.biblegateway.com/passage/?search=Jonah%201%3A1-4&version=NIV)
 - [Jonah 1:5-6 — the sleeping prophet and the captain (NIV)](https://www.biblegateway.com/passage/?search=Jonah%201%3A5-6&version=NIV)

@@ -1,7 +1,7 @@
 # Which Soil?
 
 BEMA 109 · Session 3
-Source transcript: [3-109-which-soil.md](../transcripts/3-109-which-soil.md)
+Source transcript: [3-109-which-soil.md](../Transcripts/3-109-which-soil.md)
 Book: Matthew (13:1-23; with Hosea 10:12, Isaiah 5:24, Isaiah 6:9-10, Jeremiah 4:3-4) · Hosts: Marty Solomon, Brent Billings
 
 > **Where this sits in the one story.** Session 1 (Torah) was *partnership*, Session 2 (Prophets) was the partner's unfaithfulness and God's refusal to quit, and Session 3 (Gospels) is the king who embodies the story. This episode opens Jesus's parables. God's desire has not changed: he is still sowing, still seeking a partner who will bear fruit. What this episode adds is that the variable is the hearer. The answer to "how do I prepare my soil?" is not new teaching. It comes from Hosea, Isaiah, and Jeremiah, the same Text the Prophets used to call the people back. The parable puts the question to the partner again: what are you doing with what God gives you?
@@ -36,7 +36,7 @@ Book: Matthew (13:1-23; with Hosea 10:12, Isaiah 5:24, Isaiah 6:9-10, Jeremiah 4
 
 ## Recurring Through-lines
 
-Each motif below is tagged by how the episode touches it. Registry: [through-lines.md](./through-lines.md).
+Each motif below is tagged by how the episode touches it. Registry: [through-lines.md](../Through%20Lines.md).
 
 - **Ayin tovah / ayin ra'ah (the good eye)** (explicit). Marty, on the strainer who keeps only the bad: "whether it's because you have a bad eye, ayin ra'ah or because you have a really poor job distinguishing the good from the bad or discerning." *Advances:* The "bad eye" from [3-98-a-good-eye.md](./3-98-a-good-eye.md) is applied to how we receive teaching, not only money. How you see decides what you keep.
 - **Levels of Jewish reading (p'shat / remez / drash)** (explicit). Marty: "all of these remez's, if you will, all of these callbacks to the Old Testament text are linking us, rooting us." Brent: "We've referenced the p'shat, remez, drash before. In the next episode, we're going to dive deep on that." *Advances:* Moves the method from [3-102-son-of-man.md](./3-102-son-of-man.md) into practice. Jesus's explanation is itself the p'shat, and the three prophets' texts are remez pointers.
@@ -88,7 +88,7 @@ Each motif below is tagged by how the episode touches it. Registry: [through-lin
 
 ## Callbacks & Foreshadowing
 
-- **Backward, Session 1 acacia.** Marty: "I love the call back to Session 1 there... maybe we can even link that episode." See [1-27-images-of-the-desert-rotem-and-acacia.md](./1-27-images-of-the-desert-rotem-and-acacia.md).
+- **Backward, Session 1 acacia.** Marty: "I love the call back to Session 1 there... maybe we can even link that episode." See [1-27-images-of-the-desert-rotem-and-acacia.md](../Session%201/1-27-images-of-the-desert-rotem-and-acacia.md).
 - **Backward, Session 2 idolatry.** Marty: "we looked at in Session 2... Story A, story B... what was the real idolatry?" The lust for empire.
 - **Backward, tzedakah in Session 2.** "a word that we've looked at all throughout Session 2."
 - **Backward, p'shat/remez/drash.** See [3-102-son-of-man.md](./3-102-son-of-man.md).
@@ -119,7 +119,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-109-which-soil.md](../transcripts/3-109-which-soil.md)
+- Transcript: [3-109-which-soil.md](../Transcripts/3-109-which-soil.md)
 - [Matthew 13:1-23](https://www.biblegateway.com/passage/?search=Matthew%2013%3A1-23&version=NIV)
 - [Matthew 13:8](https://www.biblegateway.com/passage/?search=Matthew%2013%3A8&version=NIV)
 - [Matthew 13:10-15](https://www.biblegateway.com/passage/?search=Matthew%2013%3A10-15&version=NIV)

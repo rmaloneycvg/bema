@@ -1,9 +1,9 @@
 # Each One
 
-BEMA 136 · Session 4 · Source transcript: [4-136-each-one.md](../transcripts/4-136-each-one.md)
+BEMA 136 · Session 4 · Source transcript: [4-136-each-one.md](../Transcripts/4-136-each-one.md)
 Speakers: Marty Solomon, Brent Billings · Book(s): Acts; John; Isaiah
 
-**Where this sits in the one story.** Session 1 / Torah = partnership. Session 2 = the partner's unfaithfulness and God's refusal to quit. Session 3 = the Gospels, the king embodying the story ([3-133-session-3-capstone.md](./3-133-session-3-capstone.md)). Here, in Session 4, the new-covenant community is seen *doing* the story. Marty calls Acts "the epilogue to the narrative of God, where we see the people of God grasp their calling to bring the Kingdom of God crashing into earth." This guide points only as far as this episode reaches.
+**Where this sits in the one story.** Session 1 / Torah = partnership. Session 2 = the partner's unfaithfulness and God's refusal to quit. Session 3 = the Gospels, the king embodying the story ([3-133-session-3-capstone.md](../Session%203/3-133-session-3-capstone.md)). Here, in Session 4, the new-covenant community is seen *doing* the story. Marty calls Acts "the epilogue to the narrative of God, where we see the people of God grasp their calling to bring the Kingdom of God crashing into earth." This guide points only as far as this episode reaches.
 
 ## Episode Flow
 
@@ -39,9 +39,9 @@ Speakers: Marty Solomon, Brent Billings · Book(s): Acts; John; Isaiah
 
 ## Recurring Through-lines
 
-Registry source: [through-lines.md](./through-lines.md).
+Registry source: [through-lines.md](../Through%20Lines.md).
 
-- **Being shade / living water for others (explicit).** Marty: "Each one will be a shelter... Each one will be a stream of water in the desert. Each one will be a shade in a thirsty land." Isaiah 32 was "used in Session 1" ([1-27-images-of-the-desert-rotem-and-acacia.md](./1-27-images-of-the-desert-rotem-and-acacia.md), [1-29-images-of-the-desert-wadi-and-en-gedi.md](./1-29-images-of-the-desert-wadi-and-en-gedi.md)). *Advances it:* the shade God offered in the desert is now a person's literal shadow. Peter, a "rock," is shade for the sick, so the invitation to *be* shade is shown fulfilled.
+- **Being shade / living water for others (explicit).** Marty: "Each one will be a shelter... Each one will be a stream of water in the desert. Each one will be a shade in a thirsty land." Isaiah 32 was "used in Session 1" ([1-27-images-of-the-desert-rotem-and-acacia.md](../Session%201/1-27-images-of-the-desert-rotem-and-acacia.md), [1-29-images-of-the-desert-wadi-and-en-gedi.md](../Session%201/1-29-images-of-the-desert-wadi-and-en-gedi.md)). *Advances it:* the shade God offered in the desert is now a person's literal shadow. Peter, a "rock," is shade for the sick, so the invitation to *be* shade is shown fulfilled.
 - **A kingdom of priests / be the message (explicit).** Brent: "We're all a kingdom of priests, and they're fulfilling one of those roles of priesthood in this passage, distributing to everyone who had need." Marty: "May we take up the call... to be a kingdom of priests who remind the world the Kingdom of God has arrived." *Advances it:* the vocation given at Sinai is now carried by a community in action, and visible Kingdom is the proof.
 - ***mishpat* / restorative justice (explicit).** Marty: "Rulers are ruling with mishpat and they are setting things right." *Advances it:* mishpat moves from God's work to a community's work.
 - **Shalom vs. chaos (explicit).** Marty: "that Shalom to chaos might show up." Peace to chaos is the sign Moshe says is missing: "there should be peace brought to the chaos."
@@ -62,7 +62,7 @@ Registry source: [through-lines.md](./through-lines.md).
 4. **Which Sanhedrin is it?** `unstated-cultural-assumption`. Marty: "I assume this one may be the formal Sanhedrin... not the informal one that crucified Jesus." For Acts 5: "We'd have to examine that to see which Sanhedrin we're talking about there." **Open, dance with it.** Passages: [Acts 4:1-22](https://www.biblegateway.com/passage/?search=Acts%204%3A1-22&version=NIV), [Acts 5:17-42](https://www.biblegateway.com/passage/?search=Acts%205%3A17-42&version=NIV).
 5. **Who are the Hellenistic vs. Hebraic Jews?** `unstated-cultural-assumption`. Brent: "That would be the Herodians." Marty: "which should be the ones with more wealth and influence. Now, in Jerusalem that often was not the case." The names of the Seven "feel more Hellenistic than Hebraic," but "I don't know the details there." **Open, dance with it.** Passage: [Acts 6:1-7](https://www.biblegateway.com/passage/?search=Acts%206%3A1-7&version=NIV).
 6. **Did the Spirit come at Pentecost or in the upper room?** `contradiction` (apparent). Marty: "they're getting the Holy Spirit, but not quite, but kind of, but not really... when Pentecost comes, obviously there's this huge public outflowing." **Resolution:** a process, not a single moment; "There's all kinds of different writers and different Gospel writers here saying different things." Passage: [John 20:19-23](https://www.biblegateway.com/passage/?search=John%2020%3A19-23&version=NIV).
-7. **"Jews are waiting for the Messiah."** `unstated-cultural-assumption` (a Western church assumption). Marty: "When I was raised in the church I was, 'Jews are waiting for the Messiah.' No, they're not." **Resolution:** they await an age; the Messiah is not God in the flesh, which Marty calls blasphemy "to the Jewish mind." Related: [2-62-daniel-son-of-man.md](./2-62-daniel-son-of-man.md).
+7. **"Jews are waiting for the Messiah."** `unstated-cultural-assumption` (a Western church assumption). Marty: "When I was raised in the church I was, 'Jews are waiting for the Messiah.' No, they're not." **Resolution:** they await an age; the Messiah is not God in the flesh, which Marty calls blasphemy "to the Jewish mind." Related: [2-62-daniel-son-of-man.md](../Session%202/2-62-daniel-son-of-man.md).
 
 ## Passages Walked Through
 
@@ -108,10 +108,10 @@ Registry source: [through-lines.md](./through-lines.md).
 ## Callbacks & Foreshadowing
 
 - **Backward, last episode.** "We covered the first couple of chapters of Acts in our last podcast episode" ([4-135-uncut-corners.md](./4-135-uncut-corners.md); the guide does not exist yet).
-- **Backward, Session 1.** "Remember we used to do that back in Session 1" (problems in the Text); Isaiah 32 "we even used it in Session 1" ([1-27-images-of-the-desert-rotem-and-acacia.md](./1-27-images-of-the-desert-rotem-and-acacia.md)).
+- **Backward, Session 1.** "Remember we used to do that back in Session 1" (problems in the Text); Isaiah 32 "we even used it in Session 1" ([1-27-images-of-the-desert-rotem-and-acacia.md](../Session%201/1-27-images-of-the-desert-rotem-and-acacia.md)).
 - **Backward, Sessions 1-2.** Severe new-chapter stories: "we've done this in Session 1 and in Session 2 already."
-- **Backward, Session 2.** Messianic prophecies that are "often not primarily messianic at all" ("Session 2, we did some work on this"); Daniel's late date, "at the very end of Session 2" ([2-62-daniel-son-of-man.md](./2-62-daniel-son-of-man.md)).
-- **Backward, Session 3.** "the coming of an age. We talked about that in Session 3." Related: [3-105-an-explosive-kingdom.md](./3-105-an-explosive-kingdom.md).
+- **Backward, Session 2.** Messianic prophecies that are "often not primarily messianic at all" ("Session 2, we did some work on this"); Daniel's late date, "at the very end of Session 2" ([2-62-daniel-son-of-man.md](../Session%202/2-62-daniel-son-of-man.md)).
+- **Backward, Session 3.** "the coming of an age. We talked about that in Session 3." Related: [3-105-an-explosive-kingdom.md](../Session%203/3-105-an-explosive-kingdom.md).
 - **Forward.** "We'll give some more info in the next episode as we look back and look forward" (next transcript: [4-137-a-dry-tree.md](./4-137-a-dry-tree.md)). Also: "Peter... later calls back and says, 'Yes, we're still a kingdom of priests'" (Brent).
 
 ## Other Talking Points
@@ -134,7 +134,7 @@ Registry source: [through-lines.md](./through-lines.md).
 
 ## Sources
 
-- Transcript: [4-136-each-one.md](../transcripts/4-136-each-one.md) (BEMA 136, Session 4)
-- Motif registry: [through-lines.md](./through-lines.md).
+- Transcript: [4-136-each-one.md](../Transcripts/4-136-each-one.md) (BEMA 136, Session 4)
+- Motif registry: [through-lines.md](../Through%20Lines.md).
 - Verse links (NIV, BibleGateway): [John 20:19-23](https://www.biblegateway.com/passage/?search=John%2020%3A19-23&version=NIV); [Acts 2](https://www.biblegateway.com/passage/?search=Acts%202&version=NIV); [Acts 3:1-10](https://www.biblegateway.com/passage/?search=Acts%203%3A1-10&version=NIV); [Acts 4:1-22](https://www.biblegateway.com/passage/?search=Acts%204%3A1-22&version=NIV); [Acts 4:32-37](https://www.biblegateway.com/passage/?search=Acts%204%3A32-37&version=NIV); [Acts 5:1-11](https://www.biblegateway.com/passage/?search=Acts%205%3A1-11&version=NIV); [Acts 5:12-16](https://www.biblegateway.com/passage/?search=Acts%205%3A12-16&version=NIV); [Acts 5:17-42](https://www.biblegateway.com/passage/?search=Acts%205%3A17-42&version=NIV); [Acts 6:1-7](https://www.biblegateway.com/passage/?search=Acts%206%3A1-7&version=NIV); [Acts 6:8-15](https://www.biblegateway.com/passage/?search=Acts%206%3A8-15&version=NIV); [Isaiah 32:1-5](https://www.biblegateway.com/passage/?search=Isaiah%2032%3A1-5&version=NIV); [Matthew 16:18](https://www.biblegateway.com/passage/?search=Matthew%2016%3A18&version=NIV); [Numbers 15:32-36](https://www.biblegateway.com/passage/?search=Numbers%2015%3A32-36&version=NIV); [Joshua 7](https://www.biblegateway.com/passage/?search=Joshua%207&version=NIV); [Daniel 7](https://www.biblegateway.com/passage/?search=Daniel%207&version=NIV); [1 Peter 2:9](https://www.biblegateway.com/passage/?search=1%20Peter%202%3A9&version=NIV).
 - No web sources used.

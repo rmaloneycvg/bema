@@ -1,6 +1,6 @@
 # Galatians - Right Hand of Fellowship
 
-BEMA 145 · Session 4 · Source: [4-145-galatians-right-hand-of-fellowship.md](../transcripts/4-145-galatians-right-hand-of-fellowship.md)
+BEMA 145 · Session 4 · Source: [4-145-galatians-right-hand-of-fellowship.md](../Transcripts/4-145-galatians-right-hand-of-fellowship.md)
 
 Book(s): [Galatians 2:1-21](https://www.biblegateway.com/passage/?search=Galatians%202%3A1-21&version=NIV). Speakers: Marty Solomon, Brent Billings.
 
@@ -127,6 +127,6 @@ Book(s): [Galatians 2:1-21](https://www.biblegateway.com/passage/?search=Galatia
 
 ## Sources
 
-- Transcript: [4-145-galatians-right-hand-of-fellowship.md](../transcripts/4-145-galatians-right-hand-of-fellowship.md)
+- Transcript: [4-145-galatians-right-hand-of-fellowship.md](../Transcripts/4-145-galatians-right-hand-of-fellowship.md)
 - Verses (NIV, BibleGateway): [Galatians 2:1-21](https://www.biblegateway.com/passage/?search=Galatians%202%3A1-21&version=NIV), [Acts 10](https://www.biblegateway.com/passage/?search=Acts%2010&version=NIV), [Acts 15](https://www.biblegateway.com/passage/?search=Acts%2015&version=NIV), plus the per-verse links above.
 - Registry context: `through-lines.md`. No web sources used.

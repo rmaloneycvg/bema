@@ -1,7 +1,7 @@
 # The Text: When, Where, Who, and Why
 
 BEMA 82 · Session 3
-Source transcript: [3-82-the-text-when-where-who-and-why.md](../transcripts/3-82-the-text-when-where-who-and-why.md)
+Source transcript: [3-82-the-text-when-where-who-and-why.md](../Transcripts/3-82-the-text-when-where-who-and-why.md)
 Book: Daniel (and the authorship of the Text) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner; Session 2 showed the partner's unfaithfulness and God's refusal to quit. Session 3 is the Silent Years: Hellenism presses on the people and the priesthood corrupts, just before the Gospels. Here Marty pauses to ask *who wrote the Text, when, where, and why*. His claim is that the Text is a record of God's people wrestling with God across centuries, so it was written in dialogue with its moments. His test case is Daniel. Read as a mid-2nd-century-BC book, Daniel is a word of hope aimed at Hellenism and the Hasmonean priests, and it is the book Jesus reaches for at his trial. God's priorities have not changed. The Text is how the partner keeps remembering them, and Daniel's "Son of Man" is the thread handed to the Gospels.
@@ -21,8 +21,8 @@ Book: Daniel (and the authorship of the Text) · Hosts: Marty Solomon, Brent Bil
 11. **The Documentary Hypothesis (Wellhausen).** At least four voices in Torah; the "Jim Feicht" thought experiment; the friend who studied in Jerusalem ("it's the assumption").
 12. **Inspiration ≠ accuracy.** The Torah's chiasm with Leviticus at the center; "Not a snowball's chance" that independent authors did that; "God's fingerprints."
 13. **Wikipedia exercise: Joel, 2 Kings, Job.** Job's Rabbinic tradition (Moses) vs. scholars' 7th–4th century BC; Brent's school taught Job as the oldest book.
-14. **Why it matters: the Gospels.** Big picture first: [Episode 71](./2-71-the-prophetic-table.md), the Prophetic Table; the whole Bible as one "gigantic prophetic table" (Torah voices, Joshua/Judges, Source A/B).
-15. **Zoom in: Daniel ([Ep. 62](./2-62-daniel-son-of-man.md)).** Exilic setting vs. mid-2nd-century dating; Hanukkah, Hasmoneans, corrupt Hellenized priests; Daniel = "God is my judge"; Daniel as possibly allegorical.
+14. **Why it matters: the Gospels.** Big picture first: [Episode 71](../Session%202/2-71-the-prophetic-table.md), the Prophetic Table; the whole Bible as one "gigantic prophetic table" (Torah voices, Joshua/Judges, Source A/B).
+15. **Zoom in: Daniel ([Ep. 62](../Session%202/2-62-daniel-son-of-man.md)).** Exilic setting vs. mid-2nd-century dating; Hanukkah, Hasmoneans, corrupt Hellenized priests; Daniel = "God is my judge"; Daniel as possibly allegorical.
 16. **Daniel 4:37 (center of chiasm A).** Pagan king praises God; what that says to a Hellenized people.
 17. **Daniel 9:25-27 (center of chiasm B).** Jerusalem rebuilt "in times of trouble"; the anointed one cut off; the abomination of desolation, read as an indictment of the Hasmonean high priesthood.
 18. **Jesus's trial.** "Are you the Son of Man?" and Jesus's "coming on the clouds," a provocative, recent, condemning book.
@@ -35,7 +35,7 @@ Book: Daniel (and the authorship of the Text) · Hosts: Marty Solomon, Brent Bil
 
 - **Inspiration does not mean accuracy or a fixed authorship date.** Marty: *"Inspiration has always equaled accuracy in the world I grew up in. That is not what inspiration means. Inspiration means it came from God. It was God-breathed, and if God wants to use allegory, if God wants to use parables… God can do that because it's inspired."* This is the Session 2 both/and reading carried to authorship. God's constancy is not threatened by a later writing date.
 - **Asking when, who, and why makes the Text more alive, not less.** Marty: *"This conversation has not made me lose my faith. This conversation has invigorated my faith."* He thinks hiding the conversation does more damage: *"I think I see far more people lose their faith when they find out 20 years later they essentially were lied to."*
-- **The Text grew out of a people's wrestling, and the whole Bible is one ongoing dialogue.** Marty: *"Your whole Bible is a gigantic dialogue meant to be wrestled with… not just God speaking to us… God is going to speak to us through this God-breathed narrative as that narrative takes shape within his God-breathed people."* This extends [Episode 71](./2-71-the-prophetic-table.md)'s prophetic table from the prophets to the whole canon.
+- **The Text grew out of a people's wrestling, and the whole Bible is one ongoing dialogue.** Marty: *"Your whole Bible is a gigantic dialogue meant to be wrestled with… not just God speaking to us… God is going to speak to us through this God-breathed narrative as that narrative takes shape within his God-breathed people."* This extends [Episode 71](../Session%202/2-71-the-prophetic-table.md)'s prophetic table from the prophets to the whole canon.
 - **Exile was the engine of the written Text.** Brent: *"They were learning where they went wrong."* Marty: a people in exile says, *"we better write this stuff down… we're going to create a whole new system that centers around the synagogue."* God's refusal to quit the unfaithful partner shows up as a people rebuilt around a written Text.
 - **Date and audience change what a book means.** Read in a mid-2nd-century setting, Daniel is a judgment on the corrupt Hasmonean priesthood and a promise to a Hellenized people: *"don't you worry there is coming a day where God is going to make everything right and that kingdom will last forever."* This sets up the Gospels' Son of Man.
 - **Hold your conclusions loosely and keep studying.** Marty: *"I don't know if it's right… Just because it makes sense to me, doesn't make it right,"* and *"go study people that have actually dedicated their whole life to studying this stuff."*
@@ -52,14 +52,14 @@ Only the categories the episode touches.
 
 Registry read immediately before analysis. Every motif below genuinely appears; none forced.
 
-- **Both/and reading of inspired texts (inspiration ≠ literalism) — (explicit).** Quote above: *"Inspiration means it came from God."* **Advance:** Session 2 applied it to events (Joshua/Judges, Samuel/Chronicles); here it is applied to *composition and dating*. Source: [2-34](./2-34-the-hardest-story-in-the-bible-for-me.md) anchor.
-- **One story, two sources (Source A / Source B) — (explicit).** Marty: *"We talked about source A and source B between Samuel, Kings, and Chronicles. Why? Because there's a dialogue about two different perspectives about the same…"* **Advance:** the two-source lens is widened into the Documentary Hypothesis for the Torah, and then to the whole canon as dialogue. Anchor: [2-40](./2-40-one-story-two-sources.md).
-- **The whole Bible as an ongoing dialogue (the prophetic table) — (explicit).** Quote above, *"Your whole Bible is a gigantic dialogue."* **Advance:** [2-71](./2-71-the-prophetic-table.md) seated the prophets at a table; this episode seats the entire canon there and ties it to authorship. New registry entry.
-- **Apocalyptic hope speaks to the present (not a crystal ball) — (explicit).** Marty: *"It's much more apocalyptic in the sense that we looked at earlier than it is future telling."* **Advance:** Daniel's kingdoms-as-statue/beasts are read as the author's recent history, which gives the Session 2 principle a concrete date. Anchor: [2-61](./2-61-ezekiel-strength.md); Daniel: [2-62](./2-62-daniel-son-of-man.md).
+- **Both/and reading of inspired texts (inspiration ≠ literalism) — (explicit).** Quote above: *"Inspiration means it came from God."* **Advance:** Session 2 applied it to events (Joshua/Judges, Samuel/Chronicles); here it is applied to *composition and dating*. Source: [2-34](../Session%202/2-34-the-hardest-story-in-the-bible-for-me.md) anchor.
+- **One story, two sources (Source A / Source B) — (explicit).** Marty: *"We talked about source A and source B between Samuel, Kings, and Chronicles. Why? Because there's a dialogue about two different perspectives about the same…"* **Advance:** the two-source lens is widened into the Documentary Hypothesis for the Torah, and then to the whole canon as dialogue. Anchor: [2-40](../Session%202/2-40-one-story-two-sources.md).
+- **The whole Bible as an ongoing dialogue (the prophetic table) — (explicit).** Quote above, *"Your whole Bible is a gigantic dialogue."* **Advance:** [2-71](../Session%202/2-71-the-prophetic-table.md) seated the prophets at a table; this episode seats the entire canon there and ties it to authorship. New registry entry.
+- **Apocalyptic hope speaks to the present (not a crystal ball) — (explicit).** Marty: *"It's much more apocalyptic in the sense that we looked at earlier than it is future telling."* **Advance:** Daniel's kingdoms-as-statue/beasts are read as the author's recent history, which gives the Session 2 principle a concrete date. Anchor: [2-61](../Session%202/2-61-ezekiel-strength.md); Daniel: [2-62](../Session%202/2-62-daniel-son-of-man.md).
 - **Corrupt religious power wearing the cloak of piety — (explicit).** Marty: Daniel *"has all of a sudden become this pronounced judgment on the Hasmonean dynasty"* and *"a huge indictment on the corrupt priesthood in Jerusalem."* **Advance:** the Sadducee corruption of [3-76](./3-76-silent-years-sadducees.md) is shown to have been denounced in Scripture's own voice, and it is the hinge for Jesus's confrontation with the priests.
 - **Hellenism / man as the measure of all things — (explicit).** Brent: *"the Seleucids gang control and then the Maccabean revolt."* Marty reads Daniel's first half as "crazier things have happened… Greece and Rome, we might just be able to do this thing." **Advance:** moves from describing Hellenism ([3-75](./3-75-silent-years-welcome-to-hellenism.md)) to showing how Scripture answered it.
 - **Gathering around the Text (Torah-centered community) — (explicit).** Marty: *"this whole passion for the Text arises… a whole new system that centers around the synagogue."* **Advance:** [3-74](./3-74-silent-years-synagogue.md)'s synagogue is traced to its origin in exile, where the Text was first written down.
-- **Who/why over how/what (question posture) — (implied).** The who/when/why questions above; anchor [1-00](./1-00-introductory-lesson.md).
+- **Who/why over how/what (question posture) — (implied).** The who/when/why questions above; anchor [1-00](../Session%201/1-00-introductory-lesson.md).
 
 ## Narrative Tensions
 
@@ -74,7 +74,7 @@ Registry read immediately before analysis. Every motif below genuinely appears; 
 
 ## Chiasms & Structure
 
-The hosts name these directly. Detail lives in [Episode 62](./2-62-daniel-son-of-man.md).
+The hosts name these directly. Detail lives in [Episode 62](../Session%202/2-62-daniel-son-of-man.md).
 
 - **Torah.** Marty: *"Torah was a chiasm with Leviticus at the center and Leviticus was chiastic with a center."* Not diagrammed in the episode; used as evidence of coordinated shaping.
 - **Daniel (double chiasm forming a larger chiasm).** Two centers and a whole-book center, as the hosts read them:
@@ -89,7 +89,7 @@ flowchart TD
   style W fill:#ffe9a8,stroke:#333
 ```
 
-**Reading the pairing.** First half: a pagan king praises God, so Hellenism might even be redeemed. Second half: the anointed (high priest) falls and the temple is ruined, so the priesthood is judged. At the center: God makes everything right. Marty's inference is that independent hands could not have produced this: *"Not a snowball's chance."* The assignment of centers matches [Episode 62](./2-62-daniel-son-of-man.md); the episode itself says "the center of the second chiasm" is 9:25-27 and "how the whole chiasm centers" is 7:13-14.
+**Reading the pairing.** First half: a pagan king praises God, so Hellenism might even be redeemed. Second half: the anointed (high priest) falls and the temple is ruined, so the priesthood is judged. At the center: God makes everything right. Marty's inference is that independent hands could not have produced this: *"Not a snowball's chance."* The assignment of centers matches [Episode 62](../Session%202/2-62-daniel-son-of-man.md); the episode itself says "the center of the second chiasm" is 9:25-27 and "how the whole chiasm centers" is 7:13-14.
 
 ## Passages Walked Through
 
@@ -123,16 +123,16 @@ flowchart TD
 
 - The Wikipedia article on the **Documentary Hypothesis**, a "launching point" with a bibliography; Brent: *"It's not even that long… Use that, do your own study."*
 - Wikipedia pages for individual books (Joel, 2 Kings, Job) to see the common dating; Marty: *"It doesn't mean that Wikipedia has the date right."*
-- **[Episode 71](./2-71-the-prophetic-table.md), the Prophetic Table** and **[Episode 62](./2-62-daniel-son-of-man.md), Daniel** (show notes); **[Episode 75](./3-75-silent-years-welcome-to-hellenism.md)** timeline of Hellenism (Brent's presentation).
-- **Brueggemann**: Marty says listeners bumped into the Documentary Hypothesis in last session's Brueggemann book (Walter Brueggemann, *Out of Babylon*; title from [Ep. 71](./2-71-the-prophetic-table.md), not named here).
+- **[Episode 71](../Session%202/2-71-the-prophetic-table.md), the Prophetic Table** and **[Episode 62](../Session%202/2-62-daniel-son-of-man.md), Daniel** (show notes); **[Episode 75](./3-75-silent-years-welcome-to-hellenism.md)** timeline of Hellenism (Brent's presentation).
+- **Brueggemann**: Marty says listeners bumped into the Documentary Hypothesis in last session's Brueggemann book (Walter Brueggemann, *Out of Babylon*; title from [Ep. 71](../Session%202/2-71-the-prophetic-table.md), not named here).
 - **Galatians 4:4** ("the fullness of time"), listed in the transcript's resources block, not discussed in the dialogue.
 - Common scholarly dating of books (Job 7th–4th c. BC; Daniel mid-2nd c. BC).
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** [Episode 71](./2-71-the-prophetic-table.md) (the Prophetic Table) and [Episode 62](./2-62-daniel-son-of-man.md) (Daniel, with its chiasms) are explicitly revisited. Source A / Source B (Samuel–Kings–Chronicles) and Joshua/Judges recalled. Session 1's Torah chiasm with Leviticus at the center. Isaiah's "four different voices" (Session 2). Hanukkah (earlier in Session 3) and the Hasmoneans, with Brent pulling in [Episode 75](./3-75-silent-years-welcome-to-hellenism.md)'s Hellenism timeline.
+- **Backward:** [Episode 71](../Session%202/2-71-the-prophetic-table.md) (the Prophetic Table) and [Episode 62](../Session%202/2-62-daniel-son-of-man.md) (Daniel, with its chiasms) are explicitly revisited. Source A / Source B (Samuel–Kings–Chronicles) and Joshua/Judges recalled. Session 1's Torah chiasm with Leviticus at the center. Isaiah's "four different voices" (Session 2). Hanukkah (earlier in Session 3) and the Hasmoneans, with Brent pulling in [Episode 75](./3-75-silent-years-welcome-to-hellenism.md)'s Hellenism timeline.
 - **Backward (Marty's earlier promises):** *"I kept saying, 'Oh, we'll talk about it later.'"* This episode pays off the Session 1–2 hints.
-- **Forward:** *"it's going to set up the gospels rather nicely"*, and Daniel's Son of Man as the title Jesus keeps claiming and is tried for. Registry links: [Apocalyptic hope](./through-lines.md), [Corrupt religious power](./through-lines.md).
+- **Forward:** *"it's going to set up the gospels rather nicely"*, and Daniel's Son of Man as the title Jesus keeps claiming and is tried for. Registry links: [Apocalyptic hope](../Through%20Lines.md), [Corrupt religious power](../Through%20Lines.md).
 
 ## Other Talking Points
 
@@ -154,7 +154,7 @@ flowchart TD
 
 ## Sources
 
-- Transcript: [3-82-the-text-when-where-who-and-why.md](../transcripts/3-82-the-text-when-where-who-and-why.md)
+- Transcript: [3-82-the-text-when-where-who-and-why.md](../Transcripts/3-82-the-text-when-where-who-and-why.md)
 - Verse links: [Daniel 4:37](https://www.biblegateway.com/passage/?search=Daniel+4%3A37&version=NIV) · [Daniel 7:13-14](https://www.biblegateway.com/passage/?search=Daniel+7%3A13-14&version=NIV) · [Daniel 9:25-27](https://www.biblegateway.com/passage/?search=Daniel+9%3A25-27&version=NIV) · [2 Kings 22](https://www.biblegateway.com/passage/?search=2+Kings+22&version=NIV) (inferred) · [Matthew 26:63-64](https://www.biblegateway.com/passage/?search=Matthew+26%3A63-64&version=NIV) (inferred)
-- Related guides: [2-62-daniel-son-of-man.md](./2-62-daniel-son-of-man.md), [2-71-the-prophetic-table.md](./2-71-the-prophetic-table.md), [3-76-silent-years-sadducees.md](./3-76-silent-years-sadducees.md)
+- Related guides: [2-62-daniel-son-of-man.md](../Session%202/2-62-daniel-son-of-man.md), [2-71-the-prophetic-table.md](../Session%202/2-71-the-prophetic-table.md), [3-76-silent-years-sadducees.md](./3-76-silent-years-sadducees.md)
 - No web sources used.

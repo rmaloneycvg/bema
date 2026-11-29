@@ -216,7 +216,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-64-3-isaiah-servant.md](../transcripts/2-64-3-isaiah-servant.md)
+- Transcript: [2-64-3-isaiah-servant.md](../Transcripts/2-64-3-isaiah-servant.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-64-3-isaiah-servant.md` — BEMA Podcast Episode 64, "3 Isaiah — Servant," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Isaiah 40:1-5](https://www.biblegateway.com/passage/?search=Isaiah+40%3A1-5&version=NIV), [Isaiah 41:8-10](https://www.biblegateway.com/passage/?search=Isaiah+41%3A8-10&version=NIV), [Isaiah 43:8-10](https://www.biblegateway.com/passage/?search=Isaiah+43%3A8-10&version=NIV), [Isaiah 44:1-2](https://www.biblegateway.com/passage/?search=Isaiah+44%3A1-2&version=NIV), [Isaiah 53:1-5](https://www.biblegateway.com/passage/?search=Isaiah+53%3A1-5&version=NIV) (NIV links; the transcript reads from NET and NIV).
 - **Cited within the episode:** Walter Brueggemann, *Out of Babylon*; the Letter to the Hebrews (Session 4 preview); Torah (one-word summary "partner").

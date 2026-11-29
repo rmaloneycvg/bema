@@ -1,6 +1,6 @@
 # James - Mitzvoth
 
-BEMA 167 · Session 4 · Source transcript: [4-167-james-mitzvoth.md](../transcripts/4-167-james-mitzvoth.md)
+BEMA 167 · Session 4 · Source transcript: [4-167-james-mitzvoth.md](../Transcripts/4-167-james-mitzvoth.md)
 
 Passages: [James 1:1](https://www.biblegateway.com/passage/?search=James%201%3A1&version=NIV) · [James 2:14-26](https://www.biblegateway.com/passage/?search=James%202%3A14-26&version=NIV) · [James 3:3-6](https://www.biblegateway.com/passage/?search=James%203%3A3-6&version=NIV) · [James 3:17-18](https://www.biblegateway.com/passage/?search=James%203%3A17-18&version=NIV)
 
@@ -124,6 +124,6 @@ The hosts claim James is chiastic but do not lay out a structure, and Marty says
 
 ## Sources
 
-- Transcript: [4-167-james-mitzvoth.md](../transcripts/4-167-james-mitzvoth.md)
+- Transcript: [4-167-james-mitzvoth.md](../Transcripts/4-167-james-mitzvoth.md)
 - Verse links: James 1:1, 2:14-26, 2:21-25, 3:3-6, 3:17-18; Genesis 13:8, 15:6, 22; Joshua 2; Exodus 12; Galatians 2; Acts 15; John 7 (links above, NIV, BibleGateway)
 - No web sources used.

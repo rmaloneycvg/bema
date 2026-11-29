@@ -1,7 +1,7 @@
 # An Explosive Kingdom
 
 BEMA 105 · Session 3
-Source transcript: [3-105-an-explosive-kingdom.md](../transcripts/3-105-an-explosive-kingdom.md)
+Source transcript: [3-105-an-explosive-kingdom.md](../Transcripts/3-105-an-explosive-kingdom.md)
 Book: Matthew (11:1-19; with Malachi 3:1 and Micah 2:12-13) · Hosts: Marty Solomon, Brent Billings
 
 > **Where this sits in the one story.** Session 1 (Torah) was *partnership*, Session 2 (Prophets) was the partner's unfaithfulness and God's refusal to quit, and Session 3 (Gospels) is the king who embodies the story. This episode pays off the cliffhanger from [3-91-tavilah-tshuvah.md](./3-91-tavilah-tshuvah.md): is John the Baptist's fire-and-judgment theology right? Jesus answers by quoting the Text. God's desire has not changed (restoration, *mishpat*, a gathered flock). What changes is how the Kingdom arrives: not as one blast of judgment, but as a seed, yeast, and a gate kicked open.
@@ -26,7 +26,7 @@ Book: Matthew (11:1-19; with Malachi 3:1 and Micah 2:12-13) · Hosts: Marty Solo
 ## Key Lessons
 
 - **John is right about who Jesus is and wrong about how the Kingdom comes.** Marty: "Jesus doesn't have John's eschatology… I love you rabbi, but you're reading your Text wrong." *Against the arc:* God's heart is constant (he is putting the world back together). What the story corrects is the expectation of how that happens: Jesus, as the king who embodies the story, answers his own forerunner from the Text, not from a new revelation.
-- **Jesus brings *mishpat*, not *diyn*.** Marty: "Jesus has come to do mishpat… not diyn." The healed (blind, lame, lepers, deaf) are the evidence of the Kingdom. *Against the arc:* this is the Session 2 justice thread ([2-53-nahum-diyn.md](./2-53-nahum-diyn.md)) now walking around in a person. Restoration, not retribution, is how God puts the world right.
+- **Jesus brings *mishpat*, not *diyn*.** Marty: "Jesus has come to do mishpat… not diyn." The healed (blind, lame, lepers, deaf) are the evidence of the Kingdom. *Against the arc:* this is the Session 2 justice thread ([2-53-nahum-diyn.md](../Session%202/2-53-nahum-diyn.md)) now walking around in a person. Restoration, not retribution, is how God puts the world right.
 - **The Kingdom is an overlap, not a replacement.** "Mustard seed… yeast… weeds and wheat growing together." Marty: "We're Jesus followers. We have to have a Jesus eschatology, a three-part eschatology." Marty's practical corollary: the world is not simply getting worse, because "That's not how Jesus viewed eschatology." *Against the arc:* partnership continues. God works through a people who plant and tend ("the more that we partner with God to bring Kingdom…"), the Session 1 pattern carried into the Gospels.
 - **Honor the fire; do not mistake it for the plan.** Jesus's praise for John is full ("among those born of women, there has not risen anyone greater"), yet his method is corrected. Brent: "Much like Elijah, he did some things and then God said, 'We got to move on to a different style.'" This closes the open question from [episode 91](./3-91-tavilah-tshuvah.md) about whether Elijah's fire changes hearts.
 - **Be explosive, not hesitant.** Marty: "Explosive men take hold, not the ones in the back going, 'When will the rest of the flock make its way out and it's all clear then I'll wander through the gate?'" The Kingdom is "already at hand." Waiting for the two-part ending means missing the actual arrival.
@@ -129,7 +129,7 @@ No chiasm is clearly described in this episode, so none is rendered. (Marty does
 ## Callbacks & Foreshadowing
 
 - **Backward:** [episode 91](./3-91-tavilah-tshuvah.md) and its open question ("we asked all these questions that we on purpose left unresolved"), see [3-91-tavilah-tshuvah.md](./3-91-tavilah-tshuvah.md).
-- **Backward:** Session 2's *diyn*/*mishpat* ("a good reference, Session 2 reference"), see [2-53-nahum-diyn.md](./2-53-nahum-diyn.md).
+- **Backward:** Session 2's *diyn*/*mishpat* ("a good reference, Session 2 reference"), see [2-53-nahum-diyn.md](../Session%202/2-53-nahum-diyn.md).
 - **Backward:** the Essenes as the group that left the priesthood (Session 3 opening, see [3-75-silent-years-welcome-to-hellenism.md](./3-75-silent-years-welcome-to-hellenism.md)).
 - **Backward:** "good eye and bad eye, *ayin ra'ah* and *ayin tovah*" (Sermon on the Mount material; no guide link pinned here).
 - **Backward:** the centurion and healings (see [3-100-healing-at-great-cost.md](./3-100-healing-at-great-cost.md)); and "I did not come to bring peace but a sword" ([3-104 transcript](./3-104-innocent-as-doves.md)).
@@ -166,6 +166,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-105-an-explosive-kingdom.md](../transcripts/3-105-an-explosive-kingdom.md) — episode 91 and Session 2 references are to existing guides linked above.
+- Transcript: [3-105-an-explosive-kingdom.md](../Transcripts/3-105-an-explosive-kingdom.md) — episode 91 and Session 2 references are to existing guides linked above.
 - Verse links (NIV, Biblegateway): [Matthew 11:1-19](https://www.biblegateway.com/passage/?search=Matthew%2011%3A1-19&version=NIV), [Matthew 3:10-12](https://www.biblegateway.com/passage/?search=Matthew%203%3A10-12&version=NIV), [John 1:29](https://www.biblegateway.com/passage/?search=John%201%3A29&version=NIV), [John 1:35-37](https://www.biblegateway.com/passage/?search=John%201%3A35-37&version=NIV), [Luke 7:1-17](https://www.biblegateway.com/passage/?search=Luke%207%3A1-17&version=NIV), [John 3:16-17](https://www.biblegateway.com/passage/?search=John%203%3A16-17&version=NIV), [Matthew 13](https://www.biblegateway.com/passage/?search=Matthew%2013&version=NIV), [Matthew 10:34](https://www.biblegateway.com/passage/?search=Matthew%2010%3A34&version=NIV), [Isaiah 35:5-6](https://www.biblegateway.com/passage/?search=Isaiah%2035%3A5-6&version=NIV), [Isaiah 61:1](https://www.biblegateway.com/passage/?search=Isaiah%2061%3A1&version=NIV), [Malachi 3:1](https://www.biblegateway.com/passage/?search=Malachi%203%3A1&version=NIV), [Micah 2:12-13](https://www.biblegateway.com/passage/?search=Micah%202%3A12-13&version=NIV), [Genesis 38:27-30](https://www.biblegateway.com/passage/?search=Genesis%2038%3A27-30&version=NIV), [1 Kings 19:10-18](https://www.biblegateway.com/passage/?search=1%20Kings%2019%3A10-18&version=NIV), [2 Kings 2:9](https://www.biblegateway.com/passage/?search=2%20Kings%202%3A9&version=NIV), [Matthew 17:1-8](https://www.biblegateway.com/passage/?search=Matthew%2017%3A1-8&version=NIV), [Exodus 6:20](https://www.biblegateway.com/passage/?search=Exodus%206%3A20&version=NIV), [2 Peter 3:11-12](https://www.biblegateway.com/passage/?search=2%20Peter%203%3A11-12&version=NIV).
 - No web sources used.

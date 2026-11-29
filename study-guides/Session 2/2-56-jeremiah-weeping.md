@@ -1,7 +1,7 @@
 # Jeremiah - Weeping
 
 BEMA 56 · Session 2
-Source transcript: [2-56-jeremiah-weeping.md](../transcripts/2-56-jeremiah-weeping.md)
+Source transcript: [2-56-jeremiah-weeping.md](../Transcripts/2-56-jeremiah-weeping.md)
 Book: Jeremiah 2:1-3, 2:13, 2:20-37; 3:14-18; 7:1-11; 7:30–8:3; 19:10-15; 25:1-14 (with 2 Chronicles 36:20-21). The transcript prints the NET; Brent reads aloud from the NIV.
 Host: Marty Solomon · Co-host: Brent Billings
 Core move throughout: Jeremiah opens the **Babylonian prophets** with the image of **weeping**. The time for repentance has passed — there will be "no Hezekiah moment" — so Jeremiah must carry a message no one wants to hear: God's discipline (Babylon) is here, it cannot be turned back, and the wisest, least bloody response is to lay down weapons and go peacefully into captivity. More than that, Jeremiah reads the whole crisis through the lens of **broken covenant relationship** — God the husband, Israel the once-devoted bride — and finally retires the series' running "Source A (idolatry) vs. Source B (injustice)" game by refusing to let the two be separated: *idolatry feeds injustice and injustice feeds idolatry.*
@@ -156,7 +156,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-56-jeremiah-weeping.md](../transcripts/2-56-jeremiah-weeping.md)
+- Transcript: [2-56-jeremiah-weeping.md](../Transcripts/2-56-jeremiah-weeping.md)
 - Primary: BEMA Episode 56 transcript, `~/workspace/bema/transcripts/2-56-jeremiah-weeping.md` (Marty Solomon and Brent Billings). All quotations, lessons, lenses, tensions, terms, illustrations, references, and callbacks above are drawn from this transcript.
 - Scripture texts quoted in the episode: the transcript prints the NET; Brent reads aloud from the NIV. Verse links above point to the NIV on Bible Gateway for consistency.
 - Named resources (not independently fetched): Alan Rabinowitz, *The Disciple Scroll*; Rob Bell, *Love Wins*; Francis Chan, *Erasing Hell*.

@@ -1,6 +1,6 @@
 # Colossians - Gnostic Heresy
 
-BEMA 160 · Session 4 · Source transcript: [4-160-colossians-gnostic-heresy.md](../transcripts/4-160-colossians-gnostic-heresy.md)
+BEMA 160 · Session 4 · Source transcript: [4-160-colossians-gnostic-heresy.md](../Transcripts/4-160-colossians-gnostic-heresy.md)
 
 Passages: [Colossians 1:9-20](https://www.biblegateway.com/passage/?search=Colossians%201%3A9-20&version=NIV); [Colossians 2:1-23](https://www.biblegateway.com/passage/?search=Colossians%202%3A1-23&version=NIV). Speakers: Marty Solomon, Brent Billings.
 
@@ -128,7 +128,7 @@ flowchart LR
 
 ## Sources
 
-- Transcript: [4-160-colossians-gnostic-heresy.md](../transcripts/4-160-colossians-gnostic-heresy.md)
+- Transcript: [4-160-colossians-gnostic-heresy.md](../Transcripts/4-160-colossians-gnostic-heresy.md)
 - Verse links: Colossians 1:9-20; 2:1-23; Ephesians 4-6; Colossians 3-4 (BibleGateway, NIV, linked inline above).
-- Registry: [through-lines.md](./through-lines.md) used as context only.
+- Registry: [through-lines.md](../Through%20Lines.md) used as context only.
 - No web sources used.

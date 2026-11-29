@@ -1,7 +1,7 @@
 # Out of the Pit
 
 BEMA 16 · Session 1
-Source transcript: [1-16-out-of-the-pit.md](../transcripts/1-16-out-of-the-pit.md)
+Source transcript: [1-16-out-of-the-pit.md](../Transcripts/1-16-out-of-the-pit.md)
 Book: Genesis (Genesis 41–50 — the conclusion of the Joseph narrative; read passages: 41:1–45; 43:1–10; 44:30–34; 45:1–15; 50:15–26)
 Co-host: Brent Billings · Host: Marty Solomon · Guest: Elle Grover Fricks (BEMA teaching team; Hebrew / ancient Near East)
 
@@ -143,7 +143,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-16-out-of-the-pit.md](../transcripts/1-16-out-of-the-pit.md)
+- Transcript: [1-16-out-of-the-pit.md](../Transcripts/1-16-out-of-the-pit.md)
 - [Genesis 41 (Pharaoh's dreams; Joseph exalted, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2041&version=NIV)
 - [Genesis 41:1-45 (the dreams and interpretation, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2041%3A1-45&version=NIV)
 - [Genesis 41:18 (the Rachel "sleek/beautiful of lines" cue, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2041%3A18&version=NIV)

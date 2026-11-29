@@ -1,6 +1,6 @@
 # Silent Years - Essenes
 
-BEMA 78 · Session 3 · Source transcript: [3-78-silent-years-essenes.md](../transcripts/3-78-silent-years-essenes.md)
+BEMA 78 · Session 3 · Source transcript: [3-78-silent-years-essenes.md](../Transcripts/3-78-silent-years-essenes.md)
 
 Speakers: Marty Solomon, Brent Billings · Header passages: [Jeremiah 6:16](https://www.biblegateway.com/passage/?search=Jeremiah%206%3A16&version=NIV), [Isaiah 40:1-5](https://www.biblegateway.com/passage/?search=Isaiah%2040%3A1-5&version=NIV)
 
@@ -170,7 +170,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-78-silent-years-essenes.md](../transcripts/3-78-silent-years-essenes.md)
+- Transcript: [3-78-silent-years-essenes.md](../Transcripts/3-78-silent-years-essenes.md)
 - Registry: `through-lines.md`
 - [Jeremiah 6:16](https://www.biblegateway.com/passage/?search=Jeremiah%206%3A16&version=NIV)
 - [Isaiah 40:1-5](https://www.biblegateway.com/passage/?search=Isaiah%2040%3A1-5&version=NIV)

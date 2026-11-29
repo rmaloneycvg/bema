@@ -1,7 +1,7 @@
 # Healing in His Wings
 
 BEMA 103 · Session 3
-Source transcript: [3-103-healing-in-his-wings.md](../transcripts/3-103-healing-in-his-wings.md)
+Source transcript: [3-103-healing-in-his-wings.md](../Transcripts/3-103-healing-in-his-wings.md)
 Book: Matthew 9:18-38 (with Mark 5, Numbers 15, Malachi 4, 2 Samuel 5, Ezekiel 34, Jeremiah 25) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner; Session 2 showed the partner's unfaithfulness and God's refusal to quit. In Session 3 the King arrives and brings Shalom to the chaos of people the system had pushed outside. This episode finishes Matthew 9: a woman barred from the assembly, a dead girl, two blind men, a mute man, and "sheep without a shepherd." God's desire has not changed. The Text described a shepherd who heals the sick and binds the injured (Ezekiel 34), and Jesus is doing those things.
@@ -45,7 +45,7 @@ Book: Matthew 9:18-38 (with Mark 5, Numbers 15, Malachi 4, 2 Samuel 5, Ezekiel 3
 
 ## Recurring Through-lines
 
-Registry read before analysis: [through-lines.md](./through-lines.md).
+Registry read before analysis: [through-lines.md](../Through%20Lines.md).
 
 - **Text to Context (the Gospel writers' method), (explicit).** Marty: "I want to drum on it here in this episode a little bit because everything that Jesus is doing is related to the Text." Brent: "It's got to be in the Text." *Advances the thread:* from Matthew's own use of Text (the Isaiah and Hosea quotes) to Jesus's actions themselves being Text-commentary: tassel, Malachi, Ezekiel. See [3-93-blessed.md](./3-93-blessed.md) and [3-91-tavilah-tshuvah.md](./3-91-tavilah-tshuvah.md).
 - **Mumzer, the outsider/outcast in God's story (Matthew's agenda), (explicit).** Marty: "This agenda of mumzer is so important to Matthew"; the healed "were unclean. These people were not fit for the assembly... Now all of a sudden, they're on the inside." *Advances the thread:* the genealogy's outsiders ([3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md)) and the Beatitudes' blessing on the unblessed ([3-93-blessed.md](./3-93-blessed.md)) become concrete healings of named excluded people.
@@ -140,6 +140,6 @@ Registry read before analysis: [through-lines.md](./through-lines.md).
 
 ## Sources
 
-- Transcript: [3-103-healing-in-his-wings.md](../transcripts/3-103-healing-in-his-wings.md)
+- Transcript: [3-103-healing-in-his-wings.md](../Transcripts/3-103-healing-in-his-wings.md)
 - Verses: [Matthew 9:18-38](https://www.biblegateway.com/passage/?search=Matthew%209%3A18-38&version=NIV), [Mark 5:25-34](https://www.biblegateway.com/passage/?search=Mark%205%3A25-34&version=NIV), [Numbers 15:37-41](https://www.biblegateway.com/passage/?search=Numbers%2015%3A37-41&version=NIV), [Malachi 4:1-3](https://www.biblegateway.com/passage/?search=Malachi%204%3A1-3&version=NIV), [1 Samuel 24](https://www.biblegateway.com/passage/?search=1%20Samuel%2024&version=NIV), [2 Samuel 5:8](https://www.biblegateway.com/passage/?search=2%20Samuel%205%3A8&version=NIV), [Ezekiel 34:1-6](https://www.biblegateway.com/passage/?search=Ezekiel%2034%3A1-6&version=NIV), [Jeremiah 24-25](https://www.biblegateway.com/passage/?search=Jeremiah%2024-25&version=NIV), [Jeremiah 25:34-36](https://www.biblegateway.com/passage/?search=Jeremiah%2025%3A34-36&version=NIV), [Ruth](https://www.biblegateway.com/passage/?search=Ruth&version=NIV), [Matthew 9:20](https://www.biblegateway.com/passage/?search=Matthew%209%3A20&version=NIV), [Matthew 9:23-24](https://www.biblegateway.com/passage/?search=Matthew%209%3A23-24&version=NIV), [Matthew 9:27-31](https://www.biblegateway.com/passage/?search=Matthew%209%3A27-31&version=NIV), [Matthew 9:30](https://www.biblegateway.com/passage/?search=Matthew%209%3A30&version=NIV), [Matthew 9:37-38](https://www.biblegateway.com/passage/?search=Matthew%209%3A37-38&version=NIV), [Matthew 8:28-34](https://www.biblegateway.com/passage/?search=Matthew%208%3A28-34&version=NIV), [Mark 5:27-28](https://www.biblegateway.com/passage/?search=Mark%205%3A27-28&version=NIV), [Mark 5:30-33](https://www.biblegateway.com/passage/?search=Mark%205%3A30-33&version=NIV), [Malachi 4:2](https://www.biblegateway.com/passage/?search=Malachi%204%3A2&version=NIV)
 - No web sources used.

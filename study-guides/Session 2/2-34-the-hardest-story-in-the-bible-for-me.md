@@ -1,7 +1,7 @@
 # The Hardest Story in the Bible (for me)
 
 BEMA 34 · Session 2
-Source transcript: [2-34-the-hardest-story-in-the-bible-for-me.md](../transcripts/2-34-the-hardest-story-in-the-bible-for-me.md)
+Source transcript: [2-34-the-hardest-story-in-the-bible-for-me.md](../Transcripts/2-34-the-hardest-story-in-the-bible-for-me.md)
 Book: Joshua (Joshua 1:1-18; Joshua 4:1-3; Joshua 11:16-23) — the conquest narrative wrestled with directly
 Co-host: Brent Billings · Host: Marty Solomon · Guest: Elle Grover Fricks (co-host / archaeology)
 
@@ -182,7 +182,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-34-the-hardest-story-in-the-bible-for-me.md](../transcripts/2-34-the-hardest-story-in-the-bible-for-me.md)
+- Transcript: [2-34-the-hardest-story-in-the-bible-for-me.md](../Transcripts/2-34-the-hardest-story-in-the-bible-for-me.md)
 - [Joshua 1:1-9 ("be strong and courageous"; the commission, NIV)](https://www.biblegateway.com/passage/?search=Joshua%201%3A1-9&version=NIV)
 - [Joshua 4:1-3 (the twelve Jordan stones / standing stones, NIV)](https://www.biblegateway.com/passage/?search=Joshua%204%3A1-3&version=NIV)
 - [Joshua 11:16-23 (conquest summary; proposed chiastic center, NIV)](https://www.biblegateway.com/passage/?search=Joshua%2011%3A16-23&version=NIV)

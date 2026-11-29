@@ -1,7 +1,7 @@
 # The Story Behind the Story
 
 BEMA 41 · Session 2
-Source transcript: [2-41-the-story-behind-the-story.md](../transcripts/2-41-the-story-behind-the-story.md)
+Source transcript: [2-41-the-story-behind-the-story.md](../Transcripts/2-41-the-story-behind-the-story.md)
 Book: 2 Chronicles 1:14-17; Deuteronomy 17:14-17; 2 Samuel 24:1-4; 1 Chronicles 21:1-4 (with 2 Samuel 7 // 1 Chronicles 17; 1 Kings 10 in view)
 Hosts: Marty Solomon · Brent Billings
 Core move of the episode: holding two inspired sources — **Samuel/Kings (Source A)** and **Chronicles (Source B)** — side by side to ask *what went wrong* with the united kingdom, and discovering that beneath the familiar morality story there is "a story behind the story."
@@ -34,13 +34,13 @@ Core move of the episode: holding two inspired sources — **Samuel/Kings (Sourc
 *(Motifs genuinely surfaced by this episode — explicit callbacks the hosts name, plus genuinely-implied threads. No motif forced. Registry not consulted per task overrides.)*
 
 - **God's refusal to quit the partnership (Session 2 arc).** Even as the kings turn the people into "the anti-story," God does not walk away: "God hears the cry of the oppressed and begins to work on rescuing his kids" — the exact move that will raise up the prophets.
-- **Trust the story (Session 1, [Episode 1](./1-01-trust-the-story.md)).** The hosts explicitly re-invoke it as the diagnostic: "these two guys in these critical moments do not trust the story. They fall into immorality." The deeper failure is the temptation "to not trust the story" and grasp at Empire instead.
+- **Trust the story (Session 1, [Episode 1](../Session%201/1-01-trust-the-story.md)).** The hosts explicitly re-invoke it as the diagnostic: "these two guys in these critical moments do not trust the story. They fall into immorality." The deeper failure is the temptation "to not trust the story" and grasp at Empire instead.
 - **Blessing to the nations / crossroads of the earth (Session 1 and Session 2, [Episode 35](./2-35-crossroads-of-the-earth.md)).** The kingdom's calling was to be "at the crossroads of the earth to bless all nations"; the fall is becoming oppressors who build empires "rather than [being to the] nations [the] conduits of God's work."
-- **"God hears the cry of the oppressed" (Session 1 Exodus material, [Episode 1](./1-01-trust-the-story.md)-[17](./1-17-a-god-who-hears-the-cry.md)).** Named directly as the consequence of God's people becoming oppressors — the Exodus logic now turned against Israel itself.
+- **"God hears the cry of the oppressed" (Session 1 Exodus material, [Episode 1](../Session%201/1-01-trust-the-story.md)-[17](../Session%201/1-17-a-god-who-hears-the-cry.md)).** Named directly as the consequence of God's people becoming oppressors — the Exodus logic now turned against Israel itself.
 - **kiddush HaShem — hallowing the Name.** The thread by which early David is measured ("completely void of self-indulgence") and against which the drift toward Empire is judged ("forget what it means to kiddush HaShem").
-- **"Remember where you came from" (Session 1, [Episode 1](./1-01-trust-the-story.md)-[31](./1-31-remember-where-you-came-from.md)).** The field, the rotem bush, and Egypt-slavery as the memory that guards against "becoming Pharaoh yourself."
+- **"Remember where you came from" (Session 1, [Episode 1](../Session%201/1-01-trust-the-story.md)-[31](../Session%201/1-31-remember-where-you-came-from.md)).** The field, the rotem bush, and Egypt-slavery as the memory that guards against "becoming Pharaoh yourself."
 - **The serpent's lie / Eden temptation (Session 1, Genesis).** Chronicles' "Satan" reframes the census as "the lie of the Serpent" — the same grasping-for-more temptation under a new king.
-- **Images of the desert — the rotem bush (Session 1, [Episode 1](./1-01-trust-the-story.md)-[27](./1-27-images-of-the-desert-rotem-and-acacia.md)).** Invoked by name as part of the memory a king must keep: "Remember the shade of the rotem bush in the desert."
+- **Images of the desert — the rotem bush (Session 1, [Episode 1](../Session%201/1-01-trust-the-story.md)-[27](../Session%201/1-27-images-of-the-desert-rotem-and-acacia.md)).** Invoked by name as part of the memory a king must keep: "Remember the shade of the rotem bush in the desert."
 
 ## Episode Flow (coverage backbone)
 
@@ -120,12 +120,12 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Callbacks & Cross-References
 
-- **"Trust the story" (Session 1, [Episode 1](./1-01-trust-the-story.md)-[01](./1-01-trust-the-story.md)).** Re-invoked as the diagnostic lens: David and Solomon "in these critical moments do not trust the story," and the Empire-temptation is "the temptation to not trust the story."
-- **Crossroads of the earth / blessing the nations (Session 2, [Episode 2](./1-02-knowing-when-to-say-enough.md)-[35](./2-35-crossroads-of-the-earth.md); Session 1 Avraham call).** The kingdom's calling to be "at the crossroads of the earth to bless all nations" — now inverted into "the anti-story." (Do not re-explain there.)
-- **"God hears the cry of the oppressed" (Session 1 Exodus, [Episode 1](./1-01-trust-the-story.md)-[17](./1-17-a-god-who-hears-the-cry.md)).** Named directly — the Exodus logic turned against an Israel that has started oppressing.
-- **Remember the field / the rotem bush / slavery in Egypt (Session 1, [Episodes 1](./1-01-trust-the-story.md)-[26](./1-26-images-of-the-desert-shepherd.md)/1-27/1-31).** The covenant memory a king must keep to avoid "becoming Pharaoh."
+- **"Trust the story" (Session 1, [Episode 1](../Session%201/1-01-trust-the-story.md)-[01](../Session%201/1-01-trust-the-story.md)).** Re-invoked as the diagnostic lens: David and Solomon "in these critical moments do not trust the story," and the Empire-temptation is "the temptation to not trust the story."
+- **Crossroads of the earth / blessing the nations (Session 2, [Episode 2](../Session%201/1-02-knowing-when-to-say-enough.md)-[35](./2-35-crossroads-of-the-earth.md); Session 1 Avraham call).** The kingdom's calling to be "at the crossroads of the earth to bless all nations" — now inverted into "the anti-story." (Do not re-explain there.)
+- **"God hears the cry of the oppressed" (Session 1 Exodus, [Episode 1](../Session%201/1-01-trust-the-story.md)-[17](../Session%201/1-17-a-god-who-hears-the-cry.md)).** Named directly — the Exodus logic turned against an Israel that has started oppressing.
+- **Remember the field / the rotem bush / slavery in Egypt (Session 1, [Episodes 1](../Session%201/1-01-trust-the-story.md)-[26](../Session%201/1-26-images-of-the-desert-shepherd.md)/1-27/1-31).** The covenant memory a king must keep to avoid "becoming Pharaoh."
 - **The Eden serpent (Session 1, Genesis).** Chronicles' "Satan" read as "the lie of the Serpent" — the same grasping temptation under the monarchy.
-- **Saul the donkey-herder / David the shepherd (Session 2, [Episode 2](./1-02-knowing-when-to-say-enough.md)-[38](./2-38-a-donkey-herder-to-lead-us.md)).** The characters' origins briefly recapped to trace how "the story starts to lose its plot" through Solomon.
+- **Saul the donkey-herder / David the shepherd (Session 2, [Episode 2](../Session%201/1-02-knowing-when-to-say-enough.md)-[38](./2-38-a-donkey-herder-to-lead-us.md)).** The characters' origins briefly recapped to trace how "the story starts to lose its plot" through Solomon.
 - **Forward pointer — Elijah and Naaman, then the wisdom literature, then the prophets.** The hosts promise to "circle back to... these two different agendas" when they reach the prophets. (Do not pre-empt those episodes.)
 - **Forward pointer — the Gospels (Session 3).** Brent flags that the Gospels will be a *different* kind of "same story, different tellings" than Samuel/Kings vs. Chronicles. (Do not pre-empt Session 3.)
 
@@ -147,7 +147,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-41-the-story-behind-the-story.md](../transcripts/2-41-the-story-behind-the-story.md)
+- Transcript: [2-41-the-story-behind-the-story.md](../Transcripts/2-41-the-story-behind-the-story.md)
 - [2 Chronicles 1:14-17 (NIV)](https://www.biblegateway.com/passage/?search=2%20Chronicles%201:14-17&version=NIV)
 - [Deuteronomy 17:14-17 (NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%2017:14-17&version=NIV)
 - [2 Samuel 24:1-4 (NIV)](https://www.biblegateway.com/passage/?search=2%20Samuel%2024:1-4&version=NIV)

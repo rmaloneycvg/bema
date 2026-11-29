@@ -1,6 +1,6 @@
 # Revelation - The Blessed and Faithful Fallen
 
-BEMA 187 · Session 4 · Source transcript: [4-187-revelation-the-blessed-and-faithful-fallen.md](../transcripts/4-187-revelation-the-blessed-and-faithful-fallen.md)
+BEMA 187 · Session 4 · Source transcript: [4-187-revelation-the-blessed-and-faithful-fallen.md](../Transcripts/4-187-revelation-the-blessed-and-faithful-fallen.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: Revelation, read through [Revelation 14-16](https://www.biblegateway.com/passage/?search=Revelation%2014-16&version=NIV) (the header lists 14:1-20, 15:1-8 and 16:1-21).
 
@@ -99,15 +99,15 @@ Read against `through-lines.md` as context. Each is tagged and states how this e
 
 - Daniel: named as the image-worship and perseverance parallel (the trailing list also names it).
 - Isaiah (Isaiah 8 and Isaiah 5) and Ezekiel: named OT sources for the imagery.
-- Earlier episodes the hosts recall: the Pergamum and Asclepion episode, the Sardis episode, and "our plagues episode" ([1-19-a-strengthened-heart.md](./1-19-a-strengthened-heart.md), the likely plagues episode; the hosts do not name its number).
+- Earlier episodes the hosts recall: the Pergamum and Asclepion episode, the Sardis episode, and "our plagues episode" ([1-19-a-strengthened-heart.md](../Session%201/1-19-a-strengthened-heart.md), the likely plagues episode; the hosts do not name its number).
 
 ## Callbacks & Foreshadowing
 
 - **Backward, Pergamum (4-177).** Marty: "Back in the Pergamum discussion, a handful of episodes back, we spoke about Asclepius and the hospital known as the Asclepion"; the Asclepion's spring is the "rushing waters." See [4-177-revelation-pergamum-and-satans-throne.md](./4-177-revelation-pergamum-and-satans-throne.md).
-- **Backward, Session 2 (harps).** Marty: "We threw our harps into the trees." See [2-44-our-harps-in-the-trees.md](./2-44-our-harps-in-the-trees.md).
-- **Backward, Isaiah 5.** Marty: "the picture of Isaiah 5 that we've looked at all the way back in Session 2." See [2-51-1-isaiah-vineyard.md](./2-51-1-isaiah-vineyard.md).
+- **Backward, Session 2 (harps).** Marty: "We threw our harps into the trees." See [2-44-our-harps-in-the-trees.md](../Session%202/2-44-our-harps-in-the-trees.md).
+- **Backward, Isaiah 5.** Marty: "the picture of Isaiah 5 that we've looked at all the way back in Session 2." See [2-51-1-isaiah-vineyard.md](../Session%202/2-51-1-isaiah-vineyard.md).
 - **Backward, Sardis (4-179).** Marty: the great quake and "twin Necropolis." See [4-179-revelation-waking-up-in-sardis.md](./4-179-revelation-waking-up-in-sardis.md).
-- **Backward, the plagues.** Brent: "We talked about in our plagues episode that there were potentially a couple of different ways of looking at the plagues." See [1-19-a-strengthened-heart.md](./1-19-a-strengthened-heart.md).
+- **Backward, the plagues.** Brent: "We talked about in our plagues episode that there were potentially a couple of different ways of looking at the plagues." See [1-19-a-strengthened-heart.md](../Session%201/1-19-a-strengthened-heart.md).
 - **Forward, next episode.** Marty: "the culmination of this battle... we will turn our attention to next in the next episode," and "how Revelation's going to end": back to Eden.
 
 ## Other Talking Points
@@ -128,7 +128,7 @@ Read against `through-lines.md` as context. Each is tagged and states how this e
 
 ## Sources
 
-- Transcript: [4-187-revelation-the-blessed-and-faithful-fallen.md](../transcripts/4-187-revelation-the-blessed-and-faithful-fallen.md)
+- Transcript: [4-187-revelation-the-blessed-and-faithful-fallen.md](../Transcripts/4-187-revelation-the-blessed-and-faithful-fallen.md)
 - [Revelation 14-16](https://www.biblegateway.com/passage/?search=Revelation%2014-16&version=NIV)
 - Verse links in Passages Walked Through and Narrative Tensions (BibleGateway, NIV).
 - No web enrichment used.

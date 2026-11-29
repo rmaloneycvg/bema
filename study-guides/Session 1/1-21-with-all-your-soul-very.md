@@ -1,7 +1,7 @@
 # With All Your Soul & "Very"
 
 BEMA 21 · Session 1
-Source transcript: [1-21-with-all-your-soul-very.md](../transcripts/1-21-with-all-your-soul-very.md)
+Source transcript: [1-21-with-all-your-soul-very.md](../Transcripts/1-21-with-all-your-soul-very.md)
 
 ## Overview
 
@@ -154,6 +154,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-21-with-all-your-soul-very.md](../transcripts/1-21-with-all-your-soul-very.md) (BEMA 21, Session 1; speakers Marty Solomon, Brent Billings, Reed Dent)
+- Transcript: [1-21-with-all-your-soul-very.md](../Transcripts/1-21-with-all-your-soul-very.md) (BEMA 21, Session 1; speakers Marty Solomon, Brent Billings, Reed Dent)
 - Biblical passages (NIV links): Exodus 17 — https://www.biblegateway.com/passage/?search=Exodus%2017&version=NIV ; Exodus 17:1-7 — https://www.biblegateway.com/passage/?search=Exodus%2017:1-7&version=NIV ; Exodus 17:8-16 — https://www.biblegateway.com/passage/?search=Exodus%2017:8-16&version=NIV ; Psalm 78:17-31 — https://www.biblegateway.com/passage/?search=Psalm%2078:17-31&version=NIV ; Genesis 1 — https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV ; Deuteronomy 6:4-9 — https://www.biblegateway.com/passage/?search=Deuteronomy%206:4-9&version=NIV ; Deuteronomy 25:17-19 — https://www.biblegateway.com/passage/?search=Deuteronomy%2025:17-19&version=NIV ; Leviticus 19:18 — https://www.biblegateway.com/passage/?search=Leviticus%2019:18&version=NIV ; Judges 6:36-40 — https://www.biblegateway.com/passage/?search=Judges%206:36-40&version=NIV
 - Works and resources referenced in the episode: Ray Vander Laan, *That the World May Know*; the Midrash / rabbinic commentary (the rock scene; the "for us" / Gideon reading); LeAnn Dent, "God Spreads a Table in the Wilderness" (CCF, 2020); BEMA Episode 21B (the Jesus Shema); Impact Campus Ministries and Campus Christian Fellowship (Truman State).

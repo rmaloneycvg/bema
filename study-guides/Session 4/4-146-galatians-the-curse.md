@@ -1,6 +1,6 @@
 # Galatians - The Curse
 
-BEMA 146 · Session 4 · Source: [4-146-galatians-the-curse.md](../transcripts/4-146-galatians-the-curse.md)
+BEMA 146 · Session 4 · Source: [4-146-galatians-the-curse.md](../Transcripts/4-146-galatians-the-curse.md)
 
 Book(s): [Galatians 3:1-29](https://www.biblegateway.com/passage/?search=Galatians%203%3A1-29&version=NIV); [Galatians 4:1-7](https://www.biblegateway.com/passage/?search=Galatians%204%3A1-7&version=NIV). Speakers: Marty Solomon, Brent Billings.
 
@@ -126,6 +126,6 @@ Book(s): [Galatians 3:1-29](https://www.biblegateway.com/passage/?search=Galatia
 
 ## Sources
 
-- Transcript: [4-146-galatians-the-curse.md](../transcripts/4-146-galatians-the-curse.md)
+- Transcript: [4-146-galatians-the-curse.md](../Transcripts/4-146-galatians-the-curse.md)
 - Verses: [Galatians 3:1-29](https://www.biblegateway.com/passage/?search=Galatians%203%3A1-29&version=NIV), [Galatians 4:1-7](https://www.biblegateway.com/passage/?search=Galatians%204%3A1-7&version=NIV), [Genesis 15](https://www.biblegateway.com/passage/?search=Genesis%2015&version=NIV), [Genesis 17](https://www.biblegateway.com/passage/?search=Genesis%2017&version=NIV), [Deuteronomy 27](https://www.biblegateway.com/passage/?search=Deuteronomy%2027&version=NIV), [Deuteronomy 21:23](https://www.biblegateway.com/passage/?search=Deuteronomy%2021%3A23&version=NIV)
 - Web sources: none used.

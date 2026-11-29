@@ -1,6 +1,6 @@
 # Unclean Sheets
 
-BEMA 138 · Session 4 — Source transcript: [4-138-unclean-sheets.md](../transcripts/4-138-unclean-sheets.md) ([transcript](./4-138-unclean-sheets.md))
+BEMA 138 · Session 4 — Source transcript: [4-138-unclean-sheets.md](../Transcripts/4-138-unclean-sheets.md) ([transcript](./4-138-unclean-sheets.md))
 
 Passages: Acts 9:1-19; Acts 10; Acts 11:1-18. Speakers: Marty Solomon, Brent Billings.
 
@@ -115,9 +115,9 @@ Passages: Acts 9:1-19; Acts 10; Acts 11:1-18. Speakers: Marty Solomon, Brent Bil
 ## Callbacks & Foreshadowing
 
 - **Backward — last episode's cameo.** Saul "made a little cameo appearance"; see [4-137-a-dry-tree.md](./4-137-a-dry-tree.md).
-- **Backward — Session 3 on halakhah and Jesus' stance.** Jesus upholds written Torah and critiques oral Torah; see the registry's [Fences around Torah](./through-lines.md) thread and [3-107-donkeys-and-rabbis.md](./3-107-donkeys-and-rabbis.md).
+- **Backward — Session 3 on halakhah and Jesus' stance.** Jesus upholds written Torah and critiques oral Torah; see the registry's [Fences around Torah](../Through%20Lines.md) thread and [3-107-donkeys-and-rabbis.md](../Session%203/3-107-donkeys-and-rabbis.md).
 - **Backward — Session 3's "who killed Jesus?"** Marty: "We spend all that time in Session 3 saying, 'Who killed Jesus?'"
-- **Backward — Abraham and the nations; the conquest "crossroads."** Marty: "God put his people at the crossroads of the earth"; see [2-35-crossroads-of-the-earth.md](./2-35-crossroads-of-the-earth.md).
+- **Backward — Abraham and the nations; the conquest "crossroads."** Marty: "God put his people at the crossroads of the earth"; see [2-35-crossroads-of-the-earth.md](../Session%202/2-35-crossroads-of-the-earth.md).
 - **Backward — Acts 2 / Shavuot.** "We already pointed this out earlier in this session."
 - **Forward — Galatians and Saul's timeline.** "We're going to do that in a future episode on Galatians."
 - **Forward — "Should I eat kosher?"** "I need you to wait on that specific answer until a little bit deeper into Session 4."
@@ -146,6 +146,6 @@ Passages: Acts 9:1-19; Acts 10; Acts 11:1-18. Speakers: Marty Solomon, Brent Bil
 
 ## Sources
 
-- Transcript: [4-138-unclean-sheets.md](../transcripts/4-138-unclean-sheets.md)
+- Transcript: [4-138-unclean-sheets.md](../Transcripts/4-138-unclean-sheets.md)
 - Verse links: [Acts 9:1-19](https://www.biblegateway.com/passage/?search=Acts%209%3A1-19&version=NIV); [Acts 10](https://www.biblegateway.com/passage/?search=Acts%2010&version=NIV); [Acts 10:9-16](https://www.biblegateway.com/passage/?search=Acts%2010%3A9-16&version=NIV); [Acts 10:28](https://www.biblegateway.com/passage/?search=Acts%2010%3A28&version=NIV); [Acts 10:30](https://www.biblegateway.com/passage/?search=Acts%2010%3A30&version=NIV); [Acts 11:1-18](https://www.biblegateway.com/passage/?search=Acts%2011%3A1-18&version=NIV); [Acts 11:19-26](https://www.biblegateway.com/passage/?search=Acts%2011%3A19-26&version=NIV); [Acts 2](https://www.biblegateway.com/passage/?search=Acts%202&version=NIV); [Romans 11](https://www.biblegateway.com/passage/?search=Romans%2011&version=NIV); [Genesis 12:3](https://www.biblegateway.com/passage/?search=Genesis%2012%3A3&version=NIV); [Matthew 5:21-48](https://www.biblegateway.com/passage/?search=Matthew%205%3A21-48&version=NIV)
 - No web sources used.

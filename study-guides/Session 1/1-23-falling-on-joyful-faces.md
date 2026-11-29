@@ -1,7 +1,7 @@
 # Falling on Joyful Faces
 
 BEMA 23 · Session 1
-Source transcript: [1-23-falling-on-joyful-faces.md](../transcripts/1-23-falling-on-joyful-faces.md)
+Source transcript: [1-23-falling-on-joyful-faces.md](../Transcripts/1-23-falling-on-joyful-faces.md)
 Book: Exodus (Exodus 24–40 covered; with Genesis 2, Leviticus 9, 2 Chronicles 7, Acts 2)
 
 > A "twist the gem" episode: the hosts refuse to skim the long, "boring" Tabernacle section (Exodus 24–40) and instead show it is a deliberate **retelling of the Genesis Creation story** — seven sayings, a seventh-day Sabbath, finished-and-blessed work, cherubim guarding the Tree of Life. The whole structure is a chiasm whose center is "my presence will go with you, and I will give you rest." The payoff: at the Tabernacle's grand opening, fire falls and the people fall on their faces — not in fear, but in **joy**. The convicting question for the "new temple" (us): are we known for that?
@@ -124,7 +124,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-23-falling-on-joyful-faces.md](../transcripts/1-23-falling-on-joyful-faces.md)
+- Transcript: [1-23-falling-on-joyful-faces.md](../Transcripts/1-23-falling-on-joyful-faces.md)
 - [Exodus 25:1 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2025%3A1&version=NIV)
 - [Exodus 30:11 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2030%3A11&version=NIV)
 - [Exodus 30:17 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2030%3A17&version=NIV)

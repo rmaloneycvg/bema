@@ -1,6 +1,6 @@
 # 2 John - The "Woman"
 
-BEMA 171 · Session 4 · Source transcript: [4-171-2-john-the-woman.md](../transcripts/4-171-2-john-the-woman.md)
+BEMA 171 · Session 4 · Source transcript: [4-171-2-john-the-woman.md](../Transcripts/4-171-2-john-the-woman.md)
 
 Speakers: Marty Solomon, Brent Billings. Passage: [2 John 1-13](https://www.biblegateway.com/passage/?search=2%20John%201-13&version=NIV).
 
@@ -93,6 +93,6 @@ Speakers: Marty Solomon, Brent Billings. Passage: [2 John 1-13](https://www.bibl
 
 ## Sources
 
-- Transcript: [4-171-2-john-the-woman.md](../transcripts/4-171-2-john-the-woman.md)
+- Transcript: [4-171-2-john-the-woman.md](../Transcripts/4-171-2-john-the-woman.md)
 - [2 John 1-13](https://www.biblegateway.com/passage/?search=2%20John%201-13&version=NIV), [2 John 1:1](https://www.biblegateway.com/passage/?search=2%20John%201%3A1&version=NIV), [2 John 1:1-3](https://www.biblegateway.com/passage/?search=2%20John%201%3A1-3&version=NIV), [2 John 1:4-6](https://www.biblegateway.com/passage/?search=2%20John%201%3A4-6&version=NIV), [2 John 1:6-13](https://www.biblegateway.com/passage/?search=2%20John%201%3A6-13&version=NIV), [2 John 1:7](https://www.biblegateway.com/passage/?search=2%20John%201%3A7&version=NIV), [2 John 1:7-11](https://www.biblegateway.com/passage/?search=2%20John%201%3A7-11&version=NIV), [2 John 1:12-13](https://www.biblegateway.com/passage/?search=2%20John%201%3A12-13&version=NIV), [2 John 1:13](https://www.biblegateway.com/passage/?search=2%20John%201%3A13&version=NIV), [John 13:34](https://www.biblegateway.com/passage/?search=John%2013%3A34&version=NIV)
 - No web sources used.

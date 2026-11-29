@@ -1,6 +1,6 @@
 # Telling a Story
 
-BEMA 192 · Session 5 · Source transcript: [5-192-telling-a-story.md](../transcripts/5-192-telling-a-story.md)
+BEMA 192 · Session 5 · Source transcript: [5-192-telling-a-story.md](../Transcripts/5-192-telling-a-story.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [2 Peter 3:11-13](https://www.biblegateway.com/passage/?search=2%20Peter%203%3A11-13&version=NIV) (the only scripture read). This is the Session 5 opener, a short disclaimer and stage-setting episode, not a book study.
 
@@ -94,8 +94,8 @@ Registry read for context only; entries below are the genuine associations.
 ## Callbacks & Foreshadowing
 
 - **Backward, to the capstones.** Marty: "we took all that time at every capstone of every session... To review it, to remember where we came from" (Brent).
-- **Backward, to Session 2.** Brent: "We saw that with Samuel and Kings versus the Chronicles story." See [2-40-one-story-two-sources.md](./2-40-one-story-two-sources.md).
-- **Backward, to Session 4.** "I pointed out earlier in our time together back in Session 4" about imminent return and the three-part eschatology; see [4-162-2-thessalonians-man-of-lawlessness.md](./4-162-2-thessalonians-man-of-lawlessness.md) and [3-105-an-explosive-kingdom.md](./3-105-an-explosive-kingdom.md) for the same contrast.
+- **Backward, to Session 2.** Brent: "We saw that with Samuel and Kings versus the Chronicles story." See [2-40-one-story-two-sources.md](../Session%202/2-40-one-story-two-sources.md).
+- **Backward, to Session 4.** "I pointed out earlier in our time together back in Session 4" about imminent return and the three-part eschatology; see [4-162-2-thessalonians-man-of-lawlessness.md](../Session%204/4-162-2-thessalonians-man-of-lawlessness.md) and [3-105-an-explosive-kingdom.md](../Session%203/3-105-an-explosive-kingdom.md) for the same contrast.
 - **Forward.** Marty: "join me through the next 10 episodes or so as we begin to walk through the last 2,000 years." Next: AD 100-300, "right where we left off, after Revelation," with Domitian at the end of the first century.
 
 ## Other Talking Points
@@ -116,7 +116,7 @@ Registry read for context only; entries below are the genuine associations.
 
 ## Sources
 
-- Transcript: [5-192-telling-a-story.md](../transcripts/5-192-telling-a-story.md)
+- Transcript: [5-192-telling-a-story.md](../Transcripts/5-192-telling-a-story.md)
 - [2 Peter 3:11-13](https://www.biblegateway.com/passage/?search=2%20Peter%203%3A11-13&version=NIV)
 - [2 Peter 3:12](https://www.biblegateway.com/passage/?search=2%20Peter%203%3A12&version=NIV)
 - No web sources used.

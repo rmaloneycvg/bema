@@ -223,7 +223,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-122-a-naked-thing.md](../transcripts/3-122-a-naked-thing.md)
+- Transcript: [3-122-a-naked-thing.md](../Transcripts/3-122-a-naked-thing.md)
 - **Transcript:** BEMA Podcast Episode 122, "A Naked Thing" (Marty Solomon & Brent Billings), Session 3. All quotations above are drawn from this transcript.
 - **Primary biblical text:** Matthew 19:1–30; with Genesis 2:24 and Deuteronomy 24:1 (and allusions to Genesis 24; Genesis 26). Verse links point to Bible Gateway (NIV).
 - **Referenced resources (per the episode):** Rabbi David Fohrman / Aleph Beta (Ten Commandments as two parallel tablets); The Bible Project (Matthew's discourse structure).

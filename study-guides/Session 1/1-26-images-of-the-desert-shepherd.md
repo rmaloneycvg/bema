@@ -1,7 +1,7 @@
 # Images of the Desert - Shepherd
 
 BEMA 26 · Session 1
-Source transcript: [1-26-images-of-the-desert-shepherd.md](../transcripts/1-26-images-of-the-desert-shepherd.md)
+Source transcript: [1-26-images-of-the-desert-shepherd.md](../Transcripts/1-26-images-of-the-desert-shepherd.md)
 Book: Numbers (the desert / wilderness; read passage: Psalm 23)
 Co-host: Brent Billings · Host: Marty Solomon · Guest: Elle Grover Fricks (BEMA teaching team; Hebrew / ancient Near East)
 
@@ -123,7 +123,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-26-images-of-the-desert-shepherd.md](../transcripts/1-26-images-of-the-desert-shepherd.md)
+- Transcript: [1-26-images-of-the-desert-shepherd.md](../Transcripts/1-26-images-of-the-desert-shepherd.md)
 - [Psalm 23 (NIV)](https://www.biblegateway.com/passage/?search=Psalm%2023&version=NIV)
 - [Numbers (NIV)](https://www.biblegateway.com/passage/?search=Numbers&version=NIV)
 - [Deuteronomy 8 (NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%208&version=NIV)

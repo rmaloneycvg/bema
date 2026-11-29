@@ -1,7 +1,7 @@
 # Grappling with God, Part 2
 
 BEMA 14 · Session 1
-Source transcript: [1-14-grappling-with-god-part-2.md](../transcripts/1-14-grappling-with-god-part-2.md)
+Source transcript: [1-14-grappling-with-god-part-2.md](../Transcripts/1-14-grappling-with-god-part-2.md)
 Book: Genesis (Genesis 32–35; close readings of 32:22–32; 33:1–17; 34:25–29; 35:1–20)
 Guest: Reed Dent (BEMA teaching team; campus minister)
 
@@ -122,7 +122,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-14-grappling-with-god-part-2.md](../transcripts/1-14-grappling-with-god-part-2.md)
+- Transcript: [1-14-grappling-with-god-part-2.md](../Transcripts/1-14-grappling-with-god-part-2.md)
 - [Genesis 32 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2032&version=NIV)
 - [Genesis 32:22-32 (the Jabbok wrestling, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2032%3A22-32&version=NIV)
 - [Genesis 33 (reunion with Esau, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2033&version=NIV)

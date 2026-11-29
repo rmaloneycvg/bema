@@ -1,7 +1,7 @@
 # Silent Years - Welcome to Hellenism
 
 BEMA 75 · Session 3
-Source transcript: [3-75-silent-years-welcome-to-hellenism.md](../transcripts/3-75-silent-years-welcome-to-hellenism.md)
+Source transcript: [3-75-silent-years-welcome-to-hellenism.md](../Transcripts/3-75-silent-years-welcome-to-hellenism.md)
 Speakers: Marty Solomon, Brent Billings, Jim Feicht (guest)
 Book: none. Historical-context episode (the Silent Years). Obadiah is mentioned in passing.
 
@@ -111,7 +111,7 @@ No scripture passage is exegeted. Passing references only:
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** the previous episode on Judaism's change ([3-74](./3-74-silent-years-synagogue.md)); Ezra/Nehemiah (Session 2); the desert of Session 1 (*"you remember Session 1?"*); Obadiah and Petra (Session 2); the Zealots "later" named as a group. See registry motif [The desert as formation](./through-lines.md).
+- **Backward:** the previous episode on Judaism's change ([3-74](./3-74-silent-years-synagogue.md)); Ezra/Nehemiah (Session 2); the desert of Session 1 (*"you remember Session 1?"*); Obadiah and Petra (Session 2); the Zealots "later" named as a group. See registry motif [The desert as formation](../Through%20Lines.md).
 - **Forward:** the next episode on "all five of these people groups" ([3-76](./3-76-silent-years-sadducees.md) onward); "we'll talk more about the Decapolis"; "We'll talk about Herod later"; the Zealots and Pharisees *"not only when we study Jesus, but even before we get there"*; AD 70, Masada: *"We'll get to all that later"*; Bar Kokhba *"all the way in Session 5."*
 
 ## Discussion Questions
@@ -125,7 +125,7 @@ No scripture passage is exegeted. Passing references only:
 
 ## Sources
 
-- Transcript: [3-75-silent-years-welcome-to-hellenism.md](../transcripts/3-75-silent-years-welcome-to-hellenism.md)
+- Transcript: [3-75-silent-years-welcome-to-hellenism.md](../Transcripts/3-75-silent-years-welcome-to-hellenism.md)
 - Verse links: [Ezra 1](https://www.biblegateway.com/passage/?search=Ezra%201&version=NIV); [Obadiah 1](https://www.biblegateway.com/passage/?search=Obadiah%201&version=NIV); [Deuteronomy 6:5](https://www.biblegateway.com/passage/?search=Deuteronomy%206%3A5&version=NIV)
-- Registry: [through-lines.md](./through-lines.md)
+- Registry: [through-lines.md](../Through%20Lines.md)
 - No web sources used.

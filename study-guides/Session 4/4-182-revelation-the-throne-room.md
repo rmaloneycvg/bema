@@ -1,6 +1,6 @@
 # Revelation - The Throne Room
 
-BEMA 182 · Session 4 · Source transcript: [4-182-revelation-the-throne-room.md](../transcripts/4-182-revelation-the-throne-room.md)
+BEMA 182 · Session 4 · Source transcript: [4-182-revelation-the-throne-room.md](../Transcripts/4-182-revelation-the-throne-room.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 4-5](https://www.biblegateway.com/passage/?search=Revelation%204-5&version=NIV). (The transcript has no header block; title, number and session come from the filename and the session folder.)
 
@@ -24,7 +24,7 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 4-5](https://www.bibl
 16. **Brent reads the new song and the angels.** "A kingdom and priests to serve our God"; every creature praising.
 17. **The Song of Moses and Isaiah 6.** Exodus 15 as the loose backdrop; Isaiah 6 (winged figures, worthiness, the commissioning).
 18. **The message: hope.** We return to the Exodus and to apocalyptic literature to remember "we've been here before... we've been in Babylon before, we've been in Assyria before. We've been in Egypt before."
-19. **Why we get Revelation wrong.** We have not experienced that persecution; Brent ties it to [episode 0](./1-00-introductory-lesson.md) and East/West: "We don't read ourselves into the story like the early audience would have."
+19. **Why we get Revelation wrong.** We have not experienced that persecution; Brent ties it to [episode 0](../Session%201/1-00-introductory-lesson.md) and East/West: "We don't read ourselves into the story like the early audience would have."
 20. **Closing: dig for yourself.** Brent: "if you don't go find your own references that we don't even bring up, there's just so much more depth." Marty: other people find "options that are even better than the ones that I found."
 
 ## Key Lessons
@@ -39,7 +39,7 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 4-5](https://www.bibl
 
 ## East/West Lens
 
-- **Community vs. individual:** Brent: "This goes all the way back to [episode 0](./1-00-introductory-lesson.md) where we talk about the differences in perspective of East and West. We look at the story in an individualistic way. We don't read ourselves into the story like the early audience would have... A Jew in the first century is reading the Exodus, and they were in the Exodus, they were a part of the story." *(Explicit; see [1-00-introductory-lesson.md](./1-00-introductory-lesson.md).)*
+- **Community vs. individual:** Brent: "This goes all the way back to [episode 0](../Session%201/1-00-introductory-lesson.md) where we talk about the differences in perspective of East and West. We look at the story in an individualistic way. We don't read ourselves into the story like the early audience would have... A Jew in the first century is reading the Exodus, and they were in the Exodus, they were a part of the story." *(Explicit; see [1-00-introductory-lesson.md](../Session%201/1-00-introductory-lesson.md).)*
 - **Words (definitions vs. images/story):** The throne room is made of images the audience already knew (24 priests, a scroll, a lamb, a song) and it communicates by echo, not by definition. Marty: "preaches a sermon underneath the surface of the letter." *(Implied; the hosts do not name the contrast.)*
 - **Truth over time (static vs. dynamic/unfolding):** The same Exodus and Isaiah texts are heard anew by a persecuted church in Asia. Marty: "we want to remind ourselves that we've been here before." *(Implied.)*
 
@@ -109,7 +109,7 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 4-5](https://www.bibl
 - **Backward: Sardis.** Marty: the second-largest gymnasium with a synagogue in it; the golden eagle standards; "If you can remember when we talked about Sardis." See [4-179-revelation-waking-up-in-sardis.md](./4-179-revelation-waking-up-in-sardis.md).
 - **Backward: Ephesus.** The largest gymnasium and the city of Domitian's arrival. See [4-175-revelation-ephesus-and-their-first-love.md](./4-175-revelation-ephesus-and-their-first-love.md).
 - **Backward: Session 3's synagogue service.** Marty: "I can't remember what we talked about when we were back in Session 3. We talked about synagogue and the service of synagogue." Unspecified reference; the episode is not named.
-- **Backward: [episode 0](./1-00-introductory-lesson.md).** Brent: "This goes all the way back to [episode 0](./1-00-introductory-lesson.md)." See [1-00-introductory-lesson.md](./1-00-introductory-lesson.md).
+- **Backward: [episode 0](../Session%201/1-00-introductory-lesson.md).** Brent: "This goes all the way back to [episode 0](../Session%201/1-00-introductory-lesson.md)." See [1-00-introductory-lesson.md](../Session%201/1-00-introductory-lesson.md).
 - **Backward: earlier Exodus and the empires.** Marty: "we've been in Babylon before, we've been in Assyria before. We've been in Egypt before." The prophets and Exodus library of Sessions 1 and 2.
 - **Backward: the lamb at Sinai.** Brent: "On Sinai." (Exodus 19-20 is not named.)
 - **Forward: the Olympic Games.** Marty: "the songs of the Olympic games—we'll talk about that later on in our session here." The next episodes are not yet written up.
@@ -133,6 +133,6 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 4-5](https://www.bibl
 
 ## Sources
 
-- Transcript: [4-182-revelation-the-throne-room.md](../transcripts/4-182-revelation-the-throne-room.md)
+- Transcript: [4-182-revelation-the-throne-room.md](../Transcripts/4-182-revelation-the-throne-room.md)
 - Verse links: [Revelation 4-5](https://www.biblegateway.com/passage/?search=Revelation%204-5&version=NIV), [Revelation 4](https://www.biblegateway.com/passage/?search=Revelation%204&version=NIV), [Revelation 4:8](https://www.biblegateway.com/passage/?search=Revelation%204%3A8&version=NIV), [Revelation 5](https://www.biblegateway.com/passage/?search=Revelation%205&version=NIV), [Revelation 5:2-5](https://www.biblegateway.com/passage/?search=Revelation%205%3A2-5&version=NIV), [Revelation 5:5-6](https://www.biblegateway.com/passage/?search=Revelation%205%3A5-6&version=NIV), [Exodus 12](https://www.biblegateway.com/passage/?search=Exodus%2012&version=NIV), [Exodus 15](https://www.biblegateway.com/passage/?search=Exodus%2015&version=NIV), [Isaiah 6](https://www.biblegateway.com/passage/?search=Isaiah%206&version=NIV), [Psalm 141:2](https://www.biblegateway.com/passage/?search=Psalm%20141%3A2&version=NIV), [Psalm 16:3](https://www.biblegateway.com/passage/?search=Psalm%2016%3A3&version=NIV), [Psalm 114](https://www.biblegateway.com/passage/?search=Psalm%20114&version=NIV)
 - No web sources used.

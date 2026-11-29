@@ -1,7 +1,7 @@
 # Lead with Your Voice
 
 BEMA 30 · Session 1
-Source transcript: [1-30-lead-with-your-voice.md](../transcripts/1-30-lead-with-your-voice.md)
+Source transcript: [1-30-lead-with-your-voice.md](../Transcripts/1-30-lead-with-your-voice.md)
 Book: Numbers (Numbers 20:1–13; with Exodus 17:5–7 and 1 Corinthians 10:1–4)
 
 > The end of the desert/Numbers section. Moses strikes the rock at Kadesh/Meribah and is denied entry to the Promised Land. The hosts set this story deliberately beside the *first* rock-striking (Exodus 17) to argue the real failure: Moses reverted to the **stick** (Empire's coercive power) when God asked for the **voice** (Shalom's invitational power) — failing to show that God is *different* (*kadosh*). Session 1's arc is **partnership**: God spends 40 desert years teaching His covenant partner to lead God's way, not Pharaoh's.
@@ -155,7 +155,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-30-lead-with-your-voice.md](../transcripts/1-30-lead-with-your-voice.md)
+- Transcript: [1-30-lead-with-your-voice.md](../Transcripts/1-30-lead-with-your-voice.md)
 - [Numbers 20:1-13 (NIV)](https://www.biblegateway.com/passage/?search=Numbers%2020%3A1-13&version=NIV)
 - [Numbers 20:1 (NIV)](https://www.biblegateway.com/passage/?search=Numbers%2020%3A1&version=NIV)
 - [Numbers 20:2-5 (NIV)](https://www.biblegateway.com/passage/?search=Numbers%2020%3A2-5&version=NIV)

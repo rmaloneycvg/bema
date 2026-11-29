@@ -1,6 +1,6 @@
 # How to Bring Order Out of Chaos
 
-BEMA 92 · Session 3 · Source: [3-92-how-to-bring-order-out-of-chaos.md](../transcripts/3-92-how-to-bring-order-out-of-chaos.md)
+BEMA 92 · Session 3 · Source: [3-92-how-to-bring-order-out-of-chaos.md](../Transcripts/3-92-how-to-bring-order-out-of-chaos.md)
 
 Book: Matthew (3:13-17; 4:1-11), with Genesis 1:1-3. Speakers: Marty Solomon, Brent Billings.
 
@@ -41,7 +41,7 @@ Book: Matthew (3:13-17; 4:1-11), with Genesis 1:1-3. Speakers: Marty Solomon, Br
 
 - **Knowing the path and walking it (explicit).** Marty: "Jesus knows the path... they have to walk the path... very Essene of him." *Advances the thread:* in 3-78 this was the Essenes' desert discipline. Here Jesus is the one who fully holds both halves under testing, so the Essene ideal is carried to the Messiah.
 - **Trust the story (the arc itself) (explicit).** Marty: "Jesus can't just know the story of God, he has to trust the story of God," and "do not let yourself lose where the story began, where the story will end." *Advances the thread:* in Session 1 the people failed to trust. Here the arc's central test is passed.
-- **The Shema (heart, soul, and might) (explicit).** Marty: Jesus "is going through the exact same three tests that Israel did in the desert... in order." *Advances the thread:* Session 1's three tests ([episodes 20](./1-20-with-all-your-heart.md)-[22](./1-22-under-the-chuppah.md)) are now the pattern Jesus answers correctly.
+- **The Shema (heart, soul, and might) (explicit).** Marty: Jesus "is going through the exact same three tests that Israel did in the desert... in order." *Advances the thread:* Session 1's three tests ([episodes 20](../Session%201/1-20-with-all-your-heart.md)-[22](../Session%201/1-22-under-the-chuppah.md)) are now the pattern Jesus answers correctly.
 - **The tragedy / obsession / mistrust pattern (explicit).** Marty: "Every single story has ended with a testing, but the testing always ends in tragedy." *Advances the thread:* the pattern is broken for the first time.
 - **The desert as formation (*midbar* / crucible) (explicit).** Marty: the Spirit "is the one who drove him into the desert to be tested in the first place"; the tests recall the desert tests in Session 1. *Advances the thread:* the desert becomes Jesus's formation ground, as it was Israel's.
 - **Re-creation / Sabbath / rest (explicit).** Marty: "this new creation needs to be tested." The Flood is run through the same creation template, and the dove at the baptism echoes Genesis 1. *Advances the thread:* the re-creation pattern (Creation → Flood) is extended to a new creation in Jesus.
@@ -111,15 +111,15 @@ flowchart LR
 ## References & Resources
 
 - **Ray Vander Laan.** Marty: "This lesson came from Ray Vanderlaan," who is the source of the "order out of chaos" teaching.
-- Earlier BEMA episodes (Session 1), including the three desert-test episodes: [1-20-with-all-your-heart.md](./1-20-with-all-your-heart.md), [1-21-with-all-your-soul-very.md](./1-21-with-all-your-soul-very.md), and [1-22-under-the-chuppah.md](./1-22-under-the-chuppah.md).
+- Earlier BEMA episodes (Session 1), including the three desert-test episodes: [1-20-with-all-your-heart.md](../Session%201/1-20-with-all-your-heart.md), [1-21-with-all-your-soul-very.md](../Session%201/1-21-with-all-your-soul-very.md), and [1-22-under-the-chuppah.md](../Session%201/1-22-under-the-chuppah.md).
 - Slide presentation in the show notes (Brent will build the slides).
 
 ## Callbacks & Foreshadowing
 
-- **Backward to [episode 1](./1-01-trust-the-story.md)** ("the very beginning, like BEMA Podcast [episode 1](./1-01-trust-the-story.md)"): [1-01-trust-the-story.md](./1-01-trust-the-story.md) and Genesis 1.
-- **Backward to Session 1 testing episodes** ("we'd be in episode two"): [1-02-knowing-when-to-say-enough.md](./1-02-knowing-when-to-say-enough.md) and the Noah/Ham story ([1-05-a-misplaced-curse.md](./1-05-a-misplaced-curse.md)).
+- **Backward to [episode 1](../Session%201/1-01-trust-the-story.md)** ("the very beginning, like BEMA Podcast [episode 1](../Session%201/1-01-trust-the-story.md)"): [1-01-trust-the-story.md](../Session%201/1-01-trust-the-story.md) and Genesis 1.
+- **Backward to Session 1 testing episodes** ("we'd be in episode two"): [1-02-knowing-when-to-say-enough.md](../Session%201/1-02-knowing-when-to-say-enough.md) and the Noah/Ham story ([1-05-a-misplaced-curse.md](../Session%201/1-05-a-misplaced-curse.md)).
 - **Backward to the Essenes** ("just like we looked at with the Essenes"): [3-78-silent-years-essenes.md](./3-78-silent-years-essenes.md).
-- **Backward to the desert tests** (Session 1): [1-20-with-all-your-heart.md](./1-20-with-all-your-heart.md), [1-21-with-all-your-soul-very.md](./1-21-with-all-your-soul-very.md).
+- **Backward to the desert tests** (Session 1): [1-20-with-all-your-heart.md](../Session%201/1-20-with-all-your-heart.md), [1-21-with-all-your-soul-very.md](../Session%201/1-21-with-all-your-soul-very.md).
 - **Forward:** "Jesus is now going to spend the rest of his ministry partnering with God to bring order to chaos," and Marty: "we have an episode coming up where we can go back and review all of this" (a review of the story, likely the Session 3 capstone, [3-133-session-3-capstone.md](./3-133-session-3-capstone.md); the transcript does not name the episode).
 
 ## Other Talking Points
@@ -148,6 +148,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-92-how-to-bring-order-out-of-chaos.md](../transcripts/3-92-how-to-bring-order-out-of-chaos.md)
+- Transcript: [3-92-how-to-bring-order-out-of-chaos.md](../Transcripts/3-92-how-to-bring-order-out-of-chaos.md)
 - Verses: [Matthew 3:13-17](https://www.biblegateway.com/passage/?search=Matthew%203%3A13-17&version=NIV), [Matthew 3:13-15](https://www.biblegateway.com/passage/?search=Matthew%203%3A13-15&version=NIV), [Matthew 4:1](https://www.biblegateway.com/passage/?search=Matthew%204%3A1&version=NIV), [Matthew 4:5-6](https://www.biblegateway.com/passage/?search=Matthew%204%3A5-6&version=NIV), [Matthew 4:1-11](https://www.biblegateway.com/passage/?search=Matthew%204%3A1-11&version=NIV), [Genesis 1:1-3](https://www.biblegateway.com/passage/?search=Genesis%201%3A1-3&version=NIV), [Deuteronomy 8:3](https://www.biblegateway.com/passage/?search=Deuteronomy%208%3A3&version=NIV), [Deuteronomy 6:16](https://www.biblegateway.com/passage/?search=Deuteronomy%206%3A16&version=NIV), [Deuteronomy 6:13](https://www.biblegateway.com/passage/?search=Deuteronomy%206%3A13&version=NIV)
 - No web sources used.

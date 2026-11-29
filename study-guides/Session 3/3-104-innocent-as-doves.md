@@ -1,7 +1,7 @@
 # Innocent as Doves
 
 BEMA 104 · Session 3
-Source transcript: [3-104-innocent-as-doves.md](../transcripts/3-104-innocent-as-doves.md)
+Source transcript: [3-104-innocent-as-doves.md](../Transcripts/3-104-innocent-as-doves.md)
 Book: Matthew (Matthew 10:1-42); Micah · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner; Session 2 showed the partner's unfaithfulness and God's refusal to quit. In Session 3 the new King (Matthew's "second Moses") closes his second discourse by sending his disciples to *do* the Sermon on the Mount, and he sends them to God's own people, not to pagans. What God wants has not changed. His people are still called to be the message (hospitality, justice, mercy, humility), and Jesus quotes Micah to say that Micah's world of briars and betrayal has arrived again. The way through is the one the prophets pointed to: persevere and watch for God's rescue.
@@ -120,13 +120,13 @@ Marty's own idea is that the parallel may run backwards (Deuteronomy, Numbers, L
 
 - **BibleProject / Tim Mackie:** Matthew overview video (chs. 1-13) and poster; Marty: "Tim Mackie's stuff is fantastic."
 - **Reza Aslan, *Zealot*:** named but not recommended; Marty: "it was actually a terrible book."
-- **BEMA's Micah episode:** linked in the show notes, see [2-50-micah-judge.md](./2-50-micah-judge.md); Marty: "We'll link that terrible-sounding conversation."
+- **BEMA's Micah episode:** linked in the show notes, see [2-50-micah-judge.md](../Session%202/2-50-micah-judge.md); Marty: "We'll link that terrible-sounding conversation."
 - **The Talmud / Mishnah:** the rabbi-disciple bond; noted as later than Jesus but reflecting existing rabbinic norms.
 - **Hosea 6:6 and Micah 6:8:** listed in the transcript's reference block.
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** the Sermon on the Mount and "I've not come to abolish Torah" ([3-95](./3-95-abolish-or-fulfill.md)); present-tense rewards ([3-97](./3-97-done-in-secret.md)); "every time Jesus opens his mouth, it's in the Text" (last episode); the paralytic and the Son of Man ("two podcasts ago," [3-102 transcript](./3-102-son-of-man.md)); Hosea's "mercy, not sacrifice"; the five worldviews and the Hasidim ([3-75](./3-75-silent-years-welcome-to-hellenism.md), [3-80](./3-80-silent-years-pharisees.md)); the Sodom/hospitality point ([3-80](./3-80-silent-years-pharisees.md)); the mumzer theme ([3-84](./3-84-matthew-mumzer.md)); the Micah episode ([2-50](./2-50-micah-judge.md)).
+- **Backward:** the Sermon on the Mount and "I've not come to abolish Torah" ([3-95](./3-95-abolish-or-fulfill.md)); present-tense rewards ([3-97](./3-97-done-in-secret.md)); "every time Jesus opens his mouth, it's in the Text" (last episode); the paralytic and the Son of Man ("two podcasts ago," [3-102 transcript](./3-102-son-of-man.md)); Hosea's "mercy, not sacrifice"; the five worldviews and the Hasidim ([3-75](./3-75-silent-years-welcome-to-hellenism.md), [3-80](./3-80-silent-years-pharisees.md)); the Sodom/hospitality point ([3-80](./3-80-silent-years-pharisees.md)); the mumzer theme ([3-84](./3-84-matthew-mumzer.md)); the Micah episode ([2-50](../Session%202/2-50-micah-judge.md)).
 - **Forward:** Marty: "followed by Matthew 13, which is going to be all those parables"; the remaining two discourses; "we may bump into" a doctrine of hell later in the New Testament.
 
 ## Other Talking Points
@@ -147,6 +147,6 @@ Marty's own idea is that the parallel may run backwards (Deuteronomy, Numbers, L
 
 ## Sources
 
-- Transcript: [3-104-innocent-as-doves.md](../transcripts/3-104-innocent-as-doves.md)
+- Transcript: [3-104-innocent-as-doves.md](../Transcripts/3-104-innocent-as-doves.md)
 - Verse links: [Matthew 10](https://www.biblegateway.com/passage/?search=Matthew%2010&version=NIV), [Matthew 9:1-8](https://www.biblegateway.com/passage/?search=Matthew%209%3A1-8&version=NIV), [Matthew 9:34](https://www.biblegateway.com/passage/?search=Matthew%209%3A34&version=NIV), [Matthew 5-7](https://www.biblegateway.com/passage/?search=Matthew%205-7&version=NIV), [Micah 6:6-8](https://www.biblegateway.com/passage/?search=Micah%206%3A6-8&version=NIV), [Micah 7:4-7](https://www.biblegateway.com/passage/?search=Micah%207%3A4-7&version=NIV), [Hosea 6:6](https://www.biblegateway.com/passage/?search=Hosea%206%3A6&version=NIV), [Genesis 19](https://www.biblegateway.com/passage/?search=Genesis%2019&version=NIV), [Luke 10:1](https://www.biblegateway.com/passage/?search=Luke%2010%3A1&version=NIV)
 - No web sources were used.

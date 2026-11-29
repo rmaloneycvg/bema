@@ -1,6 +1,6 @@
 # Galatians - Two Women, Two Covenants
 
-BEMA 147 · Session 4 · Source: [4-147-galatians-two-women-two-covenants.md](../transcripts/4-147-galatians-two-women-two-covenants.md)
+BEMA 147 · Session 4 · Source: [4-147-galatians-two-women-two-covenants.md](../Transcripts/4-147-galatians-two-women-two-covenants.md)
 
 Book(s): Galatians 4:8-31. Speakers: Marty Solomon, Brent Billings.
 
@@ -105,8 +105,8 @@ Book(s): Galatians 4:8-31. Speakers: Marty Solomon, Brent Billings.
 
 - **Backward, to the earlier discussion of "Gentile sinners":** Marty: "I think an episode or two ago, we talked about 'Gentiles sinners'... it wasn't derogatory but more of just an idea of a category." The target episode is not named.
 - **Backward, to the last episode (the curse):** Marty: "Your worldview puts you under this curse—that we have spoken of in the last episode" ([4-146-galatians-the-curse](./4-146-galatians-the-curse.md)).
-- **Backward, to Session 3 (the five groups of Hellenism):** Marty: "We talked about this with our five groups of Hellenism in Session 3." See the registry entry for [Five responses to Hellenism](./through-lines.md).
-- **Backward, to Session 1 (covenants):** Marty: "We've talked about this all the way back in Session 1" ([1-04-his-bow-in-the-clouds](./1-04-his-bow-in-the-clouds.md) and [1-10-walking-the-blood-path](./1-10-walking-the-blood-path.md) are the Session 1 covenant episodes).
+- **Backward, to Session 3 (the five groups of Hellenism):** Marty: "We talked about this with our five groups of Hellenism in Session 3." See the registry entry for [Five responses to Hellenism](../Through%20Lines.md).
+- **Backward, to Session 1 (covenants):** Marty: "We've talked about this all the way back in Session 1" ([1-04-his-bow-in-the-clouds](../Session%201/1-04-his-bow-in-the-clouds.md) and [1-10-walking-the-blood-path](../Session%201/1-10-walking-the-blood-path.md) are the Session 1 covenant episodes).
 - **Forward, to Hebrews:** Marty: "See Galatians, see Hebrews chapter four. When we get there, we're going to look at lots of references."
 - **Forward, to the closing of Galatians:** Marty: "This is where we're going to turn our attention next and the final push through the closing of Galatians" ([4-148-galatians-set-free-to-be-free](./4-148-galatians-set-free-to-be-free.md)).
 
@@ -128,6 +128,6 @@ Book(s): Galatians 4:8-31. Speakers: Marty Solomon, Brent Billings.
 
 ## Sources
 
-- Transcript: [4-147-galatians-two-women-two-covenants.md](../transcripts/4-147-galatians-two-women-two-covenants.md)
+- Transcript: [4-147-galatians-two-women-two-covenants.md](../Transcripts/4-147-galatians-two-women-two-covenants.md)
 - Verse links: [Galatians 4:8-11](https://www.biblegateway.com/passage/?search=Galatians%204%3A8-11&version=NIV), [Galatians 4:12-16](https://www.biblegateway.com/passage/?search=Galatians%204%3A12-16&version=NIV), [Galatians 4:17-20](https://www.biblegateway.com/passage/?search=Galatians%204%3A17-20&version=NIV), [Galatians 4:21-31](https://www.biblegateway.com/passage/?search=Galatians%204%3A21-31&version=NIV), [Galatians 4:24-25](https://www.biblegateway.com/passage/?search=Galatians%204%3A24-25&version=NIV), [Galatians 4:25](https://www.biblegateway.com/passage/?search=Galatians%204%3A25&version=NIV), [Galatians 4:28-31](https://www.biblegateway.com/passage/?search=Galatians%204%3A28-31&version=NIV), [Galatians 4:30](https://www.biblegateway.com/passage/?search=Galatians%204%3A30&version=NIV), [Galatians 3:28](https://www.biblegateway.com/passage/?search=Galatians%203%3A28&version=NIV), [Genesis 9](https://www.biblegateway.com/passage/?search=Genesis%209&version=NIV), [Genesis 15-17](https://www.biblegateway.com/passage/?search=Genesis%2015-17&version=NIV), [Genesis 16; 21](https://www.biblegateway.com/passage/?search=Genesis%2016%3B%2021&version=NIV), [Genesis 21:10](https://www.biblegateway.com/passage/?search=Genesis%2021%3A10&version=NIV), [Genesis 25](https://www.biblegateway.com/passage/?search=Genesis%2025&version=NIV), [Exodus 19-24](https://www.biblegateway.com/passage/?search=Exodus%2019-24&version=NIV), [Isaiah 54:1](https://www.biblegateway.com/passage/?search=Isaiah%2054%3A1&version=NIV)
 - No web sources used.

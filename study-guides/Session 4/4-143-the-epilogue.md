@@ -1,6 +1,6 @@
 # The Epilogue
 
-BEMA 143 · Session 4 · Source: [4-143-the-epilogue.md](../transcripts/4-143-the-epilogue.md)
+BEMA 143 · Session 4 · Source: [4-143-the-epilogue.md](../Transcripts/4-143-the-epilogue.md)
 
 Book(s): John 14:12 (header passage); Acts (wrapped up as a whole); the New Testament letters (previewed). Speakers: Marty Solomon, Brent Billings.
 
@@ -8,7 +8,7 @@ Book(s): John 14:12 (header passage); Acts (wrapped up as a whole); the New Test
 
 1. Housekeeping: a presentation accompanies this short episode ("Few words, short episode, but big content"), and no Bible passages are planned.
 2. Setting up the wrap-up of Acts and the turn to "all the rest of the letters of the New Testament"; the call back to Session 1: preface, introduction, then the Exodus narrative as "the tale of two kingdoms" (Empire and Shalom).
-3. Why Acts was called "the Epilogue of an Early Church": Genesis 1-11 as the preface ([1-07-the-preface.md](./1-07-the-preface.md)) and Genesis 12-50 as the introduction.
+3. Why Acts was called "the Epilogue of an Early Church": Genesis 1-11 as the preface ([1-07-the-preface.md](../Session%201/1-07-the-preface.md)) and Genesis 12-50 as the introduction.
 4. The metanarrative as a cohesive whole: a beginning, a plot, an arc of "tragic and or comedic redemption," and an open-ended invitation to join (God "still looking for... Partners"). Book plug: *Jesus Wants to Save Christians* (Rob Bell and Don Golden), Exodus and liberation as the narrative.
 5. The five-point recap: (1) preface frames the world; (2) introduction sets the stage with a chutzpah-filled, messy family; (3) the Exodus narrative, the people's waxing and waning, and the Hellenism debate; (4) the incarnated Christ at the climax; (5) Acts as the epilogue.
 6. Jesus as "the living expression of the complete realized potential of humanity"; the Spirit as deposit; John 14:12 read ("even greater things than these").
@@ -33,7 +33,7 @@ flowchart LR
   E --> L["Letters<br/>inspired midrash<br/>applied to contexts"]
 ```
 
-2. **The narrative is Exodus and liberation, a tale of two kingdoms.** Brent: "Empire and Shalom." Marty: "The main plot and the narrative arc is one of Exodus and liberation, ultimately culminating in restoration." *Advances the arc:* [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md) planted the two kingdoms in Exodus. Here they are named as the plot of the whole Bible, so Acts and the letters will be read as the next chapter of that conflict.
+2. **The narrative is Exodus and liberation, a tale of two kingdoms.** Brent: "Empire and Shalom." Marty: "The main plot and the narrative arc is one of Exodus and liberation, ultimately culminating in restoration." *Advances the arc:* [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md) planted the two kingdoms in Exodus. Here they are named as the plot of the whole Bible, so Acts and the letters will be read as the next chapter of that conflict.
 
 3. **Jesus is the story in flesh, and the pattern of a free, self-giving life.** Marty: "He shows us what it means to live a life of Exodus, to trust the story in such a way that you are free. You're free to lay down your life." Also: "this incarnated Torah, incarnated text brings us back full circle to the best moments in the introduction as Jesus becomes the perfect example of the kind of man Abraham was on his best days." *Advances the arc:* Jesus is placed back inside Session 1's introduction (Abraham) instead of being set against it.
 
@@ -102,14 +102,14 @@ flowchart LR
 
 - *Jesus Wants to Save Christians* by Rob Bell and Don Golden. Marty: "It talks about the narrative as Exodus and liberation."
 - *A New Kind of Christianity* by Brian McLaren. Marty: "I'm pretty sure this comes out of that book."
-- [Episode 7](./1-07-the-preface.md) (Genesis 1-11 as the preface). Brent: "Episode seven." (See [1-07-the-preface.md](./1-07-the-preface.md).)
+- [Episode 7](../Session%201/1-07-the-preface.md) (Genesis 1-11 as the preface). Brent: "Episode seven." (See [1-07-the-preface.md](../Session%201/1-07-the-preface.md).)
 - [Episode 138](./4-138-unclean-sheets.md) "Unclean Sheets" (Saul's "conversion"), listed in the transcript's references block (see [4-138-unclean-sheets.md](./4-138-unclean-sheets.md)).
 - BEMA Messenger number three, featuring Brian. Brent: "That BEMA Messenger you referenced, by the way, is number three."
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** Session 1 (the preface, introduction, and "tale of two kingdoms"); Marty: "All the way back to Session 1, we started by saying..." Links: [1-07-the-preface.md](./1-07-the-preface.md), [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md), [1-32-session-1-capstone.md](./1-32-session-1-capstone.md).
-- **Backward:** Session 3 (the Gospels); Marty: "Now that we've had Session 3, we've got the Gospels, we've got the Jesus piece." See [3-133-session-3-capstone.md](./3-133-session-3-capstone.md).
+- **Backward:** Session 1 (the preface, introduction, and "tale of two kingdoms"); Marty: "All the way back to Session 1, we started by saying..." Links: [1-07-the-preface.md](../Session%201/1-07-the-preface.md), [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md), [1-32-session-1-capstone.md](../Session%201/1-32-session-1-capstone.md).
+- **Backward:** Session 3 (the Gospels); Marty: "Now that we've had Session 3, we've got the Gospels, we've got the Jesus piece." See [3-133-session-3-capstone.md](../Session%203/3-133-session-3-capstone.md).
 - **Backward:** the earlier Acts study of Galatia; Marty: "we've already talked in our Acts study about the region of Galatia."
 - **Forward:** Galatians as the next book ("we're going to look at our first book. Brent, we're going to look at the book of Galatians"), compared with Romans.
 - **Forward:** Revelation, "which we will close Session 4 with."
@@ -131,6 +131,6 @@ flowchart LR
 
 ## Sources
 
-- Transcript: [4-143-the-epilogue.md](../transcripts/4-143-the-epilogue.md)
+- Transcript: [4-143-the-epilogue.md](../Transcripts/4-143-the-epilogue.md)
 - Verse links: [John 14:12](https://www.biblegateway.com/passage/?search=John%2014%3A12&version=NIV); [Genesis 1-11](https://www.biblegateway.com/passage/?search=Genesis%201-11&version=NIV); [Genesis 12-50](https://www.biblegateway.com/passage/?search=Genesis%2012-50&version=NIV); [Exodus](https://www.biblegateway.com/passage/?search=Exodus&version=NIV); [Acts](https://www.biblegateway.com/passage/?search=Acts&version=NIV); [Galatians](https://www.biblegateway.com/passage/?search=Galatians&version=NIV); [1 Corinthians 10:23](https://www.biblegateway.com/passage/?search=1%20Corinthians%2010%3A23&version=NIV) (a likely but unconfirmed match for Brent's paraphrase).
 - No web sources used.

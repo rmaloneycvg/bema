@@ -146,7 +146,7 @@ Motifs genuinely engaged in this episode (each with a cited quote):
 
 ## Sources
 
-- Transcript: [2-40-one-story-two-sources.md](../transcripts/2-40-one-story-two-sources.md)
+- Transcript: [2-40-one-story-two-sources.md](../Transcripts/2-40-one-story-two-sources.md)
 - BEMA 40 transcript: *One Story, Two Sources* (Session 2), hosts Marty Solomon and Brent Billings. No passage read verbatim; the episode discusses 1–2 Samuel, 1–2 Kings, and 1–2 Chronicles, and the structure of the TaNaKh (Torah / Nevi'im / Ketuvim).
 - Passages linked above (1 Chronicles 10; 2 Kings 17:7–23; 2 Chronicles 36:22–23; 1 Samuel 9) are referenced here to anchor the tensions discussed; they were not read on-air.
 - All quotations above are drawn directly from the episode transcript (speaker-attributed).

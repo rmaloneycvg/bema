@@ -1,6 +1,6 @@
 # Revelation — A Book for Its Time
 
-BEMA 174 · Session 4 · Source transcript: [4-174-a-book-for-its-time.md](../transcripts/4-174-a-book-for-its-time.md)
+BEMA 174 · Session 4 · Source transcript: [4-174-a-book-for-its-time.md](../Transcripts/4-174-a-book-for-its-time.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 1:1-20](https://www.biblegateway.com/passage/?search=Revelation%201%3A1-20&version=NIV).
 
@@ -9,7 +9,7 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 1:1-20](https://www.b
 1. **Opening and series setup.** First of about 16 Revelation episodes; every verse of chapter 1 today, then the seven letters. Marty: "Getting rid of the cray cray from our study."
 2. **Don't start here.** Brent: "This is the end of a very long narrative. It's weird to start at the end of the book."
 3. **Why Revelation matters.** Marty: "what we think about how the story ends, has more of an effect on what we do day to day than many of the other things we believe."
-4. **Three context reminders.** "Revelation," not "Revelations"; the genre is apocalyptic literature; go back to Zechariah ([episode 68](./2-68-zechariah-apocalyptic-literature.md)).
+4. **Three context reminders.** "Revelation," not "Revelations"; the genre is apocalyptic literature; go back to Zechariah ([episode 68](../Session%202/2-68-zechariah-apocalyptic-literature.md)).
 5. **The hermeneutic.** Authorial intent and what the first audience heard; room left for the Spirit, applications, and the future.
 6. **Core claim and dating.** Revelation is written to a persecuted first-century church; Marty places it under Domitian.
 7. **Resource list.** Stauffer, the Christian History Project, Worth, Kraybill, Ramsay, Chilton, Jeffers; cost and availability asides.
@@ -77,7 +77,7 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 1:1-20](https://www.b
 
 ## Terminology
 
-- **Apocalyptic literature:** a genre, not a prediction. Brent: "remembering the function and method of apocalyptic literature." Primer: [episode 68](./2-68-zechariah-apocalyptic-literature.md) on Zechariah ([2-68-zechariah-apocalyptic-literature.md](./2-68-zechariah-apocalyptic-literature.md)).
+- **Apocalyptic literature:** a genre, not a prediction. Brent: "remembering the function and method of apocalyptic literature." Primer: [episode 68](../Session%202/2-68-zechariah-apocalyptic-literature.md) on Zechariah ([2-68-zechariah-apocalyptic-literature.md](../Session%202/2-68-zechariah-apocalyptic-literature.md)).
 - **Eschatology:** Marty: "the field of eschatology" — what we believe about "where this is headed or what's going to happen at the end of the world."
 - **Hermeneutic:** Marty: the method of study, here "contextual awareness, authorial intent."
 - **Tanakh:** the Hebrew Bible; Marty: John does not pull from "any book of the Tanakh" but from the apocalyptic ones.
@@ -106,7 +106,7 @@ Links are title-and-author searches, not direct product pages, so a hit is not g
 
 - Ray Vander Laan, Marty's teacher (the "Ray" of "Do I need my Old Testament?"; the transcript's own reference list names him), *That the World May Know* video series. [Amazon](https://www.amazon.com/s?k=That+the+World+May+Know+Ray+Vander+Laan&i=stripbooks) · Audible: n/a (video series)
 - Alexandre Dumas, *The Count of Monte Cristo*, Brent's picture of Patmos as a prison island: [Amazon](https://www.amazon.com/s?k=The+Count+of+Monte+Cristo+Alexandre+Dumas&i=stripbooks) · [Audible](https://www.audible.com/search?keywords=The+Count+of+Monte+Cristo+Alexandre+Dumas)
-- BEMA [episode 68](./2-68-zechariah-apocalyptic-literature.md) on Zechariah, the apocalyptic-literature primer: [2-68-zechariah-apocalyptic-literature.md](./2-68-zechariah-apocalyptic-literature.md). Marty urges listeners to stop and listen to it first.
+- BEMA [episode 68](../Session%202/2-68-zechariah-apocalyptic-literature.md) on Zechariah, the apocalyptic-literature primer: [2-68-zechariah-apocalyptic-literature.md](../Session%202/2-68-zechariah-apocalyptic-literature.md). Marty urges listeners to stop and listen to it first.
 - Old Testament sources John draws on: Daniel 7, Zechariah 12, Daniel, Ezekiel, Isaiah, and Zechariah 1 (see Passages Walked Through).
 
 **Notes**
@@ -116,7 +116,7 @@ Links are title-and-author searches, not direct product pages, so a hit is not g
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** Zechariah and apocalyptic literature, [episode 68](./2-68-zechariah-apocalyptic-literature.md), Session 2 ([2-68-zechariah-apocalyptic-literature.md](./2-68-zechariah-apocalyptic-literature.md)). Marty urges listeners to go back to it.
+- **Backward:** Zechariah and apocalyptic literature, [episode 68](../Session%202/2-68-zechariah-apocalyptic-literature.md), Session 2 ([2-68-zechariah-apocalyptic-literature.md](../Session%202/2-68-zechariah-apocalyptic-literature.md)). Marty urges listeners to go back to it.
 - **Backward:** the same hermeneutic as "Romans... Paul's letters... the Gospels... the prophets." Marty: "we've been using the same hermeneutics."
 - **Backward:** the ordering of the whole project, since 2016. Marty: "there was a method, an intentional method to our madness."
 - **Forward:** "about 16 episodes on Revelation," including "all the letters to the seven churches."
@@ -141,6 +141,6 @@ Links are title-and-author searches, not direct product pages, so a hit is not g
 
 ## Sources
 
-- Transcript: [4-174-a-book-for-its-time.md](../transcripts/4-174-a-book-for-its-time.md)
+- Transcript: [4-174-a-book-for-its-time.md](../Transcripts/4-174-a-book-for-its-time.md)
 - Verse links: [Revelation 1:1-20](https://www.biblegateway.com/passage/?search=Revelation%201%3A1-20&version=NIV); [Daniel 7](https://www.biblegateway.com/passage/?search=Daniel%207&version=NIV); [Zechariah 12](https://www.biblegateway.com/passage/?search=Zechariah%2012&version=NIV); [Zechariah 1](https://www.biblegateway.com/passage/?search=Zechariah%201&version=NIV)
 - No web sources used.

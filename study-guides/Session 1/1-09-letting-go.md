@@ -1,7 +1,7 @@
 # Letting Go
 
 **BEMA 9 · Session 1** — Genesis (The call of Abram and his first adventures: Genesis 12:1–14:24)
-Source transcript: [1-9-letting-go.md](../transcripts/1-9-letting-go.md)
+Source transcript: [1-9-letting-go.md](../Transcripts/1-9-letting-go.md)
 
 > **Session 1 arc — partnership.** God has found a partner willing to "do the right thing on behalf of others," and now the partnership gets its charter: *lech-lecha*, "Go." This episode watches Abram learn how to be God's partner the hard way — he leaves everything, builds a logical plan, watches it backfire in Egypt, and then has to decide whether a mistake will become his story. The lesson he keeps relearning is the backbone of the whole corpus: do the next right thing and **trust the story** — trust God to make good on God's own promises.
 
@@ -161,7 +161,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-9-letting-go.md](../transcripts/1-9-letting-go.md)
+- Transcript: [1-9-letting-go.md](../Transcripts/1-9-letting-go.md)
 - [Genesis 12:1-20 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2012%3A1-20&version=NIV)
 - [Genesis 12:1 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2012%3A1&version=NIV)
 - [Genesis 12:4-5 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2012%3A4-5&version=NIV)

@@ -1,7 +1,7 @@
 # Son of Man
 
 BEMA 102 · Session 3
-Source transcript: [3-102-son-of-man.md](../transcripts/3-102-son-of-man.md)
+Source transcript: [3-102-son-of-man.md](../Transcripts/3-102-son-of-man.md)
 Book: Mark 2:1-12; Matthew 9:9-17; Hosea 6:4-9 · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner to bless the nations; Session 2 showed the partner's unfaithfulness and God's refusal to quit. In Session 3 the King arrives and, in Matthew's run of stories after the Sermon on the Mount, he does what the Sermon taught: he forgives, he sits with the outsider, and he tells the religious leaders they have misread their own prophets. The episode's claim is that "Son of Man" is not a title for a coming judge but a promise of forgiveness. God's priorities have not changed: mercy over sacrifice, the outsider brought in, a people who show the world what his compassion looks like.
@@ -50,9 +50,9 @@ Book: Mark 2:1-12; Matthew 9:9-17; Hosea 6:4-9 · Hosts: Marty Solomon, Brent Bi
 
 ## Recurring Through-lines
 
-Registry read before analysis: [through-lines.md](./through-lines.md).
+Registry read before analysis: [through-lines.md](../Through%20Lines.md).
 
-- **Forgiveness (explicit).** Marty: "Forgiveness, dang it. I just want to keep coming back to that. Son of Man and forgiveness." *Advances the thread:* in [1-16-out-of-the-pit.md](./1-16-out-of-the-pit.md) forgiveness is "the ultimate act of trusting the story"; in the Sermon ([3-97-done-in-secret.md](./3-97-done-in-secret.md)) Jesus invites us into forgiving. Here Jesus claims the Son of Man's own authority to forgive and, per Matthew, God gives that authority "to man."
+- **Forgiveness (explicit).** Marty: "Forgiveness, dang it. I just want to keep coming back to that. Son of Man and forgiveness." *Advances the thread:* in [1-16-out-of-the-pit.md](../Session%201/1-16-out-of-the-pit.md) forgiveness is "the ultimate act of trusting the story"; in the Sermon ([3-97-done-in-secret.md](./3-97-done-in-secret.md)) Jesus invites us into forgiving. Here Jesus claims the Son of Man's own authority to forgive and, per Matthew, God gives that authority "to man."
 - **Mumzer, the outsider in God's story (explicit).** Marty: "What did we say Matthew's agenda was, Brent?" / Brent: "The mumzer." *Advances the thread:* the genealogy ([3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md)) promised "no mumzers in Jesus"; now the tax collector Matthew becomes a disciple and fills his house with outcasts, and Jesus defends the table.
 - **Text to context (the answer is in the Text) (explicit).** Marty: "It's in the Text! ... Whenever Jesus opens his mouth, he's talking about the Text." *Advances the thread:* the standing question introduced in Session 3 ([3-91-tavilah-tshuvah.md](./3-91-tavilah-tshuvah.md)) becomes a practice the listener is asked to run with a concordance.
 - **Text to Context, the Gospel writers' method (implied).** Marty on Matthew's ending: "Remember this is a Jewish version. Jew writing into a Jewish audience." The phrase is not used. *Advances the thread:* Mark explains the charge of blasphemy for his Roman readers; Matthew trims that and adds "authority to man" for his Jewish ones.
@@ -67,7 +67,7 @@ Registry read before analysis: [through-lines.md](./through-lines.md).
 - **The heart behind the action (implied).** Marty: "I don't want empty obedience." *Advances the thread:* the theme from [3-97-done-in-secret.md](./3-97-done-in-secret.md) returns as the Hosea 6:6 lesson.
 - **Partnership (God seeks partners) (implied).** Marty: "You're telling me I have to join God in the redemptive work of forgiveness in the world?" (the crowd's reaction, in Marty's reading). The word "partner" is not used. *Advances the thread:* the invitation to partner in God's work now includes the work of forgiving.
 - **Levels of Jewish reading (p'shat, remez, drash) (explicit; new motif).** Marty: "There are levels to Jewish hermeneutics... The very first thing is just p'shat... remez... the drash." *Advances the thread:* the hosts begin teaching the method that explains why Gospel quotations carry a whole passage. See the later [3-110-jewish-hermeneutics.md](./3-110-jewish-hermeneutics.md).
-- **Son of Man / authority to forgive (explicit; new motif).** Marty: "I want you to know that the Son of Man has authority on earth to forgive sins." *Advances the thread:* [2-62-daniel-son-of-man.md](./2-62-daniel-son-of-man.md) set up Daniel's figure; here the title is claimed and defined by forgiveness.
+- **Son of Man / authority to forgive (explicit; new motif).** Marty: "I want you to know that the Son of Man has authority on earth to forgive sins." *Advances the thread:* [2-62-daniel-son-of-man.md](../Session%202/2-62-daniel-son-of-man.md) set up Daniel's figure; here the title is claimed and defined by forgiveness.
 
 ## Narrative Tensions
 
@@ -84,7 +84,7 @@ Registry read before analysis: [through-lines.md](./through-lines.md).
 
 ## Chiasms & Structure
 
-Marty mentions in passing that Daniel has "this double chiasm" and that "one of the central images is this one like the Son of Man coming in the clouds," with the Son of Man opening the book "right in the middle of the chiasm." He does not lay out the structure here and refers to the earlier Daniel episode ([2-62-daniel-son-of-man.md](./2-62-daniel-son-of-man.md)). I have not drawn a diagram because the hosts give no outline in this episode.
+Marty mentions in passing that Daniel has "this double chiasm" and that "one of the central images is this one like the Son of Man coming in the clouds," with the Son of Man opening the book "right in the middle of the chiasm." He does not lay out the structure here and refers to the earlier Daniel episode ([2-62-daniel-son-of-man.md](../Session%202/2-62-daniel-son-of-man.md)). I have not drawn a diagram because the hosts give no outline in this episode.
 
 The three Matthew stories read as one thread rather than a mirror: forgiveness (Son of Man), the table (Hosea 6:6), and the fast/wineskins (Jeremiah). Marty: "all three of these stories align in Jesus's p'shat teachings, the remez-es that he is using, and the drash-es that lie behind his teaching."
 
@@ -129,7 +129,7 @@ The three Matthew stories read as one thread rather than a mirror: forgiveness (
 
 - **The RobCast by Rob Bell, the last "Jesus H. Christ" episode.** Marty: "The last one that he did... he talked about this idea of Son of Man." Marty adds that he would "actually disagree with Rob" on how often Jesus uses each sense.
 - **Ray Vander Laan and his rabbi at the Yeshiva.** Marty: "Ray taught me that his Rabbi, an actual Rabbi at Yeshiva, told him this is the only time in Jewish history where anybody has had the audacity to suggest that when Abel comes back... he's going to say, 'I forgive you.'"
-- **BEMA's Daniel episode and the insula presentation.** Marty: "we could also link in the show notes... the book of Daniel episode." See [2-62-daniel-son-of-man.md](./2-62-daniel-son-of-man.md).
+- **BEMA's Daniel episode and the insula presentation.** Marty: "we could also link in the show notes... the book of Daniel episode." See [2-62-daniel-son-of-man.md](../Session%202/2-62-daniel-son-of-man.md).
 - **biblegateway.com.** Marty teaches students to search it: "I love to teach my students how to do this for themselves."
 
 ## Callbacks & Foreshadowing
@@ -137,7 +137,7 @@ The three Matthew stories read as one thread rather than a mirror: forgiveness (
 - **Backward: the Sermon on the Mount.** Marty: "Do you remember what our conversation was, Brent, about the Lord's Prayer back in the Sermon on the Mount?" See [3-97-done-in-secret.md](./3-97-done-in-secret.md).
 - **Backward: Matthew's agenda.** Brent: "The mumzer." See [3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md).
 - **Backward: Fulfilling versus abolishing.** Marty: "We talked about fulfilling." See [3-95-abolish-or-fulfill.md](./3-95-abolish-or-fulfill.md).
-- **Backward: Session 1 and 2.** Marty: "That's the whole reason we got into this all the way back with Abraham (in Session 1)... Why did I put you at the crossroads of the earth (Session 2)?" See [2-62-daniel-son-of-man.md](./2-62-daniel-son-of-man.md) for Daniel.
+- **Backward: Session 1 and 2.** Marty: "That's the whole reason we got into this all the way back with Abraham (in Session 1)... Why did I put you at the crossroads of the earth (Session 2)?" See [2-62-daniel-son-of-man.md](../Session%202/2-62-daniel-son-of-man.md) for Daniel.
 - **Backward: the previous episode.** Marty: "Last week we took off from the Gospel of Matthew to talk about the next story that was in Matthew, by going to the Gospel of Mark." See [3-101-the-other-side](./3-101-the-other-side.md) (guide not yet written).
 - **Forward: Jesus's healings.** Marty: "we'll show how Jesus does this, and why he does this with his healings" (a later place, not named).
 - **Forward: Jewish hermeneutics.** Marty: "We'll talk about this more later." See [3-110-jewish-hermeneutics.md](./3-110-jewish-hermeneutics.md).
@@ -172,6 +172,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-102-son-of-man.md](../transcripts/3-102-son-of-man.md)
+- Transcript: [3-102-son-of-man.md](../Transcripts/3-102-son-of-man.md)
 - Verse links: [Mark 2:1-12](https://www.biblegateway.com/passage/?search=Mark%202%3A1-12&version=NIV); [Mark 2:5](https://www.biblegateway.com/passage/?search=Mark%202%3A5&version=NIV); [Mark 2:7](https://www.biblegateway.com/passage/?search=Mark%202%3A7&version=NIV); [Mark 2:8](https://www.biblegateway.com/passage/?search=Mark%202%3A8&version=NIV); [Matthew 9:1-8](https://www.biblegateway.com/passage/?search=Matthew%209%3A1-8&version=NIV); [Matthew 9:8](https://www.biblegateway.com/passage/?search=Matthew%209%3A8&version=NIV); [Matthew 9:9-17](https://www.biblegateway.com/passage/?search=Matthew%209%3A9-17&version=NIV); [Matthew 9:11](https://www.biblegateway.com/passage/?search=Matthew%209%3A11&version=NIV); [Hosea 6:4-9](https://www.biblegateway.com/passage/?search=Hosea%206%3A4-9&version=NIV); [Hosea 6:7](https://www.biblegateway.com/passage/?search=Hosea%206%3A7&version=NIV); [Daniel 7](https://www.biblegateway.com/passage/?search=Daniel%207&version=NIV); [Philippians 2](https://www.biblegateway.com/passage/?search=Philippians%202&version=NIV); [Genesis 4](https://www.biblegateway.com/passage/?search=Genesis%204&version=NIV); [Jeremiah 7, 16, 25](https://www.biblegateway.com/passage/?search=Jeremiah%207%3B%20Jeremiah%2016%3B%20Jeremiah%2025&version=NIV); [Jeremiah 17](https://www.biblegateway.com/passage/?search=Jeremiah%2017&version=NIV); [Matthew 6:9-13](https://www.biblegateway.com/passage/?search=Matthew%206%3A9-13&version=NIV).
 - No web sources were used. The Jeremiah 13 note in Tension 9 is my own recollection and is flagged as unverified.

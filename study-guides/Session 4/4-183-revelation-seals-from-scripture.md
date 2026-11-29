@@ -1,6 +1,6 @@
 # Revelation - Seals from Scripture
 
-BEMA 183 · Session 4 · Source transcript: [4-183-revelation-seals-from-scripture.md](../transcripts/4-183-revelation-seals-from-scripture.md)
+BEMA 183 · Session 4 · Source transcript: [4-183-revelation-seals-from-scripture.md](../Transcripts/4-183-revelation-seals-from-scripture.md)
 
 Speakers: Marty Solomon, Brent. Book: [Revelation 6-7](https://www.biblegateway.com/passage/?search=Revelation%206-7&version=NIV). (The transcript has no header block; title, number and session come from the filename.)
 
@@ -44,7 +44,7 @@ Speakers: Marty Solomon, Brent. Book: [Revelation 6-7](https://www.biblegateway.
 ## Recurring Through-lines
 
 - **Apocalyptic hope speaks to the present (not a crystal ball)** *(explicit)*. Marty: "the original readers would certainly not have projected these pictures and ideas into the future." This episode moves the thread forward by naming why we misread: "we don't know what it's like to be on the true side of persecution."
-- **Empire vs. Shalom** *(explicit)*. Marty: "That is empire, by the way, the definition in our Tale of Two Kingdoms" (see [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md)). The seals show what empire's "piety, war, victory, peace" costs, set against the Lamb.
+- **Empire vs. Shalom** *(explicit)*. Marty: "That is empire, by the way, the definition in our Tale of Two Kingdoms" (see [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md)). The seals show what empire's "piety, war, victory, peace" costs, set against the Lamb.
 - **Text to context** *(explicit)*. Marty: "Where is John getting his material? He's getting it from the text." This episode applies the method to the seals and the 144,000, and warns: "If we don't truly appreciate this fact, we continue to misread, misunderstand, and... misapply."
 - **Levels of Jewish reading (p'shat / remez / drash)** *(explicit)*. Marty: "realizing the prevalence and significance of the textual remezim, the remezes, will be much more difficult" than learning culture.
 - ***kiddush HaShem*** *(explicit)*. Marty: "May we hallow the name in the way that we live our own lives"; Brent glosses it "To hallow the name." The martyrs become its model and the church's call.
@@ -100,10 +100,10 @@ Speakers: Marty Solomon, Brent. Book: [Revelation 6-7](https://www.biblegateway.
 ## Callbacks & Foreshadowing
 
 - **Backward:** "the lamb in our previous discussion, the prior chapter in Revelation" (Revelation 5).
-- **Backward:** "our Tale of Two Kingdoms" ([1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md)).
+- **Backward:** "our Tale of Two Kingdoms" ([1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md)).
 - **Backward:** the grain prices "we discussed that with the letter to Philadelphia" ([4-180-revelation-philadelphia-and-their-new-name.md](./4-180-revelation-philadelphia-and-their-new-name.md)).
 - **Backward:** earthquakes, with references "with the Sardis discussion" ([4-179-revelation-waking-up-in-sardis.md](./4-179-revelation-waking-up-in-sardis.md)).
-- **Backward:** Zechariah's chariots "all the way back in Session 2," and numbers "at the beginning of Session 1" ([1-00-introductory-lesson.md](./1-00-introductory-lesson.md)).
+- **Backward:** Zechariah's chariots "all the way back in Session 2," and numbers "at the beginning of Session 1" ([1-00-introductory-lesson.md](../Session%201/1-00-introductory-lesson.md)).
 - **Forward:** Ezekiel's restored world and temple, which John builds toward "at the end of Revelation... we'll spend more time on that when we get there."
 
 ## Discussion Questions
@@ -117,7 +117,7 @@ Speakers: Marty Solomon, Brent. Book: [Revelation 6-7](https://www.biblegateway.
 
 ## Sources
 
-- Transcript: [4-183-revelation-seals-from-scripture.md](../transcripts/4-183-revelation-seals-from-scripture.md)
+- Transcript: [4-183-revelation-seals-from-scripture.md](../Transcripts/4-183-revelation-seals-from-scripture.md)
 - 4-183-revelation-seals-from-scripture.md (transcript)
 - Verse links: Revelation 6, 7; Zechariah 6, 14; Jeremiah 15, 24; Ezekiel 5, 38, 45; Hosea 10, 13; Psalm 79; Isaiah 25, 29, 34, 35, 51, 65 (BibleGateway, NIV; links inline)
 - No web sources used.

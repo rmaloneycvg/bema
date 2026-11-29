@@ -1,6 +1,6 @@
 # 2 Thessalonians - Man of Lawlessness
 
-BEMA 162 · Session 4 · Source transcript: [4-162-2-thessalonians-man-of-lawlessness.md](../transcripts/4-162-2-thessalonians-man-of-lawlessness.md)
+BEMA 162 · Session 4 · Source transcript: [4-162-2-thessalonians-man-of-lawlessness.md](../Transcripts/4-162-2-thessalonians-man-of-lawlessness.md)
 
 Passages: [2 Thessalonians 2:1-4](https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A1-4&version=NIV); [2 Thessalonians 3:1-5](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A1-5&version=NIV); [1 Thessalonians 2:1-2](https://www.biblegateway.com/passage/?search=1%20Thessalonians%202%3A1-2&version=NIV)
 
@@ -86,7 +86,7 @@ Registry read for context only. Each motif is tagged and linked to where it is w
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** Marty: "We talked about this in a past episode, Brent, about John the Baptist... two-part versus three-part eschatology." Registry link: [3-105-an-explosive-kingdom.md](./3-105-an-explosive-kingdom.md).
+- **Backward:** Marty: "We talked about this in a past episode, Brent, about John the Baptist... two-part versus three-part eschatology." Registry link: [3-105-an-explosive-kingdom.md](../Session%203/3-105-an-explosive-kingdom.md).
 - **Backward:** Romans 1 as a description of Hellenistic culture. Marty: "We said Romans 1 was describing what culture, Brent?" See [4-149-romans-blended-family.md](./4-149-romans-blended-family.md).
 - **Backward:** Session 2 prophets "throwaway" lesson.
 - **Backward:** Galatians as the earliest letter, "somewhere in the late 40s."
@@ -109,7 +109,7 @@ Registry read for context only. Each motif is tagged and linked to where it is w
 
 ## Sources
 
-- Transcript: [4-162-2-thessalonians-man-of-lawlessness.md](../transcripts/4-162-2-thessalonians-man-of-lawlessness.md)
+- Transcript: [4-162-2-thessalonians-man-of-lawlessness.md](../Transcripts/4-162-2-thessalonians-man-of-lawlessness.md)
 - [2 Thessalonians 2:1-4](https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A1-4&version=NIV)
 - [2 Thessalonians 2:2](https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A2&version=NIV)
 - [2 Thessalonians 2:3-4](https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A3-4&version=NIV)

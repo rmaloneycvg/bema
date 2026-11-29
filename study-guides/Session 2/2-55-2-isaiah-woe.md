@@ -164,7 +164,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-55-2-isaiah-woe.md](../transcripts/2-55-2-isaiah-woe.md) — BEMA 55 — "2 Isaiah – Woe" (Brent Billings & Marty Solomon), Session 2.
+- Transcript: [2-55-2-isaiah-woe.md](../Transcripts/2-55-2-isaiah-woe.md) — BEMA 55 — "2 Isaiah – Woe" (Brent Billings & Marty Solomon), Session 2.
 - Primary text passages read/discussed in the episode (NIV, with the transcript's NET readings provided for ch. 13, 14:3–15, 24:21–23, 25:1–12, 32:1–14):
   - [Isaiah 13](https://www.biblegateway.com/passage/?search=Isaiah+13&version=NIV)
   - [Isaiah 14:3-15](https://www.biblegateway.com/passage/?search=Isaiah+14%3A3-15&version=NIV)

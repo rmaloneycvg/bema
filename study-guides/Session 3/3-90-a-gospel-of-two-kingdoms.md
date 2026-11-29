@@ -1,7 +1,7 @@
 # A Gospel of Two Kingdoms
 
 BEMA 90 · Session 3
-Source transcript: [3-90-a-gospel-of-two-kingdoms.md](../transcripts/3-90-a-gospel-of-two-kingdoms.md)
+Source transcript: [3-90-a-gospel-of-two-kingdoms.md](../Transcripts/3-90-a-gospel-of-two-kingdoms.md)
 Book: Matthew (Matthew 2:13-23) and Luke (Luke 2:1) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner; Session 2 showed the partner's unfaithfulness and God's refusal to quit. Session 3 has read the Hellenistic world, the *euangelion* as an imperial announcement, and the four Gospel agendas. This episode finishes the birth narratives by setting two kings side by side. Herod and Caesar embody Empire. A baby in a stable embodies Shalom. God's desires have not changed since Session 1: he still answers the grasping of Empire with self-giving, and he still arrives among the poor. Marty: "Three sessions in, Brent-hasn't changed."
@@ -43,7 +43,7 @@ Only the categories this episode engages are tagged.
 
 ## Recurring Through-lines
 
-Read against the registry in [through-lines.md](./through-lines.md).
+Read against the registry in [through-lines.md](../Through%20Lines.md).
 
 - **Empire vs. Shalom (fear vs. trust) (explicit).** Brent: "Empire and Shalom." Marty: "One king is the leader of empire. The other is the King of Shalom." *How this episode advances it:* the two-kingdoms frame moves from the Torah and the prophets to the Gospels' birth narratives, with a named king for each side (Herod and Caesar vs. Jesus).
 - **The gospel (*euangelion*) as the announcement of a new King and Kingdom (explicit).** Marty recalls the Priene plaque "from gospel narrative" and says Augustus's titles belong to the baby. *How this episode advances it:* [episode 83](./3-83-gospel-narrative.md) gave the imperial announcement; here Luke and Matthew answer it with specific titles and scenes.
@@ -117,7 +117,7 @@ Matthew's side of the pair is Herod; Luke's side is Augustus. Both point to the 
 
 ## Callbacks & Foreshadowing
 
-- **Back to Session 1 and 2:** "A Tale of Two Kingdoms" (Empire and Shalom); the desert, "leading with their voice," "how not to use the stick"; see [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md).
+- **Back to Session 1 and 2:** "A Tale of Two Kingdoms" (Empire and Shalom); the desert, "leading with their voice," "how not to use the stick"; see [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md).
 - **Back to [episode 89](./3-89-written-in-the-stars.md):** "We got introduced to Herod in our last story"; see [3-89-written-in-the-stars.md](./3-89-written-in-the-stars.md).
 - **Back to [episode 83](./3-83-gospel-narrative.md):** the Priene plaque; see [3-83-gospel-narrative.md](./3-83-gospel-narrative.md).
 - **Back to Session 3's timeline:** Brent: "we've maybe briefly mentioned him when we were going through the timeline"; Herod's Idumean origins fit the Herodians in [3-77-silent-years-herodians.md](./3-77-silent-years-herodians.md).
@@ -142,6 +142,6 @@ Matthew's side of the pair is Herod; Luke's side is Augustus. Both point to the 
 
 ## Sources
 
-- Transcript: [3-90-a-gospel-of-two-kingdoms.md](../transcripts/3-90-a-gospel-of-two-kingdoms.md)
+- Transcript: [3-90-a-gospel-of-two-kingdoms.md](../Transcripts/3-90-a-gospel-of-two-kingdoms.md)
 - Verse links: [Matthew 2:13-23](https://www.biblegateway.com/passage/?search=Matthew%202%3A13-23&version=NIV), [Luke 2:1](https://www.biblegateway.com/passage/?search=Luke%202%3A1&version=NIV), [Hosea 11:1](https://www.biblegateway.com/passage/?search=Hosea%2011%3A1&version=NIV), [Jeremiah 31:15](https://www.biblegateway.com/passage/?search=Jeremiah%2031%3A15&version=NIV)
 - No web sources used.

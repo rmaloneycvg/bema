@@ -269,7 +269,7 @@ flowchart TB
 
 ## Sources
 
-- Transcript: [3-126-trapped-by-a-question.md](../transcripts/3-126-trapped-by-a-question.md)
+- Transcript: [3-126-trapped-by-a-question.md](../Transcripts/3-126-trapped-by-a-question.md)
 - **Transcript:** `~/workspace/bema/transcripts/3-126-trapped-by-a-question.md` — BEMA Podcast Episode 126, "Trapped by a Question," hosts Marty Solomon and Brent Billings.
 - **Scripture (read/engaged in the episode, NET in transcript; NIV links here):** [Matthew 22:15-46](https://www.biblegateway.com/passage/?search=Matthew+22%3A15-46&version=NIV); [Luke 10:25-37](https://www.biblegateway.com/passage/?search=Luke+10%3A25-37&version=NIV); [Deuteronomy 6:5](https://www.biblegateway.com/passage/?search=Deuteronomy+6%3A5&version=NIV); [Leviticus 19:18](https://www.biblegateway.com/passage/?search=Leviticus+19%3A18&version=NIV); [2 Chronicles 28:9-15](https://www.biblegateway.com/passage/?search=2+Chronicles+28%3A9-15&version=NIV); [Psalm 110:1](https://www.biblegateway.com/passage/?search=Psalm+110%3A1&version=NIV); [Jeremiah](https://www.biblegateway.com/passage/?search=Jeremiah&version=NIV) (Hillel's Nebuchadnezzar citation).
 - **Cited within the episode:** the Hillel/Shammai yokes; *kensos*/tribute and the tribute coin and tribute temples (Omrit, near Caesarea Philippi); the five-group survey of the tribute question (Herodians, Sadducees, Essenes, Zealots, Pharisees); *kavod* / weight of commandments; the priest/Levite/Pharisee parable template; the remez to 2 Chronicles 28 and Greg Dronen's chiasm (two candidate centers); the Psalm 110 "son of David" riddle; David Flusser on the parables; Reed Dent's CCF sermon (Truman State).

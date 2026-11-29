@@ -218,7 +218,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-60-joel-locusts.md](../transcripts/2-60-joel-locusts.md)
+- Transcript: [2-60-joel-locusts.md](../Transcripts/2-60-joel-locusts.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-60-joel-locusts.md` — BEMA Podcast Episode 60, "Joel — Locusts," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Joel 1](https://www.biblegateway.com/passage/?search=Joel+1&version=NIV), [Joel 2](https://www.biblegateway.com/passage/?search=Joel+2&version=NIV), [Joel 3](https://www.biblegateway.com/passage/?search=Joel+3&version=NIV) (the whole book, read in the episode from NET and NIV); [Acts 2](https://www.biblegateway.com/passage/?search=Acts+2&version=NIV), [Exodus 34](https://www.biblegateway.com/passage/?search=Exodus+34&version=NIV), [Matthew 27:51](https://www.biblegateway.com/passage/?search=Matthew+27%3A51&version=NIV), [Isaiah 2:4](https://www.biblegateway.com/passage/?search=Isaiah+2%3A4&version=NIV), [Micah 4:3](https://www.biblegateway.com/passage/?search=Micah+4%3A3&version=NIV) (NIV links).
 - **Cited within the episode:** the locust-plague science and the Pacific-Northwest cricket-infestation parallel; Ray's story of garment-rending; the temple-curtain PS; Marty's wine-tasting image; the parent-disciplining-a-child analogy; the series' running catalog of prophetic images (warning → woes → hope); the Session 1 acacia; the Sabeans left unidentified on air.

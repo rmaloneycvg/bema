@@ -1,7 +1,7 @@
 # The Lord's Mouthpiece
 
 BEMA 47 · Session 2
-Source transcript: [2-47-the-lord-s-mouthpiece.md](../transcripts/2-47-the-lord-s-mouthpiece.md)
+Source transcript: [2-47-the-lord-s-mouthpiece.md](../Transcripts/2-47-the-lord-s-mouthpiece.md)
 Book: N/A (overview/orientation episode — introduces the prophets; no passage read verbatim)
 Co-host: Brent Billings · Host: Marty Solomon
 
@@ -126,7 +126,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: [2-47-the-lord-s-mouthpiece.md](../transcripts/2-47-the-lord-s-mouthpiece.md)
+- Transcript: [2-47-the-lord-s-mouthpiece.md](../Transcripts/2-47-the-lord-s-mouthpiece.md)
 - [Genesis 1 (the story is good — Session 1 opening, NIV)](https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV)
 - [Genesis 12 (the family of God, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2012&version=NIV)
 - [Exodus 19:5-6 (Sinai marriage / kingdom of priests, NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV)

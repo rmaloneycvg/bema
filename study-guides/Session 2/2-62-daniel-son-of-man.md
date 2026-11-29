@@ -263,7 +263,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-62-daniel-son-of-man.md](../transcripts/2-62-daniel-son-of-man.md)
+- Transcript: [2-62-daniel-son-of-man.md](../Transcripts/2-62-daniel-son-of-man.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-62-daniel-son-of-man.md` — BEMA Podcast Episode 62, "Daniel — Son of Man," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Daniel 4:37](https://www.biblegateway.com/passage/?search=Daniel+4%3A37&version=NIV) (center of Chiasm A), [Daniel 7:13-14](https://www.biblegateway.com/passage/?search=Daniel+7%3A13-14&version=NIV) (center of the whole book), [Daniel 9:25-27](https://www.biblegateway.com/passage/?search=Daniel+9%3A25-27&version=NIV) (center of Chiasm B), read in the episode from NET and NIV; also [Daniel 1](https://www.biblegateway.com/passage/?search=Daniel+1&version=NIV) and the whole book [Daniel 1-12](https://www.biblegateway.com/passage/?search=Daniel+1-12&version=NIV); [Ezekiel](https://www.biblegateway.com/passage/?search=Ezekiel&version=NIV) and [Genesis 1](https://www.biblegateway.com/passage/?search=Genesis+1&version=NIV) (NIV links).
 - **Cited within the episode:** the two-language structure (Hebrew / Aramaic); the double chiasm (Chiasms A, B, and C) and the Genesis-preface chiasm parallel; the historicity debate over Belshazzar and the 2nd-century-BC dating argument; the Hebrew names Hananiah, Mishael, and Azariah; Jesus' use of "Son of Man" (Session 3 preview); the "double rainbow" YouTube gag.

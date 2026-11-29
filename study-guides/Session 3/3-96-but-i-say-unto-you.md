@@ -1,7 +1,7 @@
 # But I Say Unto You
 
 BEMA 96 · Session 3
-Source transcript: [3-96-but-i-say-unto-you.md](../transcripts/3-96-but-i-say-unto-you.md)
+Source transcript: [3-96-but-i-say-unto-you.md](../Transcripts/3-96-but-i-say-unto-you.md)
 Book: Matthew (Matthew 5:21-48); Leviticus (19:2) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner and calling a "kingdom of priests" to put him on display. Session 2 showed that partner failing while God refused to quit. In Session 3 the new King interprets Torah for his disciples, and the interpretation lands on the same desire: God wants a partner who sees the world the way he sees it. Marty: "God's been looking for a partner who will see the world the way that he sees the world, not just someone who will follow a set of rules." What God wants has not changed. Jesus claims it was never anything other than a changed heart and love that reaches even enemies.
@@ -43,13 +43,13 @@ Book: Matthew (Matthew 5:21-48); Leviticus (19:2) · Hosts: Marty Solomon, Brent
 
 ## Recurring Through-lines
 
-Registry read before analysis: [through-lines.md](./through-lines.md). Recorded in the registry in this run: see each entry.
+Registry read before analysis: [through-lines.md](../Through%20Lines.md). Recorded in the registry in this run: see each entry.
 
-- **A kingdom of priests / be the message, (explicit).** Marty: "we ought to link... our kingdom of priests podcast... our calling was in the very Book of Exodus... The role of a priest... to put God on display. What kind of God are we putting on display? A kind of God that loves his enemies." *Advances the thread:* [3-94](./3-94-hope-of-the-world.md) said "show people what Kingdom looks like." Here the content of the display gets specific: the priestly vocation is enemy-love, and Leviticus is the book that invited us "to be priest-like." Anchor: [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md).
-- **Partnership (God seeks partners / the family of God), (explicit).** Marty: "God's been looking for a partner who will see the world the way that he sees the world, not just someone who will follow a set of rules." *Advances the thread:* in Session 1 God formed a partner by tests and Torah; here Jesus shows what that Torah was shaping, a person whose insides match God's. See [1-32-session-1-capstone.md](./1-32-session-1-capstone.md).
+- **A kingdom of priests / be the message, (explicit).** Marty: "we ought to link... our kingdom of priests podcast... our calling was in the very Book of Exodus... The role of a priest... to put God on display. What kind of God are we putting on display? A kind of God that loves his enemies." *Advances the thread:* [3-94](./3-94-hope-of-the-world.md) said "show people what Kingdom looks like." Here the content of the display gets specific: the priestly vocation is enemy-love, and Leviticus is the book that invited us "to be priest-like." Anchor: [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md).
+- **Partnership (God seeks partners / the family of God), (explicit).** Marty: "God's been looking for a partner who will see the world the way that he sees the world, not just someone who will follow a set of rules." *Advances the thread:* in Session 1 God formed a partner by tests and Torah; here Jesus shows what that Torah was shaping, a person whose insides match God's. See [1-32-session-1-capstone.md](../Session%201/1-32-session-1-capstone.md).
 - **God's pursuit of the outsider / the enemy's heart, (explicit).** Marty: "God loves his enemies. God loves everyone." *Advances the thread:* in Session 1 and 2 God pursues Pharaoh and Nineveh. In Session 3 that posture becomes the standard asked of the disciples ("that you may be children of your Father"). The partner is told to do what God does.
 - **The myth of redemptive violence, (explicit).** Marty: "There is no redemptive violence that works... it's just not the American Christian way to not strike back." *Advances the thread:* [3-79](./3-79-silent-years-zealots.md) named the myth as the Zealot "con." Here Jesus answers it in practice with cheek, coat, and mile.
-- **Midrash / the problems are on purpose (reading method), (explicit).** Marty: "Remember what we've learned all the way back in Session 1, when something jumps out at us being unnecessary, you need to pay attention to it." Applied to "the right cheek." *Advances the thread:* the Session 1 method now unlocks a Gospel verse. See [1-08-buried-in-a-genealogy.md](./1-08-buried-in-a-genealogy.md).
+- **Midrash / the problems are on purpose (reading method), (explicit).** Marty: "Remember what we've learned all the way back in Session 1, when something jumps out at us being unnecessary, you need to pay attention to it." Applied to "the right cheek." *Advances the thread:* the Session 1 method now unlocks a Gospel verse. See [1-08-buried-in-a-genealogy.md](../Session%201/1-08-buried-in-a-genealogy.md).
 - **Empire vs. Shalom (fear vs. trust), (implied).** *Angaria* is Roman empire's legal coercion; Jesus's second mile "is not going to be a strength, violence competition." Marty: "I will not play the game that you're playing." Also: "letting justice, goodness, shalom rain in the midst of chaos." *Advances the thread:* the Kingdom of Shalom answers Rome without Rome's weapons.
 - **Right-handed vs. left-handed power, (implied).** Marty: "Jesus is saying... you're not going to hit them back" and offers "a third option" that gives the aggressor "the opportunity to see what they're doing." *Advances the thread:* the Session 2 coercion/invitation axis becomes a set of concrete practices for disciples.
 - ***mishpat* / *diyn* — restorative justice, (implied).** Marty: "An eye for an eye... was meant to teach us how to come up with creative ways to pursue justice," so "restitution [may be] possible." *Advances the thread:* restorative justice is now something individual disciples practice, not only something God enacts (compare [3-94](./3-94-hope-of-the-world.md)).
@@ -109,13 +109,13 @@ Registry read before analysis: [through-lines.md](./through-lines.md). Recorded 
 - Rabbi David Fohrman. Quoted on the limits of "do unto others."
 - The Dead Sea Scrolls (writings of the Essenes). Source of the "hate your enemy" line.
 - *The West Wing* (TV series). Brent's illustration.
-- BEMA episode "A Kingdom of Priests" (Session 1). Marty: "maybe we ought to link, Brent, in our show notes, our kingdom of priests podcast." Brent asks if it was "the Leviticus episode"; Marty: "Yes, it should be." (I did not pin which Session 1 guide that is; closest registry anchors are [1-18](./1-18-a-tale-of-two-kingdoms.md) and [1-22](./1-22-under-the-chuppah.md).)
+- BEMA episode "A Kingdom of Priests" (Session 1). Marty: "maybe we ought to link, Brent, in our show notes, our kingdom of priests podcast." Brent asks if it was "the Leviticus episode"; Marty: "Yes, it should be." (I did not pin which Session 1 guide that is; closest registry anchors are [1-18](../Session%201/1-18-a-tale-of-two-kingdoms.md) and [1-22](../Session%201/1-22-under-the-chuppah.md).)
 
 ## Callbacks & Foreshadowing
 
 - **Backward: the last episode ("abolish or fulfill").** Brent summarizes: "Don't think I've come to abolish Torah. I've come to fulfill it." Transcript: [3-95-abolish-or-fulfill.md](./3-95-abolish-or-fulfill.md); guide not yet written.
 - **Backward: Beatitudes and the crowd.** The "people who don't belong"; the center of the Beatitudes is mercy. See [3-93-blessed.md](./3-93-blessed.md) and [3-94-hope-of-the-world.md](./3-94-hope-of-the-world.md).
-- **Backward: Session 1, "something unnecessary jumps out."** The reading method. See [1-08-buried-in-a-genealogy.md](./1-08-buried-in-a-genealogy.md).
+- **Backward: Session 1, "something unnecessary jumps out."** The reading method. See [1-08-buried-in-a-genealogy.md](../Session%201/1-08-buried-in-a-genealogy.md).
 - **Backward: Session 1, "kingdom of priests."** Show God to the world. See the registry entry for the motif.
 - **Backward: "at the beginning of the session."** Marty: "Like we said this at the beginning of the session, if we had an ounce of the devotion that this Jewish culture... had." The target is not named; it is likely among the opening Session 3 episodes (for example [3-80-silent-years-pharisees.md](./3-80-silent-years-pharisees.md)), which I flag as unconfirmed.
 - **Backward: Babylon's lesson.** "They didn't follow them well enough" (Brent); see the Session 2 exile material in the registry.
@@ -141,7 +141,7 @@ Registry read before analysis: [through-lines.md](./through-lines.md). Recorded 
 
 ## Sources
 
-- Transcript: [3-96-but-i-say-unto-you.md](../transcripts/3-96-but-i-say-unto-you.md)
-- Registry: [through-lines.md](./through-lines.md)
+- Transcript: [3-96-but-i-say-unto-you.md](../Transcripts/3-96-but-i-say-unto-you.md)
+- Registry: [through-lines.md](../Through%20Lines.md)
 - Verse links (NIV, BibleGateway): Matthew 5:3-12, 5:21-22, 5:23-26, 5:27-30, 5:31-32, 5:33-37, 5:38-42, 5:39, 5:40, 5:41, 5:43, 5:43-48, 5:48; Leviticus 19:2, 24:19-20; Judges 14-15; Exodus 19:6 (all linked inline above).
 - No web sources were used.

@@ -180,7 +180,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-54-zephaniah-t-shuvah.md](../transcripts/2-54-zephaniah-t-shuvah.md)
+- Transcript: [2-54-zephaniah-t-shuvah.md](../Transcripts/2-54-zephaniah-t-shuvah.md)
 - **Transcript:** BEMA 54, "Zephaniah — T'shuvah," hosts Marty Solomon & Brent Billings (podcast discussion, verse-by-verse through Zephaniah 1–3).
 - **Primary text:** [Zephaniah 1](https://www.biblegateway.com/passage/?search=Zephaniah+1&version=NIV), [Zephaniah 2](https://www.biblegateway.com/passage/?search=Zephaniah+2&version=NIV), [Zephaniah 3](https://www.biblegateway.com/passage/?search=Zephaniah+3&version=NIV) (NIV); transcript reads the NET translation.
 - **Cross-references cited in-episode:** [Matthew 5](https://www.biblegateway.com/passage/?search=Matthew+5&version=NIV); [1 Samuel 8](https://www.biblegateway.com/passage/?search=1+Samuel+8&version=NIV); Judges; Jeremiah (Valley of Ben Hinnom); Isaiah; Nahum.

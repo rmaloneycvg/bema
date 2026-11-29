@@ -1,7 +1,7 @@
 # A Strengthened Heart
 
 BEMA 19 · Session 1
-Source transcript: [1-19-a-strengthened-heart.md](../transcripts/1-19-a-strengthened-heart.md)
+Source transcript: [1-19-a-strengthened-heart.md](../Transcripts/1-19-a-strengthened-heart.md)
 Book: Exodus (Exodus 5–13 — the Passover and its ten plagues, God's contest with Pharaoh, the hardening of Pharaoh's heart, and the call of Israel to be God's firstborn)
 Co-host: Brent Billings · Host: Marty Solomon
 Primary source leaned on throughout: Rabbi David Fohrman, *The Exodus You Almost Passed Over*
@@ -157,7 +157,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-19-a-strengthened-heart.md](../transcripts/1-19-a-strengthened-heart.md)
+- Transcript: [1-19-a-strengthened-heart.md](../Transcripts/1-19-a-strengthened-heart.md)
 - [Exodus 5:1-3 (the two speeches, NIV)](https://www.biblegateway.com/passage/?search=Exodus%205%3A1-3&version=NIV)
 - [Exodus 5:3 (the three-day request, NIV)](https://www.biblegateway.com/passage/?search=Exodus%205%3A3&version=NIV)
 - [Exodus 6:2-8 (El Shaddai and the name YHWH; the "I will" promises, NIV)](https://www.biblegateway.com/passage/?search=Exodus%206%3A2-8&version=NIV)

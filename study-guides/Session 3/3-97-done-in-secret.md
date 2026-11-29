@@ -1,7 +1,7 @@
 # Done in Secret
 
 BEMA 97 · Session 3
-Source transcript: [3-97-done-in-secret.md](../transcripts/3-97-done-in-secret.md)
+Source transcript: [3-97-done-in-secret.md](../Transcripts/3-97-done-in-secret.md)
 Book: Matthew (Matthew 6:1-18) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner; Session 2 showed the partner's unfaithfulness and God's refusal to quit. In Session 3 the King gives his first public teaching, and in the second half of the Sermon on the Mount he moves from *interpreting* Torah to *living it out*. Giving, prayer, and fasting are all tested by one question: is this real, or is it a show? What God wants has not changed. Torah was always meant to change hearts, and here Jesus shows that Torah-shaped people forgive.
@@ -45,9 +45,9 @@ Book: Matthew (Matthew 6:1-18) · Hosts: Marty Solomon, Brent Billings
 
 ## Recurring Through-lines
 
-Registry read before analysis: [through-lines.md](./through-lines.md).
+Registry read before analysis: [through-lines.md](../Through%20Lines.md).
 
-- **Forgiveness, (explicit).** Marty: "Jesus's regular insistence that we are invited into the forgiveness process"; "Forgiveness is critical." The Session 1 forward flag ("forgiveness is the ultimate act of trusting the story") and Session 2's scandalous forgiveness land here. *Advances the thread:* in Session 2 God forgives the unfaithful; in the Sermon, the King makes forgiving others part of the partner's own prayer. Compare [1-16-out-of-the-pit.md](./1-16-out-of-the-pit.md) and [2-65-4-isaiah-hope.md](./2-65-4-isaiah-hope.md).
+- **Forgiveness, (explicit).** Marty: "Jesus's regular insistence that we are invited into the forgiveness process"; "Forgiveness is critical." The Session 1 forward flag ("forgiveness is the ultimate act of trusting the story") and Session 2's scandalous forgiveness land here. *Advances the thread:* in Session 2 God forgives the unfaithful; in the Sermon, the King makes forgiving others part of the partner's own prayer. Compare [1-16-out-of-the-pit.md](../Session%201/1-16-out-of-the-pit.md) and [2-65-4-isaiah-hope.md](../Session%202/2-65-4-isaiah-hope.md).
 - **Compassion is the missing piece (devotion without compassion), (explicit).** Marty: Jesus's charge is that Pharisee piety is "not changing your heart, it's not leading you to generosity and to compassion." *Advances the thread:* the Pharisee critique from [3-80-silent-years-pharisees.md](./3-80-silent-years-pharisees.md) now gets its cause: devotion done as a show never produces the compassion God's partners need.
 - **The heart behind the action / Torah is meant to change the heart, (explicit; new motif).** Marty: "It's the heart behind the action"; "Torah was meant to teach us how to live... in such a way that we became a different kind of people." *Advances the thread:* the "you've heard it said" interpretations are now the lens for how giving, prayer, and fasting get lived.
 - **Five responses to Hellenism (Sadducees, Herodians, Essenes, Zealots, Pharisees), (explicit).** Marty: "we looked at the five responses to Hellenism. There's not a group that is more devoted to walking out what they say." *Advances the thread:* the Pharisee profile from Session 3's opening is used to correct a Western misreading of Jesus's word "hypocrite." See [3-80-silent-years-pharisees.md](./3-80-silent-years-pharisees.md).
@@ -152,6 +152,6 @@ The same pattern appears inside the Beatitudes: if you hunger and thirst for rig
 
 ## Sources
 
-- Transcript: [3-97-done-in-secret.md](../transcripts/3-97-done-in-secret.md)
+- Transcript: [3-97-done-in-secret.md](../Transcripts/3-97-done-in-secret.md)
 - Verses: [Matthew 6:1-18](https://www.biblegateway.com/passage/?search=Matthew%206%3A1-18&version=NIV), [Matthew 6:1-4](https://www.biblegateway.com/passage/?search=Matthew%206%3A1-4&version=NIV), [Matthew 6:4](https://www.biblegateway.com/passage/?search=Matthew%206%3A4&version=NIV), [Matthew 6:5-6](https://www.biblegateway.com/passage/?search=Matthew%206%3A5-6&version=NIV), [Matthew 6:7-8](https://www.biblegateway.com/passage/?search=Matthew%206%3A7-8&version=NIV), [Matthew 6:9-13](https://www.biblegateway.com/passage/?search=Matthew%206%3A9-13&version=NIV), [Matthew 6:14-15](https://www.biblegateway.com/passage/?search=Matthew%206%3A14-15&version=NIV), [Matthew 6:16-18](https://www.biblegateway.com/passage/?search=Matthew%206%3A16-18&version=NIV), [Matthew 5:16](https://www.biblegateway.com/passage/?search=Matthew%205%3A16&version=NIV), [Matthew 5:3-10](https://www.biblegateway.com/passage/?search=Matthew%205%3A3-10&version=NIV), [Matthew 5:21-48](https://www.biblegateway.com/passage/?search=Matthew%205%3A21-48&version=NIV), [1 Corinthians 11:1](https://www.biblegateway.com/passage/?search=1%20Corinthians%2011%3A1&version=NIV), [Luke 11:1-4](https://www.biblegateway.com/passage/?search=Luke%2011%3A1-4&version=NIV)
 - No web sources used.

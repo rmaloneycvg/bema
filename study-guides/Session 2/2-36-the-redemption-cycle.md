@@ -151,6 +151,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-36-the-redemption-cycle.md](../transcripts/2-36-the-redemption-cycle.md)
+- Transcript: [2-36-the-redemption-cycle.md](../Transcripts/2-36-the-redemption-cycle.md)
 - BEMA 36 transcript: *The Redemption Cycle* (Session 2), hosts Marty Solomon and Brent Billings. Primary texts read on-air: Judges 2:10–19; 3:7–15; 4:1–5; 6:1–10. Additional passages referenced: Exodus 34:6–7; the Levite and concubine (Judges 19); the Danites at Laish (Judges 18).
 - All quotations above are drawn directly from the episode transcript (speaker-attributed).

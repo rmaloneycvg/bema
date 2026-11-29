@@ -1,7 +1,7 @@
 # Micah - Judge
 
 BEMA 50 · Session 2
-Source transcript: [2-50-micah-judge.md](../transcripts/2-50-micah-judge.md)
+Source transcript: [2-50-micah-judge.md](../Transcripts/2-50-micah-judge.md)
 Book: Micah 1:1-16; 2:1-13; 5:2-6; 6:1-8; 7:8-12. The transcript prints the NET; Brent reads aloud from the NIV.
 Host: Marty Solomon · Co-host: Brent Billings
 Core move throughout: Micah's governing image is **God as judge** — not a robed figure making abstract pronouncements, but a *shofet* like Deborah or Gideon who both declares the right verdict *and enacts* it, bringing the restoration (*mishpat*) to pass. Reading Micah, the series' running "Source A (immorality/idolatry) vs. Source B (empire/injustice)" question comes out near a tie, and Micah 6:8 is the synthesis: God wants not empty obedience, nor correct worship void of justice, but "correct worship that's full of justice."
@@ -144,7 +144,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-50-micah-judge.md](../transcripts/2-50-micah-judge.md)
+- Transcript: [2-50-micah-judge.md](../Transcripts/2-50-micah-judge.md)
 - [Micah 1:1-16 (the superscription and judgment on Samaria and Judah, NIV)](https://www.biblegateway.com/passage/?search=Micah%201%3A1-16&version=NIV)
 - [Micah 2:1-13 (woe to the land-grabbers; the hope of 2:12-13, NIV)](https://www.biblegateway.com/passage/?search=Micah%202%3A1-13&version=NIV)
 - [Micah 5:2-6 (the ruler from Bethlehem; shepherd; "seven... even eight," NIV)](https://www.biblegateway.com/passage/?search=Micah%205%3A2-6&version=NIV)

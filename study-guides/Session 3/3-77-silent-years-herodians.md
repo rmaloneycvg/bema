@@ -1,7 +1,7 @@
 # Silent Years - Herodians
 
 BEMA 77 · Session 3
-Source transcript: [3-77-silent-years-herodians.md](../transcripts/3-77-silent-years-herodians.md)
+Source transcript: [3-77-silent-years-herodians.md](../Transcripts/3-77-silent-years-herodians.md)
 Book: Historical context (the Silent Years / the Herodians), with Isaiah 5:8 and 5:22 as the header passages
 Speakers: Marty Solomon · Brent Billings
 
@@ -129,7 +129,7 @@ Only categories the episode actually engages:
 
 ## Sources
 
-- Transcript: [3-77-silent-years-herodians.md](../transcripts/3-77-silent-years-herodians.md)
+- Transcript: [3-77-silent-years-herodians.md](../Transcripts/3-77-silent-years-herodians.md)
 - Verse links: [Isaiah 5:8](https://www.biblegateway.com/passage/?search=Isaiah%205%3A8&version=NIV) · [Isaiah 5:22](https://www.biblegateway.com/passage/?search=Isaiah%205%3A22&version=NIV) · [Deuteronomy 6:5](https://www.biblegateway.com/passage/?search=Deuteronomy%206%3A5&version=NIV) (inferred from quoted wording) · [Exodus 20](https://www.biblegateway.com/passage/?search=Exodus%2020&version=NIV) (likely source of the "graven images" remark; not cited by hosts) · [Matthew 23:37](https://www.biblegateway.com/passage/?search=Matthew%2023%3A37&version=NIV) (likely source of the hen-and-chicks line; not cited by hosts)
 - Cross-episode links: [3-76-silent-years-sadducees.md](./3-76-silent-years-sadducees.md) · [3-80-silent-years-pharisees.md](./3-80-silent-years-pharisees.md)
 - No web sources used.

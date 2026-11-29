@@ -1,6 +1,6 @@
 # Not to Burden You
 
-BEMA 140 · Session 4 · Source: [4-140-not-to-burden-you.md](../transcripts/4-140-not-to-burden-you.md)
+BEMA 140 · Session 4 · Source: [4-140-not-to-burden-you.md](../Transcripts/4-140-not-to-burden-you.md)
 
 Book(s): Acts 15; Amos 9:11-12; Genesis 15:6; Genesis 17:9-14; Matthew 16:19. Speakers: Marty Solomon, Brent Billings.
 
@@ -48,7 +48,7 @@ Book(s): Acts 15; Amos 9:11-12; Genesis 15:6; Genesis 17:9-14; Matthew 16:19. Sp
 
 Registry context only. Entries are linked to existing guides.
 
-- **Hillel, Shammai, and the rabbinic yoke (explicit).** Marty: "Shammai thought that a Gentile would only be justified through obedience to Torah... Hillel argued that everyone is justified by... faith." Earlier episodes ([3-107-donkeys-and-rabbis.md](./3-107-donkeys-and-rabbis.md)) used the two houses for how to read Torah; here they decide who counts as God's people. It advances the thread: the Hillel yoke Jesus took becomes the church's ruling at Jerusalem.
+- **Hillel, Shammai, and the rabbinic yoke (explicit).** Marty: "Shammai thought that a Gentile would only be justified through obedience to Torah... Hillel argued that everyone is justified by... faith." Earlier episodes ([3-107-donkeys-and-rabbis.md](../Session%203/3-107-donkeys-and-rabbis.md)) used the two houses for how to read Torah; here they decide who counts as God's people. It advances the thread: the Hillel yoke Jesus took becomes the church's ruling at Jerusalem.
 - **The gospel (*euangelion*) as the announcement of a new King and Kingdom (explicit).** Brent: "The euangelion." Marty: "This new King and new Kingdom... This won't be just about justification. This will be about sonship and daughtership. This will be about God's household." It advances the thread from the Gospels' announcement to its first big test in the community: who is in the household.
 - **A kingdom of priests / be the message (explicit).** Marty: "Kingdom of priests. God wanted them to be different than the world around them, and he wanted them to put their God on display for the nations." This advances the thread by clarifying that the distinguishing markers were a mission, not an entry requirement.
 - **Fences around Torah / halakhic rulings (explicit).** The binding-and-loosing process (can we drive on Shabbat?) is the decision-making machinery behind halakhah. It advances the thread by showing the apostles using it with Jesus's authority (Matthew 16:19).
@@ -118,8 +118,8 @@ Registry context only. Entries are linked to existing guides.
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** "last episode" on Antioch and the three groups (brothers, children of Abraham, God-fearing Gentiles); Shammai and Hillel ("we've already spoken about that right?"). See [3-107-donkeys-and-rabbis.md](./3-107-donkeys-and-rabbis.md) for the Hillel yoke.
-- **Backward:** the Sinai marriage image: "presenting the ketubah of the 10 commandments at Sinai" (see [1-22-under-the-chuppah.md](./1-22-under-the-chuppah.md)); Sabbath: "if we go back to Session 1, you're going to know that that's a passion of mine."
+- **Backward:** "last episode" on Antioch and the three groups (brothers, children of Abraham, God-fearing Gentiles); Shammai and Hillel ("we've already spoken about that right?"). See [3-107-donkeys-and-rabbis.md](../Session%203/3-107-donkeys-and-rabbis.md) for the Hillel yoke.
+- **Backward:** the Sinai marriage image: "presenting the ketubah of the 10 commandments at Sinai" (see [1-22-under-the-chuppah.md](../Session%201/1-22-under-the-chuppah.md)); Sabbath: "if we go back to Session 1, you're going to know that that's a passion of mine."
 - **Forward:** Galatians: "We still have a lot to talk about in the book of Galatians."
 - **Forward:** Hebrews: "Stay tuned later in Session 4 for the book of Hebrews."
 - **Forward:** Paul brings Mark back: "he's going to bring Mark back into the fold and everything's going to be okay."
@@ -151,7 +151,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [4-140-not-to-burden-you.md](../transcripts/4-140-not-to-burden-you.md)
+- Transcript: [4-140-not-to-burden-you.md](../Transcripts/4-140-not-to-burden-you.md)
 - Verse links: Acts 15:1-5, 15:6-11, 15:12-13, 15:13-21, 15:19-21, 15:22-29, 15:28, 15:30-41, 15:36-41; Acts 14; Amos 9:11-12; Genesis 1, 9, 15:6, 17:9-14; Exodus 20; Matthew 16:19 (all links inline above, NIV).
-- Existing guides linked: [3-107-donkeys-and-rabbis.md](./3-107-donkeys-and-rabbis.md), [1-22-under-the-chuppah.md](./1-22-under-the-chuppah.md)
+- Existing guides linked: [3-107-donkeys-and-rabbis.md](../Session%203/3-107-donkeys-and-rabbis.md), [1-22-under-the-chuppah.md](../Session%201/1-22-under-the-chuppah.md)
 - No web sources used.

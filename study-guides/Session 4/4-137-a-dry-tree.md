@@ -1,6 +1,6 @@
 # A Dry Tree
 
-BEMA 137 · Session 4 — Source transcript: [4-137-a-dry-tree.md](../transcripts/4-137-a-dry-tree.md) ([transcript](./4-137-a-dry-tree.md))
+BEMA 137 · Session 4 — Source transcript: [4-137-a-dry-tree.md](../Transcripts/4-137-a-dry-tree.md) ([transcript](./4-137-a-dry-tree.md))
 
 Passages: Acts 7:54-60; Acts 8:1-40; Isaiah 53:7-8; Isaiah 56:1-5; Deuteronomy 23:1. Speakers: Marty Solomon, Brent Billings.
 
@@ -99,16 +99,16 @@ Passages: Acts 7:54-60; Acts 8:1-40; Isaiah 53:7-8; Isaiah 56:1-5; Deuteronomy 2
 - **Josephus** (Masada speech): Marty: "this literary device is something you see in Josephus all the time."
 - **Alexander Shaia:** Marty: "one guy that I really appreciate his perspective on that," proposing Matthew, Mark, John, Luke-Acts as the Gospel order.
 - **BibleProject:** Marty went looking for a treatment of the history-plus-speech device: "I went and looked and they don't have anything on it."
-- **BEMA Third Isaiah / suffering servant episode:** Marty: "Let's actually link that lesson in the show notes." See [2-64-3-isaiah-servant.md](./2-64-3-isaiah-servant.md).
+- **BEMA Third Isaiah / suffering servant episode:** Marty: "Let's actually link that lesson in the show notes." See [2-64-3-isaiah-servant.md](../Session%202/2-64-3-isaiah-servant.md).
 - **Church martyr accounts:** Philip of Hierapolis and Polycarp of Smyrna ("According to church history"); Marty's Turkey trip, including Hierapolis.
 
 ## Callbacks & Foreshadowing
 
 - **Backward, last episode:** "We said in the last podcast... we have all these stories of the early church community" ([4-136-each-one](./4-136-each-one.md), transcript; no guide yet).
-- **Backward, Sermon on the Mount:** "We may have even talked about this when we went through Matthew and the sermon on the mount." See [3-96-but-i-say-unto-you.md](./3-96-but-i-say-unto-you.md).
-- **Backward, Session 3's scroll scarcity:** "We remember us talking at the beginning of Session 3 about how an entire village would only have a few scrolls." See [3-74-silent-years-synagogue.md](./3-74-silent-years-synagogue.md).
-- **Backward, Sessions 1 and 2:** Abraham called to partnership to "Bless all nations... Session 2, it's been the heart of the story." See [1-11-here-i-am.md](./1-11-here-i-am.md).
-- **Backward, suffering servant:** "Third Isaiah, our podcast on the suffering servant discourse." See [2-64-3-isaiah-servant.md](./2-64-3-isaiah-servant.md).
+- **Backward, Sermon on the Mount:** "We may have even talked about this when we went through Matthew and the sermon on the mount." See [3-96-but-i-say-unto-you.md](../Session%203/3-96-but-i-say-unto-you.md).
+- **Backward, Session 3's scroll scarcity:** "We remember us talking at the beginning of Session 3 about how an entire village would only have a few scrolls." See [3-74-silent-years-synagogue.md](../Session%203/3-74-silent-years-synagogue.md).
+- **Backward, Sessions 1 and 2:** Abraham called to partnership to "Bless all nations... Session 2, it's been the heart of the story." See [1-11-here-i-am.md](../Session%201/1-11-here-i-am.md).
+- **Backward, suffering servant:** "Third Isaiah, our podcast on the suffering servant discourse." See [2-64-3-isaiah-servant.md](../Session%202/2-64-3-isaiah-servant.md).
 - **Forward:** Saul: "we're going to skip Shaul for now, we're going to come back to him in the next episode" ([4-138-unclean-sheets](./4-138-unclean-sheets.md), transcript, inferred as next).
 
 ## Midrash
@@ -132,6 +132,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [4-137-a-dry-tree.md](../transcripts/4-137-a-dry-tree.md)
+- Transcript: [4-137-a-dry-tree.md](../Transcripts/4-137-a-dry-tree.md)
 - Verse links: [Acts 7:54-60](https://www.biblegateway.com/passage/?search=Acts%207%3A54-60&version=NIV); [Acts 8:1-40](https://www.biblegateway.com/passage/?search=Acts%208%3A1-40&version=NIV); [Isaiah 53:7-8](https://www.biblegateway.com/passage/?search=Isaiah%2053%3A7-8&version=NIV); [Isaiah 56:1-5](https://www.biblegateway.com/passage/?search=Isaiah%2056%3A1-5&version=NIV); [Deuteronomy 23:1](https://www.biblegateway.com/passage/?search=Deuteronomy%2023%3A1&version=NIV); [Matthew 5:38-42](https://www.biblegateway.com/passage/?search=Matthew%205%3A38-42&version=NIV); [John 4](https://www.biblegateway.com/passage/?search=John%204&version=NIV); [Acts 8:34](https://www.biblegateway.com/passage/?search=Acts%208%3A34&version=NIV); [Acts 8:27](https://www.biblegateway.com/passage/?search=Acts%208%3A27&version=NIV); [Acts 7:55-56](https://www.biblegateway.com/passage/?search=Acts%207%3A55-56&version=NIV); [Acts 7](https://www.biblegateway.com/passage/?search=Acts%207&version=NIV); [Acts 8:1-8](https://www.biblegateway.com/passage/?search=Acts%208%3A1-8&version=NIV); [Acts 8:9-25](https://www.biblegateway.com/passage/?search=Acts%208%3A9-25&version=NIV); [Acts 8:26-40](https://www.biblegateway.com/passage/?search=Acts%208%3A26-40&version=NIV)
 - No web sources used.

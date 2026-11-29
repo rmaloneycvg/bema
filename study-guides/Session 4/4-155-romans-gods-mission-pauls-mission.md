@@ -1,6 +1,6 @@
 # Romans - God's Mission, Paul's Mission
 
-BEMA 155 · Session 4 · Source: [4-155-romans-gods-mission-pauls-mission.md](../transcripts/4-155-romans-gods-mission-pauls-mission.md)
+BEMA 155 · Session 4 · Source: [4-155-romans-gods-mission-pauls-mission.md](../Transcripts/4-155-romans-gods-mission-pauls-mission.md)
 
 Passages: [Romans 14:1-23](https://www.biblegateway.com/passage/?search=Romans%2014%3A1-23&version=NIV); [Romans 15:1-33](https://www.biblegateway.com/passage/?search=Romans%2015%3A1-33&version=NIV); [Romans 16:1-27](https://www.biblegateway.com/passage/?search=Romans%2016%3A1-27&version=NIV). Speakers: Marty Solomon, Brent Billings. This episode finishes the verse-by-verse walk through Romans and closes with the chiasm/inclusio of the whole letter.
 
@@ -47,7 +47,7 @@ Passages: [Romans 14:1-23](https://www.biblegateway.com/passage/?search=Romans%2
 
 ## Recurring Through-lines
 
-Registry: [through-lines.md](./through-lines.md).
+Registry: [through-lines.md](../Through%20Lines.md).
 
 - **Ayin tovah / ayin ra'ah (implied).** The embodying detail: Marty cites Abram letting Lot go first ("You choose, you pick, Lot. You're the first") as the model for worrying about others more than ourselves. *Advances the thread:* the generous eye moves from a family land dispute to a church's food-and-holiday disputes.
 - **Grafted: one family of Jews and Gentiles (explicit).** Marty: "That's this blended family. That's the vision from Romans 1 finally coming together here at the end of the letter." Brent: "Talk about the idea of blended family, though. Jews and Gentiles, men and women." *Advances the thread:* the grafted family is now told it can teach itself, since both groups are "competent to instruct one another."
@@ -164,7 +164,7 @@ Marty: "The whole point of this whole thing is because there's no condemnation, 
 ## Callbacks & Foreshadowing
 
 - **Backward: Session 1, Abram and Lot.** Marty: "This might sound a little bit like Abram-Abram in Session 1." The hosts name no exact episode, so no link is given.
-- **Backward: "trust the story... a hundred times before in this series."** Marty. Target: [1-01-trust-the-story.md](./1-01-trust-the-story.md).
+- **Backward: "trust the story... a hundred times before in this series."** Marty. Target: [1-01-trust-the-story.md](../Session%201/1-01-trust-the-story.md).
 - **Backward: "our sacrifice of worship that we talked about with Paul earlier."** Marty. Target: the Romans 12 "living sacrifice" discussion in [4-154-romans-therefore.md](./4-154-romans-therefore.md).
 - **Backward: Romans 8:1 and "who can condemn?"** Marty: "Earlier, Paul said that if this God justifies, then who can condemn." Target: the Romans 8 episode, [4-152-romans-the-struggle.md](./4-152-romans-the-struggle.md).
 - **Backward: the blended family of Romans 1.** Marty: "the vision from Romans 1." Target: [4-149-romans-blended-family.md](./4-149-romans-blended-family.md).
@@ -191,6 +191,6 @@ Marty: "The whole point of this whole thing is because there's no condemnation, 
 
 ## Sources
 
-- Transcript: [4-155-romans-gods-mission-pauls-mission.md](../transcripts/4-155-romans-gods-mission-pauls-mission.md) (BEMA 155)
+- Transcript: [4-155-romans-gods-mission-pauls-mission.md](../Transcripts/4-155-romans-gods-mission-pauls-mission.md) (BEMA 155)
 - Verses: [Romans 14:1-23](https://www.biblegateway.com/passage/?search=Romans%2014%3A1-23&version=NIV); [Romans 15:1-33](https://www.biblegateway.com/passage/?search=Romans%2015%3A1-33&version=NIV); [Romans 16:1-27](https://www.biblegateway.com/passage/?search=Romans%2016%3A1-27&version=NIV); [Romans 8:1](https://www.biblegateway.com/passage/?search=Romans%208%3A1&version=NIV); [Romans 1:5](https://www.biblegateway.com/passage/?search=Romans%201%3A5&version=NIV); and the sub-ranges linked above.
 - No web sources used.

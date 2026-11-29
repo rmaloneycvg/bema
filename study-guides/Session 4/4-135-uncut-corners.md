@@ -1,7 +1,7 @@
 # Uncut Corners
 
 BEMA 135 · Session 4
-Source transcript: [4-135-uncut-corners.md](../transcripts/4-135-uncut-corners.md)
+Source transcript: [4-135-uncut-corners.md](../Transcripts/4-135-uncut-corners.md)
 Book: Acts (Acts 1:1-11; Acts 2:1-47) · Speakers: Marty Solomon (host), Brent Billings (co-host)
 
 > **Where this sits in the one story.** Session 1 (Torah) = *partnership*: God chooses and shapes a people to carry his message. Session 2 (Prophets) = the partner's unfaithfulness and God's refusal to quit. Session 3 (Gospels) = the king/Messiah embodying the story. **Session 4 opens the Acts/Epistles stage: the new-covenant community living the story.** This first episode of Session 4 hands the embodied story to a Spirit-filled community. Jesus ascends and commissions witnesses (a deliberate answer to Rome's Caesar story), and at Pentecost/Shavuot that community receives the Spirit, repents (*t'shuvah*), and immediately practices the Torah's generosity (the uncut corners). Marty frames it as a loop back to the start: "we've come full circle back to Abraham again." Per the arc, we point only as far as this evidence reaches: Session 4 here shows the community *beginning* to live the story, and nothing later is assumed.
@@ -22,7 +22,7 @@ Book: Acts (Acts 1:1-11; Acts 2:1-47) · Speakers: Marty Solomon (host), Brent B
 12. **Peter's closing line and the response (Acts 2:36-41)**; 3,000 "added"; repentance not conversion; *t'shuvah*; no Gentiles until Acts 10.
 13. **Barley / First Fruits / Passover / resurrection**: Jesus raised on First Fruits; Shavuot offering; the uncut corners (alien, orphan, widow); the book of Ruth; Ray's "uncut corners" line.
 14. **Reading Acts 2:42-47 (Brent)**: the early church had "true Pentecost."
-15. **Jesus as first fruits for the poor man / Ruth read at Shavuot / the closing questions** about a welcoming community for the *mumzer*; "full circle back to Abraham"; Brent's pointer to [episode 37](./2-37-a-love-story.md) (Ruth).
+15. **Jesus as first fruits for the poor man / Ruth read at Shavuot / the closing questions** about a welcoming community for the *mumzer*; "full circle back to Abraham"; Brent's pointer to [episode 37](../Session%202/2-37-a-love-story.md) (Ruth).
 
 ## Key Lessons
 
@@ -74,7 +74,7 @@ Book: Acts (Acts 1:1-11; Acts 2:1-47) · Speakers: Marty Solomon (host), Brent B
 - [Acts 2:14-36](https://www.biblegateway.com/passage/?search=Acts%202%3A14-36&version=NIV): Peter's sermon, deliberately *not* read; Marty: "I am going to reference it in our next episode… you should take time after this episode… and read his whole sermon."
 - [Acts 2:36-41](https://www.biblegateway.com/passage/?search=Acts%202%3A36-41&version=NIV): "Lord and Messiah," "cut to the heart," repent and be baptized, 3,000 added; the point is repentance, not conversion.
 - [Acts 2:42-47](https://www.biblegateway.com/passage/?search=Acts%202%3A42-47&version=NIV): shared goods and meals; "They had true Pentecost."
-- [Exodus 19-32](https://www.biblegateway.com/passage/?search=Exodus%2019-32&version=NIV) (Sinai / golden calf; hosts' loose reference "the story of Mount Sinai," [episode 22](./1-22-under-the-chuppah.md)): Pentecost parallels Sinai (mountain, *glossa*, temple, fire, 3,000).
+- [Exodus 19-32](https://www.biblegateway.com/passage/?search=Exodus%2019-32&version=NIV) (Sinai / golden calf; hosts' loose reference "the story of Mount Sinai," [episode 22](../Session%201/1-22-under-the-chuppah.md)): Pentecost parallels Sinai (mountain, *glossa*, temple, fire, 3,000).
 - [Ruth](https://www.biblegateway.com/passage/?search=Ruth&version=NIV): read at Shavuot; Ruth as alien, orphan, and widow, gleaning at the uncut corners; Boaz's generosity (Marty: "Ruth is all three").
 - Torah's unspecified reference to Shavuot and the corners of the field: unspecified reference (likely Leviticus 23; see Tension 7).
 - Unspecified reference: Peter's later term "living stones" (Marty: "Peter's going to call them living stones, by the way. We'll look at that later in Session 4"); not walked through here.
@@ -100,8 +100,8 @@ Book: Acts (Acts 1:1-11; Acts 2:1-47) · Speakers: Marty Solomon (host), Brent B
 ## References & Resources
 
 - Caesar's comet (Wikipedia): Brent: "you're actually going to put a link to the Wikipedia article… Caesar's comet."
-- BEMA [episode 22](./1-22-under-the-chuppah.md), "Under the Chuppah": Marty: "You can go back and review that story there." Guide: [1-22-under-the-chuppah.md](./1-22-under-the-chuppah.md).
-- BEMA [episode 37](./2-37-a-love-story.md), "A Love Story" (Ruth): Brent: "jump back to [episode 37](./2-37-a-love-story.md), called 'A Love Story.'" Guide: [2-37-a-love-story.md](./2-37-a-love-story.md).
+- BEMA [episode 22](../Session%201/1-22-under-the-chuppah.md), "Under the Chuppah": Marty: "You can go back and review that story there." Guide: [1-22-under-the-chuppah.md](../Session%201/1-22-under-the-chuppah.md).
+- BEMA [episode 37](../Session%202/2-37-a-love-story.md), "A Love Story" (Ruth): Brent: "jump back to [episode 37](../Session%202/2-37-a-love-story.md), called 'A Love Story.'" Guide: [2-37-a-love-story.md](../Session%202/2-37-a-love-story.md).
 - The book of Ruth, "a pretty short read" (Brent).
 - Peter's full Pentecost sermon, Acts 2:14-36 (Marty: "read his whole sermon").
 - Marty's teacher "Ray" (the notes block gives Ray Vander Laan).
@@ -110,10 +110,10 @@ Book: Acts (Acts 1:1-11; Acts 2:1-47) · Speakers: Marty Solomon (host), Brent B
 
 - **Backward — Session 1 partnership:** "just like we saw in Session 1, you're looking for a partner" (Marty).
 - **Backward — Session 3 new King/Kingdom:** "that we talked about in Session 3."
-- **Backward — "tale of two kingdoms":** "We're still having our hands, Brent, a narrative, a tale of two what?" (Marty). Guide: [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md).
-- **Backward — Sinai, [episode 22](./1-22-under-the-chuppah.md):** [1-22-under-the-chuppah.md](./1-22-under-the-chuppah.md).
+- **Backward — "tale of two kingdoms":** "We're still having our hands, Brent, a narrative, a tale of two what?" (Marty). Guide: [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md).
+- **Backward — Sinai, [episode 22](../Session%201/1-22-under-the-chuppah.md):** [1-22-under-the-chuppah.md](../Session%201/1-22-under-the-chuppah.md).
 - **Backward — A-O-W / corners:** "We remember that from Session 1 I hope" (Marty).
-- **Backward — Ruth, [episode 37](./2-37-a-love-story.md):** [2-37-a-love-story.md](./2-37-a-love-story.md).
+- **Backward — Ruth, [episode 37](../Session%202/2-37-a-love-story.md):** [2-37-a-love-story.md](../Session%202/2-37-a-love-story.md).
 - **Backward — Abraham:** "we've come full circle back to Abraham again" (Marty).
 - **Backward — Peter's reinstatement and "trusting the story in Session 1."**
 - **Forward — next episode:** "I am going to reference it in our next episode" (Peter's sermon), and "more on that in our next episode" (a Jewish movement returning to its moorings).
@@ -139,7 +139,7 @@ Book: Acts (Acts 1:1-11; Acts 2:1-47) · Speakers: Marty Solomon (host), Brent B
 
 ## Sources
 
-- Transcript: [4-135-uncut-corners.md](../transcripts/4-135-uncut-corners.md) (BEMA 135 · Session 4)
+- Transcript: [4-135-uncut-corners.md](../Transcripts/4-135-uncut-corners.md) (BEMA 135 · Session 4)
 - Verse links: [Acts 1:1-11](https://www.biblegateway.com/passage/?search=Acts%201%3A1-11&version=NIV) · [Acts 2:1-47](https://www.biblegateway.com/passage/?search=Acts%202%3A1-47&version=NIV) · [Acts 1:12-26](https://www.biblegateway.com/passage/?search=Acts%201%3A12-26&version=NIV) · [Acts 2:14-36](https://www.biblegateway.com/passage/?search=Acts%202%3A14-36&version=NIV) · [Acts 10](https://www.biblegateway.com/passage/?search=Acts%2010&version=NIV) · [Exodus 19-32](https://www.biblegateway.com/passage/?search=Exodus%2019-32&version=NIV) · [Leviticus 23:22](https://www.biblegateway.com/passage/?search=Leviticus%2023%3A22&version=NIV) (inferred) · [Ruth](https://www.biblegateway.com/passage/?search=Ruth&version=NIV)
-- Registry context: [through-lines.md](./through-lines.md)
+- Registry context: [through-lines.md](../Through%20Lines.md)
 - No web sources used.

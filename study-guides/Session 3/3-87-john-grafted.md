@@ -1,7 +1,7 @@
 # John - Grafted
 
 BEMA 87 · Session 3
-Source transcript: [3-87-john-grafted.md](../transcripts/3-87-john-grafted.md)
+Source transcript: [3-87-john-grafted.md](../Transcripts/3-87-john-grafted.md)
 Book: John · Header passages: [1 John 1:1-4](https://www.biblegateway.com/passage/?search=1%20John%201%3A1-4&version=NIV), [John 1:1-5](https://www.biblegateway.com/passage/?search=John%201%3A1-5&version=NIV), and the seven "I Am" statements · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner. Session 2 showed the partner's unfaithfulness and God's refusal to quit. Session 3 supplies the Silent Years context and then turns to the Gospels, where the king embodies the story. After Matthew, Mark, and Luke, this episode brings the last Gospel voice, John. Marty argues John is not filling gaps. He is telling the story of Jesus to a *grafted* family, Jews and Gentiles together in Asia. What God wants has not changed: the light, bread, shepherd's voice, and door that the sages attached to Torah are now found in a person. Nothing here reaches past the Gospels. Paul, Revelation, and later church history are only previewed by the hosts.
@@ -16,7 +16,7 @@ Book: John · Header passages: [1 John 1:1-4](https://www.biblegateway.com/passa
 6. **Geography and people: Asia and Asia Minor.** Modern Turkey, the cities (Ephesus, Sardis, Pergamon, Philadelphia), and the claim that about 20% of the population was Jewish.
 7. **Two kinds of Judaism.** Jerusalem's temple-centered identity vs. settled, assimilated Jews in Asia (Herodian-leaning).
 8. **Two different worlds.** Galilee/Jerusalem vs. Ephesus. City sizes, Greek vs. Roman flavor, and the Pantheon vs. the Roman palaces.
-9. **Naming John's agenda: "Grafted."** The [BEMA 1](./1-01-trust-the-story.md).0 word "Blended," and Romans 11.
+9. **Naming John's agenda: "Grafted."** The [BEMA 1](../Session%201/1-01-trust-the-story.md).0 word "Blended," and Romans 11.
 10. **The Prologue as a double address.** John 1:1-5 read as a Greek (logos) and then as a Jew (Torah). Both stumble at the same word, "He."
 11. **John as everyone's first book.** Brent: almost every Christian points new believers to John. Marty: its pictures (light, shepherd, vine, door) make it accessible, yet it is deep.
 12. **The seven "I Am" statements, listed.** Brent reads each, and Marty glosses.
@@ -161,7 +161,7 @@ Checked against the current registry (`through-lines.md`).
 - **logos** (λόγος). "Word." Marty: "They called this unnamable thing Logos." The Greek philosophers (Plato, Aristotle, and the Jewish thinker Philo) used it for the transcendent thing holding the universe together.
 - **Torah / Wisdom.** Marty: "in the beginning was Torah. Sometimes they called Torah 'Wisdom'... Torah predates creation, they said."
 - **euangelion.** "Gospel" or "good news." Marty: "John needs to bring a euangelion to a Jewish-Greek world."
-- **grafted.** From Romans 11. Marty: "God grafting, grafting the Gentiles into this Jewish tree." He replaces [BEMA 1](./1-01-trust-the-story.md).0's "Blended."
+- **grafted.** From Romans 11. Marty: "God grafting, grafting the Gentiles into this Jewish tree." He replaces [BEMA 1](../Session%201/1-01-trust-the-story.md).0's "Blended."
 - **havurah / talmidim.** Marty: "Havurah is a Hebrew word for a group of disciples," and the older *talmidim* "are going to be the leaders of the group."
 - **sages vs. rabbis.** Marty: "rabbis are post-Gospel. Sages are what they called teachers before AD 70."
 - **synoptic Gospels / Q.** Brent names Matthew, Mark, and Luke "the synoptic Gospels." Marty: Matthew shares source material "that we called... Q."
@@ -181,7 +181,7 @@ Checked against the current registry (`through-lines.md`).
 
 - **Backward: Matthew, Mark, Luke.** The opening recap: Matthew's "mumzer" ([3-84](./3-84-matthew-mumzer.md)), Mark's Roman Gospel ([3-85](./3-85-mark-roman-gospel.md)), Luke and Goulder ([3-86](./3-86-luke-ordered.md)), after the "agenda" frame set in [3-83](./3-83-gospel-narrative.md).
 - **Backward: the five responses to Hellenism.** Marty: "our language that we've used about the five responses to Hellenism" ([3-75](./3-75-silent-years-welcome-to-hellenism.md)).
-- **Backward: the shepherd's voice (Session 1).** Marty: "we said in Session 1" ([1-26](./1-26-images-of-the-desert-shepherd.md)).
+- **Backward: the shepherd's voice (Session 1).** Marty: "we said in Session 1" ([1-26](../Session%201/1-26-images-of-the-desert-shepherd.md)).
 - **Backward: Asclepius and health care.** Brent: "We've mentioned the Asclepian before in relation to healthcare." The hosts do not name the earlier episode.
 - **Forward: Pan and Asclepius, later in Session 3.** Marty: "We'll talk more about Pan later in our Session 3" and "we'll learn more about Asclepius later."
 - **Forward: Galatians.** "When we get to Galatians, we will study Paul actually references this."
@@ -211,7 +211,7 @@ Checked against the current registry (`through-lines.md`).
 
 ## Sources
 
-- Transcript: [3-87-john-grafted.md](../transcripts/3-87-john-grafted.md)
-- Study-guide cross-links: [3-83-gospel-narrative.md](./3-83-gospel-narrative.md), [3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md), [3-85-mark-roman-gospel.md](./3-85-mark-roman-gospel.md), [3-75-silent-years-welcome-to-hellenism.md](./3-75-silent-years-welcome-to-hellenism.md), [1-26-images-of-the-desert-shepherd.md](./1-26-images-of-the-desert-shepherd.md); transcript link [3-86-luke-ordered.md](./3-86-luke-ordered.md).
+- Transcript: [3-87-john-grafted.md](../Transcripts/3-87-john-grafted.md)
+- Study-guide cross-links: [3-83-gospel-narrative.md](./3-83-gospel-narrative.md), [3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md), [3-85-mark-roman-gospel.md](./3-85-mark-roman-gospel.md), [3-75-silent-years-welcome-to-hellenism.md](./3-75-silent-years-welcome-to-hellenism.md), [1-26-images-of-the-desert-shepherd.md](../Session%201/1-26-images-of-the-desert-shepherd.md); transcript link [3-86-luke-ordered.md](./3-86-luke-ordered.md).
 - Verse links (NIV, BibleGateway): [1 John 1:1-4](https://www.biblegateway.com/passage/?search=1%20John%201%3A1-4&version=NIV), [John 1:1-5](https://www.biblegateway.com/passage/?search=John%201%3A1-5&version=NIV), [John 6:35](https://www.biblegateway.com/passage/?search=John%206%3A35&version=NIV), [John 8:12](https://www.biblegateway.com/passage/?search=John%208%3A12&version=NIV), [John 10:9](https://www.biblegateway.com/passage/?search=John%2010%3A9&version=NIV), [John 10:11](https://www.biblegateway.com/passage/?search=John%2010%3A11&version=NIV), [John 11:25](https://www.biblegateway.com/passage/?search=John%2011%3A25&version=NIV), [John 14:6](https://www.biblegateway.com/passage/?search=John%2014%3A6&version=NIV), [John 15:1](https://www.biblegateway.com/passage/?search=John%2015%3A1&version=NIV), [Romans 11](https://www.biblegateway.com/passage/?search=Romans%2011&version=NIV), [Acts 1:8](https://www.biblegateway.com/passage/?search=Acts%201%3A8&version=NIV), [Galatians 2:9](https://www.biblegateway.com/passage/?search=Galatians%202%3A9&version=NIV), [Psalm 119:105](https://www.biblegateway.com/passage/?search=Psalm%20119%3A105&version=NIV), [Exodus 16](https://www.biblegateway.com/passage/?search=Exodus%2016&version=NIV), [Daniel 12:1-2](https://www.biblegateway.com/passage/?search=Daniel%2012%3A1-2&version=NIV), [John 11](https://www.biblegateway.com/passage/?search=John%2011&version=NIV), [John 20:11-18](https://www.biblegateway.com/passage/?search=John%2020%3A11-18&version=NIV), [John 2:11](https://www.biblegateway.com/passage/?search=John%202%3A11&version=NIV), [John 4:54](https://www.biblegateway.com/passage/?search=John%204%3A54&version=NIV), [John 1:1-2](https://www.biblegateway.com/passage/?search=John%201%3A1-2&version=NIV).
 - No web sources were used. The transcript was sufficient.

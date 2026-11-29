@@ -1,6 +1,6 @@
 # Philemon - Faith Works
 
-BEMA 164 · Session 4 · Source transcript: [4-164-philemon-faith-works.md](../transcripts/4-164-philemon-faith-works.md)
+BEMA 164 · Session 4 · Source transcript: [4-164-philemon-faith-works.md](../Transcripts/4-164-philemon-faith-works.md)
 
 Passages: [Philemon 1-25](https://www.biblegateway.com/passage/?search=Philemon%201-25&version=NIV)
 
@@ -123,7 +123,7 @@ Registry read for context only (targeted greps). Each motif is tagged and linked
 
 ## Sources
 
-- Transcript: [4-164-philemon-faith-works.md](../transcripts/4-164-philemon-faith-works.md)
+- Transcript: [4-164-philemon-faith-works.md](../Transcripts/4-164-philemon-faith-works.md)
 - Verse links: [Philemon 1-25](https://www.biblegateway.com/passage/?search=Philemon%201-25&version=NIV), [Philemon 1-3](https://www.biblegateway.com/passage/?search=Philemon%201-3&version=NIV), [Philemon 4-7](https://www.biblegateway.com/passage/?search=Philemon%204-7&version=NIV), [Philemon 8-10](https://www.biblegateway.com/passage/?search=Philemon%208-10&version=NIV), [Philemon 8-14](https://www.biblegateway.com/passage/?search=Philemon%208-14&version=NIV), [Philemon 11-14](https://www.biblegateway.com/passage/?search=Philemon%2011-14&version=NIV), [Philemon 15-17](https://www.biblegateway.com/passage/?search=Philemon%2015-17&version=NIV), [Philemon 16](https://www.biblegateway.com/passage/?search=Philemon%2016&version=NIV), [Philemon 18-21](https://www.biblegateway.com/passage/?search=Philemon%2018-21&version=NIV), [Philemon 22-25](https://www.biblegateway.com/passage/?search=Philemon%2022-25&version=NIV), [Acts 22:25-29](https://www.biblegateway.com/passage/?search=Acts%2022%3A25-29&version=NIV), [Philippians 2:5-11](https://www.biblegateway.com/passage/?search=Philippians%202%3A5-11&version=NIV)
-- Through-lines registry: [through-lines.md](./through-lines.md)
+- Through-lines registry: [through-lines.md](../Through%20Lines.md)
 - No web sources used.

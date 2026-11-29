@@ -1,6 +1,6 @@
 # Romans - Righteousness from God
 
-BEMA 150 · Session 4 · Source: [4-150-romans-righteousness-from-god.md](../transcripts/4-150-romans-righteousness-from-god.md)
+BEMA 150 · Session 4 · Source: [4-150-romans-righteousness-from-god.md](../Transcripts/4-150-romans-righteousness-from-god.md)
 
 Book(s): [Romans 3:21-31](https://www.biblegateway.com/passage/?search=Romans%203%3A21-31&version=NIV); [Romans 4:1-25](https://www.biblegateway.com/passage/?search=Romans%204%3A1-25&version=NIV); [Romans 5:1-5](https://www.biblegateway.com/passage/?search=Romans%205%3A1-5&version=NIV)
 
@@ -96,7 +96,7 @@ Book(s): [Romans 3:21-31](https://www.biblegateway.com/passage/?search=Romans%20
 ## Callbacks & Foreshadowing
 
 - **Backward, [4-149-romans-blended-family.md](./4-149-romans-blended-family.md):** the opening recap of the blended family and the measuring stick.
-- **Backward, Session 1:** "trusting the story is... episode one, absolutely, literally and metaphorically," and Brent on the negative one and zero episodes. See [1-01-trust-the-story.md](./1-01-trust-the-story.md).
+- **Backward, Session 1:** "trusting the story is... episode one, absolutely, literally and metaphorically," and Brent on the negative one and zero episodes. See [1-01-trust-the-story.md](../Session%201/1-01-trust-the-story.md).
 - **Backward, Session 2:** the *shofet*: "We might remember from probably Session 2, we talked about a judge."
 - **Backward, Galatians:** "just as he did in Galatians," Paul goes to Abraham and Genesis 15. See [4-144-galatians-pauls-gospel.md](./4-144-galatians-pauls-gospel.md).
 - **Backward, Session 3:** "through the lens of Session 3, and the primacy of Christ."
@@ -120,6 +120,6 @@ Book(s): [Romans 3:21-31](https://www.biblegateway.com/passage/?search=Romans%20
 
 ## Sources
 
-- Transcript: [4-150-romans-righteousness-from-god.md](../transcripts/4-150-romans-righteousness-from-god.md)
+- Transcript: [4-150-romans-righteousness-from-god.md](../Transcripts/4-150-romans-righteousness-from-god.md)
 - Verse links (NIV): [Romans 3:21-31](https://www.biblegateway.com/passage/?search=Romans%203%3A21-31&version=NIV); [Romans 4:1-25](https://www.biblegateway.com/passage/?search=Romans%204%3A1-25&version=NIV); [Romans 5:1-5](https://www.biblegateway.com/passage/?search=Romans%205%3A1-5&version=NIV); [Romans 6:23](https://www.biblegateway.com/passage/?search=Romans%206%3A23&version=NIV); [Genesis 15:6](https://www.biblegateway.com/passage/?search=Genesis%2015%3A6&version=NIV); [Genesis 11-12](https://www.biblegateway.com/passage/?search=Genesis%2011-12&version=NIV)
 - No web sources used.

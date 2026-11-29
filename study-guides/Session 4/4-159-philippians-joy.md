@@ -1,6 +1,6 @@
 # Philippians - Joy
 
-BEMA 159 · Session 4 · Source transcript: [4-159-philippians-joy.md](../transcripts/4-159-philippians-joy.md)
+BEMA 159 · Session 4 · Source transcript: [4-159-philippians-joy.md](../Transcripts/4-159-philippians-joy.md)
 
 Passages: [Philippians 1:3-11](https://www.biblegateway.com/passage/?search=Philippians%201%3A3-11&version=NIV); [1:18-20](https://www.biblegateway.com/passage/?search=Philippians%201%3A18-20&version=NIV); [1:27-28](https://www.biblegateway.com/passage/?search=Philippians%201%3A27-28&version=NIV); [4:8](https://www.biblegateway.com/passage/?search=Philippians%204%3A8&version=NIV); [4:10-20](https://www.biblegateway.com/passage/?search=Philippians%204%3A10-20&version=NIV)
 
@@ -37,7 +37,7 @@ Coverage: 16 segments, all represented below.
 
 ## East/West Lens
 
-- **Faith: intellectual vs. relational (explicit).** Marty on discipleship: "in the Greek world, it's more about philosophy. It's a little bit more about the data... In the rabbinic world, it's a little bit more about the doing, the behavior." He points to the [episode 0](./1-00-introductory-lesson.md) slideshow: "you'll see those differences."
+- **Faith: intellectual vs. relational (explicit).** Marty on discipleship: "in the Greek world, it's more about philosophy. It's a little bit more about the data... In the rabbinic world, it's a little bit more about the doing, the behavior." He points to the [episode 0](../Session%201/1-00-introductory-lesson.md) slideshow: "you'll see those differences."
 - **Community vs. individual (explicit).** Marty: "I would do my part and belong to a body of believers who stands on their shoulders well," and the Hebrews line that the faithful are perfected "only together with us." The story belongs to a community across time, not a private believer.
 
 ## Recurring Through-lines
@@ -45,9 +45,9 @@ Coverage: 16 segments, all represented below.
 Registry read for context only (targeted greps). Each motif is tagged and linked to where it is written up.
 
 - **Disciple-making: *mathetes* vs. *talmid* (explicit).** Marty: "heavy discipleship talk like you pointed out, heavy rabbinic talk, 'Imitate me as I imitate Christ.'" *Advances:* [4-141-mathetes-or-talmidim.md](./4-141-mathetes-or-talmidim.md) showed Paul making disciples, and here Paul invites a church to copy a life ("Whatever you have learned or received or heard from me or seen in me, put it into practice"), with the Greek-versus-rabbinic comparison made explicit.
-- **Orthopraxy over orthodoxy (explicit).** Marty: the rabbinic world is "a little bit more about the doing, the behavior," the Greek about "the data." *Advances:* the Gospels' fruit test (see [3-99-fruit-of-fools.md](./3-99-fruit-of-fools.md)) becomes Paul's "put it into practice."
-- **The mission handed down generation to generation (explicit).** Marty on Heb 11:40: "Their life of faithfulness was all done so that only together with us... will their work... be made perfect." *Advances:* the baton from Abraham ([1-12-a-mission-realized.md](./1-12-a-mission-realized.md)) is now explicitly ours to carry; Marty wants to "stand on their shoulders well."
-- **Partnership (implied).** Brent reads "your partnership in the gospel from the first day until now" and "all of you share in God's grace with me." *Advances:* God's search for partners (anchor [1-01-trust-the-story.md](./1-01-trust-the-story.md)) is shown as an actual church partnering with Paul, financially and in prayer.
+- **Orthopraxy over orthodoxy (explicit).** Marty: the rabbinic world is "a little bit more about the doing, the behavior," the Greek about "the data." *Advances:* the Gospels' fruit test (see [3-99-fruit-of-fools.md](../Session%203/3-99-fruit-of-fools.md)) becomes Paul's "put it into practice."
+- **The mission handed down generation to generation (explicit).** Marty on Heb 11:40: "Their life of faithfulness was all done so that only together with us... will their work... be made perfect." *Advances:* the baton from Abraham ([1-12-a-mission-realized.md](../Session%201/1-12-a-mission-realized.md)) is now explicitly ours to carry; Marty wants to "stand on their shoulders well."
+- **Partnership (implied).** Brent reads "your partnership in the gospel from the first day until now" and "all of you share in God's grace with me." *Advances:* God's search for partners (anchor [1-01-trust-the-story.md](../Session%201/1-01-trust-the-story.md)) is shown as an actual church partnering with Paul, financially and in prayer.
 - **A kingdom of priests / be the message (implied).** Marty: without love for each other "they're going to have very little to say to the world around them." *Advances:* the Sinai calling to show the world what God is like is stated here as the church's credibility.
 
 ## Narrative Tensions
@@ -100,14 +100,14 @@ Registry read for context only (targeted greps). Each motif is tagged and linked
 - **Timothy.** Co-sender; Marty wonders when he was placed as pastor in Ephesus.
 - **Epaphroditus.** Carried the Philippians' gift (Phil 4:18, read by Brent).
 - **Socrates, Plato, Aristotle.** The Greek analogue to rabbinic discipleship; Marty admits he mixes them up.
-- **BEMA [episode 0](./1-00-introductory-lesson.md) slideshow.** Marty: "all the way back to our slideshow in [episode 0](./1-00-introductory-lesson.md) of BEMA... you'll see those differences." See [1-00-introductory-lesson.md](./1-00-introductory-lesson.md).
+- **BEMA [episode 0](../Session%201/1-00-introductory-lesson.md) slideshow.** Marty: "all the way back to our slideshow in [episode 0](../Session%201/1-00-introductory-lesson.md) of BEMA... you'll see those differences." See [1-00-introductory-lesson.md](../Session%201/1-00-introductory-lesson.md).
 
 ## Callbacks & Foreshadowing
 
 - **Backward, Session 3 on the nature of Jesus.** Brent: "We've talked about this passage several times in the podcast before." Marty: "Quite a handful of times in Session 3 we wrestled with" Jesus's humanity.
 - **Backward, Ephesians.** Marty: "a similar call to the one given to the Ephesians of last podcast" (see [4-158 transcript](./4-158-ephesians-family-membership.md)).
 - **Backward, Corinth.** Marty: "we got to hear the other side of the coin... about Paul really accusing Corinth of not supporting his work" (see [4-156-1-corinthians-broken-body.md](./4-156-1-corinthians-broken-body.md) and [4-157 transcript](./4-157-2-corinthians-apostleship.md)).
-- **Backward, [episode 0](./1-00-introductory-lesson.md).** The East/West slideshow.
+- **Backward, [episode 0](../Session%201/1-00-introductory-lesson.md).** The East/West slideshow.
 - **Forward, Hebrews.** Marty: "One of the verses that we'll end up hearing out of the book of Hebrews."
 
 ## Discussion Questions
@@ -123,7 +123,7 @@ Registry read for context only (targeted greps). Each motif is tagged and linked
 
 ## Sources
 
-- Transcript: [4-159-philippians-joy.md](../transcripts/4-159-philippians-joy.md)
+- Transcript: [4-159-philippians-joy.md](../Transcripts/4-159-philippians-joy.md)
 - Verse links: Philippians 1:3-11; 1:18-20; 1:27; 1:27-28; 2; 4:8-9; 4:10-20; 4:13; 4:15-16; Hebrews 11:40; Acts 16 (inferred); 1 Corinthians 9 (inferred), all via BibleGateway, NIV (links inline above).
-- Registry: [through-lines.md](./through-lines.md) used as context only.
+- Registry: [through-lines.md](../Through%20Lines.md) used as context only.
 - No web sources used.

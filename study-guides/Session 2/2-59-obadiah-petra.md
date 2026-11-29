@@ -215,7 +215,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-59-obadiah-petra.md](../transcripts/2-59-obadiah-petra.md)
+- Transcript: [2-59-obadiah-petra.md](../Transcripts/2-59-obadiah-petra.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-59-obadiah-petra.md` — BEMA Podcast Episode 59, "Obadiah — Petra," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Obadiah 1](https://www.biblegateway.com/passage/?search=Obadiah+1&version=NIV) (the whole book, read in the episode from NET and NIV); [Genesis 25-33](https://www.biblegateway.com/passage/?search=Genesis+25-33&version=NIV), [Habakkuk](https://www.biblegateway.com/passage/?search=Habakkuk&version=NIV), [Amos](https://www.biblegateway.com/passage/?search=Amos&version=NIV), [Matthew 5](https://www.biblegateway.com/passage/?search=Matthew+5&version=NIV), [Luke 6](https://www.biblegateway.com/passage/?search=Luke+6&version=NIV) (NIV links).
 - **Cited within the episode:** the Edom → Idumean → Nabataean → Petra history; *Indiana Jones: The Last Crusade* (the Petra facade); Herod the Great (Session 3 preview); the series' running catalog of prophetic images; Disney films (Aladdin, Beauty and the Beast, Lion King) and SimCity as illustrative asides.

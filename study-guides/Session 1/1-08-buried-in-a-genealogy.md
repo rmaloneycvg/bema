@@ -1,7 +1,7 @@
 # Buried in a Genealogy
 
 BEMA 8 · Session 1
-Source transcript: [1-8-buried-in-a-genealogy.md](../transcripts/1-8-buried-in-a-genealogy.md)
+Source transcript: [1-8-buried-in-a-genealogy.md](../Transcripts/1-8-buried-in-a-genealogy.md)
 Book: Genesis (center texts Genesis 11:27–32; Genesis 20:12)
 Guest: Elle Grover Fricks (BEMA teaching team; Hebrew / ancient Near East)
 
@@ -122,7 +122,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-8-buried-in-a-genealogy.md](../transcripts/1-8-buried-in-a-genealogy.md)
+- Transcript: [1-8-buried-in-a-genealogy.md](../Transcripts/1-8-buried-in-a-genealogy.md)
 - [Genesis 11:27-32 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2011%3A27-32&version=NIV)
 - [Genesis 20:12 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2020%3A12&version=NIV)
 - Referenced resources named in the episode (not web-fetched): Sandra Richter, *Epic of Eden*; Ibn Ezra; Talmud / rabbinic Midrash; Jewish Women's Archive; Rabbi David Fohrman; Code of Hammurabi; 2 Timothy 3:16.

@@ -1,7 +1,7 @@
 # Silent Years - Sadducees
 
 BEMA 76 · Session 3
-Source transcript: [3-76-silent-years-sadducees.md](../transcripts/3-76-silent-years-sadducees.md)
+Source transcript: [3-76-silent-years-sadducees.md](../Transcripts/3-76-silent-years-sadducees.md)
 Book: Historical context (the Silent Years / the Sadducees); center text Galatians 4:4
 Hosts: Marty Solomon, Brent Billings
 
@@ -133,7 +133,7 @@ Registry read immediately before analysis; entries added below were applied to `
 
 ## Sources
 
-- Transcript: [3-76-silent-years-sadducees.md](../transcripts/3-76-silent-years-sadducees.md)
+- Transcript: [3-76-silent-years-sadducees.md](../Transcripts/3-76-silent-years-sadducees.md)
 - [Galatians 4:4 (NIV)](https://www.biblegateway.com/passage/?search=Galatians%204%3A4&version=NIV)
 - [Luke 1:5-6 (NIV)](https://www.biblegateway.com/passage/?search=Luke%201%3A5-6&version=NIV): inferred link for the "righteous priest" statement
 - Related transcripts: [3-75-silent-years-welcome-to-hellenism](./3-75-silent-years-welcome-to-hellenism.md), [3-77-silent-years-herodians](./3-77-silent-years-herodians.md)

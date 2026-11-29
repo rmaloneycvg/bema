@@ -1,7 +1,7 @@
 # Matthew - Mumzer
 
 BEMA 84 · Session 3
-Source transcript: [3-84-matthew-mumzer.md](../transcripts/3-84-matthew-mumzer.md)
+Source transcript: [3-84-matthew-mumzer.md](../Transcripts/3-84-matthew-mumzer.md)
 Book: Matthew · Header passage: [Matthew 1:1-17](https://www.biblegateway.com/passage/?search=Matthew%201%3A1-17&version=NIV) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner. Session 2 showed the partner's unfaithfulness and God's refusal to quit. Session 3 sets the Silent Years context (Hellenism, the five responses) and now turns to the Gospels, where the king embodies the story. This episode opens the first Gospel voice, Matthew. Marty argues Matthew's agenda is the *mumzer* (the outsider or outcast), and that the genealogy shows it. Matthew deliberately lists the scandalous women and outsiders of the Torah stories we have already read, and says "those dark stories are a part of God's story." What God wants has not changed. The Kingdom of Session 1 (a kingdom of priests, open to the nations) arrives with a new King, and the insiders who assumed they had it are warned they may miss it. Nothing here reaches past Matthew's opening. The later Gospels and the church are not yet in view.
@@ -114,13 +114,13 @@ Checked against the current registry (`through-lines.md`).
 - **"Ray,"** Marty's teacher, source of the Hebrew-original view. Marty: "I picked that up from my teacher, Ray."
 - **Marty's college Matthew notebook.** Marty: "I have a big notebook that we created about Matthew."
 - **Online theories on 14-14-14.** Marty: "You can spend some time on Google."
-- **Earlier BEMA episode on Ruth.** Marty: "Go back and listen to that podcast." (The guide for that is [2-37-a-love-story.md](./2-37-a-love-story.md); the hosts do not name it in this episode.)
+- **Earlier BEMA episode on Ruth.** Marty: "Go back and listen to that podcast." (The guide for that is [2-37-a-love-story.md](../Session%202/2-37-a-love-story.md); the hosts do not name it in this episode.)
 
 ## Callbacks & Foreshadowing
 
-- **Backward: Session 1, Abraham's genealogy.** Marty: "Let's go back to Session 1." Sarai, Iscah, Milcah. See [1-08-buried-in-a-genealogy.md](./1-08-buried-in-a-genealogy.md).
+- **Backward: Session 1, Abraham's genealogy.** Marty: "Let's go back to Session 1." Sarai, Iscah, Milcah. See [1-08-buried-in-a-genealogy.md](../Session%201/1-08-buried-in-a-genealogy.md).
 - **Backward: the Judah and Tamar story.** Marty: "we've got that lesson in Session 1." Registry motif: *Inheriting the parents' story*.
-- **Backward: the Ruth episode.** "We did a whole thing on the beautiful story of Ruth." See [2-37-a-love-story.md](./2-37-a-love-story.md).
+- **Backward: the Ruth episode.** "We did a whole thing on the beautiful story of Ruth." See [2-37-a-love-story.md](../Session%202/2-37-a-love-story.md).
 - **Backward: last episode on Matthew's audience.** Brent: "Last episode, we discussed the idea of Matthew having a particular agenda and a particular audience." (The hosts' reference is to the prior episode; I have not confirmed which.)
 - **Backward: Noah's genealogy.** Brent: "that would have been Noah."
 - **Backward: the five responses to Hellenism.** Brent's recap at the start.
@@ -150,7 +150,7 @@ Checked against the current registry (`through-lines.md`).
 
 ## Sources
 
-- Transcript: [3-84-matthew-mumzer.md](../transcripts/3-84-matthew-mumzer.md)
+- Transcript: [3-84-matthew-mumzer.md](../Transcripts/3-84-matthew-mumzer.md)
 - Verse links (NIV via BibleGateway):
   - [Matthew 1:1-17](https://www.biblegateway.com/passage/?search=Matthew%201%3A1-17&version=NIV)
   - [Matthew 1:3](https://www.biblegateway.com/passage/?search=Matthew%201%3A3&version=NIV)

@@ -1,7 +1,7 @@
 # The Fire of Elijah
 
 BEMA 42 · Session 2
-Source transcript: [2-42-the-fire-of-elijah.md](../transcripts/2-42-the-fire-of-elijah.md)
+Source transcript: [2-42-the-fire-of-elijah.md](../Transcripts/2-42-the-fire-of-elijah.md)
 Book: 1 Kings 17:1-9; Deuteronomy 11:16-18; 1 Kings 18:1-2; 1 Kings 18:16-46; 1 Kings 19:1-18
 Host: Marty Solomon · Co-host: Brent Billings · Guest: Reed Dent
 
@@ -158,7 +158,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-42-the-fire-of-elijah.md](../transcripts/2-42-the-fire-of-elijah.md)
+- Transcript: [2-42-the-fire-of-elijah.md](../Transcripts/2-42-the-fire-of-elijah.md)
 - [1 Kings 17:1-9 (Elijah, the drought, ravens, and the widow, NIV)](https://www.biblegateway.com/passage/?search=1%20Kings%2017%3A1-9&version=NIV)
 - [1 Kings 17:1-8 (did God tell Elijah to declare the drought?, NIV)](https://www.biblegateway.com/passage/?search=1%20Kings%2017%3A1-8&version=NIV)
 - [1 Kings 17:4-9 (fed by ravens and the widow, NIV)](https://www.biblegateway.com/passage/?search=1%20Kings%2017%3A4-9&version=NIV)

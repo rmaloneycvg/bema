@@ -1,7 +1,7 @@
 # A Tale of Two Kingdoms
 
 BEMA 18 · Session 1
-Source transcript: [1-18-a-tale-of-two-kingdoms.md](../transcripts/1-18-a-tale-of-two-kingdoms.md)
+Source transcript: [1-18-a-tale-of-two-kingdoms.md](../Transcripts/1-18-a-tale-of-two-kingdoms.md)
 Book: Exodus / Genesis (context episode — Genesis 47 and Exodus 19; a walkthrough of three Ray Vander Laan "That the World May Know," Vol. 8 — *God Heard Their Cry* — video lessons)
 Co-host: Brent Billings · Host: Marty Solomon · Guest: Chris Marshall (talmid)
 
@@ -136,7 +136,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: [1-18-a-tale-of-two-kingdoms.md](../transcripts/1-18-a-tale-of-two-kingdoms.md)
+- Transcript: [1-18-a-tale-of-two-kingdoms.md](../Transcripts/1-18-a-tale-of-two-kingdoms.md)
 - [Genesis 47:5-6 (Israel settled in Goshen, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2047%3A5-6&version=NIV)
 - [Exodus 19:5-6 (a kingdom of priests, NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV)
 - [Genesis 1 (order spoken out of chaos, NIV)](https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV)

@@ -1,6 +1,6 @@
 # Calling of a Prophet
 
-BEMA 142 · Session 4 · Source: [4-142-calling-of-a-prophet.md](../transcripts/4-142-calling-of-a-prophet.md)
+BEMA 142 · Session 4 · Source: [4-142-calling-of-a-prophet.md](../Transcripts/4-142-calling-of-a-prophet.md)
 
 Book(s): Acts 9:3-9; Acts 26:12-18; Galatians 1:15-16; Ezekiel 1:25-2:8; Jeremiah 1:5-8; Isaiah 49:5-6. Speakers: Marty Solomon, Brent Billings.
 
@@ -114,13 +114,13 @@ Book(s): Acts 9:3-9; Acts 26:12-18; Galatians 1:15-16; Ezekiel 1:25-2:8; Jeremia
 - **Gamaliel**, Paul's teacher, "one of the greatest teachers in all Judaism," cited to argue the changes are intentional.
 - **Luke**, named by Marty as the author of Acts (with a hedge: "whatever you want to do with that").
 - The BEMA **Turkey trip**, to study how the apostles use Scripture in context in person.
-- Marty's own "Session 2" remark that Jonah "was the only prophet who acted like this": see [2-52-jonah-potential.md](./2-52-jonah-potential.md).
+- Marty's own "Session 2" remark that Jonah "was the only prophet who acted like this": see [2-52-jonah-potential.md](../Session%202/2-52-jonah-potential.md).
 
 ## Callbacks & Foreshadowing
 
 - Backward: [episode 138](./4-138-unclean-sheets.md) ("Unclean Sheets"), where the question was parked: [4-138-unclean-sheets](./4-138-unclean-sheets.md).
-- Backward: Session 2 on Jonah as the one disobedient prophet: [2-52-jonah-potential.md](./2-52-jonah-potential.md).
-- Backward: Session 3's Jewish hermeneutics ("we now know that we're looking for that remez"): [3-110-jewish-hermeneutics.md](./3-110-jewish-hermeneutics.md).
+- Backward: Session 2 on Jonah as the one disobedient prophet: [2-52-jonah-potential.md](../Session%202/2-52-jonah-potential.md).
+- Backward: Session 3's Jewish hermeneutics ("we now know that we're looking for that remez"): [3-110-jewish-hermeneutics.md](../Session%203/3-110-jewish-hermeneutics.md).
 - Forward: "that is what we're going to see all the apostles do throughout Session 4. By the time we close up Session 4 in the book of Revelation, you're going to now see this happen with apostle after apostle."
 - Forward: Session 4's wider project of "pulling apart this whole Judaism and Jesus thing."
 
@@ -150,6 +150,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [4-142-calling-of-a-prophet.md](../transcripts/4-142-calling-of-a-prophet.md)
+- Transcript: [4-142-calling-of-a-prophet.md](../Transcripts/4-142-calling-of-a-prophet.md)
 - Verse links: [Acts 9:3-9](https://www.biblegateway.com/passage/?search=Acts%209%3A3-9&version=NIV), [Acts 9:6](https://www.biblegateway.com/passage/?search=Acts%209%3A6&version=NIV), [Acts 9:18](https://www.biblegateway.com/passage/?search=Acts%209%3A18&version=NIV), [Acts 26](https://www.biblegateway.com/passage/?search=Acts%2026&version=NIV), [Acts 26:12-18](https://www.biblegateway.com/passage/?search=Acts%2026%3A12-18&version=NIV), [Acts 26:14](https://www.biblegateway.com/passage/?search=Acts%2026%3A14&version=NIV), [Galatians 1:15-16](https://www.biblegateway.com/passage/?search=Galatians%201%3A15-16&version=NIV), [Ezekiel 1:25-2:8](https://www.biblegateway.com/passage/?search=Ezekiel%201%3A25-2%3A8&version=NIV), [Jeremiah 1:5-8](https://www.biblegateway.com/passage/?search=Jeremiah%201%3A5-8&version=NIV), [Isaiah 49:5-6](https://www.biblegateway.com/passage/?search=Isaiah%2049%3A5-6&version=NIV), [Jonah](https://www.biblegateway.com/passage/?search=Jonah&version=NIV)
 - No web sources used.

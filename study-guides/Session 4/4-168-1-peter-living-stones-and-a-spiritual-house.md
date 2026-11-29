@@ -1,6 +1,6 @@
 # 1 Peter - Living Stones and a Spiritual House
 
-BEMA 168 · Session 4 · Source transcript: [4-168-1-peter-living-stones-and-a-spiritual-house.md](../transcripts/4-168-1-peter-living-stones-and-a-spiritual-house.md)
+BEMA 168 · Session 4 · Source transcript: [4-168-1-peter-living-stones-and-a-spiritual-house.md](../Transcripts/4-168-1-peter-living-stones-and-a-spiritual-house.md)
 
 Passages: [1 Peter 1:1-2](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A1-2&version=NIV); [1 Peter 3:8-16](https://www.biblegateway.com/passage/?search=1%20Peter%203%3A8-16&version=NIV); [1 Peter 4:12-19](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A12-19&version=NIV)
 
@@ -117,7 +117,7 @@ Registry read for context only (targeted greps). Each motif links to where it is
 
 ## Sources
 
-- Transcript: [4-168-1-peter-living-stones-and-a-spiritual-house.md](../transcripts/4-168-1-peter-living-stones-and-a-spiritual-house.md)
+- Transcript: [4-168-1-peter-living-stones-and-a-spiritual-house.md](../Transcripts/4-168-1-peter-living-stones-and-a-spiritual-house.md)
 - Verse links: [1 Peter 1:1-2](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A1-2&version=NIV), [1 Peter 2:5](https://www.biblegateway.com/passage/?search=1%20Peter%202%3A5&version=NIV), [1 Peter 3:8-16](https://www.biblegateway.com/passage/?search=1%20Peter%203%3A8-16&version=NIV), [1 Peter 4:12-19](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A12-19&version=NIV), [1 Peter 1:1](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A1&version=NIV), [John 21](https://www.biblegateway.com/passage/?search=John%2021&version=NIV)
-- Through-lines registry: [through-lines.md](./through-lines.md)
+- Through-lines registry: [through-lines.md](../Through%20Lines.md)
 - No web sources used.

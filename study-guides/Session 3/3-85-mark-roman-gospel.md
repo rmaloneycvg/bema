@@ -1,7 +1,7 @@
 # Mark: Roman Gospel
 
 BEMA 85 · Session 3
-Source transcript: [3-85-mark-roman-gospel.md](../transcripts/3-85-mark-roman-gospel.md)
+Source transcript: [3-85-mark-roman-gospel.md](../Transcripts/3-85-mark-roman-gospel.md)
 Book: Mark (Mark 15:16-33; Mark 16:8) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner; Session 2 showed the partner's unfaithfulness and God's refusal to quit. Session 3 reads the world just before the Gospels: Hellenism pressing on God's people, and five Jewish responses to it. Now the Gospel writers announce the *euangelion*, "a new king and a new kingdom." Matthew (last episode) spoke to Jews about the ones their religious system pushed to the margins. Mark takes the same story to Rome, the empire itself. His claim is the arc's old claim: God's priorities have not changed, and the Kingdom of Shalom does not arrive the way Empire does. It wins where Empire sees only defeat.
@@ -50,7 +50,7 @@ Only the categories the episode engages.
 
 Registry read immediately before analysis. Each motif below genuinely appears; none forced.
 
-- **Empire vs. Shalom (fear vs. trust) (explicit).** Brent: *"Empire and Shalom."* Marty: *"Rome, without a doubt, believes in what? ... Empire,"* and the earlier vocabulary of voice/stick, trust/mistrust, force/fear. **Advance:** the Tale of Two Kingdoms from [1-18](./1-18-a-tale-of-two-kingdoms.md) is now the engine of Mark's Gospel. Empire is no longer Pharaoh or Hellenism but Rome itself, and the crucifixion is shown as Shalom's coronation.
+- **Empire vs. Shalom (fear vs. trust) (explicit).** Brent: *"Empire and Shalom."* Marty: *"Rome, without a doubt, believes in what? ... Empire,"* and the earlier vocabulary of voice/stick, trust/mistrust, force/fear. **Advance:** the Tale of Two Kingdoms from [1-18](../Session%201/1-18-a-tale-of-two-kingdoms.md) is now the engine of Mark's Gospel. Empire is no longer Pharaoh or Hellenism but Rome itself, and the crucifixion is shown as Shalom's coronation.
 - **Hellenism / man as the measure of all things (explicit).** Brent: *"Previously the gods had been at the center of everything and now man is at the center of everything."* **Advance:** Mark satisfies the four pillars (education, healthcare, entertainment, competition) and then overturns the center-of-me kingdom at the cross.
 - **Five responses to Hellenism (Sadducees, Herodians, Essenes, Zealots, Pharisees) (explicit).** Marty's review runs all five in order. **Advance:** the Silent Years frame is closed out and handed to the Gospels. Matthew and Mark are written into a world those groups shaped.
 - **Midrash / the problems are on purpose (reading method) (explicit).** Marty: *"We talk about the midrash being the long walk around the block when the answer is just right next door."* **Advance:** here the method is applied *across* Gospels. The differing wine and vinegar details are puzzles with an agenda behind them, not contradictions to repair.
@@ -147,7 +147,7 @@ flowchart TD
 
 - **Backward: Session 3 review.** Hellenism, Herodians, Sadducees, Essenes, Zealots, Pharisees ([3-75](./3-75-silent-years-welcome-to-hellenism.md) through [3-81](./3-81-silent-years-association.md)).
 - **Backward: Matthew's agenda (previous episode).** The *mamzer* and the outsider; the Q source "in the last podcast."
-- **Backward: Sessions 1 and 2 methods.** "Buried treasure," chiasms, parables, midrash; the Tale of Two Kingdoms from [1-18](./1-18-a-tale-of-two-kingdoms.md): *"This is always a tale of two kingdoms."*
+- **Backward: Sessions 1 and 2 methods.** "Buried treasure," chiasms, parables, midrash; the Tale of Two Kingdoms from [1-18](../Session%201/1-18-a-tale-of-two-kingdoms.md): *"This is always a tale of two kingdoms."*
 - **Backward: the four pillars of Hellenism**, from the Silent Years episodes.
 - **Forward: Luke next week.** *"We'll talk a little more about that in the next episode with the Gospel of Luke."*
 - **Forward: Matthew as base text.** *"We're going to walk through Matthew to use as our base text,"* with tools for reading Mark, Luke, and John.
@@ -174,7 +174,7 @@ flowchart TD
 
 ## Sources
 
-- Transcript: [3-85-mark-roman-gospel.md](../transcripts/3-85-mark-roman-gospel.md)
+- Transcript: [3-85-mark-roman-gospel.md](../Transcripts/3-85-mark-roman-gospel.md)
 - Registry: `through-lines.md`
 - Verse links (NIV): [Mark 15:16-33](https://www.biblegateway.com/passage/?search=Mark%2015%3A16-33&version=NIV) · [Mark 15:16](https://www.biblegateway.com/passage/?search=Mark%2015%3A16&version=NIV) · [Mark 15:21](https://www.biblegateway.com/passage/?search=Mark%2015%3A21&version=NIV) · [Mark 15:22](https://www.biblegateway.com/passage/?search=Mark%2015%3A22&version=NIV) · [Mark 15:23](https://www.biblegateway.com/passage/?search=Mark%2015%3A23&version=NIV) · [Mark 15:39](https://www.biblegateway.com/passage/?search=Mark%2015%3A39&version=NIV) · [Mark 16:8](https://www.biblegateway.com/passage/?search=Mark%2016%3A8&version=NIV) · [Mark 16:9-20](https://www.biblegateway.com/passage/?search=Mark%2016%3A9-20&version=NIV) · [Romans 16](https://www.biblegateway.com/passage/?search=Romans%2016&version=NIV) · [Romans 16:13](https://www.biblegateway.com/passage/?search=Romans%2016%3A13&version=NIV) · [John 19:29](https://www.biblegateway.com/passage/?search=John%2019%3A29&version=NIV)
 - No web sources used.

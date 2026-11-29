@@ -1,11 +1,11 @@
 # Introductory Lesson
 
 BEMA 0 · Session 1
-Source transcript: [1-0-introductory-lesson.md](../transcripts/1-0-introductory-lesson.md)
+Source transcript: [1-0-introductory-lesson.md](../Transcripts/1-0-introductory-lesson.md)
 
 > This is the anchor episode for the entire BEMA interpretive approach. It is a **context episode** (no single book of the Bible), so instead of narrative tensions in a text, the whole episode lays out the **East/West interpretive lens** that every later guide tags against. Treat this guide as the reference key for the lens. Session 1's overarching arc is **partnership** — recovering the Bible's own (Eastern/Hebraic) terms so we can hear what God has always been inviting humanity into.
 
-## Key Lessons
+## Key Lessons l
 
 - **The Bible was written *for* us but not *to* us — read it on its own (Eastern/Hebraic) terms.** Marty: *"The Bible wasn't written to us as modern readers. The Bible was written to an ancient audience and that ancient audience had an ancient context."* When we drag Western questions and assumptions onto the text, Marty says, *"we just tend to get even more lost."* The goal is to *"learn how to think Hebrew"* — not to become Hebrew, but to hear the inspired conversation on its own ground.
 - **The goal is to add the right hand, not amputate the left.** The piano illustration: played "Old McDonald" with only the left hand (Western base chords), *"I don't think... you would even have recognized that as 'Old McDonald Had a Farm.'"* Both hands together give *"this beautiful, robust, full expression of what the scripture is trying to do."* We are not rejecting our Western identity — Marty: *"It's not a sin to be Western or to make Western assumptions or to think in a Western way."* God loves *"unity, not uniformity."*
@@ -91,6 +91,6 @@ A context episode with no single text, so there are no in-text "doesn't-make-sen
 
 ## Sources
 
-- Transcript: [1-0-introductory-lesson.md](../transcripts/1-0-introductory-lesson.md)
+- Transcript: [1-0-introductory-lesson.md](../Transcripts/1-0-introductory-lesson.md)
 - "Written for us, not to us"; the Super Bowl analogy; the NT-language whole-canon claim; the rabbi/student and "dancing" stories (via Ray Vander Laan): general references in the episode, not pinned to a specific passage.
 - Genesis (opening quoted by Brent, "In the beginning, God created"): https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV

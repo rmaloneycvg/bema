@@ -1,7 +1,7 @@
 # Silent Years - Synagogue
 
 BEMA 74 · Session 3
-Source transcript: [3-74-silent-years-synagogue.md](../transcripts/3-74-silent-years-synagogue.md)
+Source transcript: [3-74-silent-years-synagogue.md](../Transcripts/3-74-silent-years-synagogue.md)
 Speakers: Marty Solomon · Brent Billings · Jim Feicht (guest)
 Book: none; historical context (the Silent Years / Second Temple Judaism). Only text quoted: Psalm 119:105.
 
@@ -142,7 +142,7 @@ None clearly present; omitted. (The seven elements are a list, not a mirrored st
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** "We got done with session two recently... a Judaism that was struggling to really understand the plot of God's narrative." Links to [God's refusal to quit](./through-lines.md#gods-refusal-to-quit-the-unfaithful-partner-the-session-2-arc).
+- **Backward:** "We got done with session two recently... a Judaism that was struggling to really understand the plot of God's narrative." Links to [God's refusal to quit](../Through%20Lines.md#gods-refusal-to-quit-the-unfaithful-partner-the-session-2-arc).
 - **Forward:** "We'll talk more about mikvah in future lessons... an Essene Mikvah and a Pharisee Mikvah."
 - **Forward:** Gamla as "a zealot compound... we'll talk about it later."
 - **Forward:** "We'll talk about Capernaum."
@@ -172,7 +172,7 @@ None clearly present; omitted. (The seven elements are a list, not a mirrored st
 
 ## Sources
 
-- Transcript: [3-74-silent-years-synagogue.md](../transcripts/3-74-silent-years-synagogue.md)
+- Transcript: [3-74-silent-years-synagogue.md](../Transcripts/3-74-silent-years-synagogue.md)
 - Verse links (NIV): [Psalm 119:105](https://www.biblegateway.com/passage/?search=Psalm%20119%3A105&version=NIV) · [2 Kings 22](https://www.biblegateway.com/passage/?search=2%20Kings%2022&version=NIV) · [Leviticus 25](https://www.biblegateway.com/passage/?search=Leviticus%2025&version=NIV) · [Luke 4:16-30](https://www.biblegateway.com/passage/?search=Luke%204%3A16-30&version=NIV) · [Matthew 23:6](https://www.biblegateway.com/passage/?search=Matthew%2023%3A6&version=NIV) · [Matthew 4:18-22](https://www.biblegateway.com/passage/?search=Matthew%204%3A18-22&version=NIV) · [Matthew 4:21](https://www.biblegateway.com/passage/?search=Matthew%204%3A21&version=NIV)
-- Registry: [through-lines.md](./through-lines.md)
+- Registry: [through-lines.md](../Through%20Lines.md)
 - No web sources used.

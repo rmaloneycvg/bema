@@ -1,7 +1,7 @@
 # Remember Where You Came From
 
 BEMA 31 · Session 1
-Source transcript: [1-31-remember-where-you-came-from.md](../transcripts/1-31-remember-where-you-came-from.md)
+Source transcript: [1-31-remember-where-you-came-from.md](../Transcripts/1-31-remember-where-you-came-from.md)
 Book: Deuteronomy — the closing teaching of Moses; "a second giving of the law," read as a call to remember Israel's story.
 Host: Marty Solomon · Co-host: Brent Billings · Guest: Reed Dent
 Core image leaned on throughout: Deuteronomy as *remembering* — the twinned Hebrew drumbeat **zakar** ("remember," ×14) and **shakach** ("do not forget," ×9) — "Remember that you were slaves in Egypt... that is why I command you to do this." Remembering who you *were* makes you see the foreigner, the orphan, and the widow who *are*.
@@ -156,7 +156,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-31-remember-where-you-came-from.md](../transcripts/1-31-remember-where-you-came-from.md)
+- Transcript: [1-31-remember-where-you-came-from.md](../Transcripts/1-31-remember-where-you-came-from.md)
 - [Deuteronomy 34:10-12 (Moses's epitaph — "face to face", NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%2034%3A10-12&version=NIV)
 - [Deuteronomy 5:15 (remember you were slaves → Sabbath, NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%205%3A15&version=NIV)
 - [Deuteronomy 8:2-3 (remember the wilderness way, NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%208%3A2-3&version=NIV)

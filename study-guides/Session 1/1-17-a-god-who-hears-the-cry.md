@@ -1,7 +1,7 @@
 # A God Who Hears the Cry
 
 BEMA 17 · Session 1
-Source transcript: [1-17-a-god-who-hears-the-cry.md](../transcripts/1-17-a-god-who-hears-the-cry.md)
+Source transcript: [1-17-a-god-who-hears-the-cry.md](../Transcripts/1-17-a-god-who-hears-the-cry.md)
 Book: Exodus (Exodus 4:21–26; 6:1–12; with references to Exodus 2, 3, 5; and Genesis 18–19)
 Hosts: Marty Solomon (host) · Brent Billings (co-host)
 
@@ -144,7 +144,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-17-a-god-who-hears-the-cry.md](../transcripts/1-17-a-god-who-hears-the-cry.md)
+- Transcript: [1-17-a-god-who-hears-the-cry.md](../Transcripts/1-17-a-god-who-hears-the-cry.md)
 - [Exodus 4:10 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%204%3A10&version=NIV)
 - [Exodus 4:21-26 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%204%3A21-26&version=NIV)
 - [Exodus 6:1-12 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%206%3A1-12&version=NIV)

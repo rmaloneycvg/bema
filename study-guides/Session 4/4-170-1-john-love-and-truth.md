@@ -1,6 +1,6 @@
 # 1 John - Love and Truth
 
-BEMA 170 · Session 4 · Source transcript: [4-170-1-john-love-and-truth.md](../transcripts/4-170-1-john-love-and-truth.md)
+BEMA 170 · Session 4 · Source transcript: [4-170-1-john-love-and-truth.md](../Transcripts/4-170-1-john-love-and-truth.md)
 
 Passages: [1 John 1:5-7](https://www.biblegateway.com/passage/?search=1%20John%201%3A5-7&version=NIV); [1 John 2:3-6](https://www.biblegateway.com/passage/?search=1%20John%202%3A3-6&version=NIV); [1 John 2:9-11](https://www.biblegateway.com/passage/?search=1%20John%202%3A9-11&version=NIV); [1 John 4:7-12](https://www.biblegateway.com/passage/?search=1%20John%204%3A7-12&version=NIV); [1 John 4:16-21](https://www.biblegateway.com/passage/?search=1%20John%204%3A16-21&version=NIV)
 
@@ -47,12 +47,12 @@ Coverage: 18 segments, all represented below.
 
 ## Recurring Through-lines
 
-- **Orthopraxy over orthodoxy, "by their fruit" (explicit).** Marty names the pair: "It doesn't matter if you believe in orthodoxy, if your orthopraxy is wrong," and says "that's what Jesus says, that's what Paul says, and now it's what John says." *Advances the thread:* the Gospel test of the tree and its fruit and Paul's fruit and behavior are now joined by John, who gives the fruit one name: love. See [3-99-fruit-of-fools.md](./3-99-fruit-of-fools.md) and [4-160-colossians-gnostic-heresy.md](./4-160-colossians-gnostic-heresy.md).
+- **Orthopraxy over orthodoxy, "by their fruit" (explicit).** Marty names the pair: "It doesn't matter if you believe in orthodoxy, if your orthopraxy is wrong," and says "that's what Jesus says, that's what Paul says, and now it's what John says." *Advances the thread:* the Gospel test of the tree and its fruit and Paul's fruit and behavior are now joined by John, who gives the fruit one name: love. See [3-99-fruit-of-fools.md](../Session%203/3-99-fruit-of-fools.md) and [4-160-colossians-gnostic-heresy.md](./4-160-colossians-gnostic-heresy.md).
 - **Disciple-making: *mathetes* vs. *talmid* (explicit).** Brent: "The idea is for the disciple to do what the rabbi does in the way the rabbi does them and become exactly like the rabbi in every possible way." Marty: "Whoever claims to be in him must walk as Jesus walked." *Advances the thread:* the rabbi-disciple model that Paul used (see [4-141-mathetes-or-talmidim.md](./4-141-mathetes-or-talmidim.md)) is applied to the whole church, with love as the thing to imitate.
 - **Platonic / Gnostic dualism creeping into Christian thought (explicit).** Marty: "a gnostic way of thought known as Docetism... a belief that argued against the humanity of Jesus." *Advances the thread:* Colossians answered Gnosticism with Christ over "all things"; John answers it by insisting on the physical incarnation and on love expressed to bodies we can see. See [4-160-colossians-gnostic-heresy.md](./4-160-colossians-gnostic-heresy.md).
 - **A God of love / grace from the opening pages (explicit).** Brent reads: "God is love." Marty: "God showed His love... that we might live through Him." *Advances the thread:* the self-giving God of Session 1 is named in one sentence, and "We love because He first loved us" makes the love of the community a response to his.
 - **A kingdom of priests / be the message (explicit).** Marty: "If we love, then the world will know who we are. If we love, then the world will know that God sent Jesus." *Advances the thread:* the people formed to show the nations what God is like are identified by one visible mark.
-- **Five responses to Hellenism / the Essenes (explicit).** Marty: "Sons of light and sons of darkness, it's all over in Essene theology." He suggests John, "most closely tied" to Essene teaching through Jesus and John the Baptist, writes in that vocabulary. *Advances the thread:* the Essene path-of-light language gets a new test, which is love. See [3-78-silent-years-essenes.md](./3-78-silent-years-essenes.md).
+- **Five responses to Hellenism / the Essenes (explicit).** Marty: "Sons of light and sons of darkness, it's all over in Essene theology." He suggests John, "most closely tied" to Essene teaching through Jesus and John the Baptist, writes in that vocabulary. *Advances the thread:* the Essene path-of-light language gets a new test, which is love. See [3-78-silent-years-essenes.md](../Session%203/3-78-silent-years-essenes.md).
 - **Grappling / wrestling with God (explicit).** Marty: "Let me wrestle with this... Find the things about what Marty said that makes you uncomfortable, wrestle with those things." *Advances the thread:* the Peniel-shaped posture is offered to the listener as a way to read the letter.
 - **Love is what makes truth true (explicit, new motif).** Marty: "If it's not love, it is not truth, period, according to John." Anchored here. See the registry entry.
 
@@ -104,10 +104,10 @@ Coverage: 18 segments, all represented below.
 
 - **Backward: John's Gospel, Session 3.** Marty: "as we've already seen in his Gospel... way back in Session 3."
 - **Backward: Colossians.** "Same idea that we said in the Colossians." See [4-160-colossians-gnostic-heresy.md](./4-160-colossians-gnostic-heresy.md).
-- **Backward: Essenes and Jesus, Session 3.** "We previously explored the strong connections to the Essenes that Jesus may have had." See [3-78-silent-years-essenes.md](./3-78-silent-years-essenes.md).
+- **Backward: Essenes and Jesus, Session 3.** "We previously explored the strong connections to the Essenes that Jesus may have had." See [3-78-silent-years-essenes.md](../Session%203/3-78-silent-years-essenes.md).
 - **Backward: rabbis and disciples, Session 3.** Marty: "go back to Session 3 here for us. Tell us about rabbis and disciples."
-- **Backward: good fruit, Session 3.** Marty: "Didn't we do this with Jesus and his teaching about good fruit?" See [3-99-fruit-of-fools.md](./3-99-fruit-of-fools.md).
-- **Backward: Session 1, create a space.** Marty: "Session 1 reference-create some space." See [1-24-creating-a-space.md](./1-24-creating-a-space.md).
+- **Backward: good fruit, Session 3.** Marty: "Didn't we do this with Jesus and his teaching about good fruit?" See [3-99-fruit-of-fools.md](../Session%203/3-99-fruit-of-fools.md).
+- **Backward: Session 1, create a space.** Marty: "Session 1 reference-create some space." See [1-24-creating-a-space.md](../Session%201/1-24-creating-a-space.md).
 - **Forward: Patmos.** Marty: "We'll get to that maybe a little bit later."
 - **Forward: Polycarp in Session 5.** Marty: "that'll be Session 5."
 - **Forward: more John.** Marty: "We're going to do a lot of John here at the end of Session 4."
@@ -130,7 +130,7 @@ Coverage: 18 segments, all represented below.
 
 ## Sources
 
-- Transcript: [4-170-1-john-love-and-truth.md](../transcripts/4-170-1-john-love-and-truth.md)
+- Transcript: [4-170-1-john-love-and-truth.md](../Transcripts/4-170-1-john-love-and-truth.md)
 - [1 John 1:5-7](https://www.biblegateway.com/passage/?search=1%20John%201%3A5-7&version=NIV)
 - [1 John 2:3-6](https://www.biblegateway.com/passage/?search=1%20John%202%3A3-6&version=NIV)
 - [1 John 2:9-11](https://www.biblegateway.com/passage/?search=1%20John%202%3A9-11&version=NIV)

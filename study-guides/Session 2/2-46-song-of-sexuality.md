@@ -1,7 +1,7 @@
 # Song of Sexuality
 
 BEMA 46 · Session 2
-Source transcript: [2-46-song-of-sexuality.md](../transcripts/2-46-song-of-sexuality.md)
+Source transcript: [2-46-song-of-sexuality.md](../Transcripts/2-46-song-of-sexuality.md)
 Book: Song of Songs 1:1-2 (read); 1 Corinthians 7:8-9; 1 Timothy 4:1-5 (brought in from the New Testament). The transcript prints the NET; Brent reads aloud from the NIV.
 Host: Marty Solomon · Co-host: Brent Billings · (A **reboot** of the 2017 original episode — Marty revisits and "grounds" his earlier take.)
 Core move throughout: Song of Songs is wisdom literature not because *sex* is the wisdom, but because of *everything behind* sex — **intimacy** — "everything that sex can teach us, not just in those relationships, but about all relationships."
@@ -150,7 +150,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-46-song-of-sexuality.md](../transcripts/2-46-song-of-sexuality.md)
+- Transcript: [2-46-song-of-sexuality.md](../Transcripts/2-46-song-of-sexuality.md)
 - [Song of Songs 1:1-2 (the opening read, NIV)](https://www.biblegateway.com/passage/?search=Song%20of%20Songs%201%3A1-2&version=NIV)
 - [1 Corinthians 7:8-9 (singleness and marriage affirmed, NIV)](https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A8-9&version=NIV)
 - [1 Timothy 4:1-5 ("teachings of demons" — everything God created is good, NIV)](https://www.biblegateway.com/passage/?search=1%20Timothy%204%3A1-5&version=NIV)

@@ -186,7 +186,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-63-job-perspective.md](../transcripts/2-63-job-perspective.md)
+- Transcript: [2-63-job-perspective.md](../Transcripts/2-63-job-perspective.md)
 - BEMA 63 transcript: *Job — Perspective* (Session 2), hosts Marty Solomon and Brent Billings. Primary text read on-air: Job 28 (read in full by Brent). Additional passages/structure referenced: Job 1–2 (prologue and heavenly wager); Job 38 and 42 (the whirlwind and restoration without explanation); the chiastic center at Job 28.
 - Midrashic and cultural references cited by the hosts: midrash on Job (a real Job; wife as Dinah of Genesis 34; Job among Pharaoh's magicians with Jethro and Balaam; Job as a pagan); zodiac references (Pleiades, Orion); the Hellenistic-era personification of Satan.
 - Recommended resources named on-air: Rob Bell's NOOMA films *Matthew* (grief) and *Whirlwind* (Job); the Japanese scholar's algorithmic chiasm/parallelism website (show-notes link); structural parallel with Lamentations.

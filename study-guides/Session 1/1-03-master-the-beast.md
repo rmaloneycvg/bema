@@ -1,7 +1,7 @@
 # Master the Beast
 
 **BEMA 3 · Session 1** — Genesis (Cain and Abel: Genesis 4:1-12)
-Source transcript: [1-3-master-the-beast.md](../transcripts/1-3-master-the-beast.md)
+Source transcript: [1-3-master-the-beast.md](../Transcripts/1-3-master-the-beast.md)
 
 > **Session 1 arc — partnership.** Session 1 is the story of God seeking a *partnership* with humanity: a God who walks with people, keeps showing up, and keeps inviting them to image him. This episode advances that arc by insisting God's posture toward Cain is unchanged — God is still partnering with humanity outside the garden, still expecting Cain to be who he was made to be.
 
@@ -164,7 +164,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-3-master-the-beast.md](../transcripts/1-3-master-the-beast.md)
+- Transcript: [1-3-master-the-beast.md](../Transcripts/1-3-master-the-beast.md)
 - [Genesis 4:1](https://www.biblegateway.com/passage/?search=Genesis%204%3A1&version=NIV)
 - [Genesis 4:3-5](https://www.biblegateway.com/passage/?search=Genesis%204%3A3-5&version=NIV)
 - [Genesis 4:6](https://www.biblegateway.com/passage/?search=Genesis%204%3A6&version=NIV)

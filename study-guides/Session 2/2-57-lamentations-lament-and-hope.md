@@ -134,7 +134,7 @@ Marty: "22, 22 66, 22, 22... You got like an A, A, B, A, A thing going on here..
 - **Song of Songs** — the two-voice poetic parallel (beloved/groom).
 - **Ecclesiastes 3** — "a time and a season for everything," Brent's connection to lament.
 - **The imprecatory Psalms** — the Bible's other sanctioned space for honest rage.
-- **Rob Bell, *The RobCast*, [Episodes 92](./3-92-how-to-bring-order-out-of-chaos.md)-[96](./3-96-but-i-say-unto-you.md) ("learning to lament")** — Marty's strong recommendation: "a phenomenal study through the book of Lamentations. I really recommend listening to it." (Linked in the show notes.)
+- **Rob Bell, *The RobCast*, [Episodes 92](../Session%203/3-92-how-to-bring-order-out-of-chaos.md)-[96](../Session%203/3-96-but-i-say-unto-you.md) ("learning to lament")** — Marty's strong recommendation: "a phenomenal study through the book of Lamentations. I really recommend listening to it." (Linked in the show notes.)
 - **Peter Enns** — a posted discussion of the dark material in Deuteronomy 28.
 - **Blue Letter Bible** — to verify the Hebrew alphabet acrostic yourself.
 
@@ -188,7 +188,7 @@ Motifs genuinely surfaced by this episode (each with a cited anchor):
 
 ## Sources
 
-- Transcript: [2-57-lamentations-lament-and-hope.md](../transcripts/2-57-lamentations-lament-and-hope.md) — *BEMA 57 — Lamentations: Lament and Hope* (Session 2), hosts Marty Solomon and Brent Billings.
+- Transcript: [2-57-lamentations-lament-and-hope.md](../Transcripts/2-57-lamentations-lament-and-hope.md) — *BEMA 57 — Lamentations: Lament and Hope* (Session 2), hosts Marty Solomon and Brent Billings.
 - Biblical passages cited in the episode (NIV links):
   - [Lamentations 1](https://www.biblegateway.com/passage/?search=Lamentations+1&version=NIV)
   - [Lamentations 2:20-22](https://www.biblegateway.com/passage/?search=Lamentations+2%3A20-22&version=NIV)
@@ -196,4 +196,4 @@ Motifs genuinely surfaced by this episode (each with a cited anchor):
   - [Deuteronomy 28](https://www.biblegateway.com/passage/?search=Deuteronomy+28&version=NIV)
   - [Song of Songs](https://www.biblegateway.com/passage/?search=Song+of+Songs&version=NIV)
   - [Ecclesiastes 3](https://www.biblegateway.com/passage/?search=Ecclesiastes+3&version=NIV)
-- External recommendation named in the episode: Rob Bell, *The RobCast*, [Episodes 92](./3-92-how-to-bring-order-out-of-chaos.md)-[96](./3-96-but-i-say-unto-you.md) ("learning to lament").
+- External recommendation named in the episode: Rob Bell, *The RobCast*, [Episodes 92](../Session%203/3-92-how-to-bring-order-out-of-chaos.md)-[96](../Session%203/3-96-but-i-say-unto-you.md) ("learning to lament").

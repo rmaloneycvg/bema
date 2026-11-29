@@ -1,7 +1,7 @@
 # Jewish Hermeneutics
 
 BEMA 110 · Session 3
-Source transcript: [3-110-jewish-hermeneutics.md](../transcripts/3-110-jewish-hermeneutics.md)
+Source transcript: [3-110-jewish-hermeneutics.md](../Transcripts/3-110-jewish-hermeneutics.md)
 Book: Matthew (center text Matthew 13:24–30, the weeds and the wheat; with Matthew 13:11; Genesis 26:12; Isaiah 6; Matthew 16:16–17 referenced)
 Co-host: Brent Billings · Host: Marty Solomon
 
@@ -29,7 +29,7 @@ Co-host: Brent Billings · Host: Marty Solomon
 
 - **Trust the story (the Session 1 arc of partnership) now heard *through* the Messiah's mouth.** Marty ties the Kingdom's "fire" directly back to Jacob. Marty: *"What did we learn about Jacob and Esau all the way back in Session 1, God wants a Jacob, who's willing to have a little fire and a little chutzpah… We've seen this before, this is the same story that we've encountered all the way back in Session 1."* The partnership story continues; the King is embodying it.
 - **Notice the problems / what "seems weird" in the Text.** The core reading habit from Session 1's Genesis work is explicitly reactivated as the way to find a remez. Marty: *"If you go all the way back to Session 1… we often talked about noticing the [problems] in the Text… Notice the things that don't belong. One of these things is not like the other."* Brent models it: *"it seems weird."*
-- **Eastern vs. Western thought (the "base chord" from [Episode 0](./1-00-introductory-lesson.md)).** The method rests on the foundational contrast introduced at the very start of the podcast. Marty: *"That was our introduction episode. Then later through Session 1, we kept talking about it."*
+- **Eastern vs. Western thought (the "base chord" from [Episode 0](../Session%201/1-00-introductory-lesson.md)).** The method rests on the foundational contrast introduced at the very start of the podcast. Marty: *"That was our introduction episode. Then later through Session 1, we kept talking about it."*
 - **The Kingdom is for those who *want* it (the explosive-sheep / John the Baptist image).** Marty: *"This is an explosive Kingdom. This Kingdom is not for people that sit back in the corner… The Kingdom is for people that want it."* (implied continuity with Session 3's earlier Kingdom teaching on John the Baptist, referenced here as "the fiery, 'go conquer' kingdom.")
 
 ## Narrative Tensions
@@ -71,18 +71,18 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 - **Matthew 13:24–30 — the parable of the weeds and the wheat** (read in full, left deliberately "hanging" for the listener to work with). [Matthew 13:24-30 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2013%3A24-30&version=NIV)
 - **Matthew 13:11 — "the knowledge of the secrets of the kingdom… has been given to you, but not to them"** (identified as sod). [Matthew 13:11 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2013%3A11&version=NIV)
 - **Isaiah 6 — "ever hearing but never understanding"** (why Jesus teaches in parables; discussed in the prior episode). [Isaiah 6 (NIV)](https://www.biblegateway.com/passage/?search=Isaiah%206&version=NIV)
-- **Genesis 26:12 — Isaac reaps "a hundredfold"** (the sole other "hundredfold"; the remez for the good soil). Marty links BEMA [Episode 12](./1-12-a-mission-realized.md), "A Mission Realized." [Genesis 26:12 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2026%3A12&version=NIV)
+- **Genesis 26:12 — Isaac reaps "a hundredfold"** (the sole other "hundredfold"; the remez for the good soil). Marty links BEMA [Episode 12](../Session%201/1-12-a-mission-realized.md), "A Mission Realized." [Genesis 26:12 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2026%3A12&version=NIV)
 - **Matthew 16:16–17 — Peter's confession at Caesarea Philippi** (an example of sod: "flesh and blood did not reveal this to you… but my Father in heaven"; forward-pointed to "a few chapters" ahead). [Matthew 16:16-17 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2016%3A16-17&version=NIV)
 - **Ray Vander Laan** — his stories from studying at Yeshiva University, source of the weeping-in-class account.
-- **BEMA [Episode 0](./1-00-introductory-lesson.md) (Eastern vs. Western thought)** — the "base chord" / introduction the method rests on.
+- **BEMA [Episode 0](../Session%201/1-00-introductory-lesson.md) (Eastern vs. Western thought)** — the "base chord" / introduction the method rests on.
 - **biblegateway.com** — recommended tool for hunting a remez via keyword searches across translations. Marty: *"Biblegateway.com, by the way, is your best friend, when you want to look for remez."*
 
 ## Callbacks
 
-- **BEMA [Episode 0](./1-00-introductory-lesson.md) — Eastern vs. Western thought ("the base chord").** The method is grounded in the introductory contrast. Marty: *"If we went all the way back… I think it was episode zero, we would talk about the difference between Eastern versus Western thought."*
+- **BEMA [Episode 0](../Session%201/1-00-introductory-lesson.md) — Eastern vs. Western thought ("the base chord").** The method is grounded in the introductory contrast. Marty: *"If we went all the way back… I think it was episode zero, we would talk about the difference between Eastern versus Western thought."*
 - **Session 1 — "noticing the problems" in the Text.** The Genesis reading habit becomes the remez-finding tool. Marty: *"If you go all the way back to Session 1… we often talked about noticing the [problems] in the Text."*
 - **Session 1 — Jacob over Esau; fire and chutzpah.** Grounds the "Kingdom is for those who want it" claim. Marty: *"God wants a Jacob… He'll take that a little misguided fire over an apathetic Esau."*
-- **BEMA [Episode 12](./1-12-a-mission-realized.md), "A Mission Realized" (Isaac, Genesis 26).** The hundredfold remez points straight back to this episode's reading of Isaac staying in the land and persevering. Marty: *"we're going to link the podcast episode, this is [episode 12](./1-12-a-mission-realized.md) of Session 1… the story of Isaac."*
+- **BEMA [Episode 12](../Session%201/1-12-a-mission-realized.md), "A Mission Realized" (Isaac, Genesis 26).** The hundredfold remez points straight back to this episode's reading of Isaac staying in the land and persevering. Marty: *"we're going to link the podcast episode, this is [episode 12](../Session%201/1-12-a-mission-realized.md) of Session 1… the story of Isaac."*
 - **The previous episode (109) and the parable of the soils.** This episode re-opens the soils to demonstrate PaRDeS, recalling the path/rocky/thorns remezes (Hosea 10, Isaiah 5, Jeremiah 4) and the untouched good soil. Marty: *"let's think back… just to the parable of the soils."*
 - **Forward pointer — Matthew 16, Peter's confession.** Flagged as the coming example of sod. Brent: *"We've got a great example of sod coming up just a few chapters from where we are now."*
 - **Forward pointer — the parable of the weeds.** Left hanging deliberately; Jesus "is going to come back to it here in just a few paragraphs," and the hosts promise to return.
@@ -106,7 +106,7 @@ A sequential walkthrough of every teaching beat, in order. Used to verify full c
 13. **Why this matters.** We "act like experts on Jesus" without knowing what He was doing as a Jewish rabbi; Ray Vander Laan weeping in the Yeshiva class; the promise that Matthew 13 will change how you hear everything Jesus says; conviction, not condemnation ("goes for the jugular").
 14. **The assignment.** The weeds parable is left hanging on purpose; listeners now have the tools — find the p'shat, hunt the remez on biblegateway.com, wrestle the drash, and maybe God gives sod — best done in a havurah. Note on the growing global map of BEMA havurot (Peru, Bolivia, Haiti, UK, Australia, Canada).
 
-**Coverage verification:** All four PaRDeS levels (p'shat, remez, drash, sod) are carried under Key Lessons and Terminology; the three parable-of-the-soils remezes named here (Hosea 10, Isaiah 5, Jeremiah 4) and the center text (Matthew 13:24–30) plus Matthew 13:11, Genesis 26:12, Isaiah 6, and Matthew 16:16–17 all appear under References/Callbacks/Sources with verse links. Every Hebrew/technical term named (PaRDeS, p'shat, remez, drash, sod, havurah, chutzpah, discovery, exegesis) appears under Terminology. Every illustration (puzzle room, campfire havurah, shallow end, "one of these things," Ray at Yeshiva, "goes for the jugular") appears under Illustrations. Every named person/resource (Ray Vander Laan, biblegateway.com, BEMA [Episodes 0](./1-00-introductory-lesson.md), 12, 109) appears under References or Callbacks. The stated tensions (teaching "so they won't understand"; the formula paradox; how to be sure of a remez; one-vs-many meanings; the un-teachable sod; the "secret keys" worry) appear under Narrative Tensions. **No chiasm is taught in this episode** — it is a method/teaching episode on PaRDeS, not a literary-structure study — so the Chiasms section is omitted (structure is captured by the Episode Flow). Minor housekeeping strays (HaYamim event logistics; the global havurah map) are parked below under Other Talking Points.
+**Coverage verification:** All four PaRDeS levels (p'shat, remez, drash, sod) are carried under Key Lessons and Terminology; the three parable-of-the-soils remezes named here (Hosea 10, Isaiah 5, Jeremiah 4) and the center text (Matthew 13:24–30) plus Matthew 13:11, Genesis 26:12, Isaiah 6, and Matthew 16:16–17 all appear under References/Callbacks/Sources with verse links. Every Hebrew/technical term named (PaRDeS, p'shat, remez, drash, sod, havurah, chutzpah, discovery, exegesis) appears under Terminology. Every illustration (puzzle room, campfire havurah, shallow end, "one of these things," Ray at Yeshiva, "goes for the jugular") appears under Illustrations. Every named person/resource (Ray Vander Laan, biblegateway.com, BEMA [Episodes 0](../Session%201/1-00-introductory-lesson.md), 12, 109) appears under References or Callbacks. The stated tensions (teaching "so they won't understand"; the formula paradox; how to be sure of a remez; one-vs-many meanings; the un-teachable sod; the "secret keys" worry) appear under Narrative Tensions. **No chiasm is taught in this episode** — it is a method/teaching episode on PaRDeS, not a literary-structure study — so the Chiasms section is omitted (structure is captured by the Episode Flow). Minor housekeeping strays (HaYamim event logistics; the global havurah map) are parked below under Other Talking Points.
 
 ## Other Talking Points
 
@@ -124,7 +124,7 @@ A sequential walkthrough of every teaching beat, in order. Used to verify full c
 
 ## Sources
 
-- Transcript: [3-110-jewish-hermeneutics.md](../transcripts/3-110-jewish-hermeneutics.md)
+- Transcript: [3-110-jewish-hermeneutics.md](../Transcripts/3-110-jewish-hermeneutics.md)
 - [Matthew 13:24-30 (the weeds and the wheat, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2013%3A24-30&version=NIV)
 - [Matthew 13:11 ("the secrets of the kingdom" — sod, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2013%3A11&version=NIV)
 - [Matthew 16:16-17 (Peter's confession — sod, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2016%3A16-17&version=NIV)
@@ -133,4 +133,4 @@ A sequential walkthrough of every teaching beat, in order. Used to verify full c
 - [Hosea 10 (remez for the path, from the soils parable, NIV)](https://www.biblegateway.com/passage/?search=Hosea%2010&version=NIV)
 - [Isaiah 5 (remez for the rocky soil, from the soils parable, NIV)](https://www.biblegateway.com/passage/?search=Isaiah%205&version=NIV)
 - [Jeremiah 4 (remez for the thorns, from the soils parable, NIV)](https://www.biblegateway.com/passage/?search=Jeremiah%204&version=NIV)
-- Referenced in the episode (not web-fetched): Ray Vander Laan's Yeshiva University stories; biblegateway.com (remez-searching tool); BEMA [Episode 0](./1-00-introductory-lesson.md) (Eastern vs. Western thought); BEMA [Episode 12](./1-12-a-mission-realized.md), "A Mission Realized" (Isaac, Genesis 26); BEMA [Episode 109](./3-109-which-soil.md) (prior episode, parable of the soils / Isaiah 6); HaYamim weekend event logistics.
+- Referenced in the episode (not web-fetched): Ray Vander Laan's Yeshiva University stories; biblegateway.com (remez-searching tool); BEMA [Episode 0](../Session%201/1-00-introductory-lesson.md) (Eastern vs. Western thought); BEMA [Episode 12](../Session%201/1-12-a-mission-realized.md), "A Mission Realized" (Isaac, Genesis 26); BEMA [Episode 109](./3-109-which-soil.md) (prior episode, parable of the soils / Isaiah 6); HaYamim weekend event logistics.

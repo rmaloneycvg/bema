@@ -1,7 +1,7 @@
 # The Preface
 
 BEMA 7 · Session 1
-Source transcript: [1-7-the-preface.md](../transcripts/1-7-the-preface.md)
+Source transcript: [1-7-the-preface.md](../Transcripts/1-7-the-preface.md)
 Book: Genesis (review of Genesis 1–11; center text Genesis 5:28–29)
 Hosts: Marty Solomon (host), Brent Billings (co-host)
 
@@ -121,7 +121,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-7-the-preface.md](../transcripts/1-7-the-preface.md)
+- Transcript: [1-7-the-preface.md](../Transcripts/1-7-the-preface.md)
 - [Genesis 5:28–29 (center text, NIV)](https://www.biblegateway.com/passage/?search=Genesis%205%3A28-29&version=NIV)
 - [Genesis 1–11 (the full "preface", NIV)](https://www.biblegateway.com/passage/?search=Genesis%201-11&version=NIV)
 - [Genesis 6–9 (the flood, NIV)](https://www.biblegateway.com/passage/?search=Genesis%206-9&version=NIV)

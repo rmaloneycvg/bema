@@ -1,7 +1,7 @@
 # Betrayal
 
 BEMA 131 · Session 3
-Source transcript: [3-131-betrayal.md](../transcripts/3-131-betrayal.md)
+Source transcript: [3-131-betrayal.md](../Transcripts/3-131-betrayal.md)
 Book: Zechariah 11:9–17 and Mark 16:4–8 — a thematic study of two characters (Judas and Peter) in Jesus's final week, not a single linear passage
 Hosts: Marty Solomon (host) · Brent Billings (co-host)
 
@@ -126,7 +126,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: [3-131-betrayal.md](../transcripts/3-131-betrayal.md)
+- Transcript: [3-131-betrayal.md](../Transcripts/3-131-betrayal.md)
 - [Zechariah 11:9-17 (NIV)](https://www.biblegateway.com/passage/?search=Zechariah%2011%3A9-17&version=NIV)
 - [Zechariah 11:12-13 (NIV)](https://www.biblegateway.com/passage/?search=Zechariah%2011%3A12-13&version=NIV)
 - [Mark 14:66-72 (NIV)](https://www.biblegateway.com/passage/?search=Mark%2014%3A66-72&version=NIV)

@@ -252,7 +252,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-70-esther-purim.md](../transcripts/2-70-esther-purim.md)
+- Transcript: [2-70-esther-purim.md](../Transcripts/2-70-esther-purim.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-70-esther-purim.md` — BEMA Podcast Episode 70, "Esther — Purim," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Esther](https://www.biblegateway.com/passage/?search=Esther&version=NIV), [Esther 2:8–11](https://www.biblegateway.com/passage/?search=Esther+2%3A8-11&version=NIV), [Esther 2:15–17](https://www.biblegateway.com/passage/?search=Esther+2%3A15-17&version=NIV), [Esther 5](https://www.biblegateway.com/passage/?search=Esther+5&version=NIV), [Esther 8](https://www.biblegateway.com/passage/?search=Esther+8&version=NIV); [Genesis 39–41](https://www.biblegateway.com/passage/?search=Genesis+39-41&version=NIV), [Numbers](https://www.biblegateway.com/passage/?search=Numbers&version=NIV), [Matthew 10:16](https://www.biblegateway.com/passage/?search=Matthew+10%3A16&version=NIV) (NIV links; the transcript prints Esther 2:8–11 and 2:15–17 in NET and Brent reads them in NIV).
 - **Cited within the episode:** Rabbi David Fohrman, *The Queen You Thought You Knew: Unmasking Esther's Hidden Story* (the central recommended source); Marty's "Story" series sermon on Esther (to be linked in show notes); the Dead Sea Scrolls (Esther's absence); the Joseph-in-Egypt parallels; the two readings ("Take A" critical / "Take B" midrashic); Marty Solomon & Brent Billings, hosts.

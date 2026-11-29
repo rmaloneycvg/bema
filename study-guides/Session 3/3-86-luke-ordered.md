@@ -1,7 +1,7 @@
 # Luke - Ordered
 
 BEMA 86 · Session 3
-Source transcript: [3-86-luke-ordered.md](../transcripts/3-86-luke-ordered.md)
+Source transcript: [3-86-luke-ordered.md](../Transcripts/3-86-luke-ordered.md)
 Book: Luke (Luke 1:1-4) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner. Session 2 showed the partner's unfaithfulness and God's refusal to quit. Session 3 moves through the Silent Years into the Gospels, where the king embodies the story. This is the third of the four Gospels. Matthew wrote as a Jew to Jews and Mark wrote to Romans. Luke is usually pictured as a Gentile writing a tidy chronology for Gentiles. Marty argues for something else: a Jewish (proselyte) author who built a Gospel to sit beside the weekly Torah and haftarah readings in the synagogue. If that is right, Jesus's life is not a break from the story. It is the story's weekly Text coming to life. God's priorities have not changed, and the Gospel is built to be read next to the same Torah the people had always read.
@@ -128,7 +128,7 @@ Registry read immediately before analysis. Capture every explicit one, allow imp
 
 - **M. D. Goulder, *The Evangelists' Calendar*.** The theory behind the episode; out of print and expensive. Marty: "I am totally sold on his theory on the Gospel of Luke… I don't agree with everything that he wrote."
 - **Kenneth Bailey, *Poet & Peasant* and *Through Peasant Eyes*.** Marty: "Kenneth Bailey's literary scholarship on the Gospel of Luke. He will show you chiasm after chiasm." Spoken in the dialogue as "Through Peasants Eyes."
-- **Mama Liz.** BEMA participant "from the old days of [BEMA 1](./1-01-trust-the-story.md).0," who gave Marty the book.
+- **Mama Liz.** BEMA participant "from the old days of [BEMA 1](../Session%201/1-01-trust-the-story.md).0," who gave Marty the book.
 - **Tyler.** Past guest; found a $29.95 copy.
 - **Zack.** Leader of the Albany, New York BEMA group.
 - **Megan and her husband Chris.** Chris had a library in Raleigh, North Carolina, get the book.
@@ -163,7 +163,7 @@ Registry read immediately before analysis. Capture every explicit one, allow imp
 
 ## Sources
 
-- Transcript: [3-86-luke-ordered.md](../transcripts/3-86-luke-ordered.md)
+- Transcript: [3-86-luke-ordered.md](../Transcripts/3-86-luke-ordered.md)
 - Verse links (NIV, BibleGateway):
   - [Luke 1:1-4](https://www.biblegateway.com/passage/?search=Luke%201%3A1-4&version=NIV)
   - [Luke 1:1](https://www.biblegateway.com/passage/?search=Luke%201%3A1&version=NIV)

@@ -1,6 +1,6 @@
 # Revelation - Lukewarm Laodicea
 
-BEMA 181 · Session 4 · Source transcript: [4-181-revelation-lukewarm-laodicea.md](../transcripts/4-181-revelation-lukewarm-laodicea.md)
+BEMA 181 · Session 4 · Source transcript: [4-181-revelation-lukewarm-laodicea.md](../Transcripts/4-181-revelation-lukewarm-laodicea.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 3:14-22](https://www.biblegateway.com/passage/?search=Revelation%203%3A14-22&version=NIV). (The transcript has no header block; title, number and session come from the filename and the session folder.)
 
@@ -99,7 +99,7 @@ None claimed. The hosts do not describe a mirrored structure in this letter.
 
 - **Backward: Colossae.** Marty: "We talked about Colossae... earlier in this session." See [4-160-colossians-gnostic-heresy.md](./4-160-colossians-gnostic-heresy.md).
 - **Backward: the AD 60 earthquake and the parousia bailout.** Marty: "We've talked about that with the whole parousia concept." See [4-161-1-thessalonians-parousia.md](./4-161-1-thessalonians-parousia.md).
-- **Backward: angaria in Session 3.** Marty: "We talked about it in Session 3." See [3-96-but-i-say-unto-you.md](./3-96-but-i-say-unto-you.md).
+- **Backward: angaria in Session 3.** Marty: "We talked about it in Session 3." See [3-96-but-i-say-unto-you.md](../Session%203/3-96-but-i-say-unto-you.md).
 - **Backward: Hierapolis and Philip.** Marty: "We talked about it briefly when we talked about Philip." Unspecified reference; the episode is not named.
 - **Backward: Thyatira and Pergamum.** Marty: "Exactly like he did in Thyatira, exactly like he did in Pergamum." See [4-178-revelation-thyatira-and-their-jezebel.md](./4-178-revelation-thyatira-and-their-jezebel.md) and [4-177-revelation-pergamum-and-satans-throne.md](./4-177-revelation-pergamum-and-satans-throne.md).
 - **Backward: Session 2.** Brent: "Everyone wants to skip Session 2. Don't do it." The prophets (Hosea, Isaiah) are the source library.
@@ -126,6 +126,6 @@ None claimed. The hosts do not describe a mirrored structure in this letter.
 
 ## Sources
 
-- Transcript: [4-181-revelation-lukewarm-laodicea.md](../transcripts/4-181-revelation-lukewarm-laodicea.md)
+- Transcript: [4-181-revelation-lukewarm-laodicea.md](../Transcripts/4-181-revelation-lukewarm-laodicea.md)
 - Verse links: [Revelation 3:14-22](https://www.biblegateway.com/passage/?search=Revelation%203%3A14-22&version=NIV); [Isaiah 55](https://www.biblegateway.com/passage/?search=Isaiah%2055&version=NIV); [Isaiah 65](https://www.biblegateway.com/passage/?search=Isaiah%2065&version=NIV); [Proverbs 3](https://www.biblegateway.com/passage/?search=Proverbs%203&version=NIV); [Hosea 12](https://www.biblegateway.com/passage/?search=Hosea%2012&version=NIV); [Leviticus 18](https://www.biblegateway.com/passage/?search=Leviticus%2018&version=NIV); [Leviticus 20](https://www.biblegateway.com/passage/?search=Leviticus%2020&version=NIV).
 - No web sources used.

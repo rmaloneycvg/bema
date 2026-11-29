@@ -1,7 +1,7 @@
 # Under the Chuppah
 
 BEMA 22 · Session 1
-Source transcript: [1-22-under-the-chuppah.md](../transcripts/1-22-under-the-chuppah.md)
+Source transcript: [1-22-under-the-chuppah.md](../Transcripts/1-22-under-the-chuppah.md)
 
 ## Key Lessons
 
@@ -136,7 +136,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-22-under-the-chuppah.md](../transcripts/1-22-under-the-chuppah.md)
+- Transcript: [1-22-under-the-chuppah.md](../Transcripts/1-22-under-the-chuppah.md)
 - Exodus 19:5-6 — https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV
 - Exodus 19:10 — https://www.biblegateway.com/passage/?search=Exodus%2019%3A10&version=NIV
 - Exodus 19:16-19 — https://www.biblegateway.com/passage/?search=Exodus%2019%3A16-19&version=NIV

@@ -213,6 +213,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-124-statement-of-triumph.md](../transcripts/3-124-statement-of-triumph.md) — *BEMA 124 — Statement of Triumph* (Marty Solomon, Brent Billings).
+- Transcript: [3-124-statement-of-triumph.md](../Transcripts/3-124-statement-of-triumph.md) — *BEMA 124 — Statement of Triumph* (Marty Solomon, Brent Billings).
 - Scripture quotations as read on-air (NET in the transcript's printed passages; NIV in the hosts' live reading).
 - All claims, terminology, illustrations, callbacks, and tensions above are drawn directly from the episode transcript and cited by speaker and quote. Verse links point to Bible Gateway (NIV).

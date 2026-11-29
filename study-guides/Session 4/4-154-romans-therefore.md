@@ -1,6 +1,6 @@
 # Romans - Therefore
 
-BEMA 154 · Session 4 · Source transcript: [4-154-romans-therefore.md](../transcripts/4-154-romans-therefore.md)
+BEMA 154 · Session 4 · Source transcript: [4-154-romans-therefore.md](../Transcripts/4-154-romans-therefore.md)
 
 Passages: [Romans 12:1-21](https://www.biblegateway.com/passage/?search=Romans%2012%3A1-21&version=NIV); [Romans 13:1-14](https://www.biblegateway.com/passage/?search=Romans%2013%3A1-14&version=NIV). Speakers: Marty Solomon, Brent Billings.
 
@@ -39,7 +39,7 @@ Passages: [Romans 12:1-21](https://www.biblegateway.com/passage/?search=Romans%2
 
 ## Recurring Through-lines
 
-Registry: [through-lines.md](./through-lines.md).
+Registry: [through-lines.md](../Through%20Lines.md).
 
 - **Faithfulness within empire / shrewd subversion (explicit).** Marty: "the early church was very adamant about doing what God had asked them to do. Subverting the authorities, standing in the face of Roman opposition... they were not going to do what Rome told them to do if God told them to do something else." *Advances the thread:* Paul's "submit" is read as reverence from a people who already resist Rome when it counts, not as endorsement of empire.
 - **Partnership (explicit).** Marty: "This is what it means to partner with God in his project of redemption." *Advances the thread:* partnership is now described as many gifted members of one body, not one chosen family against the nations.
@@ -112,7 +112,7 @@ Registry: [through-lines.md](./through-lines.md).
 ## Callbacks & Foreshadowing
 
 - **Backward:** the last episode's Potter and olive-tree teaching, recapped at the start ([4-153 transcript](./4-153-romans-the-potter.md); no guide yet, so the link points at the transcript). Marty: "Hopefully, that's just a call back to what the listeners understand from the last episode."
-- **Backward:** Session 1. Marty: "Seems like a summary of Session 1 of BEMA." See [Master the beast](./1-03-master-the-beast.md).
+- **Backward:** Session 1. Marty: "Seems like a summary of Session 1 of BEMA." See [Master the beast](../Session%201/1-03-master-the-beast.md).
 - **Backward:** *sarx* as animal appetite, last explained in [4-148](./4-148-galatians-set-free-to-be-free.md). Brent supplies the definition from memory.
 - **Backward (unspecified):** the persecution of believers by Rome, which Marty says "we noticed... a few podcast episodes back." The target is not named.
 - **Forward:** Marty: "We're not going to do the whole thing today, but Chapters 12-16." The next transcript in sequence is [4-155](./4-155-romans-gods-mission-pauls-mission.md); the rest of chs 14-16 is not shown to be there.
@@ -130,7 +130,7 @@ Registry: [through-lines.md](./through-lines.md).
 
 ## Sources
 
-- Transcript: [4-154-romans-therefore.md](../transcripts/4-154-romans-therefore.md)
+- Transcript: [4-154-romans-therefore.md](../Transcripts/4-154-romans-therefore.md)
 - [Romans 12:1-21](https://www.biblegateway.com/passage/?search=Romans%2012%3A1-21&version=NIV)
 - [Romans 13:1-14](https://www.biblegateway.com/passage/?search=Romans%2013%3A1-14&version=NIV)
 - [Proverbs 25:21-22](https://www.biblegateway.com/passage/?search=Proverbs%2025%3A21-22&version=NIV)

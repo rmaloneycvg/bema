@@ -1,6 +1,6 @@
 # Romans - The Struggle
 
-BEMA 152 · Session 4 · Source: [4-152-romans-the-struggle.md](../transcripts/4-152-romans-the-struggle.md)
+BEMA 152 · Session 4 · Source: [4-152-romans-the-struggle.md](../Transcripts/4-152-romans-the-struggle.md)
 
 Book(s): [Romans 6:19-23](https://www.biblegateway.com/passage/?search=Romans%206%3A19-23&version=NIV); [Romans 7:1-25](https://www.biblegateway.com/passage/?search=Romans%207%3A1-25&version=NIV); [Romans 8:1-39](https://www.biblegateway.com/passage/?search=Romans%208%3A1-39&version=NIV). Speakers: Marty Solomon, Brent Billings.
 
@@ -116,7 +116,7 @@ Book(s): [Romans 6:19-23](https://www.biblegateway.com/passage/?search=Romans%20
 - **Backward, to the previous episode:** "all of the things you said last episode about eternal life being present and now" ([4-151-romans-buried-alive](./4-151-romans-buried-alive.md)).
 - **Backward, to Romans 4:** "He started this conversation about wages in Chapter 4 that will culminate in Paul's discussion here."
 - **Backward, to Galatians:** "Let's review Galatians. Does that mean that Gentiles have to follow the law?" "No."
-- **Backward, to Session 1:** "We learned about this beast nature in Genesis 2 and 3... Remember Cain, you must master it." See [1-03-master-the-beast.md](./1-03-master-the-beast.md).
+- **Backward, to Session 1:** "We learned about this beast nature in Genesis 2 and 3... Remember Cain, you must master it." See [1-03-master-the-beast.md](../Session%201/1-03-master-the-beast.md).
 - **Backward, to Romans 1-3:** the three groups of the opening chapters: pagans, "good people, group number two," and "deeply religious people who have been entrusted with the Torah." See [4-149-romans-blended-family.md](./4-149-romans-blended-family.md).
 - **Forward, to Colossians:** the dualism question: "Something that we'll talk about later in Session 4, particularly with the book of Colossians."
 - **Forward, to the next episode:** "we'll get to the whole predestination thing. That'll be the next episode" ([4-153-romans-the-potter](./4-153-romans-the-potter.md)).
@@ -134,6 +134,6 @@ Book(s): [Romans 6:19-23](https://www.biblegateway.com/passage/?search=Romans%20
 
 ## Sources
 
-- Transcript: [4-152-romans-the-struggle.md](../transcripts/4-152-romans-the-struggle.md)
+- Transcript: [4-152-romans-the-struggle.md](../Transcripts/4-152-romans-the-struggle.md)
 - Verses: [Romans 6:19-23](https://www.biblegateway.com/passage/?search=Romans%206%3A19-23&version=NIV); [Romans 7:1-25](https://www.biblegateway.com/passage/?search=Romans%207%3A1-25&version=NIV); [Romans 8:1-39](https://www.biblegateway.com/passage/?search=Romans%208%3A1-39&version=NIV); [Romans 3](https://www.biblegateway.com/passage/?search=Romans%203&version=NIV); [Romans 4](https://www.biblegateway.com/passage/?search=Romans%204&version=NIV); [Genesis 2-3](https://www.biblegateway.com/passage/?search=Genesis%202-3&version=NIV); [Genesis 4](https://www.biblegateway.com/passage/?search=Genesis%204&version=NIV); [Psalm 44:22](https://www.biblegateway.com/passage/?search=Psalm%2044%3A22&version=NIV); [Galatians](https://www.biblegateway.com/passage/?search=Galatians&version=NIV)
 - No web sources used.

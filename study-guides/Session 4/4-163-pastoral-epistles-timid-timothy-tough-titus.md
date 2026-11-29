@@ -1,6 +1,6 @@
 # Pastoral Epistles - Timid Timothy & Tough Titus
 
-BEMA 163 · Session 4 · Source transcript: [4-163-pastoral-epistles-timid-timothy-tough-titus.md](../transcripts/4-163-pastoral-epistles-timid-timothy-tough-titus.md)
+BEMA 163 · Session 4 · Source transcript: [4-163-pastoral-epistles-timid-timothy-tough-titus.md](../Transcripts/4-163-pastoral-epistles-timid-timothy-tough-titus.md)
 
 ## Episode Flow
 
@@ -35,13 +35,13 @@ BEMA 163 · Session 4 · Source transcript: [4-163-pastoral-epistles-timid-timot
 
 ## Recurring Through-lines
 
-- **Mumzer: the outsider in God's story (explicit).** Marty: "We use that term to talk about which Gospel, Brent?" Brent: "Matthew." Marty: "Very specifically, mamzer or a mumzer is a term used to speak of a bastard child without the icky stigma to it." *Advances the thread:* In Matthew the term was poetic; here it is literal and legal (Timothy cannot be circumcised or enter the assembly, so Paul later circumcises him). The thread ends in the church: "There are no mamzers in Christ Jesus." Registry: [Mumzer](./through-lines.md).
+- **Mumzer: the outsider in God's story (explicit).** Marty: "We use that term to talk about which Gospel, Brent?" Brent: "Matthew." Marty: "Very specifically, mamzer or a mumzer is a term used to speak of a bastard child without the icky stigma to it." *Advances the thread:* In Matthew the term was poetic; here it is literal and legal (Timothy cannot be circumcised or enter the assembly, so Paul later circumcises him). The thread ends in the church: "There are no mamzers in Christ Jesus." Registry: [Mumzer](../Through%20Lines.md).
 - **Disciple-making: *mathetes* vs. *talmid* (explicit).** Marty: "Paul will begin planting fewer churches and start making more disciples. We went over that at the beginning of this session." The "*lech acharai*, come follow me" call is the rabbi-to-*talmid* invitation. *Advances the thread:* the first named disciple, Timothy, appears, and Paul is "looking and sounding more and more like Jesus."
 - **Right-handed vs. left-handed power (explicit).** Marty: "Capon keeps talking about... having right-handed and left-handed power and how everything in the Kingdom is upside down... Losing is what the Kingdom does." *Advances the thread:* the coercion/invitation axis from Session 2 is now applied to church leadership: Paul builds "a church on a different kind of thinking" by trusting the weak where the world would trust the strong.
 - **Hillel, Shammai, and the rabbinic yoke (explicit).** Marty: "Shammai country. Not Hillel. You've got a very obedience-driven, obedience-oriented kind of Judaism." *Advances the thread:* the Galatian-region setting explains why Timothy's outsider status would have been so heavily policed, and why Paul's grace-first choice stands out.
 - **Truth is God's wherever it is found (explicit).** Marty on the Cretan prophet's line: "Paul says this saying is true." *Advances the thread:* after quoting pagan poets at the Areopagus ([4-141-mathetes-or-talmidim.md](./4-141-mathetes-or-talmidim.md)), Paul does it again for Crete's own prophet when instructing Titus.
 - **Shame and fear distort the self (implied).** Paul's "do not be ashamed of the testimony about our Lord or of me his prisoner" is written to a man Marty says "struggles on some level with timidity and confidence." The thread advances from Eden's shame to a church leader being told that God's Spirit is the remedy for it.
-- **The mission handed down generation to generation (implied).** Lois, Eunice, Timothy; "continue in what you have learned... because you know those from whom you learned it." The baton that began with Abraham ([1-12-a-mission-realized.md](./1-12-a-mission-realized.md)) is now passed from rabbi to apostle to pastor.
+- **The mission handed down generation to generation (implied).** Lois, Eunice, Timothy; "continue in what you have learned... because you know those from whom you learned it." The baton that began with Abraham ([1-12-a-mission-realized.md](../Session%201/1-12-a-mission-realized.md)) is now passed from rabbi to apostle to pastor.
 
 ## Narrative Tensions
 
@@ -90,7 +90,7 @@ BEMA 163 · Session 4 · Source transcript: [4-163-pastoral-epistles-timid-timot
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** Matthew's *mumzer* theme ([3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md)).
+- **Backward:** Matthew's *mumzer* theme ([3-84-matthew-mumzer.md](../Session%203/3-84-matthew-mumzer.md)).
 - **Backward:** "We talked about this back in the ax portion of our study" (Paul's route after Sergius Paulus) and Paul "beginning to look and sound more and more like Jesus" from earlier in Session 4.
 - **Backward:** Galatians and Titus as the case study ([4-146-galatians-the-curse.md](./4-146-galatians-the-curse.md)); Capon's book "a couple episodes ago."
 - **Forward:** "that's probably all post-Session 5 stuff" (the church-polity conversations).
@@ -115,6 +115,6 @@ BEMA 163 · Session 4 · Source transcript: [4-163-pastoral-epistles-timid-timot
 
 ## Sources
 
-- Transcript: [4-163-pastoral-epistles-timid-timothy-tough-titus.md](../transcripts/4-163-pastoral-epistles-timid-timothy-tough-titus.md)
+- Transcript: [4-163-pastoral-epistles-timid-timothy-tough-titus.md](../Transcripts/4-163-pastoral-epistles-timid-timothy-tough-titus.md)
 - Verse links: 1 Timothy 1:1-2, 1:18-19, 4:11-16, 6:11-12; Titus 1:5-14; 2 Timothy 1:3-12, 3:10-17, 4:1-5; Galatians 2; Acts 16:1-3 (all via the BibleGateway links above).
 - No web sources used.

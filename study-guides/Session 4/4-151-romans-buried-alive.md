@@ -1,6 +1,6 @@
 # Romans - Buried Alive
 
-BEMA 151 · Session 4 · Source transcript: [4-151-romans-buried-alive.md](../transcripts/4-151-romans-buried-alive.md)
+BEMA 151 · Session 4 · Source transcript: [4-151-romans-buried-alive.md](../Transcripts/4-151-romans-buried-alive.md)
 
 Passages: [Romans 5:6-21](https://www.biblegateway.com/passage/?search=Romans%205%3A6-21&version=NIV); [Romans 6:1-23](https://www.biblegateway.com/passage/?search=Romans%206%3A1-23&version=NIV). Marty and Brent cover Romans 5:6 through 6:19 on air.
 
@@ -107,7 +107,7 @@ Passages: [Romans 5:6-21](https://www.biblegateway.com/passage/?search=Romans%20
 
 ## Callbacks & Foreshadowing
 
-- **Backward, Session 1, BEMA [Episode 2](./1-02-knowing-when-to-say-enough.md) or 3.** Marty: "They're invited to know when to say enough, I think that was BEMA episode number two or three." See [1-02-knowing-when-to-say-enough.md](./1-02-knowing-when-to-say-enough.md) and [1-03-master-the-beast.md](./1-03-master-the-beast.md).
+- **Backward, Session 1, BEMA [Episode 2](../Session%201/1-02-knowing-when-to-say-enough.md) or 3.** Marty: "They're invited to know when to say enough, I think that was BEMA episode number two or three." See [1-02-knowing-when-to-say-enough.md](../Session%201/1-02-knowing-when-to-say-enough.md) and [1-03-master-the-beast.md](../Session%201/1-03-master-the-beast.md).
 - **Backward, Session 1 Genesis.** Marty: "We went all the way back to Genesis in Session 1, Brent. We said, we sin because we're afraid."
 - **Backward, Galatians.** Marty: "kind of like we talked about in Galatians" (the free-for-all faith worry); see [4-148-galatians-set-free-to-be-free.md](./4-148-galatians-set-free-to-be-free.md).
 - **Backward, Romans 1-3.** Marty: "those first three chapters with the episode we called 'The Blended Family'"; see [4-149-romans-blended-family.md](./4-149-romans-blended-family.md).
@@ -133,6 +133,6 @@ Passages: [Romans 5:6-21](https://www.biblegateway.com/passage/?search=Romans%20
 
 ## Sources
 
-- Transcript: [4-151-romans-buried-alive.md](../transcripts/4-151-romans-buried-alive.md)
+- Transcript: [4-151-romans-buried-alive.md](../Transcripts/4-151-romans-buried-alive.md)
 - Verse links: Romans 5:6-21, Romans 6:1-23, Romans 5:7, Romans 5:12-14, Romans 5:20-21, Romans 6:1-2, Romans 6:3-4, Romans 3:22 (suggested only), Luke 18:1-8, Luke 11-13, Genesis 1 (all BibleGateway NIV links above)
 - No web sources used.

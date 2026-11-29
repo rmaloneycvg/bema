@@ -1,7 +1,7 @@
 # Images of the Desert — Wadi and En Gedi
 
 BEMA 29 · Session 1
-Source transcript: [1-29-images-of-the-desert-wadi-and-en-gedi.md](../transcripts/1-29-images-of-the-desert-wadi-and-en-gedi.md)
+Source transcript: [1-29-images-of-the-desert-wadi-and-en-gedi.md](../Transcripts/1-29-images-of-the-desert-wadi-and-en-gedi.md)
 Book: Numbers (the desert / wilderness), with Psalm 63; Jeremiah 2; Isaiah 32 & 58; Psalm 118; John 7; Matthew 7; Psalm 40
 Hosts: Marty Solomon (host) · Brent Billings (co-host) · with guest Elle Grover Fricks
 
@@ -143,7 +143,7 @@ Marty signals the intentional ordering: *"The second image I want to talk about 
 
 ## Sources
 
-- Transcript: [1-29-images-of-the-desert-wadi-and-en-gedi.md](../transcripts/1-29-images-of-the-desert-wadi-and-en-gedi.md)
+- Transcript: [1-29-images-of-the-desert-wadi-and-en-gedi.md](../Transcripts/1-29-images-of-the-desert-wadi-and-en-gedi.md)
 - [Psalm 63:1-2 (NIV)](https://www.biblegateway.com/passage/?search=Psalm%2063%3A1-2&version=NIV)
 - [Jeremiah 2:13 (NIV)](https://www.biblegateway.com/passage/?search=Jeremiah%202%3A13&version=NIV)
 - [Isaiah 32:1-2 (NIV)](https://www.biblegateway.com/passage/?search=Isaiah%2032%3A1-2&version=NIV)

@@ -1,7 +1,7 @@
 # Session 4 Capstone
 
 BEMA 190 · Session 4
-Source transcript: [4-190-session-4-capstone.md](../transcripts/4-190-session-4-capstone.md)
+Source transcript: [4-190-session-4-capstone.md](../Transcripts/4-190-session-4-capstone.md)
 Book: Review — Acts through Revelation (Session 4), told as a retelling of the whole Bible
 Host: Marty Solomon · Co-host: Brent Billings
 
@@ -227,9 +227,9 @@ Verse links use NIV. Passages marked *unspecified reference* are named loosely b
 
 ## Callbacks & Foreshadowing
 
-- *Backward to Session 1:* "all the way back in Session 1, we talked about a God who hears the cry" (see [1-32-session-1-capstone.md](./1-32-session-1-capstone.md) for the Session 1 retelling). Also "That was Session 1," on Deuteronomy and remembering.
+- *Backward to Session 1:* "all the way back in Session 1, we talked about a God who hears the cry" (see [1-32-session-1-capstone.md](../Session%201/1-32-session-1-capstone.md) for the Session 1 retelling). Also "That was Session 1," on Deuteronomy and remembering.
 - *Backward to the flood:* on Second Isaiah's woes: "That reminds me of the story of Noah, God is going to be doing something about this mistreatment."
-- *Backward to Session 3:* Brent's Session 3 retelling restates the Gospel themes (see [3-133-session-3-capstone.md](./3-133-session-3-capstone.md)).
+- *Backward to Session 3:* Brent's Session 3 retelling restates the Gospel themes (see [3-133-session-3-capstone.md](../Session%203/3-133-session-3-capstone.md)).
 - *Forward, same episode:* "In our next episode later today, we're going to do the short version."
 - *Forward, within the podcast:* Brent on the Zealots' use of Empire's tools: "A theme that we may see come up again here in the near future of our podcast." Marty: "Ooh, spoiler alert." The hosts do not say where.
 - *Forward to Session 5:* "Session 5 will take us on a journey through church history... where are we, and how did we get here?... The Bible is awesome, why is today such a mess?" Not yet studied; no content is asserted here.
@@ -258,7 +258,7 @@ Verse links use NIV. Passages marked *unspecified reference* are named loosely b
 
 ## Sources
 
-- Transcript: [4-190-session-4-capstone.md](../transcripts/4-190-session-4-capstone.md)
+- Transcript: [4-190-session-4-capstone.md](../Transcripts/4-190-session-4-capstone.md)
 - Verse links: every NIV BibleGateway link inline above (Genesis 1-11, Genesis 12-50, Exodus, Exodus 19, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel-2 Kings, 1-2 Chronicles, Psalms, Proverbs, Ecclesiastes, Song of Songs, Amos, Hosea, Micah, Isaiah 5, Jonah, Nahum, Zephaniah, Jeremiah, Lamentations, Habakkuk, Obadiah, Joel, Ezekiel, Daniel, Job, Isaiah 41:8-9, Esther, Ezra, Nehemiah, Haggai, Zechariah, Isaiah 65:17, Malachi, Isaiah 40:1-5, the four Gospels, Acts, the Pauline letters, Hebrews, James, 1-2 Peter, 1-3 John, Jude, Revelation, Colossians 2, Matthew 1).
-- Registry: [through-lines.md](./through-lines.md). Related guides: [1-32-session-1-capstone.md](./1-32-session-1-capstone.md), [3-133-session-3-capstone.md](./3-133-session-3-capstone.md).
+- Registry: [through-lines.md](../Through%20Lines.md). Related guides: [1-32-session-1-capstone.md](../Session%201/1-32-session-1-capstone.md), [3-133-session-3-capstone.md](../Session%203/3-133-session-3-capstone.md).
 - No web sources used.

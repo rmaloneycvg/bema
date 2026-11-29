@@ -1,7 +1,7 @@
 # Nahum — Diyn (The Other Side of the Mishpat Coin)
 
 BEMA 53 · Session 2
-Source transcript: [2-53-nahum-diyn.md](../transcripts/2-53-nahum-diyn.md)
+Source transcript: [2-53-nahum-diyn.md](../Transcripts/2-53-nahum-diyn.md)
 Book: Nahum (with Exodus 34:6-7 as the controlling cross-reference)
 Hosts: Brent Billings (co-host) · Marty Solomon
 
@@ -137,7 +137,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-53-nahum-diyn.md](../transcripts/2-53-nahum-diyn.md)
+- Transcript: [2-53-nahum-diyn.md](../Transcripts/2-53-nahum-diyn.md)
 - [Nahum 1 (full chapter, NIV)](https://www.biblegateway.com/passage/?search=Nahum%201&version=NIV)
 - [Nahum 1:1-6 — a jealous and avenging God (NIV)](https://www.biblegateway.com/passage/?search=Nahum%201%3A1-6&version=NIV)
 - [Nahum 1:7-9 — a refuge in trouble; the end of Nineveh (NIV)](https://www.biblegateway.com/passage/?search=Nahum%201%3A7-9&version=NIV)

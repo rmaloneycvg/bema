@@ -190,7 +190,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-120-truth-and-light.md](../transcripts/3-120-truth-and-light.md)
+- Transcript: [3-120-truth-and-light.md](../Transcripts/3-120-truth-and-light.md)
 - **Transcript:** BEMA 120, "Truth and Light" (Marty Solomon & Brent Billings), covering Matthew 17:1–27. All quotations above are drawn directly from this transcript.
 - **Primary passages cited:** Matthew 17; Psalm 2:7; Isaiah 42:1; Deuteronomy 18:15; Psalm 42–43; Deuteronomy 5:22–31; Deuteronomy 32; Exodus 32; 2 Peter 1:18 (the "holy mountain").
 - Scripture links point to Bible Gateway (NIV).

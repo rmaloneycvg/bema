@@ -1,7 +1,7 @@
 # A Donkey Herder to Lead Us
 
 BEMA 38 · Session 2
-Source transcript: [2-38-a-donkey-herder-to-lead-us.md](../transcripts/2-38-a-donkey-herder-to-lead-us.md)
+Source transcript: [2-38-a-donkey-herder-to-lead-us.md](../Transcripts/2-38-a-donkey-herder-to-lead-us.md)
 Book: Deuteronomy 17:14-15; 1 Samuel 8 (and the move into 1 Samuel 9–16) — Israel's demand for a king and the giving of Saul, then David
 Hosts: Marty Solomon & Brent Billings
 
@@ -29,11 +29,11 @@ Hosts: Marty Solomon & Brent Billings
 ## Recurring Through-lines
 
 - **Trust the story / the one meta-narrative (the arc itself).** The episode opens by rehearsing the whole story so the listener can *"know where we've been and how this fits into the story... be familiar with the large meta-narrative of Scripture."* The king crisis is positioned as the next beat of that single story.
-- **Empire vs. Shalom / right-handed vs. left-handed power (callback to "A Tale of Two Kingdoms," [ep. 18](./1-18-a-tale-of-two-kingdoms.md)).** Marty names *"The Tale of Two Kingdoms, Empire versus Shalom... right-handed power... and then you have the kingdom of Shalom... left-handed power, invitation, grace."* Asking for a battle-fighting king "like the nations" is a lurch toward empire's power.
+- **Empire vs. Shalom / right-handed vs. left-handed power (callback to "A Tale of Two Kingdoms," [ep. 18](../Session%201/1-18-a-tale-of-two-kingdoms.md)).** Marty names *"The Tale of Two Kingdoms, Empire versus Shalom... right-handed power... and then you have the kingdom of Shalom... left-handed power, invitation, grace."* Asking for a battle-fighting king "like the nations" is a lurch toward empire's power.
 - **Bless all nations / a kingdom of priests (callback to the Abrahamic call and Sinai).** Repeated as the mission being betrayed: *"He's going to bless all nations... He can't do that if they're not in the middle of all nations,"* and *"a kingdom of priests."* The demand for sameness directly contradicts it.
 - **Sheep and shepherd (callback to Session 1).** *"They're supposed to be sheep... their king should be a... shepherd."* The through-line is turned on its head by the donkey-herder gag — and quietly restored when the shepherd David appears.
 - **God chooses the last / not the firstborn (callback across Genesis).** Explicitly gathered: Noah's son, Avram, Isaac, Jacob, Joseph, Ephraim over Manasseh with Jacob's crossed hands — *"this is how God works."*
-- **Remember where you came from (callback to Deuteronomy, [ep. 31](./1-31-remember-where-you-came-from.md)).** God chooses the lowly because *"those people are more likely to remember their story... I bet David knows what it's like to be the last of eight sons."* The alien/orphan/widow logic of Deuteronomy is echoed as the reason God works from the bottom.
+- **Remember where you came from (callback to Deuteronomy, [ep. 31](../Session%201/1-31-remember-where-you-came-from.md)).** God chooses the lowly because *"those people are more likely to remember their story... I bet David knows what it's like to be the last of eight sons."* The alien/orphan/widow logic of Deuteronomy is echoed as the reason God works from the bottom.
 - **The Redemption Cycle / God's patience (callback to the Judges episodes and Ruth).** The recap insists Judges is better read as *"the Redemption Cycle"* and notes even Benjamin is preserved — setting up God's continued patience as the people now reject Him outright.
 
 ## Narrative Tensions
@@ -74,13 +74,13 @@ Hosts: Marty Solomon & Brent Billings
 
 ## Callbacks
 
-- **"A Tale of Two Kingdoms" ([ep. 18](./1-18-a-tale-of-two-kingdoms.md))** — Empire vs. Shalom, right-/left-handed power, re-narrated as the frame for the king demand.
+- **"A Tale of Two Kingdoms" ([ep. 18](../Session%201/1-18-a-tale-of-two-kingdoms.md))** — Empire vs. Shalom, right-/left-handed power, re-narrated as the frame for the king demand.
 - **The Sinai wedding & "a kingdom of priests"** — the covenant vocation now being traded away.
 - **The Abrahamic "bless all nations"** — repeatedly invoked (Brent: *"Bless all nations"*) as the mission the demand contradicts.
 - **Joshua "crossroads of the earth" / Judges "Redemption Cycle" / Ruth** — the immediate backstory; *"we left off in Judges"* with the Levite-and-concubine "anti-story."
 - **The Levite and the concubine ↔ Sodom and Gomorrah (Judges 19; Genesis 19)** — Brent names it; "a play-by-play of Sodom and Gomorrah," the measure of how far the plot was lost.
 - **The tribe of Benjamin** — the just-heard "not the best story" that Saul comes from.
-- **Deuteronomy's "remember where you came from" ([ep. 31](./1-31-remember-where-you-came-from.md))** — echoed as *why* God chooses the lowly: they remember their story.
+- **Deuteronomy's "remember where you came from" ([ep. 31](../Session%201/1-31-remember-where-you-came-from.md))** — echoed as *why* God chooses the lowly: they remember their story.
 - **Genesis' "not the firstborn" pattern** — Noah's son, Avram, Isaac, Jacob, Joseph, Ephraim/Manasseh — gathered as precedent for David.
 - **Foreshadowing: *kiddush Hashem* and David's "mess"** — Marty explicitly points ahead to *"the next episode"* and to *"the mess that is David's story by the time he dies."*
 - **Foreshadowing: Jesus** — "the last will be first" named as *"a very Jesus-y lesson,"* reaching past Session 2.
@@ -103,7 +103,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-38-a-donkey-herder-to-lead-us.md](../transcripts/2-38-a-donkey-herder-to-lead-us.md)
+- Transcript: [2-38-a-donkey-herder-to-lead-us.md](../Transcripts/2-38-a-donkey-herder-to-lead-us.md)
 - [Deuteronomy 17:14-15 (NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%2017:14-15&version=NIV)
 - [1 Samuel 8:4-7 (NIV)](https://www.biblegateway.com/passage/?search=1%20Samuel%208:4-7&version=NIV)
 - [1 Samuel 8:19-22 (NIV)](https://www.biblegateway.com/passage/?search=1%20Samuel%208:19-22&version=NIV)

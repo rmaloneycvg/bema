@@ -1,6 +1,6 @@
 # 1 Corinthians - Broken Body
 
-BEMA 156 · Session 4 · Source transcript: [4-156-1-corinthians-broken-body.md](../transcripts/4-156-1-corinthians-broken-body.md)
+BEMA 156 · Session 4 · Source transcript: [4-156-1-corinthians-broken-body.md](../Transcripts/4-156-1-corinthians-broken-body.md)
 
 Passages: [1 Corinthians 1:10-13](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A10-13&version=NIV); [3:5-9](https://www.biblegateway.com/passage/?search=1%20Corinthians%203%3A5-9&version=NIV); [3:16-17](https://www.biblegateway.com/passage/?search=1%20Corinthians%203%3A16-17&version=NIV); [4:14-21](https://www.biblegateway.com/passage/?search=1%20Corinthians%204%3A14-21&version=NIV); [5:1-5](https://www.biblegateway.com/passage/?search=1%20Corinthians%205%3A1-5&version=NIV); [6:1-9](https://www.biblegateway.com/passage/?search=1%20Corinthians%206%3A1-9&version=NIV); [6:12-20](https://www.biblegateway.com/passage/?search=1%20Corinthians%206%3A12-20&version=NIV); [8:1-9](https://www.biblegateway.com/passage/?search=1%20Corinthians%208%3A1-9&version=NIV); [10:14-24](https://www.biblegateway.com/passage/?search=1%20Corinthians%2010%3A14-24&version=NIV); [11:17-26](https://www.biblegateway.com/passage/?search=1%20Corinthians%2011%3A17-26&version=NIV). This is a thematic survey, not verse-by-verse; Marty says he is "not going to go in order."
 
@@ -41,11 +41,11 @@ Coverage: 14 segments, all represented below.
 
 Registry read for context only. Each motif is tagged and linked to where it is written up.
 
-- **Both/and reading of inspired texts (explicit).** Marty: "Yes, I believe this is all inspired... what we're reading here is an inspired conversation." Paul's "I, not the Lord" (7:12) is read as inspired counsel to be wrestled with, not flattened into a command. *Advances:* the method carries from Gospels (3-83, 3-87) into the Epistles, where inspiration includes Paul openly marking his own opinion. Anchor: [2-34-the-hardest-story-in-the-bible-for-me.md](./2-34-the-hardest-story-in-the-bible-for-me.md).
+- **Both/and reading of inspired texts (explicit).** Marty: "Yes, I believe this is all inspired... what we're reading here is an inspired conversation." Paul's "I, not the Lord" (7:12) is read as inspired counsel to be wrestled with, not flattened into a command. *Advances:* the method carries from Gospels (3-83, 3-87) into the Epistles, where inspiration includes Paul openly marking his own opinion. Anchor: [2-34-the-hardest-story-in-the-bible-for-me.md](../Session%202/2-34-the-hardest-story-in-the-bible-for-me.md).
 - **Fences around Torah / binding and loosing (explicit).** Marty: "remember our conversation in Acts about binding and loosing?... You Corinthians now need to take this and you need to go wrestle with this and you can bind and loose it." *Advances:* the Acts 15 halakhic process is now exercised by a Gentile-majority church, with Paul offering a suggestion rather than a ruling.
 - **Grafted — one family of Jews and Gentiles / "blended family" (explicit).** Marty: "a group of believers who are trying to show the world a blended family, built on unity and acceptance"; on Cephas: "It's beautiful in a blended family, Gentile-y kind of way." Builds directly on [4-149-romans-blended-family.md](./4-149-romans-blended-family.md). *Advances:* Romans taught the blended family; Corinth shows what it costs to live it among competing identities.
 - **A kingdom of priests / be the message (implied).** The believers are to "show the world" unity, and disunity harms "the mission of God through them." *Advances:* the Sinai calling to display God's character is now carried by a mixed congregation in a pagan port city.
-- **Master the beast (implied).** Paul's "I will not be mastered by anything" (6:12, read by Brent) frames freedom as self-governance, echoing the Genesis 4 charge. *Advances:* from Cain's doorway to Corinth's guild feasts. See [1-03-master-the-beast.md](./1-03-master-the-beast.md) and [4-151-romans-buried-alive.md](./4-151-romans-buried-alive.md).
+- **Master the beast (implied).** Paul's "I will not be mastered by anything" (6:12, read by Brent) frames freedom as self-governance, echoing the Genesis 4 charge. *Advances:* from Cain's doorway to Corinth's guild feasts. See [1-03-master-the-beast.md](../Session%201/1-03-master-the-beast.md) and [4-151-romans-buried-alive.md](./4-151-romans-buried-alive.md).
 - **Radical hospitality / caring for the outsider (implied).** Paul charges the wealthy with "humiliating those who have nothing" at the table (11:22), and Marty's closing makes the table a place of "solidarity." *Advances:* hospitality is tested where the community eats together.
 - **Empire vs. Shalom (implied).** Marty: "Rome has a god, that'd be Caesar, and then every city would have a god... every vocation had a guild which had a god. Then your family had a family god." Tiered idolatry is the empire's way of binding people. *Advances:* the Roman system is the backdrop that makes Paul's insistence on "one God" and one body costly.
 
@@ -154,7 +154,7 @@ The outer chapters pair on gifts, unity, and order; chapter 13 on love is the hi
 
 ## Sources
 
-- Transcript: [4-156-1-corinthians-broken-body.md](../transcripts/4-156-1-corinthians-broken-body.md)
+- Transcript: [4-156-1-corinthians-broken-body.md](../Transcripts/4-156-1-corinthians-broken-body.md)
 - Verse links: 1 Cor 1:10-13; 3:5-9; 3:16-17; 4:14; 4:14-21; 5:1-5; 6:1-9; 6:5; 6:12-20; 7; 7:10-12; 8:1-9; 10:14-24; 11:17-26; 12-14; Romans 14 (see Passages), all via BibleGateway, NIV (links inline above).
-- Registry: [through-lines.md](./through-lines.md) used as context only.
+- Registry: [through-lines.md](../Through%20Lines.md) used as context only.
 - No web sources used.

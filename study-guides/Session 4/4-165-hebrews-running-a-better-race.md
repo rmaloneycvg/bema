@@ -1,6 +1,6 @@
 # Hebrews - Running a Better Race
 
-BEMA 165 · Session 4 · Source transcript: [4-165-hebrews-running-a-better-race.md](../transcripts/4-165-hebrews-running-a-better-race.md)
+BEMA 165 · Session 4 · Source transcript: [4-165-hebrews-running-a-better-race.md](../Transcripts/4-165-hebrews-running-a-better-race.md)
 
 Passages: [Hebrews 1:1-3](https://www.biblegateway.com/passage/?search=Hebrews%201%3A1-3&version=NIV), [Hebrews 10:19-39](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A19-39&version=NIV)
 
@@ -136,10 +136,10 @@ Marty's note on the three claims: "The end of the inclusio takes the three point
 
 ## Callbacks & Foreshadowing
 
-- **Backward: Leviticus and the cultic law (Session 1).** Marty: "The Levitical priesthood, the cultic law we looked at earlier in this session, that's the centrality of Judaism prior to the destruction of the temple." (He says "this session"; the Levitical material is in Session 1, so this is flagged as a loose reference.) Registry motif: [A kingdom of priests / be the message](./through-lines.md).
+- **Backward: Leviticus and the cultic law (Session 1).** Marty: "The Levitical priesthood, the cultic law we looked at earlier in this session, that's the centrality of Judaism prior to the destruction of the temple." (He says "this session"; the Levitical material is in Session 1, so this is flagged as a loose reference.) Registry motif: [A kingdom of priests / be the message](../Through%20Lines.md).
 - **Backward: Romans series, episode 135.** Brent: "We mentioned this idea in the last episode of our little Romans mini-series, episode 135." Marty: "Because that inclusio also happens to serve... as a chiasm." Brent's number does not match the Romans guides on disk (the closing Romans episode is [4-155-romans-gods-mission-pauls-mission.md](./4-155-romans-gods-mission-pauls-mission.md); the inclusio-plus-chiasm discussion is likely [4-154-romans-therefore.md](./4-154-romans-therefore.md)), so treat the number as the hosts' loose reference.
 - **Backward: Romans verse-by-verse.** Marty: "We went through the book of Romans, Brent, I believe, verse-by-verse." Related guides: [4-149-romans-blended-family.md](./4-149-romans-blended-family.md), [4-154-romans-therefore.md](./4-154-romans-therefore.md).
-- **Backward: the lullaby effect.** See registry motif [The lullaby effect / familiarity](./through-lines.md); first anchored in [1-02-knowing-when-to-say-enough.md](./1-02-knowing-when-to-say-enough.md).
+- **Backward: the lullaby effect.** See registry motif [The lullaby effect / familiarity](../Through%20Lines.md); first anchored in [1-02-knowing-when-to-say-enough.md](../Session%201/1-02-knowing-when-to-say-enough.md).
 - **Forward: next episode on atonement.** Marty: "We'll talk about atonement next week, and then we'll head on from the Book of Hebrews from there."
 - **Forward: the Hebrews 11-12 lesson on the trip.** Marty: "You have to come hear it in person."
 
@@ -162,7 +162,7 @@ Marty's note on the three claims: "The end of the inclusio takes the three point
 
 ## Sources
 
-- Transcript: [4-165-hebrews-running-a-better-race.md](../transcripts/4-165-hebrews-running-a-better-race.md)
+- Transcript: [4-165-hebrews-running-a-better-race.md](../Transcripts/4-165-hebrews-running-a-better-race.md)
 - Verse links: [Hebrews 1:1-3](https://www.biblegateway.com/passage/?search=Hebrews%201%3A1-3&version=NIV), [Hebrews 2:17](https://www.biblegateway.com/passage/?search=Hebrews%202%3A17&version=NIV), [Hebrews 3:1](https://www.biblegateway.com/passage/?search=Hebrews%203%3A1&version=NIV), [Hebrews 4:14-15](https://www.biblegateway.com/passage/?search=Hebrews%204%3A14-15&version=NIV), [Hebrews 5:1-10](https://www.biblegateway.com/passage/?search=Hebrews%205%3A1-10&version=NIV), [Hebrews 5:11-6:1](https://www.biblegateway.com/passage/?search=Hebrews%205%3A11-6%3A1&version=NIV), [Hebrews 6:20](https://www.biblegateway.com/passage/?search=Hebrews%206%3A20&version=NIV), [Hebrews 7:1](https://www.biblegateway.com/passage/?search=Hebrews%207%3A1&version=NIV), [Hebrews 7:26-28](https://www.biblegateway.com/passage/?search=Hebrews%207%3A26-28&version=NIV), [Hebrews 8:1-3](https://www.biblegateway.com/passage/?search=Hebrews%208%3A1-3&version=NIV), [Hebrews 9:7-12](https://www.biblegateway.com/passage/?search=Hebrews%209%3A7-12&version=NIV), [Hebrews 9:7-25](https://www.biblegateway.com/passage/?search=Hebrews%209%3A7-25&version=NIV), [Hebrews 10:12](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A12&version=NIV), [Hebrews 10:19-39](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A19-39&version=NIV), [Hebrews 10:26-31](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A26-31&version=NIV), [Hebrews 11](https://www.biblegateway.com/passage/?search=Hebrews%2011&version=NIV), [Hebrews 12](https://www.biblegateway.com/passage/?search=Hebrews%2012&version=NIV), [Hebrews 13](https://www.biblegateway.com/passage/?search=Hebrews%2013&version=NIV), [Hebrews 13:22](https://www.biblegateway.com/passage/?search=Hebrews%2013%3A22&version=NIV), [Genesis 14](https://www.biblegateway.com/passage/?search=Genesis%2014&version=NIV), [Romans 1-16](https://www.biblegateway.com/passage/?search=Romans%201-16&version=NIV)
-- Through-lines registry: [through-lines.md](./through-lines.md)
+- Through-lines registry: [through-lines.md](../Through%20Lines.md)
 - No web sources used.

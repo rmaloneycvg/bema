@@ -176,7 +176,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-65-4-isaiah-hope.md](../transcripts/2-65-4-isaiah-hope.md)
+- Transcript: [2-65-4-isaiah-hope.md](../Transcripts/2-65-4-isaiah-hope.md)
 - BEMA 65 transcript: *4 Isaiah — Hope* (Session 2), hosts Marty Solomon and Brent Billings. Primary texts read on-air: Isaiah 55:1–9 and Isaiah 58 (read by Brent). Structural/thematic references: 1 Isaiah's vineyard (Isaiah 5) returning as "Repairer of Broken Walls"; Genesis 1 and 2 Chronicles 36 as the Sabbath bookends of the Tanakh; 3 Isaiah's servant (Israel/Jacob).
 - Hebrew terms cited by the hosts: *tzedakah* (righteousness) vs. *tze'akah* (the cry of the oppressed); *remnant*; *Sabbath*.
 - Recommended resources named on-air: Rachel Held Evans, *Evolving in Monkey Town* / *Faith Unraveled* (the "my ways" corrective); Walter Brueggemann, *Sabbath as Resistance* (and the exilic/remnant framework); the 1 Isaiah vineyard presentation linked in the show notes.

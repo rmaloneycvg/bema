@@ -1,6 +1,6 @@
 # Revelation - Ephesus and Their First Love
 
-BEMA 175 · Session 4 · Source transcript: [4-175-revelation-ephesus-and-their-first-love.md](../transcripts/4-175-revelation-ephesus-and-their-first-love.md)
+BEMA 175 · Session 4 · Source transcript: [4-175-revelation-ephesus-and-their-first-love.md](../Transcripts/4-175-revelation-ephesus-and-their-first-love.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 2:1-7](https://www.biblegateway.com/passage/?search=Revelation%202%3A1-7&version=NIV).
 
@@ -120,7 +120,7 @@ None identified. The hosts describe no mirrored structure in the letter to Ephes
 
 ## Sources
 
-- Transcript: [4-175-revelation-ephesus-and-their-first-love.md](../transcripts/4-175-revelation-ephesus-and-their-first-love.md)
+- Transcript: [4-175-revelation-ephesus-and-their-first-love.md](../Transcripts/4-175-revelation-ephesus-and-their-first-love.md)
 - Verse links: [Revelation 2:1-7](https://www.biblegateway.com/passage/?search=Revelation%202%3A1-7&version=NIV), [Revelation 1:9](https://www.biblegateway.com/passage/?search=Revelation%201%3A9&version=NIV), [Ephesians 1](https://www.biblegateway.com/passage/?search=Ephesians%201&version=NIV), [Ephesians 2](https://www.biblegateway.com/passage/?search=Ephesians%202&version=NIV), [John 19:26-27](https://www.biblegateway.com/passage/?search=John%2019%3A26-27&version=NIV)
-- Through-lines registry: [through-lines.md](./through-lines.md)
+- Through-lines registry: [through-lines.md](../Through%20Lines.md)
 - No web sources used.

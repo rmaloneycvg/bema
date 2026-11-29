@@ -1,6 +1,6 @@
 # AD 1925 to Today
 
-BEMA 202 · Session 5 · Source transcript: [5-202-ad-1925-to-today.md](../transcripts/5-202-ad-1925-to-today.md)
+BEMA 202 · Session 5 · Source transcript: [5-202-ad-1925-to-today.md](../Transcripts/5-202-ad-1925-to-today.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: N/A (church-history episode covering fundamentalism, evangelicalism, the Jewish-Christian scholarly reconvergence, and the present; no scripture is read).
 
@@ -118,8 +118,8 @@ No scripture is read or cited this episode. There is no passage to link. The onl
 
 ## Sources
 
-- Transcript: [5-202-ad-1925-to-today.md](../transcripts/5-202-ad-1925-to-today.md)
-- Related guides: [5-193-ad-100-300.md](./5-193-ad-100-300.md), [5-199-ad-1550-1650.md](./5-199-ad-1550-1650.md), registry [through-lines.md](./through-lines.md).
+- Transcript: [5-202-ad-1925-to-today.md](../Transcripts/5-202-ad-1925-to-today.md)
+- Related guides: [5-193-ad-100-300.md](./5-193-ad-100-300.md), [5-199-ad-1550-1650.md](./5-199-ad-1550-1650.md), registry [through-lines.md](../Through%20Lines.md).
 - Next transcript: [5-203-you-are-here.md](./5-203-you-are-here.md).
 - Verse links: none (no scripture is cited).
 - Web sources: none used.

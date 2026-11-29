@@ -1,7 +1,7 @@
 # Blessed
 
 BEMA 93 · Session 3
-Source transcript: [3-93-blessed.md](../transcripts/3-93-blessed.md)
+Source transcript: [3-93-blessed.md](../Transcripts/3-93-blessed.md)
 Book: Matthew (Matthew 4:12-25; Matthew 5:1-10; Isaiah 9:1-7) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner; Session 2 showed the partner's unfaithfulness and God's refusal to quit. Session 3 (the Gospels) presents the king who embodies the story. After the Gospel-writer agendas and the Matthew birth narrative, this is the first episode that moves into Jesus's public ministry in Matthew. It opens with the new King's move toward Herod's own backyard and a crowd of groups that "do not attend the same barbecues." It then gives the Beatitudes as God's pronouncement of favor on the people the world counts out. God's priorities have not changed: he still moves toward the outsider, and he still tells his partner to be the blessing to them.
@@ -48,7 +48,7 @@ Only categories this episode engages.
 
 ## Recurring Through-lines
 
-Read against the registry in [through-lines.md](./through-lines.md).
+Read against the registry in [through-lines.md](../Through%20Lines.md).
 
 - **Mumzer: the outsider / outcast in God's story (Matthew's agenda) (explicit).** Marty: "This idea that Jesus himself is culturally seen, or maybe even legitimately seen as a mamzer," and at the close, "There are no mamzers." *How this episode advances it:* [3-84](./3-84-matthew-mumzer.md) put the *mumzer* in the genealogy and [3-89](./3-89-written-in-the-stars.md) in the birth narrative; here the *mumzer* is Jesus himself, the rabbi who cannot be trained, and the crowd and the Beatitudes extend it to everyone.
 - **Each Gospel is an authored narrative / the author's agenda (explicit).** Marty: "Matthew is probably pulling... He's going to take lots of Jesus's teachings and he's going to weave them together in his Gospel." *How this episode advances it:* the claim from [3-83](./3-83-gospel-narrative.md) is now applied to a whole sermon: the Sermon on the Mount is Matthew's composite "opening sermon."
@@ -169,6 +169,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-93-blessed.md](../transcripts/3-93-blessed.md)
+- Transcript: [3-93-blessed.md](../Transcripts/3-93-blessed.md)
 - Verse links used: [Matthew 4:12-25](https://www.biblegateway.com/passage/?search=Matthew%204%3A12-25&version=NIV); [Matthew 5:1-10](https://www.biblegateway.com/passage/?search=Matthew%205%3A1-10&version=NIV); [Isaiah 9:1-7](https://www.biblegateway.com/passage/?search=Isaiah%209%3A1-7&version=NIV); [Luke 13:32](https://www.biblegateway.com/passage/?search=Luke%2013%3A32&version=NIV); [John 21:25](https://www.biblegateway.com/passage/?search=John%2021%3A25&version=NIV); all other links above follow the same BibleGateway (NIV) pattern.
 - No web sources were used.

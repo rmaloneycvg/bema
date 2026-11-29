@@ -1,6 +1,6 @@
 # Revelation - Let the Games Begin
 
-BEMA 184 · Session 4 · Source transcript: [4-184-revelation-let-the-games-begin.md](../transcripts/4-184-revelation-let-the-games-begin.md)
+BEMA 184 · Session 4 · Source transcript: [4-184-revelation-let-the-games-begin.md](../Transcripts/4-184-revelation-let-the-games-begin.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 8-9](https://www.biblegateway.com/passage/?search=Revelation%208-9&version=NIV) (the seven trumpets). (The transcript has no header block; title, number and session come from the filename and the session folder.)
 
@@ -124,7 +124,7 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 8-9](https://www.bibl
 
 ## Callbacks & Foreshadowing
 
-- **Backward, [episode 0](./1-00-introductory-lesson.md):** Marty: "Going all the way back to [episode 0](./1-00-introductory-lesson.md), all the way back to our introduction to this entire study" for numbers, colors, animals; see [1-00-introductory-lesson.md](./1-00-introductory-lesson.md).
+- **Backward, [episode 0](../Session%201/1-00-introductory-lesson.md):** Marty: "Going all the way back to [episode 0](../Session%201/1-00-introductory-lesson.md), all the way back to our introduction to this entire study" for numbers, colors, animals; see [1-00-introductory-lesson.md](../Session%201/1-00-introductory-lesson.md).
 - **Backward, Session 3:** Marty compares the tools to "how we did PaRDeS in Session 3."
 - **Backward, Session 2:** Marty on Joel: "remember our session to the prophets... Somebody had their theme there. Their image was locusts."
 - **Backward, Genesis:** the unexplained numbers echo "all the way back in Genesis," where "maybe it's like a chiasm."
@@ -152,6 +152,6 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 8-9](https://www.bibl
 
 ## Sources
 
-- Transcript: [4-184-revelation-let-the-games-begin.md](../transcripts/4-184-revelation-let-the-games-begin.md)
+- Transcript: [4-184-revelation-let-the-games-begin.md](../Transcripts/4-184-revelation-let-the-games-begin.md)
 - Verse links: [Revelation 8-9](https://www.biblegateway.com/passage/?search=Revelation%208-9&version=NIV), [Revelation 8:1](https://www.biblegateway.com/passage/?search=Revelation%208%3A1&version=NIV), [Revelation 8:6-12](https://www.biblegateway.com/passage/?search=Revelation%208%3A6-12&version=NIV), [Revelation 8:13](https://www.biblegateway.com/passage/?search=Revelation%208%3A13&version=NIV), [Revelation 9:1-12](https://www.biblegateway.com/passage/?search=Revelation%209%3A1-12&version=NIV), [Revelation 9:13-21](https://www.biblegateway.com/passage/?search=Revelation%209%3A13-21&version=NIV), [Revelation 1](https://www.biblegateway.com/passage/?search=Revelation%201&version=NIV), [Revelation 2-3](https://www.biblegateway.com/passage/?search=Revelation%202-3&version=NIV), [Revelation 4](https://www.biblegateway.com/passage/?search=Revelation%204&version=NIV), [Revelation 5](https://www.biblegateway.com/passage/?search=Revelation%205&version=NIV), [Revelation 6](https://www.biblegateway.com/passage/?search=Revelation%206&version=NIV), [Revelation 7](https://www.biblegateway.com/passage/?search=Revelation%207&version=NIV), [Exodus 7-12](https://www.biblegateway.com/passage/?search=Exodus%207-12&version=NIV), [Joel 1-2](https://www.biblegateway.com/passage/?search=Joel%201-2&version=NIV), [Hebrews 12:1-3](https://www.biblegateway.com/passage/?search=Hebrews%2012%3A1-3&version=NIV)
 - No web sources used.

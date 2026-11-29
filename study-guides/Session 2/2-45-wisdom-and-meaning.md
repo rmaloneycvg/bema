@@ -1,7 +1,7 @@
 # Wisdom and Meaning
 
 BEMA 45 · Session 2
-Source transcript: [2-45-wisdom-and-meaning.md](../transcripts/2-45-wisdom-and-meaning.md)
+Source transcript: [2-45-wisdom-and-meaning.md](../Transcripts/2-45-wisdom-and-meaning.md)
 Book: Proverbs 2:21-22; 10:3; 20:21; 15:22; 19:21; 26:4-5; 3:5-6 · Ecclesiastes 7:13-14; 7:15; 7:1-4
 Co-host: Brent Billings · Guest co-host: Reed Dent · (Marty Solomon does **not** appear in this episode)
 Core question leaned on throughout: *what does it mean to live well — moment to moment — and does any of it mean anything?* A "flyover" of the wisdom literature, pairing Proverbs' confident baseline ("wise sayings that are generally true") with Ecclesiastes' honest "post-wisdom," landing on **satisfaction and meaning** as the aim of wisdom.
@@ -35,7 +35,7 @@ Core question leaned on throughout: *what does it mean to live well — moment t
 *(Motifs genuinely surfaced by this episode — explicit callbacks the hosts name, plus genuinely-implied threads. No motif forced. Registry not consulted per task overrides.)*
 
 - **The partner's slide into "anti-story" / God's refusal to quit (Session 2 arc).** Reed's recap narrates Solomon's "lust for empire" and the split into "full-on... anti-story" — "the situation that the prophets are going to show up and speak into" — yet frames the whole Judges era through "God's long suffering, patience, lovingkindness." The wisdom literature is God still equipping a failing partner to live.
-- **"Trust the story" (Session 1, [Episode 1](./1-01-trust-the-story.md)).** Holding grief and hope together, refusing to resolve the tension prematurely, and "faithfully living before and loving the God who is there... through it all" is trust-the-story applied to the quotidian and to loss.
+- **"Trust the story" (Session 1, [Episode 1](../Session%201/1-01-trust-the-story.md)).** Holding grief and hope together, refusing to resolve the tension prematurely, and "faithfully living before and loving the God who is there... through it all" is trust-the-story applied to the quotidian and to loss.
 - **The "redemption cycle" over the "sin cycle" (Session 2, Judges).** Reed explicitly recasts Judges "not of what the people are getting wrong, but... through the lens of God's long suffering" — the same generous reading of a failing partner that undergirds this pause for wisdom.
 - **Spirituality is embodied and ordinary, not escapist.** The Peterson line — religious people "get proportionately disinterested in their jobs and families" — pushes against head-in-the-clouds piety, echoing the series' recurring Hebraic insistence that faith is lived in the body and the day.
 - **The crossroads calling / "a people for them to be" (Session 2, Joshua).** Reed's recap keeps the vocation in view — God "putting his people strategically at the crossroads of the earth, because he has a job for them to do" — the backdrop against which the quotidian "how do you do your job?" questions of Proverbs land.
@@ -147,7 +147,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-45-wisdom-and-meaning.md](../transcripts/2-45-wisdom-and-meaning.md)
+- Transcript: [2-45-wisdom-and-meaning.md](../Transcripts/2-45-wisdom-and-meaning.md)
 - [Proverbs 2:21-22 (upright dwell / wicked cut off, NIV)](https://www.biblegateway.com/passage/?search=Proverbs%202%3A21-22&version=NIV)
 - [Proverbs 10:3 (the righteous and hunger, NIV)](https://www.biblegateway.com/passage/?search=Proverbs%2010%3A3&version=NIV)
 - [Proverbs 20:21 (a quickly-gained inheritance, NIV)](https://www.biblegateway.com/passage/?search=Proverbs%2020%3A21&version=NIV)

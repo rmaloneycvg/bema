@@ -261,7 +261,7 @@ Minor items from the episode not central to the lessons above, parked here for c
 
 ## Sources
 
-- Transcript: [3-116-she-giggled.md](../transcripts/3-116-she-giggled.md)
+- Transcript: [3-116-she-giggled.md](../Transcripts/3-116-she-giggled.md)
 - **Transcript:** BEMA Podcast Episode 116, "She Giggled" (Session 3). Hosts Marty Solomon and Brent Billings. All quotations above are drawn directly from this transcript, including Marty's reading of his chapter "She Giggled."
 - **Primary biblical text:** Matthew 14:22–36 (read in the episode in both NET and NIV); supporting references to Matthew 18:1–4 and Philippians 2:12–13 (scripture links to Bible Gateway, NIV).
 - **Referenced within the episode:** Ray Vander Laan, *That the World May Know*, vol. 6, "In the Dust of the Rabbi"; Rob Bell, *Velvet Elvis* (2005) and the NOOMA video "Dust"; Jonathan Martin, *Prototype*; and Marty's own unpublished books *When Two-Year-Olds Preach* and *When Five-Year-Olds Preach* (also 2015 blog posts).

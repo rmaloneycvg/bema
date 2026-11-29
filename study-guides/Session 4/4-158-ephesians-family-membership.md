@@ -1,6 +1,6 @@
 # Ephesians - Family Membership
 
-BEMA 158 · Session 4 · Source transcript: [4-158-ephesians-family-membership.md](../transcripts/4-158-ephesians-family-membership.md)
+BEMA 158 · Session 4 · Source transcript: [4-158-ephesians-family-membership.md](../Transcripts/4-158-ephesians-family-membership.md)
 
 Speakers: Marty Solomon, Brent Billings. Passages: [Ephesians 1:3-14](https://www.biblegateway.com/passage/?search=Ephesians%201%3A3-14&version=NIV); [2:1-22](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-22&version=NIV); [3:1-6](https://www.biblegateway.com/passage/?search=Ephesians%203%3A1-6&version=NIV); [5:25-27](https://www.biblegateway.com/passage/?search=Ephesians%205%3A25-27&version=NIV); [6:10-20](https://www.biblegateway.com/passage/?search=Ephesians%206%3A10-20&version=NIV); [Isaiah 52:7](https://www.biblegateway.com/passage/?search=Isaiah%2052%3A7&version=NIV).
 
@@ -118,7 +118,7 @@ No other East/West category is engaged this episode.
 
 ## Sources
 
-- Transcript: [4-158-ephesians-family-membership.md](../transcripts/4-158-ephesians-family-membership.md)
+- Transcript: [4-158-ephesians-family-membership.md](../Transcripts/4-158-ephesians-family-membership.md)
 - Verse links: Ephesians 1:3-14, 2:1-22, 2:8-10, 3:1-6, 3:3, 4-6, 5:22-27, 6:10-20; Isaiah 52:7; Acts 18-19, 19 (BibleGateway NIV, linked inline above)
 - Guides linked: [4-144](./4-144-galatians-pauls-gospel.md), [4-153](./4-153-romans-the-potter.md), [4-156](./4-156-1-corinthians-broken-body.md)
 - No web sources used.

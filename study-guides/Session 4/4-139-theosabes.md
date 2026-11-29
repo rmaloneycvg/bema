@@ -1,7 +1,7 @@
 # Theosabes
 
 BEMA 139 · Session 4
-Source transcript: [4-139-theosabes.md](../transcripts/4-139-theosabes.md)
+Source transcript: [4-139-theosabes.md](../Transcripts/4-139-theosabes.md)
 Book: Acts (Acts 12:25 and Acts 13:1-52); Psalms (Psalm 2:7); Isaiah (Isaiah 49:6)
 Host: Marty Solomon · Co-host: Brent Billings
 
@@ -128,8 +128,8 @@ Registry read as context only (`through-lines.md`). Each motif below is tagged (
 
 - **Backward — "last podcast" on converts and "the two churches"** (Marty: "remember we talked about the two churches last episode"). The south (Jerusalem) and the Greco-Roman church face different problems. Target episode not named, so no link.
 - **Backward — Session 3 PaRDeS / remez** ("back in Session 3—you were equipped with PaRDeS"). Linked as a registry motif.
-- **Backward — Matthew and the mamzer** (Marty: "This might be why Marty chose Matthew in Session 3"). See [3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md).
-- **Backward — Genesis 1 and "the early episodes of our journey"** (Marty: "It rings of Genesis 1"). See [1-01-trust-the-story.md](./1-01-trust-the-story.md).
+- **Backward — Matthew and the mamzer** (Marty: "This might be why Marty chose Matthew in Session 3"). See [3-84-matthew-mumzer.md](../Session%203/3-84-matthew-mumzer.md).
+- **Backward — Genesis 1 and "the early episodes of our journey"** (Marty: "It rings of Genesis 1"). See [1-01-trust-the-story.md](../Session%201/1-01-trust-the-story.md).
 - **Forward — Paul's Rome goal** ("We will see how throughout the book of Acts, Paul tries to go to Rome... God has other plans").
 - **Forward — Sergius Paulus and the Jew/Greek question** ("by the time we get to the end of Session 4 and end of Session 5").
 - **Forward — Galatians** (circumcision and the gospel).
@@ -153,9 +153,9 @@ Registry read as context only (`through-lines.md`). Each motif below is tagged (
 
 ## Sources
 
-- Transcript: [4-139-theosabes.md](../transcripts/4-139-theosabes.md)
+- Transcript: [4-139-theosabes.md](../Transcripts/4-139-theosabes.md)
 - Verse links used above (NIV via BibleGateway): [Acts 12:25](https://www.biblegateway.com/passage/?search=Acts%2012%3A25&version=NIV), [Acts 13](https://www.biblegateway.com/passage/?search=Acts%2013&version=NIV), [Psalm 2:7](https://www.biblegateway.com/passage/?search=Psalm%202%3A7&version=NIV), [Isaiah 49:6](https://www.biblegateway.com/passage/?search=Isaiah%2049%3A6&version=NIV), [Ruth 1:20](https://www.biblegateway.com/passage/?search=Ruth%201%3A20&version=NIV), [Ephesians 2:13, 2:19](https://www.biblegateway.com/passage/?search=Ephesians%202%3A13%2C%202%3A19&version=NIV)
-- Motif registry: [through-lines.md](./through-lines.md)
+- Motif registry: [through-lines.md](../Through%20Lines.md)
 - No web sources used.
 
 **Coverage verification:** 18 segments, all represented. The segments that did not fit a dedicated section (the stir-the-pot aside, the name-order trivia, and the map offer) are in Other Talking Points. No chiasm is taught in this episode, so that section is omitted.

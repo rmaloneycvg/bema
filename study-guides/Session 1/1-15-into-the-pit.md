@@ -1,7 +1,7 @@
 # Into the Pit
 
 BEMA 15 · Session 1
-Source transcript: [1-15-into-the-pit.md](../transcripts/1-15-into-the-pit.md)
+Source transcript: [1-15-into-the-pit.md](../Transcripts/1-15-into-the-pit.md)
 Book: Genesis (Genesis 37; 38; 39; 40 — the opening of the Joseph narrative, with the Judah/Tamar story embedded)
 Co-host: Brent Billings · Host: Marty Solomon · Guest: Elle Grover Fricks (BEMA teaching team; Hebrew / ancient Near East)
 
@@ -139,7 +139,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-15-into-the-pit.md](../transcripts/1-15-into-the-pit.md)
+- Transcript: [1-15-into-the-pit.md](../Transcripts/1-15-into-the-pit.md)
 - [Genesis 37 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2037&version=NIV)
 - [Genesis 37:2 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2037%3A2&version=NIV)
 - [Genesis 37:3-4 (the robe, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2037%3A3-4&version=NIV)

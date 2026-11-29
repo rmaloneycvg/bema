@@ -214,7 +214,7 @@ Motifs genuinely surfaced by *this episode* (each with a cited anchor):
 
 ## Sources
 
-- Transcript: [3-129-the-final-week.md](../transcripts/3-129-the-final-week.md)
+- Transcript: [3-129-the-final-week.md](../Transcripts/3-129-the-final-week.md)
 - BEMA Podcast Episode 129, "The Final Week," with Marty Solomon and Brent Billings. Transcript: `3-129-the-final-week.md`.
 - Scripture read in-episode: Matthew 26:1–75; Matthew 27:1–66; Psalm 22:1 (quotations and verse links normalized to NIV via Bible Gateway).
 - Books referenced in-episode: Lee Strobel, *The Case for Christ*; Marcus Borg & John Dominic Crossan, *The Last Week*; Tony Jones, *A Better Atonement* and *Did God Kill Jesus?*; Scot McKnight, *A Community Called Atonement*.

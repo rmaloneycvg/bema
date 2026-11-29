@@ -1,6 +1,6 @@
 # 3 John - Diotrephes
 
-BEMA 172 · Session 4 · Source transcript: [4-172-3-john-diotrephes.md](../transcripts/4-172-3-john-diotrephes.md)
+BEMA 172 · Session 4 · Source transcript: [4-172-3-john-diotrephes.md](../Transcripts/4-172-3-john-diotrephes.md)
 
 Speakers: Marty Solomon, Brent Billings. Passage: [3 John 1-14](https://www.biblegateway.com/passage/?search=3%20John%201-14&version=NIV).
 
@@ -9,7 +9,7 @@ Speakers: Marty Solomon, Brent Billings. Passage: [3 John 1-14](https://www.bibl
 1. **Opening and the "elder."** 3 John as the book nobody asks about; the author calls himself "the elder"; some scholars suggest John's disciples penned the letters (Marty disagrees).
 2. **Canon aside.** Brent: 2 John, 3 John, and Jude were among the last in the door of the canon (Session 5 material).
 3. **3 John 1-4 read.** Gaius, "walking in the truth"; Marty: "If it's not love, it just ain't truth."
-4. **3 John 5-8 read.** Hospitality to strangers "for the sake of the name"; the *kiddush haShem* link to David ([Episode 39](./2-39-a-king-after-god-s-own-heart.md)).
+4. **3 John 5-8 read.** Hospitality to strangers "for the sake of the name"; the *kiddush haShem* link to David ([Episode 39](../Session%202/2-39-a-king-after-god-s-own-heart.md)).
 5. **Aside on sessions vs. episode numbers.** Brent and Marty on how the series is numbered.
 6. **Love first, then truth.** Brent: Gaius's love is established; "working together for the truth" follows. Marty: seed and leaven imagery for the Kingdom.
 7. **3 John 9-10 read.** Diotrephes refuses hospitality, blocks it, and expels those who offer it; "the anti-story."
@@ -22,7 +22,7 @@ Speakers: Marty Solomon, Brent Billings. Passage: [3 John 1-14](https://www.bibl
 ## Key Lessons
 
 1. **Truth is attached to love.** Marty: "Note, again, how the idea of truth is attached to the idea of loving others. Without loving others, there is no truth, only falsehood." *Arc:* continues 1 John and 2 John's pairing of truth and love (see [4-170-1-john-love-and-truth](./4-170-1-john-love-and-truth.md), [4-171-2-john-the-woman](./4-171-2-john-the-woman.md)).
-2. **Hospitality is how God's people hallow the Name.** Marty: "it's when we love and show hospitality to others, that's how we sanctify the name. This fits everything that Jesus said." *Arc:* the David-era ideal ([2-39-a-king-after-god-s-own-heart.md](./2-39-a-king-after-god-s-own-heart.md)) is now lived by ordinary believers like Gaius.
+2. **Hospitality is how God's people hallow the Name.** Marty: "it's when we love and show hospitality to others, that's how we sanctify the name. This fits everything that Jesus said." *Arc:* the David-era ideal ([2-39-a-king-after-god-s-own-heart.md](../Session%202/2-39-a-king-after-god-s-own-heart.md)) is now lived by ordinary believers like Gaius.
 3. **Love is established first; the shared work of truth follows.** Brent: "It's like we're working toward the truth, but we establish the love first." Marty: "This is who Gaius is, and he's rooted in this community."
 4. **The anti-story shows up inside the church.** Marty: "the first-century apostolic church are the same kind of buttheads that we have in the church today." Brent: Diotrephes is "About as close to the anti-story as you can get."
 5. **The faithful are never alone.** Marty: "Gaius is not alone. Those who follow God rarely are."
@@ -37,9 +37,9 @@ Speakers: Marty Solomon, Brent Billings. Passage: [3 John 1-14](https://www.bibl
 
 ## Recurring Through-lines
 
-Registry context only: [through-lines.md](./through-lines.md).
+Registry context only: [through-lines.md](../Through%20Lines.md).
 
-- **kiddush HaShem (explicit).** Marty: "this idea continues to live into the New Testament. This kiddush haShem." *Advances:* David's Name-hallowing ([Episode 39](./2-39-a-king-after-god-s-own-heart.md)) is shown outliving the monarchy, carried by hospitality in the last letters of the New Testament.
+- **kiddush HaShem (explicit).** Marty: "this idea continues to live into the New Testament. This kiddush haShem." *Advances:* David's Name-hallowing ([Episode 39](../Session%202/2-39-a-king-after-god-s-own-heart.md)) is shown outliving the monarchy, carried by hospitality in the last letters of the New Testament.
 - **Radical hospitality / caring for the outsider (explicit).** Marty: "This is a defining characteristic that sets believers apart from pagans, hospitality." *Advances:* hospitality moves from Abraham's tent to the test of a congregation's loyalty to travelling teachers.
 - **The anti-story / anti-shalom (explicit).** Brent: "About as close to the anti-story as you can get." *Advances:* Session 2's name for inverting the mission now describes a church leader, not a king.
 - **Platonic / Gnostic dualism (explicit).** Marty: "some abstract, absolute truth exists somewhere out there in some platonic world." *Advances:* answers the Platonic abstraction of truth that Colossians confronted ([4-160-colossians-gnostic-heresy.md](./4-160-colossians-gnostic-heresy.md)) with the concrete way of love.
@@ -82,14 +82,14 @@ Registry context only: [through-lines.md](./through-lines.md).
 
 ## References & Resources
 
-- **[Episode 39](./2-39-a-king-after-god-s-own-heart.md)** (a King after God's own heart, Session 2): Brent: "We talked about it in [Episode 39](./2-39-a-king-after-god-s-own-heart.md)." Guide: [2-39-a-king-after-god-s-own-heart.md](./2-39-a-king-after-god-s-own-heart.md).
+- **[Episode 39](../Session%202/2-39-a-king-after-god-s-own-heart.md)** (a King after God's own heart, Session 2): Brent: "We talked about it in [Episode 39](../Session%202/2-39-a-king-after-god-s-own-heart.md)." Guide: [2-39-a-king-after-god-s-own-heart.md](../Session%202/2-39-a-king-after-god-s-own-heart.md).
 - **Sermon on the Mount.** Marty: "Hospitality, even goes back to Jesus and the Sermon on the Mount."
 
 ## Callbacks & Foreshadowing
 
-- **Backward to David.** Marty: "Back in our story of David, we spoke of the phrase... kiddush haShem." See [2-39-a-king-after-god-s-own-heart.md](./2-39-a-king-after-god-s-own-heart.md).
+- **Backward to David.** Marty: "Back in our story of David, we spoke of the phrase... kiddush haShem." See [2-39-a-king-after-god-s-own-heart.md](../Session%202/2-39-a-king-after-god-s-own-heart.md).
 - **Backward to the Sermon on the Mount and the Kingdom parables.** Marty: "This is what the Kingdom has always looked like, from Genesis all the way through Jesus's parables."
-- **Backward to Elijah.** Brent: "A little call back to Elijah there." See [2-42-the-fire-of-elijah.md](./2-42-the-fire-of-elijah.md).
+- **Backward to Elijah.** Brent: "A little call back to Elijah there." See [2-42-the-fire-of-elijah.md](../Session%202/2-42-the-fire-of-elijah.md).
 - **Backward to 2 John.** Marty: "Sounds a little similar to the last letter, yes? Walking in the truth." See [4-171-2-john-the-woman](./4-171-2-john-the-woman.md).
 - **Backward to the anti-story.** Brent: "About as close to the anti-story as you can get."
 - **Forward to Session 5.** Brent: "I'm trying to jump us ahead to Session 5 again a little bit," about the canon.
@@ -111,6 +111,6 @@ Registry context only: [through-lines.md](./through-lines.md).
 
 ## Sources
 
-- Transcript: [4-172-3-john-diotrephes.md](../transcripts/4-172-3-john-diotrephes.md)
+- Transcript: [4-172-3-john-diotrephes.md](../Transcripts/4-172-3-john-diotrephes.md)
 - Verse links as inline above (3 John 1-14; Matthew 5:43-47; Matthew 13:31-33).
 - No web sources used.

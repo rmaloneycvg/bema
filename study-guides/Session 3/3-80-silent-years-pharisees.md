@@ -1,6 +1,6 @@
 # Silent Years - Pharisees
 
-BEMA 80 · Session 3 · Source transcript: [3-80-silent-years-pharisees.md](../transcripts/3-80-silent-years-pharisees.md)
+BEMA 80 · Session 3 · Source transcript: [3-80-silent-years-pharisees.md](../Transcripts/3-80-silent-years-pharisees.md)
 
 Speakers: Marty Solomon, Brent Billings, Megan Gambino (guest) · Header passage: [Matthew 11:20-24](https://www.biblegateway.com/passage/?search=Matthew%2011%3A20-24&version=NIV)
 
@@ -133,7 +133,7 @@ Considered and not listed: no clear tie-in to "A kingdom of priests" beyond a lo
 
 ## Sources
 
-- Transcript: [3-80-silent-years-pharisees.md](../transcripts/3-80-silent-years-pharisees.md)
+- Transcript: [3-80-silent-years-pharisees.md](../Transcripts/3-80-silent-years-pharisees.md)
 - Verse links: [Matthew 11:20-24](https://www.biblegateway.com/passage/?search=Matthew%2011%3A20-24&version=NIV); [Matthew 10:5-6](https://www.biblegateway.com/passage/?search=Matthew%2010%3A5-6&version=NIV); [Ezekiel 34](https://www.biblegateway.com/passage/?search=Ezekiel%2034&version=NIV); [Genesis 19](https://www.biblegateway.com/passage/?search=Genesis%2019&version=NIV); [Deuteronomy 8:3](https://www.biblegateway.com/passage/?search=Deuteronomy%208%3A3&version=NIV).
 - Isaiah/Tyre and Sidon: unspecified reference (named by Marty without a passage).
 - No web sources were used.

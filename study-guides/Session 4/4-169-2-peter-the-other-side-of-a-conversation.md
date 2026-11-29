@@ -1,6 +1,6 @@
 # 2 Peter - The Other Side of a Conversation
 
-BEMA 169 · Session 4 · Source transcript: [4-169-2-peter-the-other-side-of-a-conversation.md](../transcripts/4-169-2-peter-the-other-side-of-a-conversation.md)
+BEMA 169 · Session 4 · Source transcript: [4-169-2-peter-the-other-side-of-a-conversation.md](../Transcripts/4-169-2-peter-the-other-side-of-a-conversation.md)
 
 Speakers: Marty Solomon, Brent Billings. Passages: [2 Peter 1:1-4](https://www.biblegateway.com/passage/?search=2%20Peter%201%3A1-4&version=NIV); [2 Peter 2:1-22](https://www.biblegateway.com/passage/?search=2%20Peter%202%3A1-22&version=NIV).
 
@@ -39,10 +39,10 @@ Speakers: Marty Solomon, Brent Billings. Passages: [2 Peter 1:1-4](https://www.b
 
 ## Recurring Through-lines
 
-Registry context only: [through-lines.md](./through-lines.md).
+Registry context only: [through-lines.md](../Through%20Lines.md).
 
-- **Orthopraxy over orthodoxy (explicit).** Marty: "You can't even read that into it if you're reading it with honest harmony and integrity." *Advances:* applies the Session 3 fruit test (see [3-99-fruit-of-fools.md](./3-99-fruit-of-fools.md)) to a false-teacher text, showing that even "denying the Master" is judged by conduct.
-- **The crossroads of the earth / placed among the nations (explicit).** Marty: "God has always wanted a people at the crossroads of the earth, a kingdom of priests." *Advances:* the Session 2 crossroads ([2-35-crossroads-of-the-earth.md](./2-35-crossroads-of-the-earth.md)) is the same location-with-pressure the Asian churches live in.
+- **Orthopraxy over orthodoxy (explicit).** Marty: "You can't even read that into it if you're reading it with honest harmony and integrity." *Advances:* applies the Session 3 fruit test (see [3-99-fruit-of-fools.md](../Session%203/3-99-fruit-of-fools.md)) to a false-teacher text, showing that even "denying the Master" is judged by conduct.
+- **The crossroads of the earth / placed among the nations (explicit).** Marty: "God has always wanted a people at the crossroads of the earth, a kingdom of priests." *Advances:* the Session 2 crossroads ([2-35-crossroads-of-the-earth.md](../Session%202/2-35-crossroads-of-the-earth.md)) is the same location-with-pressure the Asian churches live in.
 - **A kingdom of priests / be the message (explicit).** Marty: "ready to show the world what God is like." *Advances:* the priestly vocation is what is lost if the community assimilates.
 - **Midrash / the problems are on purpose (explicit).** Marty: "Peter references some real humdingers as far as teachings go." *Advances:* the epistles now cite Midrash as common ground (Jude to follow), so a reader without it misses Peter's argument.
 - **Partnership (explicit).** Marty: "God has always been looking for partners. At different points in history, God has sometimes found those partners, and sometimes struggled to find them." *Advances:* closes the episode by putting the reader into the partnership story.
@@ -107,7 +107,7 @@ Registry context only: [through-lines.md](./through-lines.md).
 - **Backward, last episode.** 1 Peter's spiritual house under persecution ([4-168 transcript](./4-168-1-peter-living-stones-and-a-spiritual-house.md)). Brent: "We're all stones building the one house."
 - **Backward, Galatians.** The Gentile temptation to convert to Judaism, used to argue the audience is "trained" ([4-144-galatians-pauls-gospel.md](./4-144-galatians-pauls-gospel.md)).
 - **Backward, Session 3.** Orthodoxy vs. orthopraxy: "we touched on this in Session 3, Brent."
-- **Backward, Session 2.** Joshua/Judges, the *shephelah*, and "pig bones." See [2-35-crossroads-of-the-earth.md](./2-35-crossroads-of-the-earth.md).
+- **Backward, Session 2.** Joshua/Judges, the *shephelah*, and "pig bones." See [2-35-crossroads-of-the-earth.md](../Session%202/2-35-crossroads-of-the-earth.md).
 - **Backward, Session 1.** The Nephilim question: "When we went through Session 1, people wrote to me all the time."
 - **Forward, Jude.** Marty: "Jude and Peter worked together, who knows? We'll draw out those details when we get to the Book of Jude" ([4-173 transcript](./4-173-jude-false-teachers.md)).
 - **Forward, Revelation.** Guild feasts and Peter "putting God's text into context." Marty: "We'll hit it really hard in Revelation" (Brent). He suggests re-listening to 2 Peter and Jude after Session 4.
@@ -132,7 +132,7 @@ Registry context only: [through-lines.md](./through-lines.md).
 
 ## Sources
 
-- Transcript: [4-169-2-peter-the-other-side-of-a-conversation.md](../transcripts/4-169-2-peter-the-other-side-of-a-conversation.md)
+- Transcript: [4-169-2-peter-the-other-side-of-a-conversation.md](../Transcripts/4-169-2-peter-the-other-side-of-a-conversation.md)
 - Verse links: 2 Peter 1:1-4; 2 Peter 2:1-22; Genesis 6-9; Genesis 19; Ezekiel 16; Numbers 22-25; Proverbs 26:11; John 6 (BibleGateway, NIV, linked inline above).
-- Registry: [through-lines.md](./through-lines.md) used as context only.
+- Registry: [through-lines.md](../Through%20Lines.md) used as context only.
 - No web sources used.

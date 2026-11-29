@@ -1,6 +1,6 @@
 # Hebrews - Atonement 101
 
-BEMA 166 · Session 4 · Source transcript: [4-166-hebrews-atonement-101.md](../transcripts/4-166-hebrews-atonement-101.md)
+BEMA 166 · Session 4 · Source transcript: [4-166-hebrews-atonement-101.md](../Transcripts/4-166-hebrews-atonement-101.md)
 
 Passages: [Hebrews 8:1-13](https://www.biblegateway.com/passage/?search=Hebrews%208%3A1-13&version=NIV) · [Hebrews 9:1-28](https://www.biblegateway.com/passage/?search=Hebrews%209%3A1-28&version=NIV) · [Hebrews 10:1-25](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A1-25&version=NIV)
 
@@ -149,8 +149,8 @@ The outer elements say the work is finished. The middle is the argument that the
 
 ## Callbacks & Foreshadowing
 
-- **Backward (Session 1: Cain and Genesis).** Marty: "It's what Cain experienced. We're going all the way back to Session 1 here." See the master-the-beast episode: [1-03-master-the-beast.md](./1-03-master-the-beast.md).
-- **Backward (Session 1: trust the story).** "From the very beginning, we've said the whole thing is about trusting in what... the story." See [1-01-trust-the-story.md](./1-01-trust-the-story.md).
+- **Backward (Session 1: Cain and Genesis).** Marty: "It's what Cain experienced. We're going all the way back to Session 1 here." See the master-the-beast episode: [1-03-master-the-beast.md](../Session%201/1-03-master-the-beast.md).
+- **Backward (Session 1: trust the story).** "From the very beginning, we've said the whole thing is about trusting in what... the story." See [1-01-trust-the-story.md](../Session%201/1-01-trust-the-story.md).
 - **Backward (this session: Romans and replacement theology).** Marty: "we spent a lot of time in this session undoing that nonsense replacement theology." And on Romans: "As we learned with our time in Romans." See [4-151-romans-buried-alive.md](./4-151-romans-buried-alive.md).
 - **Backward (Session 3: eschatology).** "the difference between two-part and three-part eschatology that we talked about in Session 3." The specific episode isn't named.
 - **Backward (last episode: Hebrews and "once for all").** "that idea of once for all, once for all, once for all" from the infographic last week.
@@ -181,7 +181,7 @@ The outer elements say the work is finished. The middle is the argument that the
 
 ## Sources
 
-- Transcript: [4-166-hebrews-atonement-101.md](../transcripts/4-166-hebrews-atonement-101.md) (BEMA 166, Session 4)
+- Transcript: [4-166-hebrews-atonement-101.md](../Transcripts/4-166-hebrews-atonement-101.md) (BEMA 166, Session 4)
 - Verse links: [Hebrews 8:1-13](https://www.biblegateway.com/passage/?search=Hebrews%208%3A1-13&version=NIV), [Hebrews 9:1-28](https://www.biblegateway.com/passage/?search=Hebrews%209%3A1-28&version=NIV), [Hebrews 10:1-25](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A1-25&version=NIV), [Jeremiah 31:31-34](https://www.biblegateway.com/passage/?search=Jeremiah%2031%3A31-34&version=NIV), [Genesis 1](https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV), [Genesis 4](https://www.biblegateway.com/passage/?search=Genesis%204&version=NIV), plus the Hebrews sub-ranges linked above.
-- Guides linked: [1-01-trust-the-story.md](./1-01-trust-the-story.md), [1-03-master-the-beast.md](./1-03-master-the-beast.md), [4-151-romans-buried-alive.md](./4-151-romans-buried-alive.md).
+- Guides linked: [1-01-trust-the-story.md](../Session%201/1-01-trust-the-story.md), [1-03-master-the-beast.md](../Session%201/1-03-master-the-beast.md), [4-151-romans-buried-alive.md](./4-151-romans-buried-alive.md).
 - No web sources used.

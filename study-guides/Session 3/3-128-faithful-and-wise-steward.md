@@ -1,7 +1,7 @@
 # Faithful and Wise Steward
 
 BEMA 128 · Session 3
-Source transcript: [3-128-faithful-and-wise-steward.md](../transcripts/3-128-faithful-and-wise-steward.md)
+Source transcript: [3-128-faithful-and-wise-steward.md](../Transcripts/3-128-faithful-and-wise-steward.md)
 Book: Matthew (Matthew 24:1-51; Matthew 25:1-46) — the Olivet discourse and three parables; with remez to Jeremiah 25:8-11, 2 Kings 22:3-7, Ezekiel 34:17-19
 Co-host: Brent Billings · Host: Marty Solomon
 
@@ -151,7 +151,7 @@ Strays with no better home above, parked here per the coverage rule:
 
 ## Sources
 
-- Transcript: [3-128-faithful-and-wise-steward.md](../transcripts/3-128-faithful-and-wise-steward.md)
+- Transcript: [3-128-faithful-and-wise-steward.md](../Transcripts/3-128-faithful-and-wise-steward.md)
 - [Matthew 24 (the Olivet discourse — destruction of the temple, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2024&version=NIV)
 - [Matthew 24:1-3 (the disciples' question about the stones, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2024%3A1-3&version=NIV)
 - [Matthew 24:15 (the abomination of desolation; "let the reader understand", NIV)](https://www.biblegateway.com/passage/?search=Matthew%2024%3A15&version=NIV)

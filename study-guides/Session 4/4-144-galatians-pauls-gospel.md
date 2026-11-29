@@ -1,6 +1,6 @@
 # Galatians - Paul's Gospel
 
-BEMA 144 · Session 4 · Source: [4-144-galatians-pauls-gospel.md](../transcripts/4-144-galatians-pauls-gospel.md)
+BEMA 144 · Session 4 · Source: [4-144-galatians-pauls-gospel.md](../Transcripts/4-144-galatians-pauls-gospel.md)
 
 Book(s): [Galatians 1:1-24](https://www.biblegateway.com/passage/?search=Galatians%201%3A1-24&version=NIV). Speakers: Marty Solomon, Brent Billings.
 
@@ -42,7 +42,7 @@ Book(s): [Galatians 1:1-24](https://www.biblegateway.com/passage/?search=Galatia
 
 ## Recurring Through-lines
 
-Registry: [through-lines.md](./through-lines.md). Motifs below follow the association policy: explicit where the hosts name or engage the motif, implied where the episode embodies it.
+Registry: [through-lines.md](../Through%20Lines.md). Motifs below follow the association policy: explicit where the hosts name or engage the motif, implied where the episode embodies it.
 
 - **The gospel (*euangelion*) as the announcement of a new King and Kingdom (explicit).** Brent: "The pronouncement of a new king and a new kingdom." Marty: "Gospel would refer to any announcement of that kingdom and all of its implications." *Advances the thread:* the earlier guides set the word against Caesar's propaganda; here it becomes Paul's own, particular announcement to the Gentile world, which has to be accepted by the apostles to carry authority.
 - **Hillel, Shammai, and the rabbinic yoke (explicit).** Marty: Galatia was dominated by Shammai's view ("they needed to convert to Judaism"); Hillel "landed a step back" ("welcome at the table... but you're not children of Abraham"). On Paul: "he's going to argue for full-fledged sibling... children of Abraham"; he must also "learn anew" a new yoke after Gamaliel. *Advances the thread:* the Hillel/Shammai debate over God-fearers, set up in [4-139-theosabes.md](./4-139-theosabes.md), is now the live crisis in a real region, and Paul goes past both schools.
@@ -157,7 +157,7 @@ Registry: [through-lines.md](./through-lines.md). Motifs below follow the associ
 
 ## Sources
 
-- Transcript: [4-144-galatians-pauls-gospel.md](../transcripts/4-144-galatians-pauls-gospel.md)
-- Registry: [through-lines.md](./through-lines.md)
+- Transcript: [4-144-galatians-pauls-gospel.md](../Transcripts/4-144-galatians-pauls-gospel.md)
+- Registry: [through-lines.md](../Through%20Lines.md)
 - Verses (NIV, BibleGateway): [Galatians 1:1-24](https://www.biblegateway.com/passage/?search=Galatians%201%3A1-24&version=NIV); [Galatians 1:1-5](https://www.biblegateway.com/passage/?search=Galatians%201%3A1-5&version=NIV); [Galatians 1:6-10](https://www.biblegateway.com/passage/?search=Galatians%201%3A6-10&version=NIV); [Galatians 1:6-9](https://www.biblegateway.com/passage/?search=Galatians%201%3A6-9&version=NIV); [Galatians 1:6](https://www.biblegateway.com/passage/?search=Galatians%201%3A6&version=NIV); [Galatians 1:11-12](https://www.biblegateway.com/passage/?search=Galatians%201%3A11-12&version=NIV); [Galatians 1:11-19](https://www.biblegateway.com/passage/?search=Galatians%201%3A11-19&version=NIV); [Galatians 1:13-17](https://www.biblegateway.com/passage/?search=Galatians%201%3A13-17&version=NIV); [Galatians 1:17-24](https://www.biblegateway.com/passage/?search=Galatians%201%3A17-24&version=NIV); [Galatians 1:18-24](https://www.biblegateway.com/passage/?search=Galatians%201%3A18-24&version=NIV); [Galatians 1:18-2:1](https://www.biblegateway.com/passage/?search=Galatians%201%3A18-2%3A1&version=NIV); [Galatians 1:19](https://www.biblegateway.com/passage/?search=Galatians%201%3A19&version=NIV); [Acts 15](https://www.biblegateway.com/passage/?search=Acts%2015&version=NIV); [Acts 13-14](https://www.biblegateway.com/passage/?search=Acts%2013-14&version=NIV)
 - No web sources used.

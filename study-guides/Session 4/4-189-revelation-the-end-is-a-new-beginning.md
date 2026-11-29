@@ -1,6 +1,6 @@
 # Revelation - The End Is a New Beginning
 
-BEMA 189 · Session 4 · Source transcript: [4-189-revelation-the-end-is-a-new-beginning.md](../transcripts/4-189-revelation-the-end-is-a-new-beginning.md)
+BEMA 189 · Session 4 · Source transcript: [4-189-revelation-the-end-is-a-new-beginning.md](../Transcripts/4-189-revelation-the-end-is-a-new-beginning.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: Revelation 21:1-22:21 ([NIV](https://www.biblegateway.com/passage/?search=Revelation%2021%3A1-22%3A21&version=NIV)). This is the last book episode of the New Testament.
 
@@ -38,7 +38,7 @@ How this advances the arc: the one story began with God making a good creation a
 
 ## Recurring Through-lines
 
-(Registry: [through-lines.md](./through-lines.md).)
+(Registry: [through-lines.md](../Through%20Lines.md).)
 
 - **Apocalyptic hope speaks to the present (not a crystal ball)** (explicit). Marty: "John's message continues to be one of hope... To these original readers who are scared for their lives, even dying by Domitian's sword, John was reminding them of what the ancient said long before." *Advances:* the whole book's encouragement to the persecuted lands in the final image, and Marty ends by sending the reader to the question of what happened in the centuries since.
 - **Creation is good / embodied, ordinary spirituality** (explicit). Marty: "John is deliberately bringing us back full circle to the beginning of the story of God... the Garden of Eden and the tree of life." *Advances:* the hope is a renewed earth joined to heaven ("soil and spirit" reunited), not an escape from creation.
@@ -132,7 +132,7 @@ How this advances the arc: the one story began with God making a good creation a
 
 ## Sources
 
-- Transcript: [4-189-revelation-the-end-is-a-new-beginning.md](../transcripts/4-189-revelation-the-end-is-a-new-beginning.md)
+- Transcript: [4-189-revelation-the-end-is-a-new-beginning.md](../Transcripts/4-189-revelation-the-end-is-a-new-beginning.md)
 - Verse links (BibleGateway, NIV): Revelation 21:1-22:21 and the sub-ranges linked above; Revelation 2:18-29; Genesis 1, 3; 2 Samuel 7; Isaiah 40, 55, 65; Ezekiel 40-48, 47; Daniel 8, 9, 12. Jeremiah, Zechariah, Romans 8, Deuteronomy and Proverbs are unspecified references, so not linked.
-- Guides linked: [4-188](./4-188-revelation-the-fall-of-greatness.md), [4-178](./4-178-revelation-thyatira-and-their-jezebel.md), [4-170](./4-170-1-john-love-and-truth.md), [4-190](./4-190-session-4-capstone.md), [through-lines.md](./through-lines.md).
+- Guides linked: [4-188](./4-188-revelation-the-fall-of-greatness.md), [4-178](./4-178-revelation-thyatira-and-their-jezebel.md), [4-170](./4-170-1-john-love-and-truth.md), [4-190](./4-190-session-4-capstone.md), [through-lines.md](../Through%20Lines.md).
 - No web sources used.

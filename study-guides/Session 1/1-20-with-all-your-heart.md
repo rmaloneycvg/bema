@@ -1,7 +1,7 @@
 # With All Your Heart
 
 BEMA 20 · Session 1
-Source transcript: [1-20-with-all-your-heart.md](../transcripts/1-20-with-all-your-heart.md)
+Source transcript: [1-20-with-all-your-heart.md](../Transcripts/1-20-with-all-your-heart.md)
 
 ## Overview
 
@@ -139,6 +139,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-20-with-all-your-heart.md](../transcripts/1-20-with-all-your-heart.md) (BEMA 20, Session 1; speakers Marty Solomon, Brent Billings, Reed Dent)
+- Transcript: [1-20-with-all-your-heart.md](../Transcripts/1-20-with-all-your-heart.md) (BEMA 20, Session 1; speakers Marty Solomon, Brent Billings, Reed Dent)
 - Biblical passages (NIV links): Exodus 14 — https://www.biblegateway.com/passage/?search=Exodus%2014&version=NIV ; Exodus 15 — https://www.biblegateway.com/passage/?search=Exodus%2015&version=NIV ; Exodus 16 — https://www.biblegateway.com/passage/?search=Exodus%2016&version=NIV ; Deuteronomy 8:1-3 — https://www.biblegateway.com/passage/?search=Deuteronomy%208:1-3&version=NIV ; 2 Corinthians 8 — https://www.biblegateway.com/passage/?search=2%20Corinthians%208&version=NIV
 - Works referenced in the episode: Bruce Feiler, *Walking the Bible*; Martin Buber (via W. Gunther Plaut's Torah commentary); Walter Brueggemann; Meir Sternberg, *The Poetics of Biblical Narrative*; Ray Vander Laan, *That the World May Know* (Vols. 8–9); BibleProject (Exodus 14 vs. 15); Exodus Rabbah / Midrash.

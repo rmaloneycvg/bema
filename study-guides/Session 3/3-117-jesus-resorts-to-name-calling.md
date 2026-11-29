@@ -228,6 +228,6 @@ Surface problems the episode raises, each with a classification tag, a cited quo
 
 ## Sources
 
-- Transcript: [3-117-jesus-resorts-to-name-calling.md](../transcripts/3-117-jesus-resorts-to-name-calling.md) — *BEMA 117 — Jesus Resorts to Name Calling* (Marty Solomon, Brent Billings, Dr. Christopher Gambino).
+- Transcript: [3-117-jesus-resorts-to-name-calling.md](../Transcripts/3-117-jesus-resorts-to-name-calling.md) — *BEMA 117 — Jesus Resorts to Name Calling* (Marty Solomon, Brent Billings, Dr. Christopher Gambino).
 - Scripture quotations as read on-air (NET in the transcript's printed passages; NIV in the hosts' live reading).
 - All claims, terminology, illustrations, callbacks, and tensions above are drawn directly from the episode transcript and cited by speaker and quote. Verse links point to Bible Gateway (NIV).

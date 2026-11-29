@@ -1,14 +1,14 @@
 # Walking the Blood Path
 
 BEMA 10 · Session 1
-Source transcript: [1-10-walking-the-blood-path.md](../transcripts/1-10-walking-the-blood-path.md)
+Source transcript: [1-10-walking-the-blood-path.md](../Transcripts/1-10-walking-the-blood-path.md)
 Book: Genesis (Genesis 15:1–21; Genesis 16 [summarized]; Genesis 17:1–21)
 
 > Abram, a little cranky, demands collateral: "how can I know?" God answers with a betrothal — a **blood path covenant** — in which the lesser party is supposed to walk first. Abram won't put a toe in it, because he knows he'll fail. So God alone (the smoking firepot and flaming torch) walks the path *twice*, taking the penalty for both parties: "When you fail, Avram, I got you." The partnership is pure grace. Then, after the tragic consequences of Hagar and Ishmael, Genesis 17's chiasm shows God *sanctifying* that partner — removing exaltedness and possession, circumcising everyone equal before him, one mistake at a time.
 
 ## Key Lessons
 
-- **Sometimes we want answers God won't give — because having them would wreck our story.** Marty: *"<mark>sometimes we think we want answers, but God doesn't want to give them to us... if we had them, we would screw our own story up just like Avram is going to."</mark>* God's silence (the repeated "and Abram said" with nothing between) is relational care, not aloofness.
+- **Sometimes we want answers God won't give — because having them would wreck our story.** Marty: *"sometimes we think we want answers, but God doesn't want to give them to us... if we had them, we would screw our own story up just like Avram is going to."* God's silence (the repeated "and Abram said" with nothing between) is relational care, not aloofness.
 - **The covenant is one-sided grace: God walks the blood path for both parties.** Abram realizes *"if I put my pinky toe in this blood path covenant, I am never going to be able to deliver... I'm going to fail."* So the presence of God passes through alone. Marty: *"I'm going to pay the price on your behalf. When you fail, I got you."* The gospel is already fully present in Genesis 15.
 - **God has always been a God of grace — the "angry Old Testament God" is a misreading.** Marty: *"we're already running into the same grace-filled, Gospel-laden God... God didn't change later on... God has always been a God of grace... a God of forgiveness. This has always been who God was."*
 - **Grace does not erase consequences.** Egypt came out *with* Abram — materially (goods, people like Hagar) and in his heart — and that becomes part of the story. Marty: *"there are consequences to our mistakes... It's not guilt... but our stories are tricky... and those consequences are real."* It will be "a whole lot harder to get Egypt out of his people than to get his people out of Egypt."
@@ -164,7 +164,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [1-10-walking-the-blood-path.md](../transcripts/1-10-walking-the-blood-path.md)
+- Transcript: [1-10-walking-the-blood-path.md](../Transcripts/1-10-walking-the-blood-path.md)
 - [Genesis 15:1-21 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2015%3A1-21&version=NIV)
 - [Genesis 15:1-3 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2015%3A1-3&version=NIV)
 - [Genesis 15:5-6 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2015%3A5-6&version=NIV)

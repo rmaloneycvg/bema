@@ -3,7 +3,7 @@
 **Session 3 (The Gospels) · Episode 123**
 **Speakers:** Marty Solomon, Brent Billings
 **Primary texts:** Matthew 20:1–34; Isaiah 61:1–7
-**Source transcript:** [3-123-the-heat-of-the-day.md](../transcripts/3-123-the-heat-of-the-day.md)
+**Source transcript:** [3-123-the-heat-of-the-day.md](../Transcripts/3-123-the-heat-of-the-day.md)
 
 ---
 
@@ -199,7 +199,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-123-the-heat-of-the-day.md](../transcripts/3-123-the-heat-of-the-day.md)
+- Transcript: [3-123-the-heat-of-the-day.md](../Transcripts/3-123-the-heat-of-the-day.md)
 - [Matthew 20 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2020&version=NIV)
 - [Matthew 20:1-16 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2020%3A1-16&version=NIV)
 - [Matthew 20:8-12 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%2020%3A8-12&version=NIV)

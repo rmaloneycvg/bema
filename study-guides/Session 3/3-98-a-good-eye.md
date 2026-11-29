@@ -1,7 +1,7 @@
 # A Good Eye
 
 BEMA 98 · Session 3
-Source transcript: [3-98-a-good-eye.md](../transcripts/3-98-a-good-eye.md)
+Source transcript: [3-98-a-good-eye.md](../Transcripts/3-98-a-good-eye.md)
 Book: Matthew (Matthew 6:19-34; 7:1-12) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner by asking her to trust a good Creator and a good story. Session 2 showed the partner's unfaithfulness and God's refusal to quit. In Session 3 the King gives his first public teaching. In this stretch of the Sermon on the Mount Jesus takes the Genesis 1 versus Genesis 3 question from Session 1 and makes it a daily practice. Do you see the world with a good eye or a bad eye? What God wants has not changed. He wants a people who trust the story, so they can be generous, stop judging, and ask him to act. Marty ends: "I believe trusting the story still changes everything."
@@ -54,7 +54,7 @@ Book: Matthew (Matthew 6:19-34; 7:1-12) · Hosts: Marty Solomon, Brent Billings
 
 ## Recurring Through-lines
 
-Registry read before analysis: [through-lines.md](./through-lines.md).
+Registry read before analysis: [through-lines.md](../Through%20Lines.md).
 
 - **Ayin tovah / ayin ra'ah, the good eye (explicit, new motif, anchored here).** Marty: "If you saw the world with a good eye, *ayin tovah*, you chose to see things in a positive light." *Advances the thread:* Session 1 told the story of trust and mistrust. Here the rabbinic idiom names the lens that decides which one you live in.
 - **Trust the story, the arc itself (explicit).** Marty: "We're going all the way back to the beginning of Session 1... He's talking about trusting the story. He's talking about Genesis 1." *Advances the thread:* the King now teaches Session 1's lens as the way to live, and the final line closes the loop: "trusting the story still changes everything."
@@ -128,8 +128,8 @@ Registry read before analysis: [through-lines.md](./through-lines.md).
 
 ## Callbacks & Foreshadowing
 
-- **Backward: Genesis 1 versus Genesis 3.** Marty: "starts the story in Genesis 1... Genesis 3." See [1-01-trust-the-story.md](./1-01-trust-the-story.md).
-- **Backward: failures of the bad eye in Session 1.** Marty: "We saw it with Cain and Abel. We even saw it at the tree with Adam and Eve. We saw it with Noah and the vineyard. We saw it with the tower of Babel." See [1-03-master-the-beast.md](./1-03-master-the-beast.md), [1-02-knowing-when-to-say-enough.md](./1-02-knowing-when-to-say-enough.md), [1-05-a-misplaced-curse.md](./1-05-a-misplaced-curse.md), [1-06-a-tale-of-a-tower.md](./1-06-a-tale-of-a-tower.md).
+- **Backward: Genesis 1 versus Genesis 3.** Marty: "starts the story in Genesis 1... Genesis 3." See [1-01-trust-the-story.md](../Session%201/1-01-trust-the-story.md).
+- **Backward: failures of the bad eye in Session 1.** Marty: "We saw it with Cain and Abel. We even saw it at the tree with Adam and Eve. We saw it with Noah and the vineyard. We saw it with the tower of Babel." See [1-03-master-the-beast.md](../Session%201/1-03-master-the-beast.md), [1-02-knowing-when-to-say-enough.md](../Session%201/1-02-knowing-when-to-say-enough.md), [1-05-a-misplaced-curse.md](../Session%201/1-05-a-misplaced-curse.md), [1-06-a-tale-of-a-tower.md](../Session%201/1-06-a-tale-of-a-tower.md).
 - **Backward: the desert.** Marty: "we learn this stuff in Session 1 in the desert."
 - **Backward: the tabernacle's job of discernment.** Marty: "This is what we said God gave us a tabernacle for... to discern between the holy and the common."
 - **Backward: Herodians and the five responses.** Marty: "We talked about Jesus confronting all the different world views." See [3-77-silent-years-herodians.md](./3-77-silent-years-herodians.md).
@@ -159,7 +159,7 @@ Registry read before analysis: [through-lines.md](./through-lines.md).
 
 ## Sources
 
-- Transcript: [3-98-a-good-eye.md](../transcripts/3-98-a-good-eye.md)
+- Transcript: [3-98-a-good-eye.md](../Transcripts/3-98-a-good-eye.md)
 - [Matthew 6:19-34](https://www.biblegateway.com/passage/?search=Matthew%206%3A19-34&version=NIV)
 - [Matthew 7:1-12](https://www.biblegateway.com/passage/?search=Matthew%207%3A1-12&version=NIV)
 - [Matthew 5:14-16](https://www.biblegateway.com/passage/?search=Matthew%205%3A14-16&version=NIV)

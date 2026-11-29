@@ -1,6 +1,6 @@
 # Mathetes or Talmidim
 
-BEMA 141 · Session 4 · Source: [4-141-mathetes-or-talmidim.md](../transcripts/4-141-mathetes-or-talmidim.md)
+BEMA 141 · Session 4 · Source: [4-141-mathetes-or-talmidim.md](../Transcripts/4-141-mathetes-or-talmidim.md)
 
 Book(s): Acts 16:1-10; 16:16-24; 17:1-15; 17:22-34; 18:1-17; 18:24-28; 19:1-7; 20:13-38. Speakers: Marty Solomon, Brent Billings.
 
@@ -46,13 +46,13 @@ Book(s): Acts 16:1-10; 16:16-24; 17:1-15; 17:22-34; 18:1-17; 18:24-28; 19:1-7; 2
 
 Registry context only (read via targeted greps). Existing guides are linked with `./`.
 
-- **Mumzer: the outsider/outcast in God's story (explicit).** Marty: "Timothy is a literal, legal mumzer, or a 'mamzer'... He is an illegitimate child born to a Greek father." In Session 3 the term was poetic (Matthew's agenda); here it is literal. It advances the thread by showing the Matthew-agenda reversal enacted in Acts: Paul circumcises Timothy because "whoever is being pushed out is welcome in." See [3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md) and [4-139-theosabes.md](./4-139-theosabes.md).
+- **Mumzer: the outsider/outcast in God's story (explicit).** Marty: "Timothy is a literal, legal mumzer, or a 'mamzer'... He is an illegitimate child born to a Greek father." In Session 3 the term was poetic (Matthew's agenda); here it is literal. It advances the thread by showing the Matthew-agenda reversal enacted in Acts: Paul circumcises Timothy because "whoever is being pushed out is welcome in." See [3-84-matthew-mumzer.md](../Session%203/3-84-matthew-mumzer.md) and [4-139-theosabes.md](./4-139-theosabes.md).
 - **God's pursuit of the outsider / the enemy's heart (explicit).** Marty: "The message of the Gospel is whoever is being pushed out is welcome in-that is the message." Advances the thread by naming it the "scandal of your New Testament," a single message across Matthew and Paul.
 - **The gospel (*euangelion*) as the announcement of a new King and Kingdom (explicit).** Marty calls Acts "the record of how the early church continues to spread this Gospel of grace and inclusion through the world of the Gentiles." Advances the thread from the council's question (who is in the household?) to the traveling announcement.
 - **Hellenism / man as the measure of all things (explicit).** Marty: Paul "shows up to the Greeks, the makers and bringers of Hellenism" at Areopagus, "the main stage," and the philosophers are "the top leading thinkers of Greek worldview." Advances the thread by showing Hellenism no longer only as the pressure Israel survived, but as a culture the Gospel enters and speaks to on its own terms (see [4-139-theosabes.md](./4-139-theosabes.md) for Pisidian Antioch).
-- **Master the beast (explicit callback).** Marty: "Paul reminds me of Isaac in Session 1, who doesn't respond to fire with fire. He doesn't respond by fighting back. He doesn't defend." Advances the thread: the Isaac model of restraint ([1-12-a-mission-realized.md](./1-12-a-mission-realized.md)) shows up in the apostle facing accusations in Philippi.
+- **Master the beast (explicit callback).** Marty: "Paul reminds me of Isaac in Session 1, who doesn't respond to fire with fire. He doesn't respond by fighting back. He doesn't defend." Advances the thread: the Isaac model of restraint ([1-12-a-mission-realized.md](../Session%201/1-12-a-mission-realized.md)) shows up in the apostle facing accusations in Philippi.
 - **Grafted: one family of Jews and Gentiles (explicit).** Marty: "This doesn't make the story any less Jewish, mind you. It will take another 80 years or so before we see a Gentile-dominant church." Advances the thread by setting the limit of the grafting: the Gentile-heavy church is still a later development.
-- **The mission handed down generation to generation (implied).** Timothy leaving Lystra to follow Paul, and the disciple count rising, embody the baton passed person to person (see [3-74-silent-years-synagogue.md](./3-74-silent-years-synagogue.md) on the talmid system).
+- **The mission handed down generation to generation (implied).** Timothy leaving Lystra to follow Paul, and the disciple count rising, embody the baton passed person to person (see [3-74-silent-years-synagogue.md](../Session%203/3-74-silent-years-synagogue.md) on the talmid system).
 - **God's timing vs. ours (implied).** Marty: Paul "is so dead set on getting to Rome, but God keeps preventing him... the moment that Paul makes about 12 disciples... God shows up and tells Paul, 'Now you can go to Rome.'" Advances the thread by tying God's timing to formation, not to Paul's plan.
 - **New motifs registered from this episode:** **Disciple-making: *mathetes* vs. *talmid*** and **Truth is God's wherever it is found (meeting people on their terms)** (both anchored here).
 
@@ -109,9 +109,9 @@ Registry context only (read via targeted greps). Existing guides are linked with
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** Isaac in Session 1 (Paul "doesn't respond to fire with fire"): [1-12-a-mission-realized.md](./1-12-a-mission-realized.md).
-- **Backward:** *mumzer* in Matthew, Session 3: Marty: "We talked about mumzer with which Gospel, Brent, in Session 3?" Brent: "Matthew." [3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md).
-- **Backward:** the talmid commitment in Session 3: Marty: "we talked in Session 3 about talmid and the commitment of a talmid." [3-74-silent-years-synagogue.md](./3-74-silent-years-synagogue.md).
+- **Backward:** Isaac in Session 1 (Paul "doesn't respond to fire with fire"): [1-12-a-mission-realized.md](../Session%201/1-12-a-mission-realized.md).
+- **Backward:** *mumzer* in Matthew, Session 3: Marty: "We talked about mumzer with which Gospel, Brent, in Session 3?" Brent: "Matthew." [3-84-matthew-mumzer.md](../Session%203/3-84-matthew-mumzer.md).
+- **Backward:** the talmid commitment in Session 3: Marty: "we talked in Session 3 about talmid and the commitment of a talmid." [3-74-silent-years-synagogue.md](../Session%203/3-74-silent-years-synagogue.md).
 - **Backward:** Paul's first convert and the name change: "We mentioned earlier that his first convert seems to do more for Paul's intentions than simply give him an idea for a name change." Target episode not named.
 - **Forward:** "We have to tie that up next episode": whether Paul's experience was "a conversion, was it a repentance, or is it something else."
 - **Forward:** Session 5: "the part of our Bible that we have come to know as the New Testament as a collection of correspondence between the apostles and the communities."
@@ -137,6 +137,6 @@ Registry context only (read via targeted greps). Existing guides are linked with
 
 ## Sources
 
-- Transcript: [4-141-mathetes-or-talmidim.md](../transcripts/4-141-mathetes-or-talmidim.md)
+- Transcript: [4-141-mathetes-or-talmidim.md](../Transcripts/4-141-mathetes-or-talmidim.md)
 - Verses (NIV, BibleGateway): [Acts 16:1-10](https://www.biblegateway.com/passage/?search=Acts%2016%3A1-10&version=NIV), [Acts 16:16-24](https://www.biblegateway.com/passage/?search=Acts%2016%3A16-24&version=NIV), [Acts 17:1-15](https://www.biblegateway.com/passage/?search=Acts%2017%3A1-15&version=NIV), [Acts 17:22-34](https://www.biblegateway.com/passage/?search=Acts%2017%3A22-34&version=NIV), [Acts 18:1-17](https://www.biblegateway.com/passage/?search=Acts%2018%3A1-17&version=NIV), [Acts 18:24-28](https://www.biblegateway.com/passage/?search=Acts%2018%3A24-28&version=NIV), [Acts 19:1-7](https://www.biblegateway.com/passage/?search=Acts%2019%3A1-7&version=NIV), [Acts 20:13-38](https://www.biblegateway.com/passage/?search=Acts%2020%3A13-38&version=NIV)
 - Registry context: `through-lines.md` (targeted greps only). No web sources used.

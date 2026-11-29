@@ -1,6 +1,6 @@
 # Silent Years - Zealots
 
-BEMA 79 · Session 3 · Source transcript: [3-79-silent-years-zealots.md](../transcripts/3-79-silent-years-zealots.md)
+BEMA 79 · Session 3 · Source transcript: [3-79-silent-years-zealots.md](../Transcripts/3-79-silent-years-zealots.md)
 
 Speakers: Marty Solomon, Brent Billings, Megan Gambino (guest) · Header passages: [Numbers 25:6-9](https://www.biblegateway.com/passage/?search=Numbers%2025%3A6-9&version=NIV), [Numbers 25:11-13](https://www.biblegateway.com/passage/?search=Numbers%2025%3A11-13&version=NIV), [Acts 5:34-37](https://www.biblegateway.com/passage/?search=Acts%205%3A34-37&version=NIV)
 
@@ -185,7 +185,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-79-silent-years-zealots.md](../transcripts/3-79-silent-years-zealots.md)
+- Transcript: [3-79-silent-years-zealots.md](../Transcripts/3-79-silent-years-zealots.md)
 - Verse links: [Numbers 25:6-9](https://www.biblegateway.com/passage/?search=Numbers%2025%3A6-9&version=NIV), [Numbers 25:11-13](https://www.biblegateway.com/passage/?search=Numbers%2025%3A11-13&version=NIV), [Numbers 25:6-13](https://www.biblegateway.com/passage/?search=Numbers%2025%3A6-13&version=NIV), [Numbers 25](https://www.biblegateway.com/passage/?search=Numbers%2025&version=NIV), [Acts 5:34-37](https://www.biblegateway.com/passage/?search=Acts%205%3A34-37&version=NIV), [Acts 21:38](https://www.biblegateway.com/passage/?search=Acts%2021%3A38&version=NIV) (normalized by the guide author), [John 2:17](https://www.biblegateway.com/passage/?search=John%202%3A17&version=NIV) (normalized by the guide author)
-- Through-lines registry: [through-lines.md](./through-lines.md)
+- Through-lines registry: [through-lines.md](../Through%20Lines.md)
 - No web sources used.

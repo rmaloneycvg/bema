@@ -1,6 +1,6 @@
 # Silent Years - Association
 
-BEMA 81 · Session 3 · Source transcript: [3-81-silent-years-association.md](../transcripts/3-81-silent-years-association.md)
+BEMA 81 · Session 3 · Source transcript: [3-81-silent-years-association.md](../Transcripts/3-81-silent-years-association.md)
 
 Speakers: Marty Solomon, Brent Billings · Header passages: [Galatians 4:4](https://www.biblegateway.com/passage/?search=Galatians%204%3A4&version=NIV), [Hebrews 13:17](https://www.biblegateway.com/passage/?search=Hebrews%2013%3A17&version=NIV)
 
@@ -38,7 +38,7 @@ Only one category is clearly engaged; the rest are not touched.
 
 ## Recurring Through-lines
 
-Registry: [through-lines.md](./through-lines.md).
+Registry: [through-lines.md](../Through%20Lines.md).
 
 - **Five responses to Hellenism (Sadducees, Herodians, Essenes, Zealots, Pharisees)** (explicit). Marty: "We've been looking at those five groups... I just wanted to go back and recap these five movements." *Advances the thread:* the earlier episodes described each group; this one applies the five as a personal diagnostic and asks "How is it that I associate with each of these groups?"
 - **Hellenism / man as the measure of all things** (explicit). Marty: "the anti-story... Me. I'm going to be the center of it all"; Sinatra's "My Way." Marty also names consumerism as where "this Hellenism thing has gotten to us in the culture that we live in." *Advances:* the worldview is shown to be our own, in "the way that we shop, in the way that we eat, in the way that we consume."
@@ -47,7 +47,7 @@ Registry: [through-lines.md](./through-lines.md).
 - **God's timing vs. ours** (explicit). Marty: "at just the right moment... Why this exact moment in history?" *Advances:* the question the hosts first raised in [3-76](./3-76-silent-years-sadducees.md) gets its answer: culture. The Hellenism conversation is what makes the moment of the incarnation "perfectly placed."
 - **Knowing when to say "enough" / restraint** (explicit). Marty: "If you go all the way back to Adam and Eve in Session 1, how do I make sure that I know how to say enough?... God was the God who knew when to stop creating. God was the God who knew when to what, Brent?" Brent: "Stop destroying." *Advances:* restraint becomes the corrective for Zealot zeal.
 - **Knowing the path and walking it** (explicit). Brent: "Complete and utter devotion to the Text." Marty: "To know the path and to walk the path." *Advances:* Marty extends it past the Text to prayer, service, and generosity: "creating space for God is a superpower."
-- **Partnership (God seeks partners)** (implied). Marty: "Every single group has something to bring to the table that God wants to use." *Advances:* the Session 1 spine, in which God uses imperfect partners, is applied to every kind of believer. Marty also calls back to Session 1's "creating space" (see [1-24](./1-24-creating-a-space.md)).
+- **Partnership (God seeks partners)** (implied). Marty: "Every single group has something to bring to the table that God wants to use." *Advances:* the Session 1 spine, in which God uses imperfect partners, is applied to every kind of believer. Marty also calls back to Session 1's "creating space" (see [1-24](../Session%201/1-24-creating-a-space.md)).
 - **Right-handed vs. left-handed power** (implied). Marty on Zealots: "when they use the world's imperial methods to get the job done... there's this tool, this weapon sitting on the table right there, and it's so easy to just grab it because it's going to make it so much more efficient." The word "left-handed" is never used; the contrast between worldly weapons and God's way is. *Advances:* the coercion temptation is shown as living inside well-meaning zeal.
 - **God's pursuit of the outsider / the enemy's heart** (implied). Brent: Zealots "stopped seeing potential in people because they see the Roman soldier, and they just say, 'Well, that is a foregone conclusion.'" *Advances:* seeing the enemy's potential is framed as a mark of God's own posture toward Rome.
 
@@ -99,11 +99,11 @@ Registry: [through-lines.md](./through-lines.md).
 ## Callbacks & Foreshadowing
 
 - **Backward: the five groups.** [3-75](./3-75-silent-years-welcome-to-hellenism.md) (overview), [3-76](./3-76-silent-years-sadducees.md), [3-77](./3-77-silent-years-herodians.md), [3-78](./3-78-silent-years-essenes.md), and the unread-here Zealot and Pharisee episodes ([3-79](./3-79-silent-years-zealots.md), [3-80](./3-80-silent-years-pharisees.md)). Marty: "Let's go through in the order that we went through them in our podcast."
-- **Backward: Session 1, creating space.** Marty: "We talked about creating space in Session 1." See [1-24](./1-24-creating-a-space.md).
-- **Backward: Session 1, Adam and Eve and "enough."** See [1-02](./1-02-knowing-when-to-say-enough.md).
+- **Backward: Session 1, creating space.** Marty: "We talked about creating space in Session 1." See [1-24](../Session%201/1-24-creating-a-space.md).
+- **Backward: Session 1, Adam and Eve and "enough."** See [1-02](../Session%201/1-02-knowing-when-to-say-enough.md).
 - **Backward: Session 1, Leviticus.** The standard exists to redeem people; Marty places it in "Session 1, Book of Leviticus."
 - **Backward: Sessions 1 and 2.** Hellenism "runs against everything we've looked at in Sessions 1 and 2."
-- **Forward: BEMA's future.** Marty: "At some point in [BEMA 2](./1-02-knowing-when-to-say-enough.md).0, or wherever... I have dreams for this little listening community around the country... to mobilize us better." (A hope about the community, not a content preview.)
+- **Forward: BEMA's future.** Marty: "At some point in [BEMA 2](../Session%201/1-02-knowing-when-to-say-enough.md).0, or wherever... I have dreams for this little listening community around the country... to mobilize us better." (A hope about the community, not a content preview.)
 - **Forward (implicit): the Gospels.** The "perfect timing" frame of Galatians 4:4 sets up the arrival of Jesus in the sessions that follow; the hosts do not name an upcoming episode.
 
 ## Other Talking Points
@@ -129,7 +129,7 @@ Registry: [through-lines.md](./through-lines.md).
 
 ## Sources
 
-- Transcript: [3-81-silent-years-association.md](../transcripts/3-81-silent-years-association.md)
+- Transcript: [3-81-silent-years-association.md](../Transcripts/3-81-silent-years-association.md)
 - Verses: [Galatians 4:4](https://www.biblegateway.com/passage/?search=Galatians%204%3A4&version=NIV) · [Hebrews 13:17](https://www.biblegateway.com/passage/?search=Hebrews%2013%3A17&version=NIV) · [Exodus 19:6](https://www.biblegateway.com/passage/?search=Exodus%2019%3A6&version=NIV) (guide-normalized) · [Ephesians 4:11](https://www.biblegateway.com/passage/?search=Ephesians%204%3A11&version=NIV) (guide-normalized) · [Luke 6:15](https://www.biblegateway.com/passage/?search=Luke%206%3A15&version=NIV) (guide's note) · [Genesis 2-3](https://www.biblegateway.com/passage/?search=Genesis%202-3&version=NIV) (guide-normalized) · [Genesis 6-9](https://www.biblegateway.com/passage/?search=Genesis%206-9&version=NIV) (guide-normalized)
-- Registry: [through-lines.md](./through-lines.md)
+- Registry: [through-lines.md](../Through%20Lines.md)
 - No web sources used.

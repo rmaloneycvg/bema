@@ -1,7 +1,7 @@
 # The Plot to Kill Jesus
 
 BEMA 130 · Session 3
-Source transcript: [3-130-the-plot-to-kill-jesus.md](../transcripts/3-130-the-plot-to-kill-jesus.md)
+Source transcript: [3-130-the-plot-to-kill-jesus.md](../Transcripts/3-130-the-plot-to-kill-jesus.md)
 Book: Matthew; John — a thematic study of the characters behind Jesus's execution (Matthew 27:19; John 19:12-16)
 Host: Marty Solomon · Co-host: Brent Billings
 
@@ -137,7 +137,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: [3-130-the-plot-to-kill-jesus.md](../transcripts/3-130-the-plot-to-kill-jesus.md)
+- Transcript: [3-130-the-plot-to-kill-jesus.md](../Transcripts/3-130-the-plot-to-kill-jesus.md)
 - [Matthew 27:19 (Pilate's wife's dream warning, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2027%3A19&version=NIV)
 - [John 19:12-16 ("no friend of Caesar"; "we have no king but Caesar"; Pilate hands Jesus over, NIV)](https://www.biblegateway.com/passage/?search=John%2019%3A12-16&version=NIV)
 - [John 18:36 ("My kingdom is not of this world", NIV)](https://www.biblegateway.com/passage/?search=John%2018%3A36&version=NIV)

@@ -1,6 +1,6 @@
 # Revelation - Thyatira and Their Jezebel
 
-BEMA 178 · Session 4 · Source transcript: [4-178-revelation-thyatira-and-their-jezebel.md](../transcripts/4-178-revelation-thyatira-and-their-jezebel.md)
+BEMA 178 · Session 4 · Source transcript: [4-178-revelation-thyatira-and-their-jezebel.md](../Transcripts/4-178-revelation-thyatira-and-their-jezebel.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 2:18-29](https://www.biblegateway.com/passage/?search=Revelation%202%3A18-29&version=NIV). (The transcript has no header block; title, number and session come from the filename and the session folder.)
 
@@ -14,7 +14,7 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 2:18-29](https://www.
 6. **Sambathe.** A Jewish prophetess running a sybil shrine ("minor league oracle"), tied to guild life, pagan ritual and sexual immorality (recalls [ep 153](./4-153-romans-the-potter.md)).
 7. **First reading of the letter (Brent), listening for culture.** Marty matches each line to the city: Son of God, burnished bronze, service and perseverance, Jezebel, order of the sins, the *kline*, children struck dead, "deep secrets," iron scepter and pottery, morning star.
 8. **Conclusion of part one.** "Every single line of this letter... comes directly from the immediate culture of the city."
-9. **Part two: Solomon, Hiram and Jezebel.** Solomon outsources bronze and stone work to Hiram of Phoenicia for twenty Galilee towns, which opens the road to Omri and Ahab and to Ahab's marriage to Jezebel (recalls [ep 34](./2-34-the-hardest-story-in-the-bible-for-me.md)).
+9. **Part two: Solomon, Hiram and Jezebel.** Solomon outsources bronze and stone work to Hiram of Phoenicia for twenty Galilee towns, which opens the road to Omri and Ahab and to Ahab's marriage to Jezebel (recalls [ep 34](../Session%202/2-34-the-hardest-story-in-the-bible-for-me.md)).
 10. **Second reading of the letter, listening for Text.** Daniel 10, Jezebel's story (1-2 Kings), Jeremiah 17 (or Psalm 139), Psalm 2, Numbers 24-25 (Balaam).
 11. **The Solomon-Jezebel-Asherah chain.** Psalm 2 is about Solomon; Jezebel follows from Solomon's choices; Jeremiah 17 names the Asherah poles.
 12. **Wrap-up and method.** Culture and Text at once in the same words; carry the method through Session 4; the Orthodox Jewish Bible as a brainstorming tool; "Text to context."
@@ -81,7 +81,7 @@ Marty: "We have Solomon, first reference, linked to Jezebel, second reference, l
 - **[Numbers 24](https://www.biblegateway.com/passage/?search=Numbers%2024&version=NIV)** — Balaam's last oracle; source of the morning star.
 - **[Numbers 25](https://www.biblegateway.com/passage/?search=Numbers%2025&version=NIV)** — Moab seduces Israel; the Midrash says Balaam provoked Balak to send the women.
 - **Leviticus** — unspecified reference ("the Book of Leviticus"); the point is that Jewish involvement in witchcraft is forbidden.
-- **Joshua (Asherah and Baal worship)** — unspecified reference to [ep 34](./2-34-the-hardest-story-in-the-bible-for-me.md)'s discussion; the point is that Asherah worship meant sexual immorality and Baal worship meant child sacrifice.
+- **Joshua (Asherah and Baal worship)** — unspecified reference to [ep 34](../Session%202/2-34-the-hardest-story-in-the-bible-for-me.md)'s discussion; the point is that Asherah worship meant sexual immorality and Baal worship meant child sacrifice.
 
 ## Illustrations & Stories
 
@@ -107,7 +107,7 @@ Marty: "We have Solomon, first reference, linked to Jezebel, second reference, l
 
 - **The Orthodox Jewish Bible** — Marty: "one of those Bible translations I've loved during this," found on Bible apps and biblegateway.com; "I like it about half the time and I don't like it half the time." Print edition (translated by Phillip Goble): [Amazon](https://www.amazon.com/s?k=Orthodox+Jewish+Bible+Phillip+Goble&i=stripbooks)
 - **[Episode 153](./4-153-romans-the-potter.md) (predestination/oracles)** — Brent: "That was [episode 153](./4-153-romans-the-potter.md)." See [4-153-romans-the-potter.md](./4-153-romans-the-potter.md).
-- **[Episode 34](./2-34-the-hardest-story-in-the-bible-for-me.md) ("The hardest story in the Bible for me")** — Marty: "I think it was titled the hardest story in the Bible for me." See [2-34-the-hardest-story-in-the-bible-for-me.md](./2-34-the-hardest-story-in-the-bible-for-me.md).
+- **[Episode 34](../Session%202/2-34-the-hardest-story-in-the-bible-for-me.md) ("The hardest story in the Bible for me")** — Marty: "I think it was titled the hardest story in the Bible for me." See [2-34-the-hardest-story-in-the-bible-for-me.md](../Session%202/2-34-the-hardest-story-in-the-bible-for-me.md).
 - **The books on culture** — Marty: "we give you all those books to read" (titles not named in this episode).
 
 ## Callbacks & Foreshadowing
@@ -116,7 +116,7 @@ Marty: "We have Solomon, first reference, linked to Jezebel, second reference, l
 - **Backward: Smyrna's crowns.** Marty: "We talked about crowns and Smyrna." See [4-176-revelation-smyrna-and-their-crown.md](./4-176-revelation-smyrna-and-their-crown.md).
 - **Backward: Revelation 1 and the seven stars.** Marty: "I think we looked at that in Revelation 1."
 - **Backward: [ep 153](./4-153-romans-the-potter.md) on oracles.** See [4-153-romans-the-potter.md](./4-153-romans-the-potter.md).
-- **Backward: [ep 34](./2-34-the-hardest-story-in-the-bible-for-me.md) on Joshua and Asherah.** See [2-34-the-hardest-story-in-the-bible-for-me.md](./2-34-the-hardest-story-in-the-bible-for-me.md).
+- **Backward: [ep 34](../Session%202/2-34-the-hardest-story-in-the-bible-for-me.md) on Joshua and Asherah.** See [2-34-the-hardest-story-in-the-bible-for-me.md](../Session%202/2-34-the-hardest-story-in-the-bible-for-me.md).
 - **Backward: Session 2 on Solomon and the temple.** Marty: "back in Session 2... Solomon building the temple."
 - **Backward: Balaam in the Midrash.** Marty: "We've talked about Balaam now, probably three or four times." Also [4-173-jude-false-teachers.md](./4-173-jude-false-teachers.md).
 - **Backward: Psalm 2 and Psalm 118 by *gezerah shavah*.** Marty: "it's been linked through a beautiful gezerah shavah to Psalm 118."
@@ -139,6 +139,6 @@ Marty: "We have Solomon, first reference, linked to Jezebel, second reference, l
 
 ## Sources
 
-- Transcript: [4-178-revelation-thyatira-and-their-jezebel.md](../transcripts/4-178-revelation-thyatira-and-their-jezebel.md)
+- Transcript: [4-178-revelation-thyatira-and-their-jezebel.md](../Transcripts/4-178-revelation-thyatira-and-their-jezebel.md)
 - Verse links: [Revelation 2:18-29](https://www.biblegateway.com/passage/?search=Revelation%202%3A18-29&version=NIV); [Daniel 10](https://www.biblegateway.com/passage/?search=Daniel%2010&version=NIV); [Jeremiah 17](https://www.biblegateway.com/passage/?search=Jeremiah%2017&version=NIV); [Psalm 139:23](https://www.biblegateway.com/passage/?search=Psalm%20139%3A23&version=NIV); [Psalm 2](https://www.biblegateway.com/passage/?search=Psalm%202&version=NIV); [Psalm 118](https://www.biblegateway.com/passage/?search=Psalm%20118&version=NIV); [Numbers 24](https://www.biblegateway.com/passage/?search=Numbers%2024&version=NIV); [Numbers 25](https://www.biblegateway.com/passage/?search=Numbers%2025&version=NIV); [1 Kings 5](https://www.biblegateway.com/passage/?search=1%20Kings%205&version=NIV); [2 Kings 9](https://www.biblegateway.com/passage/?search=2%20Kings%209&version=NIV); [Leviticus 19-20](https://www.biblegateway.com/passage/?search=Leviticus%2019-20&version=NIV).
 - No web sources used.

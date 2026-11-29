@@ -1,7 +1,7 @@
 # Jury Duty in Sodom
 
 BEMA 106 · Session 3
-Source transcript: [3-106-jury-duty-in-sodom.md](../transcripts/3-106-jury-duty-in-sodom.md)
+Source transcript: [3-106-jury-duty-in-sodom.md](../Transcripts/3-106-jury-duty-in-sodom.md)
 Book: Matthew 11:20-30 (with Ezekiel 28:11-19, Ezekiel 16:48-52, Exodus 33:14, Numbers 12:3, Jeremiah 6:16) · Hosts: Marty Solomon, Brent Billings
 
 > **Where this sits in the one story.** Session 1 (Torah) was *partnership*, Session 2 (Prophets) was the partner's unfaithfulness and God's refusal to quit, and Session 3 (Gospels) is the king who embodies the story. This episode finishes Matthew 11. Jesus turns from John the Baptist to the committed religious heartland, names their failure (they believed but did not repent), and answers with a claim to be the One the Text has been pointing toward all along. God's priorities have not moved since Genesis: he still measures his people by how they treat the outsider and the weary.
@@ -148,6 +148,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-106-jury-duty-in-sodom.md](../transcripts/3-106-jury-duty-in-sodom.md)
+- Transcript: [3-106-jury-duty-in-sodom.md](../Transcripts/3-106-jury-duty-in-sodom.md)
 - Verse links: [Matthew 11:20-30](https://www.biblegateway.com/passage/?search=Matthew%2011%3A20-30&version=NIV) · [Ezekiel 28:11-19](https://www.biblegateway.com/passage/?search=Ezekiel%2028%3A11-19&version=NIV) · [Ezekiel 16:48-52](https://www.biblegateway.com/passage/?search=Ezekiel%2016%3A48-52&version=NIV) · [Exodus 33:14](https://www.biblegateway.com/passage/?search=Exodus%2033%3A14&version=NIV) · [Numbers 12:3](https://www.biblegateway.com/passage/?search=Numbers%2012%3A3&version=NIV) · [Jeremiah 6:16](https://www.biblegateway.com/passage/?search=Jeremiah%206%3A16&version=NIV)
 - No web sources used.

@@ -1,7 +1,7 @@
 # Crossroads of the Earth
 
 BEMA 35 · Session 2
-Source transcript: [2-35-crossroads-of-the-earth.md](../transcripts/2-35-crossroads-of-the-earth.md)
+Source transcript: [2-35-crossroads-of-the-earth.md](../Transcripts/2-35-crossroads-of-the-earth.md)
 Book: Joshua → bridging into Judges (read passage: Matthew 5:14-16)
 Co-host: Brent Billings · Host: Marty Solomon
 
@@ -124,7 +124,7 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Sources
 
-- Transcript: [2-35-crossroads-of-the-earth.md](../transcripts/2-35-crossroads-of-the-earth.md)
+- Transcript: [2-35-crossroads-of-the-earth.md](../Transcripts/2-35-crossroads-of-the-earth.md)
 - [Matthew 5:14-16 (city on a hill / light of the world, NIV)](https://www.biblegateway.com/passage/?search=Matthew%205%3A14-16&version=NIV)
 - [Genesis 12:1-3 (bless all nations, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2012%3A1-3&version=NIV)
 - [Exodus 3 (land of milk and honey, NIV)](https://www.biblegateway.com/passage/?search=Exodus%203&version=NIV)

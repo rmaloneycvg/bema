@@ -1,6 +1,6 @@
 # Revelation - Smyrna and Their Crown
 
-BEMA 176 · Session 4 · Source transcript: [4-176-revelation-smyrna-and-their-crown.md](../transcripts/4-176-revelation-smyrna-and-their-crown.md)
+BEMA 176 · Session 4 · Source transcript: [4-176-revelation-smyrna-and-their-crown.md](../Transcripts/4-176-revelation-smyrna-and-their-crown.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 2:8-11](https://www.biblegateway.com/passage/?search=Revelation%202%3A8-11&version=NIV). (The transcript has no header block; title, number and session come from the filename and the Session 4 numbering.)
 
@@ -106,6 +106,6 @@ How this advances the one story: Session 4 has moved from the epistles to the Re
 
 ## Sources
 
-- Transcript: [4-176-revelation-smyrna-and-their-crown.md](../transcripts/4-176-revelation-smyrna-and-their-crown.md)
+- Transcript: [4-176-revelation-smyrna-and-their-crown.md](../Transcripts/4-176-revelation-smyrna-and-their-crown.md)
 - [Revelation 2:8-11](https://www.biblegateway.com/passage/?search=Revelation%202%3A8-11&version=NIV), [Revelation 2:9](https://www.biblegateway.com/passage/?search=Revelation%202%3A9&version=NIV), [Revelation 2:10](https://www.biblegateway.com/passage/?search=Revelation%202%3A10&version=NIV), [Revelation 2:11](https://www.biblegateway.com/passage/?search=Revelation%202%3A11&version=NIV), [Matthew 16:23](https://www.biblegateway.com/passage/?search=Matthew%2016%3A23&version=NIV), [Matthew 2:11](https://www.biblegateway.com/passage/?search=Matthew%202%3A11&version=NIV), [Romans](https://www.biblegateway.com/passage/?search=Romans&version=NIV)
 - No web sources used.

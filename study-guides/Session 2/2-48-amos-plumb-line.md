@@ -1,7 +1,7 @@
 # Amos - Plumb Line
 
 BEMA 48 · Session 2
-Source transcript: [2-48-amos-plumb-line.md](../transcripts/2-48-amos-plumb-line.md)
+Source transcript: [2-48-amos-plumb-line.md](../Transcripts/2-48-amos-plumb-line.md)
 Book: Amos 1:1-2:16; 4:1; 5:4-15; 5:21-27; 6:1-7; 7:1-9; 8:1-6. The transcript prints the NET; Brent reads aloud from the NIV.
 Host: Marty Solomon · Co-host: Brent Billings · (A **reboot** of the 2017 original episode — Marty revisits the OG take, including the "angry emails" it drew.)
 Core move throughout: the **first of the pre-Assyrian prophets** arrives when "everything's going great" and warns that "this empire you've built is not the kingdom of Shalom" — and the thing he is cranked up about is overwhelmingly **Source B** (justice), stated right on the surface.
@@ -168,7 +168,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-48-amos-plumb-line.md](../transcripts/2-48-amos-plumb-line.md)
+- Transcript: [2-48-amos-plumb-line.md](../Transcripts/2-48-amos-plumb-line.md)
 - [Amos 1:1 (NIV)](https://www.biblegateway.com/passage/?search=Amos%201%3A1&version=NIV)
 - [Amos 1:3 (NIV)](https://www.biblegateway.com/passage/?search=Amos%201%3A3&version=NIV)
 - [Amos 1:3-2:3 (NIV)](https://www.biblegateway.com/passage/?search=Amos%201%3A3-2%3A3&version=NIV)

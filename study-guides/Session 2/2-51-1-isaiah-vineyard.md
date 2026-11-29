@@ -218,7 +218,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-51-1-isaiah-vineyard.md](../transcripts/2-51-1-isaiah-vineyard.md)
+- Transcript: [2-51-1-isaiah-vineyard.md](../Transcripts/2-51-1-isaiah-vineyard.md)
 - **Transcript:** `~/workspace/bema/transcripts/2-51-1-isaiah-vineyard.md` — BEMA Podcast Episode 51, "1 Isaiah — Vineyard," hosts Marty Solomon and Brent Billings.
 - **Scripture:** [Isaiah 1](https://www.biblegateway.com/passage/?search=Isaiah+1&version=NIV), [Isaiah 2:6](https://www.biblegateway.com/passage/?search=Isaiah+2%3A6&version=NIV), [Isaiah 3](https://www.biblegateway.com/passage/?search=Isaiah+3&version=NIV), [Isaiah 4](https://www.biblegateway.com/passage/?search=Isaiah+4&version=NIV), [Isaiah 5:1-7](https://www.biblegateway.com/passage/?search=Isaiah+5%3A1-7&version=NIV), [Ezekiel 16](https://www.biblegateway.com/passage/?search=Ezekiel+16&version=NIV), [Genesis 18–19](https://www.biblegateway.com/passage/?search=Genesis+18-19&version=NIV) (NIV links; the transcript reads from NET and NIV).
 - **Cited within the episode:** Walter Brueggemann, *Out of Babylon*; Abraham Heschel (ethos/pathos of God); BEMA presentation photos (2008).

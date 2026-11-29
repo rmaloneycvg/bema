@@ -1,6 +1,6 @@
 # Revelation - The Fall of Greatness
 
-BEMA 188 · Session 4 · Source transcript: [4-188-revelation-the-fall-of-greatness.md](../transcripts/4-188-revelation-the-fall-of-greatness.md)
+BEMA 188 · Session 4 · Source transcript: [4-188-revelation-the-fall-of-greatness.md](../Transcripts/4-188-revelation-the-fall-of-greatness.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: Revelation 17-20 ([17](https://www.biblegateway.com/passage/?search=Revelation%2017&version=NIV), [18](https://www.biblegateway.com/passage/?search=Revelation%2018&version=NIV), [19](https://www.biblegateway.com/passage/?search=Revelation%2019&version=NIV), [20](https://www.biblegateway.com/passage/?search=Revelation%2020&version=NIV)).
 
@@ -41,7 +41,7 @@ How this advances the arc: Torah began with God choosing a partner family to car
 
 ## Recurring Through-lines
 
-(Registry: [through-lines.md](./through-lines.md).)
+(Registry: [through-lines.md](../Through%20Lines.md).)
 
 - **Apocalyptic hope speaks to the present (not a crystal ball)** (explicit). Marty: "We might turn his apocalyptic vision of encouragement into a crystal ball of future happenings. This is John's message. 'It looks like the empire is winning, but it will not. You must overcome.'" *Advances:* the seals, trumpets and beasts end here in the open victory; the hope stays aimed at the present readers.
 - **Empire vs. Shalom (fear vs. trust)** (explicit). Marty: "The fall of Babylon becomes a foreshadowing of what happens to Empire in every form." *Advances:* the whole Rome-as-beast thread (Domitian, the Games) reaches its end: the empire falls and the dirge is sung.
@@ -150,7 +150,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [4-188-revelation-the-fall-of-greatness.md](../transcripts/4-188-revelation-the-fall-of-greatness.md)
+- Transcript: [4-188-revelation-the-fall-of-greatness.md](../Transcripts/4-188-revelation-the-fall-of-greatness.md)
 - Verse links: Revelation 17, 18, 19, 20 (and sub-ranges) as linked above; Isaiah 23, 34:10, 48; Jeremiah 50, 51; Ezekiel 27; Daniel 7:11; Genesis 1 (all BibleGateway, NIV).
-- Guides linked: [4-186](./4-186-revelation-mother-and-dragons.md), [4-182](./4-182-revelation-the-throne-room.md), [4-184](./4-184-revelation-let-the-games-begin.md), [4-179](./4-179-revelation-waking-up-in-sardis.md), [through-lines.md](./through-lines.md).
+- Guides linked: [4-186](./4-186-revelation-mother-and-dragons.md), [4-182](./4-182-revelation-the-throne-room.md), [4-184](./4-184-revelation-let-the-games-begin.md), [4-179](./4-179-revelation-waking-up-in-sardis.md), [through-lines.md](../Through%20Lines.md).
 - No web sources used.

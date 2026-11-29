@@ -1,7 +1,7 @@
 # Abolish or Fulfill
 
 BEMA 95 · Session 3
-Source transcript: [3-95-abolish-or-fulfill.md](../transcripts/3-95-abolish-or-fulfill.md)
+Source transcript: [3-95-abolish-or-fulfill.md](../Transcripts/3-95-abolish-or-fulfill.md)
 Book: Matthew (Matthew 5:17-20; also Luke 24:44 and Matthew 7:28-29) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner at Sinai and giving Torah; Session 2 showed the partner's unfaithfulness and God's refusal to quit. In Session 3 the King arrives, and the first thing he has to settle is whether he is replacing the story. He is not. Marty: "This is important because it shows God is not here to change game plans." What God wanted at Sinai is what Jesus shows by walking Torah out. The Gospels do not move away from Torah. They show it lived by the rabbi who has the authority to say how it was always meant to be read.
@@ -47,15 +47,15 @@ Book: Matthew (Matthew 5:17-20; also Luke 24:44 and Matthew 7:28-29) · Hosts: M
 
 ## Recurring Through-lines
 
-Registry read before analysis: [through-lines.md](./through-lines.md) (re-read immediately before the edit).
+Registry read before analysis: [through-lines.md](../Through%20Lines.md) (re-read immediately before the edit).
 
 - **Each Gospel is an authored narrative / the author's agenda, (explicit).** Marty: "What was Mark? What was his agenda?... Matthew is Jew to Jew, and then Mark is Jew to Romans... Luke... Proselyte." *Advances the thread:* the agendas are revisited as a working tool, so that Matthew's agenda (the outsider) is the reason Jesus has to say "I have not come to abolish." See [3-83-gospel-narrative.md](./3-83-gospel-narrative.md).
 - **Mumzer, the outsider / outcast (Matthew's agenda), (explicit).** Brent: "He's talking about the mumzer/mamzer or the outcast, the unwanted." Marty: "The Kingdom of God is much more about the people that we don't think are in it than we realize." *Advances:* the outsider crowd is the reason Jesus's hearers suspect he is discarding Torah. Matthew's answer is that welcoming the outsider is the fulfillment. See [3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md).
 - **Grafted, one family of Jews and Gentiles (John's audience), (explicit).** Marty: "Grafted. Yes. Got a tree... Gentiles have been grafted into this tree." *Advances:* the "tree" is Torah's tree; Jesus's fulfillment keeps the trunk. Romans 11 is promised, not yet taught. See [3-87-john-grafted.md](./3-87-john-grafted.md).
 - **Shalom vs. chaos, (explicit).** Marty: "It's shalom. Shalom to chaos"; the Beatitudes' center, and "You're bringing shalom to a world in chaos." *Advances:* fulfilling Torah is now the shalom-making method, with mercy as its form. See [3-92-how-to-bring-order-out-of-chaos.md](./3-92-how-to-bring-order-out-of-chaos.md).
-- **The Shema (heart, soul, and might), (explicit).** Marty: "Almost like where we talked about the heart, the soul, and the very in the desert, like shema—that whole journey. I'm teaching you how to walk it out with your whole self." *Advances:* the Session 1 desert tests of whole-self love now become the standard of Jesus's interpretation. See [1-22-under-the-chuppah.md](./1-22-under-the-chuppah.md).
-- **The suffering servant, (explicit).** Marty: "This passage is not about Jesus primarily. This passage is about Judah"; Jesus's life walks out Isaiah 53, culminating in the cross. *Advances:* the Session 2 reading of Isaiah 53 is applied to the way Jesus relates to the Prophets, as fulfillment by living, not by only predicting. See [2-64-3-isaiah-servant.md](./2-64-3-isaiah-servant.md).
-- **Chutzpah (holy audacity), (explicit).** Marty: "No amount of chutzpah grants us the ability to do that." *Advances:* Session 1 praised chutzpah as arguing with God inside the family. Here the limit appears: chutzpah does not grant authority to reinterpret Torah the way Jesus does. See [1-11-here-i-am.md](./1-11-here-i-am.md).
+- **The Shema (heart, soul, and might), (explicit).** Marty: "Almost like where we talked about the heart, the soul, and the very in the desert, like shema—that whole journey. I'm teaching you how to walk it out with your whole self." *Advances:* the Session 1 desert tests of whole-self love now become the standard of Jesus's interpretation. See [1-22-under-the-chuppah.md](../Session%201/1-22-under-the-chuppah.md).
+- **The suffering servant, (explicit).** Marty: "This passage is not about Jesus primarily. This passage is about Judah"; Jesus's life walks out Isaiah 53, culminating in the cross. *Advances:* the Session 2 reading of Isaiah 53 is applied to the way Jesus relates to the Prophets, as fulfillment by living, not by only predicting. See [2-64-3-isaiah-servant.md](../Session%202/2-64-3-isaiah-servant.md).
+- **Chutzpah (holy audacity), (explicit).** Marty: "No amount of chutzpah grants us the ability to do that." *Advances:* Session 1 praised chutzpah as arguing with God inside the family. Here the limit appears: chutzpah does not grant authority to reinterpret Torah the way Jesus does. See [1-11-here-i-am.md](../Session%201/1-11-here-i-am.md).
 - **Jesus is Torah, the Word becomes a person, (implied).** The phrase is not used. Marty: "I've come to take the Hebrew scriptures and I've come to walk them out correctly, purely without mistake in front of you." *Advances:* Torah lived out in a person, which John's Prologue then states outright. See [3-87-john-grafted.md](./3-87-john-grafted.md).
 - **Compassion is the missing piece (devotion without compassion), (implied).** Marty: "righteousness looks like mercy," set against the Pharisees' standard in verse 20. The hosts do not say "compassion is missing" here. *Advances:* the Session 3 critique of Pharisaic devotion becomes the standard Jesus names: mercy is what righteousness is. See [3-80-silent-years-pharisees.md](./3-80-silent-years-pharisees.md).
 - **Trust the story (the arc itself), (explicit).** Marty: "this is what God's intent always has been"; "He's not here to change game plans." *Advances:* the Gospels continue the one story rather than restarting it.
@@ -115,15 +115,15 @@ The hosts describe no chiasm in this episode. Omitted.
 - **Ray.** Marty's teacher on the mountainside in Israel; only the first name is given in the transcript.
 - **Akiva.** Marty: before AD 70 "we just had teachers," and Akiva "ordained formal Rabbis" afterward.
 - **Real Life (Brent's workplace).** A sermon series on the Sermon on the Mount.
-- **The earlier Third Isaiah episode.** Marty: "You should link our discussion on third Isaiah." See [2-64-3-isaiah-servant.md](./2-64-3-isaiah-servant.md).
+- **The earlier Third Isaiah episode.** Marty: "You should link our discussion on third Isaiah." See [2-64-3-isaiah-servant.md](../Session%202/2-64-3-isaiah-servant.md).
 
 ## Callbacks & Foreshadowing
 
 - **Backward:** the four Gospel agendas ([3-83-gospel-narrative.md](./3-83-gospel-narrative.md), [3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md), [3-85-mark-roman-gospel.md](./3-85-mark-roman-gospel.md), [3-86-luke-ordered.md](./3-86-luke-ordered.md), [3-87-john-grafted.md](./3-87-john-grafted.md)).
 - **Backward:** the Beatitudes and "hope of the world" ([3-93-blessed.md](./3-93-blessed.md), [3-94-hope-of-the-world.md](./3-94-hope-of-the-world.md)).
 - **Backward:** the baptism of Jesus, "a few podcasts ago" ([3-91-tavilah-tshuvah.md](./3-91-tavilah-tshuvah.md)); Marty: "We talked about Jesus saying, I have to do this, John."
-- **Backward:** Isaiah 53 in [2-64-3-isaiah-servant.md](./2-64-3-isaiah-servant.md).
-- **Backward:** the desert tests of heart, soul, and might ([1-20-with-all-your-heart.md](./1-20-with-all-your-heart.md), [1-21-with-all-your-soul-very.md](./1-21-with-all-your-soul-very.md)).
+- **Backward:** Isaiah 53 in [2-64-3-isaiah-servant.md](../Session%202/2-64-3-isaiah-servant.md).
+- **Backward:** the desert tests of heart, soul, and might ([1-20-with-all-your-heart.md](../Session%201/1-20-with-all-your-heart.md), [1-21-with-all-your-soul-very.md](../Session%201/1-21-with-all-your-soul-very.md)).
 - **Backward:** Marty's earlier treatment of the conquest of Joshua; no episode is named.
 - **Forward:** "we're going to actually read it in the next podcast" — "You've heard it said... but I say unto you" ([3-96-but-i-say-unto-you](./3-96-but-i-say-unto-you.md)).
 - **Forward:** Romans 11, "which I haven't talked about yet."
@@ -147,6 +147,6 @@ The hosts describe no chiasm in this episode. Omitted.
 
 ## Sources
 
-- Transcript: [3-95-abolish-or-fulfill.md](../transcripts/3-95-abolish-or-fulfill.md)
+- Transcript: [3-95-abolish-or-fulfill.md](../Transcripts/3-95-abolish-or-fulfill.md)
 - Verse links (NIV, BibleGateway): [Matthew 5:17-20](https://www.biblegateway.com/passage/?search=Matthew%205%3A17-20&version=NIV); [Luke 24:44](https://www.biblegateway.com/passage/?search=Luke%2024%3A44&version=NIV); [Matthew 7:28-29](https://www.biblegateway.com/passage/?search=Matthew%207%3A28-29&version=NIV); [Isaiah 53](https://www.biblegateway.com/passage/?search=Isaiah%2053&version=NIV); [Matthew 3:13-17](https://www.biblegateway.com/passage/?search=Matthew%203%3A13-17&version=NIV); [Matthew 5:3-12](https://www.biblegateway.com/passage/?search=Matthew%205%3A3-12&version=NIV); [Matthew 5:1](https://www.biblegateway.com/passage/?search=Matthew%205%3A1&version=NIV); [Matthew 5:21-22](https://www.biblegateway.com/passage/?search=Matthew%205%3A21-22&version=NIV); [Matthew 5-7](https://www.biblegateway.com/passage/?search=Matthew%205-7&version=NIV); [Matthew 28:18](https://www.biblegateway.com/passage/?search=Matthew%2028%3A18&version=NIV); [1 Corinthians 11:1](https://www.biblegateway.com/passage/?search=1%20Corinthians%2011%3A1&version=NIV) (inferred)
 - No web sources were used.

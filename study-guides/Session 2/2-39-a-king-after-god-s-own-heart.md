@@ -1,7 +1,7 @@
 # A King After God's Own Heart
 
 BEMA 39 · Session 2
-Source transcript: [2-39-a-king-after-god-s-own-heart.md](../transcripts/2-39-a-king-after-god-s-own-heart.md)
+Source transcript: [2-39-a-king-after-god-s-own-heart.md](../Transcripts/2-39-a-king-after-god-s-own-heart.md)
 Book: 1 Samuel 17:1-54 (David & Goliath); with Judges 20:15-17 (Benjamin's left-handed slingers) and 1 Samuel 13:13-15 (Saul's rebuke / 600 men)
 Hosts: Marty Solomon & Brent Billings
 
@@ -147,7 +147,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-39-a-king-after-god-s-own-heart.md](../transcripts/2-39-a-king-after-god-s-own-heart.md)
+- Transcript: [2-39-a-king-after-god-s-own-heart.md](../Transcripts/2-39-a-king-after-god-s-own-heart.md)
 - [1 Samuel 17 (full chapter, NIV)](https://www.biblegateway.com/passage/?search=1%20Samuel%2017&version=NIV)
 - [1 Samuel 17:1-11 (NIV)](https://www.biblegateway.com/passage/?search=1%20Samuel%2017:1-11&version=NIV)
 - [1 Samuel 17:12-24 (NIV)](https://www.biblegateway.com/passage/?search=1%20Samuel%2017:12-24&version=NIV)

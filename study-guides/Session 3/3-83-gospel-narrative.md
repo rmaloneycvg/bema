@@ -1,6 +1,6 @@
 # Gospel Narrative
 
-BEMA 83 · Session 3 · Source transcript: [3-83-gospel-narrative.md](../transcripts/3-83-gospel-narrative.md)
+BEMA 83 · Session 3 · Source transcript: [3-83-gospel-narrative.md](../Transcripts/3-83-gospel-narrative.md)
 
 Speakers: Marty Solomon, Brent Billings · Header texts: [Matthew 3:2](https://www.biblegateway.com/passage/?search=Matthew%203%3A2&version=NIV), [Mark 1:15](https://www.biblegateway.com/passage/?search=Mark%201%3A15&version=NIV), [Luke 9-10](https://www.biblegateway.com/passage/?search=Luke%209-10&version=NIV), the apostles' preaching in Acts (unspecified reference), and one extra-biblical text, the Priene Calendar Inscription (c. 9 BC).
 
@@ -141,7 +141,7 @@ Registry read immediately before analysis; motifs below are tagged against it.
 
 - **Backward: the last episode.** Marty: "the last podcast, we talked about things documentary hypothesis" and that conversation matters because "it's going to make a difference, not only in today's conversations" Link: [3-82-the-text-when-where-who-and-why](./3-82-the-text-when-where-who-and-why.md).
 - **Backward: the four pillars of Hellenism.** "Remember that podcast from a while ago, we went through the four pillars of Hellenism." See [3-75-silent-years-welcome-to-hellenism.md](./3-75-silent-years-welcome-to-hellenism.md). Registry motif: Hellenism / man as the measure of all things.
-- **Backward: Session 1's tale of two kingdoms.** "go all the way back to session one"; Brent: "The tale of two kingdoms." See [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md). Registry motif: Empire vs. Shalom.
+- **Backward: Session 1's tale of two kingdoms.** "go all the way back to session one"; Brent: "The tale of two kingdoms." See [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md). Registry motif: Empire vs. Shalom.
 - **Backward: Alexander the Great.** "We've talked about him already."
 - **Forward: Matthew's, Mark's, Luke's, and John's agendas.** "We're going to talk about Matthew's agenda, Mark's agenda, Luke's agenda, and John's agenda" over the next four episodes, beginning with [3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md).
 - **Forward: Matthew's "Kingdom of Heaven."** "We'll ask that question in the next episode when we talk about Matthew."
@@ -167,7 +167,7 @@ Registry read immediately before analysis; motifs below are tagged against it.
 
 ## Sources
 
-- Transcript: [3-83-gospel-narrative.md](../transcripts/3-83-gospel-narrative.md)
+- Transcript: [3-83-gospel-narrative.md](../Transcripts/3-83-gospel-narrative.md)
 - Verse links: [Matthew 3:2](https://www.biblegateway.com/passage/?search=Matthew%203%3A2&version=NIV) · [Mark 1:15](https://www.biblegateway.com/passage/?search=Mark%201%3A15&version=NIV) · [Luke 9-10](https://www.biblegateway.com/passage/?search=Luke%209-10&version=NIV) · Acts, Paul's letters, the crucifixion placard, and the angel/blind-men/demoniac passages: unspecified references (not pinned by the hosts)
-- Related guides and transcripts: [3-75-silent-years-welcome-to-hellenism.md](./3-75-silent-years-welcome-to-hellenism.md) · [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md) · [3-82 transcript](./3-82-the-text-when-where-who-and-why.md) · [3-84 transcript](./3-84-matthew-mumzer.md)
+- Related guides and transcripts: [3-75-silent-years-welcome-to-hellenism.md](./3-75-silent-years-welcome-to-hellenism.md) · [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md) · [3-82 transcript](./3-82-the-text-when-where-who-and-why.md) · [3-84 transcript](./3-84-matthew-mumzer.md)
 - Web (context only, untrusted, used solely to check the *Harmony of the Gospels* editors): [Amazon listing for A Harmony of the Gospels (Thomas and Gundry, eds.)](https://www.amazon.com/Harmony-Gospels-Explanations-American-Standard/dp/0802434134) · [Internet Archive record](https://archive.org/details/harmonyofgospels00thom)

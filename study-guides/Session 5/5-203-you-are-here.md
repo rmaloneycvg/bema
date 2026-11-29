@@ -1,6 +1,6 @@
 # You Are Here
 
-BEMA 203 · Session 5 — Source: [5-203-you-are-here.md](../transcripts/5-203-you-are-here.md)
+BEMA 203 · Session 5 — Source: [5-203-you-are-here.md](../Transcripts/5-203-you-are-here.md)
 Speakers: Marty Solomon, Brent Billings. Passages named: Isaiah 55:11, Ephesians 6:17.
 
 ## Episode Flow
@@ -114,7 +114,7 @@ None clearly present. The hosts' structure is a pillar list repeated twice (loss
 
 ## Callbacks & Foreshadowing
 
-- *Backward:* Session 1 Jacob and chutzpah ("Remember that from Session 1"); Session 2 Elijah ("Session 2, a little Elijah"); end of Session 2 for *Out of Babylon*; "Trust the Story, Empire and Shalom," see [1-01-trust-the-story.md](./1-01-trust-the-story.md) and [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md).
+- *Backward:* Session 1 Jacob and chutzpah ("Remember that from Session 1"); Session 2 Elijah ("Session 2, a little Elijah"); end of Session 2 for *Out of Babylon*; "Trust the Story, Empire and Shalom," see [1-01-trust-the-story.md](../Session%201/1-01-trust-the-story.md) and [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md).
 - *Forward:* Brent: "Do not skip the Session 5 Capstone"; Marty: "We got a capstone lesson still. We're going to talk about where we head next." And the podcast continues: "not with the podcast, mind you, more on that later."
 
 ## Other Talking Points
@@ -135,7 +135,7 @@ None clearly present. The hosts' structure is a pillar list repeated twice (loss
 
 ## Sources
 
-- Transcript: [5-203-you-are-here.md](../transcripts/5-203-you-are-here.md)
+- Transcript: [5-203-you-are-here.md](../Transcripts/5-203-you-are-here.md)
 - [Isaiah 55:11](https://www.biblegateway.com/passage/?search=Isaiah%2055%3A11&version=NIV)
 - [Ephesians 6:17](https://www.biblegateway.com/passage/?search=Ephesians%206%3A17&version=NIV)
 - [Genesis 1:1](https://www.biblegateway.com/passage/?search=Genesis%201%3A1&version=NIV)

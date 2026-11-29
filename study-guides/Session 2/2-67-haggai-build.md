@@ -175,7 +175,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [2-67-haggai-build.md](../transcripts/2-67-haggai-build.md)
+- Transcript: [2-67-haggai-build.md](../Transcripts/2-67-haggai-build.md)
 - BEMA 67 transcript: *Haggai — Build!* (Session 2), hosts Marty Solomon and Brent Billings. Primary texts read on-air in full: Haggai 1:1–15 and Haggai 2:1–23.
 - Scripture and figures referenced by the hosts: 2 Samuel 7 (David and the house); 1 Kings / Solomon's temple and its former glory; Deuteronomy (closed-sky / withheld-dew covenant language); Joshua (*chazak*, "be strong"); Leviticus (consecration and defilement); Jesus' teaching on the narrow way; King Darius; Zerubbabel and Joshua the high priest; the signet-ring promise; the coming episode on Zechariah; and the supplementary note on the temple's later grandeur under Herod the Great.
 - Review image for this episode: **Build!** (remnant period, following 4 Isaiah and Ezra/Nehemiah).

@@ -1,7 +1,7 @@
 # The Fruit of Beelzebul
 
 BEMA 108 · Session 3
-Source transcript: [3-108-the-fruit-of-beelzebul.md](../transcripts/3-108-the-fruit-of-beelzebul.md)
+Source transcript: [3-108-the-fruit-of-beelzebul.md](../Transcripts/3-108-the-fruit-of-beelzebul.md)
 Book: Matthew ([Matthew 12:22-50](https://www.biblegateway.com/passage/?search=Matthew%2012%3A22-50&version=NIV))
 Hosts: Marty Solomon, Brent Billings
 
@@ -94,7 +94,7 @@ Hosts: Marty Solomon, Brent Billings
 
 ## Callbacks & Foreshadowing
 
-- **Backward: the anti-story from Session 1.** Marty: *"We talked before in Session 1 about what happens when God's people become the what, Brent?"* (see the registry entry for [the anti-story](./through-lines.md)).
+- **Backward: the anti-story from Session 1.** Marty: *"We talked before in Session 1 about what happens when God's people become the what, Brent?"* (see the registry entry for [the anti-story](../Through%20Lines.md)).
 - **Backward: the Sermon on the Mount fruit teaching.** See [3-99-fruit-of-fools.md](./3-99-fruit-of-fools.md).
 - **Backward: Jonah and the sleeping Jesus.** Marty: *"when we were sailing across the sea to go to the other side in the story of the demoniac... Jesus sleeping on a cushion."* See [3-101-the-other-side.md](./3-101-the-other-side.md).
 - **Backward: the Sabbath healing and last week.** Marty: *"we were long last time"* (the prior discussion in this chapter).
@@ -121,7 +121,7 @@ Hosts: Marty Solomon, Brent Billings
 
 ## Sources
 
-- Transcript: [3-108-the-fruit-of-beelzebul.md](../transcripts/3-108-the-fruit-of-beelzebul.md)
+- Transcript: [3-108-the-fruit-of-beelzebul.md](../Transcripts/3-108-the-fruit-of-beelzebul.md)
 - Verse links (NIV): [Matthew 12:22-50](https://www.biblegateway.com/passage/?search=Matthew%2012%3A22-50&version=NIV), [Matthew 7:15-20](https://www.biblegateway.com/passage/?search=Matthew%207%3A15-20&version=NIV), [Luke 11:20](https://www.biblegateway.com/passage/?search=Luke%2011%3A20&version=NIV), [Mark 9:40](https://www.biblegateway.com/passage/?search=Mark%209%3A40&version=NIV), [John 19:26-27](https://www.biblegateway.com/passage/?search=John%2019%3A26-27&version=NIV)
-- Registry: [through-lines.md](./through-lines.md)
+- Registry: [through-lines.md](../Through%20Lines.md)
 - No web sources used.

@@ -1,7 +1,7 @@
 # Written in the Stars
 
 BEMA 89 · Session 3
-Source transcript: [3-89-written-in-the-stars.md](../transcripts/3-89-written-in-the-stars.md)
+Source transcript: [3-89-written-in-the-stars.md](../Transcripts/3-89-written-in-the-stars.md)
 Book: Matthew (Matthew 1:18-25; Matthew 2:1-11; Numbers 24:15-19) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner; Session 2 showed the partner's unfaithfulness and God's refusal to quit. Session 3 has read the Hellenistic world and the *euangelion* announcement of a new King, and has walked through Matthew's agenda (the *mumzer*), Mark's (Rome) and Luke's. This episode is where the hosts open the Matthew text itself. It claims God's priorities have not changed: he still moves toward the shamed, the outsider, and the pagan, and he still works through a story already in the Text. The arrival of Jesus is timed into a world already looking to the stars for a savior. The Text answers that longing.
@@ -49,7 +49,7 @@ Only the categories this episode engages are tagged.
 
 ## Recurring Through-lines
 
-Read against the registry in [through-lines.md](./through-lines.md).
+Read against the registry in [through-lines.md](../Through%20Lines.md).
 
 - **Mumzer: the outsider / outcast in God's story (Matthew's agenda) (explicit).** Marty, on Joseph: "Joseph could very well have his own kind of mumzer story," and he later calls the Magi story "the agenda of Matthew, the agenda of mamzer." *How this episode advances it:* [episode 84](./3-84-matthew-mumzer.md) showed the *mumzer* in the genealogy; here the *mumzer* is Mary, Joseph, a pagan Magus and the family pushed to the edge.
 - **Each Gospel is an authored narrative / the author's agenda (explicit).** Marty: "Again, that it's the agenda of Matthew, the agenda of mamzer." He also says "Mark is saying, 'Jesus is this character that you're looking for, not Mithra.'" *How this episode advances it:* the abstract claim from [episode 83](./3-83-gospel-narrative.md) is now tested on two authors in one episode, Matthew's birth story and Mark's baptism and veil.
@@ -168,7 +168,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-89-written-in-the-stars.md](../transcripts/3-89-written-in-the-stars.md)
+- Transcript: [3-89-written-in-the-stars.md](../Transcripts/3-89-written-in-the-stars.md)
 - Passage links (NIV, BibleGateway):
   - [Matthew 1:18-25](https://www.biblegateway.com/passage/?search=Matthew%201%3A18-25&version=NIV)
   - [Matthew 2:1-12](https://www.biblegateway.com/passage/?search=Matthew%202%3A1-12&version=NIV)

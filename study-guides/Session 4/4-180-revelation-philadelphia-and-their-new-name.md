@@ -1,6 +1,6 @@
 # Revelation - Philadelphia and Their New Name
 
-BEMA 180 · Session 4 · Source transcript: [4-180-revelation-philadelphia-and-their-new-name.md](../transcripts/4-180-revelation-philadelphia-and-their-new-name.md)
+BEMA 180 · Session 4 · Source transcript: [4-180-revelation-philadelphia-and-their-new-name.md](../Transcripts/4-180-revelation-philadelphia-and-their-new-name.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 3:7-13](https://www.biblegateway.com/passage/?search=Revelation%203%3A7-13&version=NIV). (The transcript has no header block; title, number and session come from the filename and the session folder.)
 
@@ -101,7 +101,7 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 3:7-13](https://www.b
 
 ## Sources
 
-- Transcript: [4-180-revelation-philadelphia-and-their-new-name.md](../transcripts/4-180-revelation-philadelphia-and-their-new-name.md)
+- Transcript: [4-180-revelation-philadelphia-and-their-new-name.md](../Transcripts/4-180-revelation-philadelphia-and-their-new-name.md)
 - [Revelation 3:7-13](https://www.biblegateway.com/passage/?search=Revelation%203%3A7-13&version=NIV)
 - [Revelation 6:6](https://www.biblegateway.com/passage/?search=Revelation%206%3A6&version=NIV)
 - [Isaiah 45:1-4](https://www.biblegateway.com/passage/?search=Isaiah%2045%3A1-4&version=NIV)

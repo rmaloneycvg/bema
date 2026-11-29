@@ -1,7 +1,7 @@
 # Six or Seven?
 
 BEMA 127 · Session 3
-Source transcript: [3-127-six-or-seven.md](../transcripts/3-127-six-or-seven.md)
+Source transcript: [3-127-six-or-seven.md](../Transcripts/3-127-six-or-seven.md)
 Book: Matthew (Matthew 23:1-39) with Isaiah (Isaiah 5:8-23)
 Host: Marty Solomon · Co-host: Brent Billings
 
@@ -141,7 +141,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-127-six-or-seven.md](../transcripts/3-127-six-or-seven.md)
+- Transcript: [3-127-six-or-seven.md](../Transcripts/3-127-six-or-seven.md)
 - [Matthew 23:1-39 (the seven woes; Jerusalem lament, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2023%3A1-39&version=NIV)
 - [Matthew 23:2-3 (Moses' seat — do what they say, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2023%3A2-3&version=NIV)
 - [Matthew 23:5 (deeds done "to be seen" — phylacteries and tassels, NIV)](https://www.biblegateway.com/passage/?search=Matthew%2023%3A5&version=NIV)

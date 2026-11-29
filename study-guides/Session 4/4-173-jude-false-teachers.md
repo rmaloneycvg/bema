@@ -1,6 +1,6 @@
 # Jude - False Teachers
 
-BEMA 173 · Session 4 · Source transcript: [4-173-jude-false-teachers.md](../transcripts/4-173-jude-false-teachers.md)
+BEMA 173 · Session 4 · Source transcript: [4-173-jude-false-teachers.md](../Transcripts/4-173-jude-false-teachers.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Jude 1-25](https://www.biblegateway.com/passage/?search=Jude%201-25&version=NIV).
 
@@ -113,7 +113,7 @@ flowchart TD
 - **Backward: Hellenism (Session 3)** — Brent: "That would be Hellenism."
 - **Backward: guild feasts in 1 Corinthians ([ep 156](./4-156-1-corinthians-broken-body.md)).** Brent: "[Episode 156](./4-156-1-corinthians-broken-body.md)." See [4-156-1-corinthians-broken-body.md](./4-156-1-corinthians-broken-body.md).
 - **Backward: Genesis 6 and the Nephilim (Session 1).** Marty: "We just skipped right over that in Session 1."
-- **Backward: Cain and mastering the beast (Session 1).** See [1-03-master-the-beast.md](./1-03-master-the-beast.md); Marty: "that's the sarx right there that we've talked before."
+- **Backward: Cain and mastering the beast (Session 1).** See [1-03-master-the-beast.md](../Session%201/1-03-master-the-beast.md); Marty: "that's the sarx right there that we've talked before."
 - **Forward: Revelation.** Marty: "We're going to do it in Revelation" (guild systems).
 - **Forward: the canon in Session 5.** Brent: "We're going to talk a lot more about that canon in Session 5."
 
@@ -135,7 +135,7 @@ flowchart TD
 
 ## Sources
 
-- Transcript: [4-173-jude-false-teachers.md](../transcripts/4-173-jude-false-teachers.md)
+- Transcript: [4-173-jude-false-teachers.md](../Transcripts/4-173-jude-false-teachers.md)
 - Verse links: [Jude 1-25](https://www.biblegateway.com/passage/?search=Jude%201-25&version=NIV) (and sub-ranges above), [Genesis 4](https://www.biblegateway.com/passage/?search=Genesis%204&version=NIV), [Genesis 6](https://www.biblegateway.com/passage/?search=Genesis%206&version=NIV), [Numbers 16](https://www.biblegateway.com/passage/?search=Numbers%2016&version=NIV), [Numbers 22-25](https://www.biblegateway.com/passage/?search=Numbers%2022-25&version=NIV), [Ezekiel 16:49](https://www.biblegateway.com/passage/?search=Ezekiel%2016%3A49&version=NIV)
-- Through-lines registry: [through-lines.md](./through-lines.md)
+- Through-lines registry: [through-lines.md](../Through%20Lines.md)
 - No web sources used.

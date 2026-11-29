@@ -1,6 +1,6 @@
 # Revelation - Bittersweet Prophecy
 
-BEMA 185 · Session 4 · Source transcript: [4-185-revelation-bittersweet-prophecy.md](../transcripts/4-185-revelation-bittersweet-prophecy.md)
+BEMA 185 · Session 4 · Source transcript: [4-185-revelation-bittersweet-prophecy.md](../Transcripts/4-185-revelation-bittersweet-prophecy.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 10-11](https://www.biblegateway.com/passage/?search=Revelation%2010-11&version=NIV) (the angel and the little scroll; the two witnesses; the seventh trumpet).
 
@@ -97,10 +97,10 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 10-11](https://www.bi
 
 ## Callbacks & Foreshadowing
 
-- **Backward, Transfiguration:** Marty: "You might remember one study where we talked about Moses and Elijah as witnesses." (See the Moses/Elijah thread in [3-105-an-explosive-kingdom.md](./3-105-an-explosive-kingdom.md); the full episode on the Transfiguration is not located here.)
-- **Backward, Elijah and Moses:** Marty: "If you remember from our teaching, who was Elijah quoting when he bound God to his Text? ... Moses" ([2-42-the-fire-of-elijah.md](./2-42-the-fire-of-elijah.md)).
+- **Backward, Transfiguration:** Marty: "You might remember one study where we talked about Moses and Elijah as witnesses." (See the Moses/Elijah thread in [3-105-an-explosive-kingdom.md](../Session%203/3-105-an-explosive-kingdom.md); the full episode on the Transfiguration is not located here.)
+- **Backward, Elijah and Moses:** Marty: "If you remember from our teaching, who was Elijah quoting when he bound God to his Text? ... Moses" ([2-42-the-fire-of-elijah.md](../Session%202/2-42-the-fire-of-elijah.md)).
 - **Backward, olive trees and lampstands:** Marty: "We've spoken before about how olive trees and lampstands symbolize the community of God's people."
-- **Backward, Noah:** the rainbow ([1-04-his-bow-in-the-clouds.md](./1-04-his-bow-in-the-clouds.md)).
+- **Backward, Noah:** the rainbow ([1-04-his-bow-in-the-clouds.md](../Session%201/1-04-his-bow-in-the-clouds.md)).
 - **Backward, last week:** the Greco-Roman context of Revelation 8-9 ([4-184-revelation-let-the-games-begin.md](./4-184-revelation-let-the-games-begin.md)).
 - **Backward, the 24 elders:** [4-182-revelation-the-throne-room.md](./4-182-revelation-the-throne-room.md) (the elders' number is noted as already set up; I did not verify the guide's treatment).
 - **Backward, Gentile inclusion:** "We have noted all throughout study of the New Testament that the dominant issue being dealt with in the early church is the inclusion of who... The Gentiles."
@@ -125,6 +125,6 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 10-11](https://www.bi
 
 ## Sources
 
-- Transcript: [4-185-revelation-bittersweet-prophecy.md](../transcripts/4-185-revelation-bittersweet-prophecy.md)
+- Transcript: [4-185-revelation-bittersweet-prophecy.md](../Transcripts/4-185-revelation-bittersweet-prophecy.md)
 - Verse links: [Revelation 10-11](https://www.biblegateway.com/passage/?search=Revelation%2010-11&version=NIV), [Revelation 10:1-11](https://www.biblegateway.com/passage/?search=Revelation%2010%3A1-11&version=NIV), [Revelation 11:1-14](https://www.biblegateway.com/passage/?search=Revelation%2011%3A1-14&version=NIV), [Revelation 11:15-19](https://www.biblegateway.com/passage/?search=Revelation%2011%3A15-19&version=NIV), [Ezekiel 1](https://www.biblegateway.com/passage/?search=Ezekiel%201&version=NIV), [Ezekiel 3](https://www.biblegateway.com/passage/?search=Ezekiel%203&version=NIV), [Ezekiel 40-42](https://www.biblegateway.com/passage/?search=Ezekiel%2040-42&version=NIV), [Genesis 9](https://www.biblegateway.com/passage/?search=Genesis%209&version=NIV), [1 Kings 17-18](https://www.biblegateway.com/passage/?search=1%20Kings%2017-18&version=NIV), [2 Kings 1](https://www.biblegateway.com/passage/?search=2%20Kings%201&version=NIV), [Matthew 17](https://www.biblegateway.com/passage/?search=Matthew%2017%3A1-8&version=NIV)
 - No web sources used.

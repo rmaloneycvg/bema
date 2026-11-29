@@ -258,7 +258,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-114-fish-in-a-net.md](../transcripts/3-114-fish-in-a-net.md)
+- Transcript: [3-114-fish-in-a-net.md](../Transcripts/3-114-fish-in-a-net.md)
 - **Transcript:** BEMA Podcast Episode 114, "Fish in a Net" (Session 3). Hosts Marty Solomon and Brent Billings with guest Corey Knadler. All quotations above are drawn directly from this transcript.
 - **Primary biblical texts:** Matthew 13:47–52; Ezekiel 47:6–12; Song of Solomon 7:9–13; with supporting references to Daniel 3, Genesis 11:28, Genesis 18–19, and John 21 (scripture links to Bible Gateway, NIV).
 - **Referenced within the episode:** Rabbi Akiva's midrash (153 kinds of fish); the midrash of Abraham, Nimrod, and Haran (academic article in the episode's show notes); The BibleProject's teaching on the "five books" of Matthew; BEMA [Episode 106](./3-106-jury-duty-in-sodom.md), "Jury Duty in Sodom."

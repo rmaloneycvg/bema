@@ -223,6 +223,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-113-treasures-and-pearls.md](../transcripts/3-113-treasures-and-pearls.md) — *BEMA 113 — Treasures and Pearls* (Marty Solomon, Brent Billings, guest Corey Knadler).
+- Transcript: [3-113-treasures-and-pearls.md](../Transcripts/3-113-treasures-and-pearls.md) — *BEMA 113 — Treasures and Pearls* (Marty Solomon, Brent Billings, guest Corey Knadler).
 - Scripture quotations as read on-air (NET in the transcript's printed passages; NIV in the hosts' live reading; KJV and ESV cited for the Ezekiel 16 translation comparison).
 - All claims, terminology, illustrations, callbacks, tensions, and lenses above are drawn directly from the episode transcript and cited by speaker and quote. Verse links point to Bible Gateway (NIV). The registry (through-lines.md) was intentionally not consulted or modified in this run.

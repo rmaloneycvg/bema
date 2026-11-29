@@ -1,7 +1,7 @@
 # Images of the Desert — Rotem and Acacia
 
 BEMA 27 · Session 1
-Source transcript: [1-27-images-of-the-desert-rotem-and-acacia.md](../transcripts/1-27-images-of-the-desert-rotem-and-acacia.md)
+Source transcript: [1-27-images-of-the-desert-rotem-and-acacia.md](../Transcripts/1-27-images-of-the-desert-rotem-and-acacia.md)
 Hosts: Marty Solomon & Brent Billings
 Book: Numbers (the desert / wilderness) — an **image-driven devotional episode** in the "Images of the Desert" mini-series, drawing on scattered shade/tree references (Judges 9; Psalms 80, 121, 1; Song of Songs 2; Isaiah 4, 25, 30, 32; Jeremiah 17).
 
@@ -93,7 +93,7 @@ No chiasm or narrative structure — this is a two-image devotional. The organiz
 
 ## Sources
 
-- Transcript: [1-27-images-of-the-desert-rotem-and-acacia.md](../transcripts/1-27-images-of-the-desert-rotem-and-acacia.md)
+- Transcript: [1-27-images-of-the-desert-rotem-and-acacia.md](../Transcripts/1-27-images-of-the-desert-rotem-and-acacia.md)
 - [Judges 9:15 (NIV)](https://www.biblegateway.com/passage/?search=Judges%209%3A15&version=NIV)
 - [Psalm 80:8-11 (NIV)](https://www.biblegateway.com/passage/?search=Psalm%2080%3A8-11&version=NIV)
 - [Psalm 121:5 (NIV)](https://www.biblegateway.com/passage/?search=Psalm%20121%3A5&version=NIV)

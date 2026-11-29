@@ -1,7 +1,7 @@
 # Donkeys and Rabbis
 
 BEMA 107 · Session 3
-Source transcript: [3-107-donkeys-and-rabbis.md](../transcripts/3-107-donkeys-and-rabbis.md)
+Source transcript: [3-107-donkeys-and-rabbis.md](../Transcripts/3-107-donkeys-and-rabbis.md)
 Book: Matthew 12:1-21 (with 1 Samuel 21:1-6, Numbers 28:9-10, Isaiah 42:1-9) · Hosts: Marty Solomon, Brent Billings
 
 > **Where this sits in the one story.** Session 1 (Torah) was *partnership*, Session 2 (Prophets) was the partner's unfaithfulness and God's refusal to quit, and Session 3 (Gospels) is the king who embodies the story. God's desire has not moved since Genesis 1: Sabbath exists so people can rest, play, and know "God loves us." This episode shows Jesus reading Torah through that unchanged desire. He never breaks Torah. He challenges the fences built around it, and he chooses the weightier commandment (mercy, feeding the hungry, healing) over the one that merely sounds stricter.
@@ -16,7 +16,7 @@ Book: Matthew 12:1-21 (with 1 Samuel 21:1-6, Numbers 28:9-10, Isaiah 42:1-9) · 
 6. **Jesus is not against nitpicking.** He objects to the wrong technicalities. "You tithe… mint and dill and cumin" and "You should do both."
 7. **Talmud aside.** Hebrew, encyclopedia-sized, sefaria.org; Brent: the Talmud has no laws, Torah has mitzvot; sealed AD 505; Marty's Mishnah and Talmud dates; "Go learn Hebrew."
 8. **Matthew 12:3-8, first answer.** Jesus never broke Torah, he critiqued halakhah. The Pharisees say "unlawful," not "abolished." The purpose of Sabbath: "We rest. We play. No work. God loves us."
-9. **1 Samuel 21.** David flees Saul, lies to Ahimelech, and receives the Bread of the Presence. Marty ties the priest's act to the four roles of priesthood ([episode 25](./1-25-a-kingdom-of-what.md)). Brent hears Genesis 1 in "the men's bodies are holy."
+9. **1 Samuel 21.** David flees Saul, lies to Ahimelech, and receives the Bread of the Presence. Marty ties the priest's act to the four roles of priesthood ([episode 25](../Session%201/1-25-a-kingdom-of-what.md)). Brent hears Genesis 1 in "the men's bodies are holy."
 10. **Numbers 28:9-10.** Priests must work on the Sabbath. Fences are good only if they help you love people.
 11. **Hosea 6:6 and "Son of Man."** The verse quoted a second time; Daniel versus Ezekiel usage; NIV capitalization; "You as a human being are Lord over the Sabbath… Not that Jesus isn't Lord… So are we?"
 12. **Matthew 12:9-14, the withered hand.** A set-up in the synagogue. Introduction to rabbinic debate: Hillel and Shammai, the yoke, the second-greatest commandment, the weightiness of the law.
@@ -41,7 +41,7 @@ Book: Matthew 12:1-21 (with 1 Samuel 21:1-6, Numbers 28:9-10, Isaiah 42:1-9) · 
 
 ## Recurring Through-lines
 
-- **A kingdom of priests / be the message (explicit).** Marty: "We talked about how a priest puts God on display… helps people navigate their atonement… intercedes… distributes resources to the oppressed. All four of those things the priest is embodying right now." *Advances the thread:* the four priestly roles from Leviticus ([1-25-a-kingdom-of-what.md](./1-25-a-kingdom-of-what.md)) are shown working in a messy narrative, as Ahimelech feeds the hungry fugitive. Jesus then uses Numbers 28 to show that priestly work is the Sabbath's purpose.
+- **A kingdom of priests / be the message (explicit).** Marty: "We talked about how a priest puts God on display… helps people navigate their atonement… intercedes… distributes resources to the oppressed. All four of those things the priest is embodying right now." *Advances the thread:* the four priestly roles from Leviticus ([1-25-a-kingdom-of-what.md](../Session%201/1-25-a-kingdom-of-what.md)) are shown working in a messy narrative, as Ahimelech feeds the hungry fugitive. Jesus then uses Numbers 28 to show that priestly work is the Sabbath's purpose.
 - **Compassion is the missing piece (explicit).** Marty: "You neglect the weightier matters of the law, which is mercy and justice and righteousness and compassion." *Advances the thread:* the Pharisees' devotion lacks compassion. Here the test is concrete (the hungry disciples and the withered hand), and it provokes their plot against Jesus.
 - **The heart behind the action (explicit).** Marty: "You're missing the heart of the law… You're worried about a technicality." *Advances the thread:* from the Sermon on the Mount's teaching about heart motive to a live Sabbath dispute.
 - **Re-creation / Sabbath / rest (explicit).** Marty returns to "Genesis 1, Session 1, where it all began for us" and Brent supplies "We rest. We play. No work. God loves us." *Advances the thread:* Sabbath moves from creation's rhythm and Sinai's command into the Gospel controversy. The same gift is read through love, not obedience alone.
@@ -50,7 +50,7 @@ Book: Matthew 12:1-21 (with 1 Samuel 21:1-6, Numbers 28:9-10, Isaiah 42:1-9) · 
 - **Text to context (the answer is in the Text) (explicit).** Marty: "Jesus, like a good rabbi, has this conversation by going back to the what, Brent?" Brent: "To the Text." Marty: "it's always going to be in the text." *Advances the thread:* Jesus defends his reading with two texts (1 Samuel 21 and Numbers 28), not with his own authority alone.
 - ***mishpat* / *diyn* — restorative justice (explicit).** Brent: "that word for justice is of course, mishpat." Marty: "It's about putting things right." *Advances the thread:* the Servant's quiet gentleness is how *mishpat* reaches the nations in Matthew's telling.
 - **The suffering servant (implied).** Matthew presents Jesus as the Isaiah 42 "servant" who "will not break a bruised reed." The hosts do not name the title "suffering servant," and the passage is Isaiah 42 rather than Isaiah 53, so this is a related thread. *Advances the thread:* the servant's gentle justice supplies the Gospel's answer to the confrontation just narrated.
-- **New in this episode:** [Fences around Torah (halakhah → Mishnah → Talmud)](./through-lines.md) and [Hillel, Shammai, and the rabbinic yoke](./through-lines.md) are recorded in the registry with this episode as anchor.
+- **New in this episode:** [Fences around Torah (halakhah → Mishnah → Talmud)](../Through%20Lines.md) and [Hillel, Shammai, and the rabbinic yoke](../Through%20Lines.md) are recorded in the registry with this episode as anchor.
 
 ## Narrative Tensions
 
@@ -104,13 +104,13 @@ Book: Matthew 12:1-21 (with 1 Samuel 21:1-6, Numbers 28:9-10, Isaiah 42:1-9) · 
 
 - **Moshe, Shorashim Shop (Jerusalem).** Marty: "You met Moshe, shop owner at Shorashim Shop there in Jerusalem."
 - **sefaria.org.** Marty: "a wonderful site… All of your Jewish works are there—Talmud, Mishnah, Midrash." Brent: "We can put a link to that."
-- **BEMA [Episode 25](./1-25-a-kingdom-of-what.md) (the Leviticus episode, "A Kingdom of What").** Marty: "a Kingdom of What, [episode 25](./1-25-a-kingdom-of-what.md), is the episode that we're looking at there." See [1-25-a-kingdom-of-what.md](./1-25-a-kingdom-of-what.md).
+- **BEMA [Episode 25](../Session%201/1-25-a-kingdom-of-what.md) (the Leviticus episode, "A Kingdom of What").** Marty: "a Kingdom of What, [episode 25](../Session%201/1-25-a-kingdom-of-what.md), is the episode that we're looking at there." See [1-25-a-kingdom-of-what.md](../Session%201/1-25-a-kingdom-of-what.md).
 - **Hosea 6:6, Isaiah 42:1-4, Numbers 28:9-10, 1 Samuel 21** (the trailing recommendations block).
 
 ## Callbacks & Foreshadowing
 
-- **Backward: Session 1, Genesis 1.** Sabbath's meaning ("we have enough… we can rest"). See [Re-creation / Sabbath / rest](./through-lines.md).
-- **Backward: [Episode 25](./1-25-a-kingdom-of-what.md).** The four roles of the priest ([1-25-a-kingdom-of-what.md](./1-25-a-kingdom-of-what.md)).
+- **Backward: Session 1, Genesis 1.** Sabbath's meaning ("we have enough… we can rest"). See [Re-creation / Sabbath / rest](../Through%20Lines.md).
+- **Backward: [Episode 25](../Session%201/1-25-a-kingdom-of-what.md).** The four roles of the priest ([1-25-a-kingdom-of-what.md](../Session%201/1-25-a-kingdom-of-what.md)).
 - **Backward: Hosea 6:6, "a few chapters earlier" (the table with tax collectors and sinners).** Marty: "he just quoted the Pharisees… when they were all upset… about him eating with the sinners and the tax collectors." Compare [3-102-son-of-man.md](./3-102-son-of-man.md).
 - **Backward: abolish and fulfill.** Brent: "They've had the conversation about abolishing and fulfilling Torah previously." See [3-95-abolish-or-fulfill.md](./3-95-abolish-or-fulfill.md).
 - **Backward: "My yoke is easy."** Marty: "Jesus said not too long ago… 'My yoke is easy.' We didn't stop at that moment to talk about yokes." See [3-106-jury-duty-in-sodom](./3-106-jury-duty-in-sodom.md) (Matthew 11, no guide yet).
@@ -149,7 +149,7 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-107-donkeys-and-rabbis.md](../transcripts/3-107-donkeys-and-rabbis.md)
+- Transcript: [3-107-donkeys-and-rabbis.md](../Transcripts/3-107-donkeys-and-rabbis.md)
 - Verse links (NIV): [Matthew 12:1-21](https://www.biblegateway.com/passage/?search=Matthew%2012%3A1-21&version=NIV); [1 Samuel 21:1-6](https://www.biblegateway.com/passage/?search=1%20Samuel%2021%3A1-6&version=NIV); [Numbers 28:9-10](https://www.biblegateway.com/passage/?search=Numbers%2028%3A9-10&version=NIV); [Hosea 6:6](https://www.biblegateway.com/passage/?search=Hosea%206%3A6&version=NIV); [Isaiah 42:1-9](https://www.biblegateway.com/passage/?search=Isaiah%2042%3A1-9&version=NIV); [Genesis 1-2:3](https://www.biblegateway.com/passage/?search=Genesis%201-2%3A3&version=NIV)
 - No web sources were used.
-- Registry: [through-lines.md](./through-lines.md)
+- Registry: [through-lines.md](../Through%20Lines.md)

@@ -1,7 +1,7 @@
 # Tavilah T'Shuvah
 
 BEMA 91 · Session 3
-Source transcript: [3-91-tavilah-tshuvah.md](../transcripts/3-91-tavilah-tshuvah.md)
+Source transcript: [3-91-tavilah-tshuvah.md](../Transcripts/3-91-tavilah-tshuvah.md)
 Book: Matthew (3:1-12; with 2 Kings 1:5-8)
 
 > **Where this sits in the one story.** Session 1 (Torah) was *partnership*, Session 2 (Prophets) was the partner's unfaithfulness and God's refusal to quit, and Session 3 (Gospels) is the king who embodies the story. This episode is the forerunner. John arrives in Elijah's costume to call God's people back to "the original plot" (Marty), which runs from Genesis through the prophets. He does not bring a new message. He is the first Gospel voice, and he prepares the way for Jesus by sending people back to the beginning.
@@ -40,8 +40,8 @@ Book: Matthew (3:1-12; with 2 Kings 1:5-8)
 
 - **Text to context (the answer is in the Text)** *(explicit).* Marty and Brent: "It's in the Text." The answer to why John dresses this way is 2 Kings 1. *Advances:* this is the first time the phrase is used as a standing question in the Gospels walk-through ("a phrase we're going to start using here in this podcast, especially in Session 3"). It moves from a promise in 3-87/3-89 to a worked example.
 - **Text to Context (the Gospel writers' method)** *(explicit).* Brent: "Matthew is a Jew writing to Jews. They know this text. They're going to make the connection immediately." *Advances:* the method is now shown on Matthew's opening scene (see [3-87-john-grafted.md](./3-87-john-grafted.md) and [3-83-gospel-narrative.md](./3-83-gospel-narrative.md)).
-- **Zeal / *qanah*** *(explicit).* Elijah "was all about the fire." Marty: "There's a spot for it, we're not trying to get rid of it... but that's not what changes the human heart." *Advances:* [3-79-silent-years-zealots.md](./3-79-silent-years-zealots.md) said zeal needs tempering. Here it takes a human form in John, and the open question is whether it will be tempered. See also [2-42-the-fire-of-elijah.md](./2-42-the-fire-of-elijah.md).
-- **Repentance / transformation (*t'shuvah*)** *(explicit).* Marty: "tavilat t'shuvah is 'baptism of repentance'." *Advances:* *t'shuvah* (Zephaniah, see [2-54-zephaniah-t-shuvah.md](./2-54-zephaniah-t-shuvah.md)) leaves the prophetic scroll and is practiced in the river, in public, by a person, and John demands fruit as proof.
+- **Zeal / *qanah*** *(explicit).* Elijah "was all about the fire." Marty: "There's a spot for it, we're not trying to get rid of it... but that's not what changes the human heart." *Advances:* [3-79-silent-years-zealots.md](./3-79-silent-years-zealots.md) said zeal needs tempering. Here it takes a human form in John, and the open question is whether it will be tempered. See also [2-42-the-fire-of-elijah.md](../Session%202/2-42-the-fire-of-elijah.md).
+- **Repentance / transformation (*t'shuvah*)** *(explicit).* Marty: "tavilat t'shuvah is 'baptism of repentance'." *Advances:* *t'shuvah* (Zephaniah, see [2-54-zephaniah-t-shuvah.md](../Session%202/2-54-zephaniah-t-shuvah.md)) leaves the prophetic scroll and is practiced in the river, in public, by a person, and John demands fruit as proof.
 - **Knowing the path and walking it** *(explicit).* Marty: "walk the path" and "I'm going to go take the path to them." *Advances:* from the Essenes' "know the path and walk the path" ([3-78-silent-years-essenes.md](./3-78-silent-years-essenes.md)) to an Essene-trained priest's son carrying that path out of the desert.
 - **Corrupt religious power wearing the cloak of piety** *(explicit).* Marty: "John is not a fan of the leadership of God's people at this time... the corrupted system of the Sadducees." *Advances:* [3-76-silent-years-sadducees.md](./3-76-silent-years-sadducees.md) described the corruption. Now a prophet publicly addresses it, naming the threshing floor where the temple stands.
 - **Five responses to Hellenism** *(explicit, by group rather than the phrase).* Pharisee mikveh, Essene mikveh, the Sadducee system, and a John who departs from the Essene model. *Advances:* the groups from 3-75 through 3-81 become characters in a Gospel scene.
@@ -49,7 +49,7 @@ Book: Matthew (3:1-12; with 2 Kings 1:5-8)
 - **Radical hospitality / caring for the outsider** *(explicit).* Marty lists the call "to be hospitable" and John's instructions on cloaks and extortion. *Advances:* hospitality becomes a test of repentance.
 - **Trust the story (the arc itself)** *(explicit).* Marty: "Even though this is Session 3 of our podcast, we have not lost the original plot." *Advances:* the Gospels are placed inside the same arc.
 - **Compassion is the missing piece (devotion without compassion)** *(implied).* John joins Essene devotion to concrete care for others (cloaks, honest tax collection). *Advances:* what the Pharisees and Essenes lacked is added to the repentance program.
-- **Right-handed vs. left-handed power** *(implied).* Elijah's fire as coercive power that does not change the heart, and John's ax and winnowing fork, are on the right-handed side. The question for Jesus is whether the Messiah brings the same power. See [2-42-the-fire-of-elijah.md](./2-42-the-fire-of-elijah.md).
+- **Right-handed vs. left-handed power** *(implied).* Elijah's fire as coercive power that does not change the heart, and John's ax and winnowing fork, are on the right-handed side. The question for Jesus is whether the Messiah brings the same power. See [2-42-the-fire-of-elijah.md](../Session%202/2-42-the-fire-of-elijah.md).
 
 ## Narrative Tensions
 
@@ -111,7 +111,7 @@ None clearly present, so this section is omitted.
 
 - ***tavilat t'shuvah*** (baptism of repentance). Marty: "You take the T of the t'shuvah and you bring it over into the tavilah." Essene immersion, self-performed after one decides to walk in the light.
 - ***mikveh*** (immersion pool and the act). Marty: "the word for a baptism in the ancient Jewish world, they brought it back from Babylon."
-- ***t'shuvah*** (turning/returning). Marty links it to Zephaniah. See [2-54-zephaniah-t-shuvah.md](./2-54-zephaniah-t-shuvah.md).
+- ***t'shuvah*** (turning/returning). Marty links it to Zephaniah. See [2-54-zephaniah-t-shuvah.md](../Session%202/2-54-zephaniah-t-shuvah.md).
 - **Beelzebub** (*Baal Zebub*, the god of Ekron). Marty to Brent: "You've correctly identified another New Testament reference."
 - ***P'rushim* and *Zadukim*.** Marty's names for the Pharisees and Sadducees.
 - **Winnowing fork and threshing floor.** Judgment images, linked to the temple site.
@@ -120,12 +120,12 @@ None clearly present, so this section is omitted.
 
 - **David Stern**, *The Complete Jewish Bible* and *The Jewish New Testament Commentary*. Marty: "It's not actually my favorite translation... it's just really good for context work."
 - **Yehuda**, Marty's Jewish guide, who corrects his Hebrew pronunciation.
-- Marty's earlier Elijah episode and blog post ("maybe you can link our episode on Elijah"): see [2-42-the-fire-of-elijah.md](./2-42-the-fire-of-elijah.md).
+- Marty's earlier Elijah episode and blog post ("maybe you can link our episode on Elijah"): see [2-42-the-fire-of-elijah.md](../Session%202/2-42-the-fire-of-elijah.md).
 - Earlier Session 3 groups: [3-76-silent-years-sadducees.md](./3-76-silent-years-sadducees.md), [3-78-silent-years-essenes.md](./3-78-silent-years-essenes.md), [3-80-silent-years-pharisees.md](./3-80-silent-years-pharisees.md).
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** the Essenes (Marty: "We talked about that, I believe, in the podcast"), the synagogue mikveh (3-74, [3-74-silent-years-synagogue.md](./3-74-silent-years-synagogue.md)), Zephaniah and *t'shuvah* ([2-54](./2-54-zephaniah-t-shuvah.md)), the Elijah episode ([2-42](./2-42-the-fire-of-elijah.md)), and Sessions 1-2's call to bless the nations.
+- **Backward:** the Essenes (Marty: "We talked about that, I believe, in the podcast"), the synagogue mikveh (3-74, [3-74-silent-years-synagogue.md](./3-74-silent-years-synagogue.md)), Zephaniah and *t'shuvah* ([2-54](../Session%202/2-54-zephaniah-t-shuvah.md)), the Elijah episode ([2-42](../Session%202/2-42-the-fire-of-elijah.md)), and Sessions 1-2's call to bless the nations.
 - **Forward:** the unresolved question about John's theology ("We'll come back to that later"), the conversation between Jesus and John, Jesus stepping "outside of John's ideas," and the claim that John is Jesus's rabbi ("I've made this case already in passing and we'll keep dealing with it").
 - **Forward:** Jesus's critique of Pharisaic mikveh ("We'll look at some stories").
 
@@ -153,6 +153,6 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Sources
 
-- Transcript: [3-91-tavilah-tshuvah.md](../transcripts/3-91-tavilah-tshuvah.md)
+- Transcript: [3-91-tavilah-tshuvah.md](../Transcripts/3-91-tavilah-tshuvah.md)
 - Verse links used above: Matthew 3:1-12, 3:4, 3:6, 3:7-10, 3:11-12; Isaiah 40; 2 Kings 1:5-8; Luke 1:5-6; Luke 3:10-14; 2 Samuel 24:18-25; Genesis 6-9; Genesis 19 (all via BibleGateway, NIV).
 - No web sources used.

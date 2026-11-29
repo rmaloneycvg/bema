@@ -1,6 +1,6 @@
 # 1 Thessalonians - Parousia
 
-BEMA 161 · Session 4 · Source transcript: [4-161-1-thessalonians-parousia.md](../transcripts/4-161-1-thessalonians-parousia.md)
+BEMA 161 · Session 4 · Source transcript: [4-161-1-thessalonians-parousia.md](../Transcripts/4-161-1-thessalonians-parousia.md)
 
 Passages: [1 Thessalonians 4:16-18](https://www.biblegateway.com/passage/?search=1%20Thessalonians%204%3A16-18&version=NIV)
 
@@ -36,12 +36,12 @@ Coverage: 10 segments, all represented below.
 
 Registry read for context only. Each motif is tagged and linked to where it is written up.
 
-- **Creation is good / embodied, ordinary spirituality (explicit).** Marty: "This is not a theology of disembodied evacuation. It is a theology of physical participation." *Advances:* Genesis called creation good and put humans in it to tend it; Paul here refuses to let the return of Christ cancel that, making embodied work the right response to the King's coming. Anchor: [2-45-wisdom-and-meaning.md](./2-45-wisdom-and-meaning.md).
-- **Radical hospitality / caring for the outsider (explicit).** Marty on Ray's story: "It's that Middle-Eastern hospitality we talked about in Session 1." *Advances:* the village that over-welcomes strangers also becomes a model of what a left-behind deposit can do; hospitality becomes the setting for the parousia picture. Anchor: [1-11-here-i-am.md](./1-11-here-i-am.md).
-- **Faithfulness within empire / shrewd subversion (implied).** Paul describes Jesus's return in the vocabulary of Caesar's parousia (trumpet, *eis apantesien*, deposit and account). *Advances:* from Daniel-era subversion within empire to an Epistle that quietly hands Caesar's ceremony to a different King. Anchor: [2-62-daniel-son-of-man.md](./2-62-daniel-son-of-man.md); Roman backdrop also in [4-156-1-corinthians-broken-body.md](./4-156-1-corinthians-broken-body.md).
-- **The gospel (*euangelion*) as the announcement of a new King and Kingdom (implied).** The imperial visit script is applied to Jesus, with the church as the city that has been entrusted with his Kingdom. *Advances:* the Gospels announced the King; here the Epistles teach the city how to be ready for him. Anchor: [3-83-gospel-narrative.md](./3-83-gospel-narrative.md).
-- **Orthopraxy over orthodoxy (implied).** Marty: "Paul is not arguing for a disengaged theology." The Thessalonians' error is practice (quitting work) driven by a belief about the end. *Advances:* correct doctrine about the return is judged by what it produces. Anchor: [3-99-fruit-of-fools.md](./3-99-fruit-of-fools.md).
-- **Partnership (implied).** The "deposit" God left, to "restore and reconcile, heal and rebuild," is God's invitation to work with him rather than for him to do it alone. *Advances:* the Session 1 partnership, God choosing and shaping a people, now finishes in an accounting visit where the partners show what they did. Anchor: [1-01-trust-the-story.md](./1-01-trust-the-story.md).
+- **Creation is good / embodied, ordinary spirituality (explicit).** Marty: "This is not a theology of disembodied evacuation. It is a theology of physical participation." *Advances:* Genesis called creation good and put humans in it to tend it; Paul here refuses to let the return of Christ cancel that, making embodied work the right response to the King's coming. Anchor: [2-45-wisdom-and-meaning.md](../Session%202/2-45-wisdom-and-meaning.md).
+- **Radical hospitality / caring for the outsider (explicit).** Marty on Ray's story: "It's that Middle-Eastern hospitality we talked about in Session 1." *Advances:* the village that over-welcomes strangers also becomes a model of what a left-behind deposit can do; hospitality becomes the setting for the parousia picture. Anchor: [1-11-here-i-am.md](../Session%201/1-11-here-i-am.md).
+- **Faithfulness within empire / shrewd subversion (implied).** Paul describes Jesus's return in the vocabulary of Caesar's parousia (trumpet, *eis apantesien*, deposit and account). *Advances:* from Daniel-era subversion within empire to an Epistle that quietly hands Caesar's ceremony to a different King. Anchor: [2-62-daniel-son-of-man.md](../Session%202/2-62-daniel-son-of-man.md); Roman backdrop also in [4-156-1-corinthians-broken-body.md](./4-156-1-corinthians-broken-body.md).
+- **The gospel (*euangelion*) as the announcement of a new King and Kingdom (implied).** The imperial visit script is applied to Jesus, with the church as the city that has been entrusted with his Kingdom. *Advances:* the Gospels announced the King; here the Epistles teach the city how to be ready for him. Anchor: [3-83-gospel-narrative.md](../Session%203/3-83-gospel-narrative.md).
+- **Orthopraxy over orthodoxy (implied).** Marty: "Paul is not arguing for a disengaged theology." The Thessalonians' error is practice (quitting work) driven by a belief about the end. *Advances:* correct doctrine about the return is judged by what it produces. Anchor: [3-99-fruit-of-fools.md](../Session%203/3-99-fruit-of-fools.md).
+- **Partnership (implied).** The "deposit" God left, to "restore and reconcile, heal and rebuild," is God's invitation to work with him rather than for him to do it alone. *Advances:* the Session 1 partnership, God choosing and shaping a people, now finishes in an accounting visit where the partners show what they did. Anchor: [1-01-trust-the-story.md](../Session%201/1-01-trust-the-story.md).
 
 ## Narrative Tensions
 
@@ -84,7 +84,7 @@ Registry read for context only. Each motif is tagged and linked to where it is w
 
 ## Callbacks & Foreshadowing
 
-- **Backward:** "That Middle-Eastern hospitality we talked about in Session 1." Links to the hospitality motif anchored in [1-11-here-i-am.md](./1-11-here-i-am.md).
+- **Backward:** "That Middle-Eastern hospitality we talked about in Session 1." Links to the hospitality motif anchored in [1-11-here-i-am.md](../Session%201/1-11-here-i-am.md).
 - **Backward:** Marty: "another book that we will recommend here, I think last episode we did, was N.T Wright's book Surprised by Hope" (the previous episode; not named).
 - **Forward:** earthquakes in the biblical world, "we're going to talk about it a lot more in our study on Revelation."
 - **Forward:** "We'll talk about theology at some other point" (imminence).
@@ -106,7 +106,7 @@ Registry read for context only. Each motif is tagged and linked to where it is w
 
 ## Sources
 
-- Transcript: [4-161-1-thessalonians-parousia.md](../transcripts/4-161-1-thessalonians-parousia.md)
+- Transcript: [4-161-1-thessalonians-parousia.md](../Transcripts/4-161-1-thessalonians-parousia.md)
 - [1 Thessalonians 4:16-18](https://www.biblegateway.com/passage/?search=1%20Thessalonians%204%3A16-18&version=NIV)
 - [1 Thessalonians 4:17](https://www.biblegateway.com/passage/?search=1%20Thessalonians%204%3A17&version=NIV)
 - [2 Thessalonians 3:10](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A10&version=NIV)

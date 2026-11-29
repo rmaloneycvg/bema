@@ -1,6 +1,6 @@
 # 2 Corinthians - Apostleship
 
-BEMA 157 · Session 4 · Source transcript: [4-157-2-corinthians-apostleship.md](../transcripts/4-157-2-corinthians-apostleship.md)
+BEMA 157 · Session 4 · Source transcript: [4-157-2-corinthians-apostleship.md](../Transcripts/4-157-2-corinthians-apostleship.md)
 
 Passages: [2 Corinthians 7:8-13](https://www.biblegateway.com/passage/?search=2%20Corinthians%207%3A8-13&version=NIV); [12:1-10](https://www.biblegateway.com/passage/?search=2%20Corinthians%2012%3A1-10&version=NIV); [10:1-10](https://www.biblegateway.com/passage/?search=2%20Corinthians%2010%3A1-10&version=NIV); [11:5-11](https://www.biblegateway.com/passage/?search=2%20Corinthians%2011%3A5-11&version=NIV); [13:5-14](https://www.biblegateway.com/passage/?search=2%20Corinthians%2013%3A5-14&version=NIV)
 
@@ -41,7 +41,7 @@ Registry read for context only (targeted greps).
 - **Corrupt religious power wearing the cloak of piety (explicit).** Marty: "We have all seen the ways in which spiritual authority has been abused and corrupted... Such leadership should never be submitted to and will find the representation of God judged by the One they claim to represent." *Advances:* the motif moves from temple leadership in the Gospels and Acts to abuse inside the new community, with Paul's "building up, not tearing down" as the test.
 - **Repentance / transformation as the crack for redemption (explicit).** Marty: "the people of Corinth are growing, changing, and repenting." Paul distinguishes godly from worldly sorrow (7:10). *Advances:* *t'shuvah* is now a Gentile church's response to apostolic confrontation, and the fruit is visible (eagerness, longing, readiness to see justice done).
 - **Right-handed vs. left-handed power (implied).** Brent reads "we do not wage war as the world does. The weapons we fight with are not the weapons of the world." *Advances:* the Kingdom's non-coercive way is stated by an apostle: strength shows in weakness, and authority is for building.
-- **Human strength surrendered (implied).** "My power is made perfect in weakness... when I am weak, then I am strong" (12:9-10, Brent). *Advances:* the desert lesson of what our own strength cannot do ([1-26-images-of-the-desert-shepherd.md](./1-26-images-of-the-desert-shepherd.md)) resurfaces in the apostle's thorn.
+- **Human strength surrendered (implied).** "My power is made perfect in weakness... when I am weak, then I am strong" (12:9-10, Brent). *Advances:* the desert lesson of what our own strength cannot do ([1-26-images-of-the-desert-shepherd.md](../Session%201/1-26-images-of-the-desert-shepherd.md)) resurfaces in the apostle's thorn.
 - **The suffering servant (implied).** Marty: Paul's credentials are "solidified in suffering" and "the way of self-sacrifice." *Advances:* the servant pattern from Isaiah and Jesus is now the apostolic pattern.
 
 ## Narrative Tensions
@@ -128,6 +128,6 @@ Registry read for context only (targeted greps).
 
 ## Sources
 
-- Transcript: [4-157-2-corinthians-apostleship.md](../transcripts/4-157-2-corinthians-apostleship.md)
+- Transcript: [4-157-2-corinthians-apostleship.md](../Transcripts/4-157-2-corinthians-apostleship.md)
 - Verse links: 1 Cor 4, 5:9; 2 Cor 7:8-13, 10:1-10, 11:5-11, 12:1-10, 13:5-14; Gal 4:15; Num 33:55; Josh 23:13; Gen 1:28 (BibleGateway links above, NIV).
 - No web sources used.

@@ -1,7 +1,7 @@
 # Fruit of Fools
 
 BEMA 99 · Session 3
-Source transcript: [3-99-fruit-of-fools.md](../transcripts/3-99-fruit-of-fools.md)
+Source transcript: [3-99-fruit-of-fools.md](../Transcripts/3-99-fruit-of-fools.md)
 Book: Matthew (Matthew 7:13-29) · Hosts: Marty Solomon, Brent Billings
 
 > **How this episode advances the one story.** Session 1 showed God choosing a partner at Sinai ("a kingdom of priests"); Session 2 showed the partner failing and God refusing to quit. Here the new King closes his first great teaching, the Sermon on the Mount, by asking whether his people will actually *do* what the story always asked. Marty ties it straight back: "It should be the same story all the way from front to back." What God wants has not changed. Kingdom arrives only when God moves, people call him Lord, and people respond in obedience.
@@ -44,13 +44,13 @@ Book: Matthew (Matthew 7:13-29) · Hosts: Marty Solomon, Brent Billings
 
 Registry consulted for context only. Each tag shows how the episode relates to the motif.
 
-- **A kingdom of priests / be the message** (explicit). Marty: "Be a kingdom of priests... God's idea of Kingdom is based on this kingdom of priests." *Advances:* Sinai's "if you obey" becomes one of three conditions the rabbis (and Jesus) tie to Kingdom arriving. The priesthood's visible proof is obedience. See [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md), [1-22-under-the-chuppah.md](./1-22-under-the-chuppah.md).
+- **A kingdom of priests / be the message** (explicit). Marty: "Be a kingdom of priests... God's idea of Kingdom is based on this kingdom of priests." *Advances:* Sinai's "if you obey" becomes one of three conditions the rabbis (and Jesus) tie to Kingdom arriving. The priesthood's visible proof is obedience. See [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md), [1-22-under-the-chuppah.md](../Session%201/1-22-under-the-chuppah.md).
 - **Knowing the path and walking it** (explicit). Marty calls fruit the "walk" ("Jewish idea, walk") of a teacher's "life and conduct and ministry." *Advances:* the Essene "know the path and walk it" ([3-78-silent-years-essenes.md](./3-78-silent-years-essenes.md)) becomes the test for teachers: knowing without walking is "false." See also [3-92-how-to-bring-order-out-of-chaos.md](./3-92-how-to-bring-order-out-of-chaos.md).
 - **Compassion is the missing piece** (explicit). Marty on the Pharisees: "what are they doing to the sinner? They're pushing them out. There isn't love there. There isn't joy. There isn't compassion." *Advances:* [3-80-silent-years-pharisees.md](./3-80-silent-years-pharisees.md)'s diagnosis is now given a test, the fruit of the Spirit.
 - **Mumzer, the outsider in God's story** (explicit). Marty: "Remember that theme of mamzer within Matthew, who's in and who's out." *Advances:* the persecution beatitude is read as Jesus' verdict on who is in, and the narrow gate echoes it on the back side. See [3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md), [3-94-hope-of-the-world.md](./3-94-hope-of-the-world.md).
-- **Trust the story** (explicit). Marty: "It's also about trusting the story... It has to line up with Jesus." *Advances:* the arc is applied to the end of the Sermon: Jesus' demand to "trust me" is God's Genesis-era "trust me, you've got what you need." See [1-01-trust-the-story.md](./1-01-trust-the-story.md).
-- **Master the beast** (implied). Marty: "We have to be disciplined to wake up every single morning to wrestle this beast to the ground and get on top of this thing" (the bad eye and worry). *Advances:* the daily mastering of instinct from [1-03-master-the-beast.md](./1-03-master-the-beast.md) is the "intention" the narrow gate demands.
-- **Empire vs. Shalom** (implied). Marty guesses why fruit teaching is neglected: "It probably has to do with empire and the Christian empires we are trying to build." He adds that calling him Lord should be "not in a Christendom imperial way." *Advances:* the empire frame from [1-18-a-tale-of-two-kingdoms.md](./1-18-a-tale-of-two-kingdoms.md) is turned on the church itself.
+- **Trust the story** (explicit). Marty: "It's also about trusting the story... It has to line up with Jesus." *Advances:* the arc is applied to the end of the Sermon: Jesus' demand to "trust me" is God's Genesis-era "trust me, you've got what you need." See [1-01-trust-the-story.md](../Session%201/1-01-trust-the-story.md).
+- **Master the beast** (implied). Marty: "We have to be disciplined to wake up every single morning to wrestle this beast to the ground and get on top of this thing" (the bad eye and worry). *Advances:* the daily mastering of instinct from [1-03-master-the-beast.md](../Session%201/1-03-master-the-beast.md) is the "intention" the narrow gate demands.
+- **Empire vs. Shalom** (implied). Marty guesses why fruit teaching is neglected: "It probably has to do with empire and the Christian empires we are trying to build." He adds that calling him Lord should be "not in a Christendom imperial way." *Advances:* the empire frame from [1-18-a-tale-of-two-kingdoms.md](../Session%201/1-18-a-tale-of-two-kingdoms.md) is turned on the church itself.
 
 New motifs recorded this episode: **Orthopraxy over orthodoxy ("by their fruit")** and **The threefold teaching of the Kingdom**.
 
@@ -123,7 +123,7 @@ The prose: both ends say the Kingdom way costs something, and both define faithf
 - **Back:** the good eye, worry, and judging from [3-98-a-good-eye.md](./3-98-a-good-eye.md): "We started with what idea, Brent? ... The good eye."
 - **Back:** "abolish or fulfill" from [3-95-abolish-or-fulfill.md](./3-95-abolish-or-fulfill.md); Marty: "What was it that we said abolish and fulfilling meant?"
 - **Back:** *mamzer* in Matthew ([3-84-matthew-mumzer.md](./3-84-matthew-mumzer.md)).
-- **Back:** Session 1: the kingdom of priests at Sinai ([1-22-under-the-chuppah.md](./1-22-under-the-chuppah.md)); the cry that gets answered before the Name is used ([1-17-a-god-who-hears-the-cry.md](./1-17-a-god-who-hears-the-cry.md)); wadis and the desert ([1-29-images-of-the-desert-wadi-and-en-gedi.md](./1-29-images-of-the-desert-wadi-and-en-gedi.md)).
+- **Back:** Session 1: the kingdom of priests at Sinai ([1-22-under-the-chuppah.md](../Session%201/1-22-under-the-chuppah.md)); the cry that gets answered before the Name is used ([1-17-a-god-who-hears-the-cry.md](../Session%201/1-17-a-god-who-hears-the-cry.md)); wadis and the desert ([1-29-images-of-the-desert-wadi-and-en-gedi.md](../Session%201/1-29-images-of-the-desert-wadi-and-en-gedi.md)).
 - **Back:** the Greek verbs and time from "our last episode," and *s'micha* ("we looked at that already").
 - **Forward:** Marty: "Jesus is going to say later in other teachings, 'out of the heart comes uncleanliness'" and "be careful to do what the Pharisees say, but do not do what they do."
 
@@ -145,7 +145,7 @@ The prose: both ends say the Kingdom way costs something, and both define faithf
 
 ## Sources
 
-- Transcript: [3-99-fruit-of-fools.md](../transcripts/3-99-fruit-of-fools.md)
+- Transcript: [3-99-fruit-of-fools.md](../Transcripts/3-99-fruit-of-fools.md)
 - Verse links (BibleGateway, NIV): [Matthew 7:13-14](https://www.biblegateway.com/passage/?search=Matthew%207%3A13-14&version=NIV) · [Matthew 7:15-20](https://www.biblegateway.com/passage/?search=Matthew%207%3A15-20&version=NIV) · [Matthew 7:21-23](https://www.biblegateway.com/passage/?search=Matthew%207%3A21-23&version=NIV) · [Matthew 7:24-27](https://www.biblegateway.com/passage/?search=Matthew%207%3A24-27&version=NIV) · [Matthew 7:28-29](https://www.biblegateway.com/passage/?search=Matthew%207%3A28-29&version=NIV) · [Matthew 5:10-12](https://www.biblegateway.com/passage/?search=Matthew%205%3A10-12&version=NIV) · [Matthew 5:17-20](https://www.biblegateway.com/passage/?search=Matthew%205%3A17-20&version=NIV) · [Matthew 7:19](https://www.biblegateway.com/passage/?search=Matthew%207%3A19&version=NIV) · [Galatians 5:22-23](https://www.biblegateway.com/passage/?search=Galatians%205%3A22-23&version=NIV) · [Deuteronomy 30:15-20](https://www.biblegateway.com/passage/?search=Deuteronomy%2030%3A15-20&version=NIV) · [Exodus 19:5-6](https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV) · [Exodus 15](https://www.biblegateway.com/passage/?search=Exodus%2015&version=NIV) · [Luke 11:20](https://www.biblegateway.com/passage/?search=Luke%2011%3A20&version=NIV) · [Matthew 23:3](https://www.biblegateway.com/passage/?search=Matthew%2023%3A3&version=NIV)
 - Through-lines registry (context only): `through-lines.md`
 - No web sources used.

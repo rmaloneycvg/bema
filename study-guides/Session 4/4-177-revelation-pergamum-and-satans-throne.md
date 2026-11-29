@@ -1,6 +1,6 @@
 # Revelation - Pergamum and Satan's Throne
 
-BEMA 177 · Session 4 · Source transcript: [4-177-revelation-pergamum-and-satans-throne.md](../transcripts/4-177-revelation-pergamum-and-satans-throne.md)
+BEMA 177 · Session 4 · Source transcript: [4-177-revelation-pergamum-and-satans-throne.md](../Transcripts/4-177-revelation-pergamum-and-satans-throne.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 2:12-17](https://www.biblegateway.com/passage/?search=Revelation%202%3A12-17&version=NIV).
 
@@ -121,7 +121,7 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 2:12-17](https://www.
 
 ## Sources
 
-- Transcript: [4-177-revelation-pergamum-and-satans-throne.md](../transcripts/4-177-revelation-pergamum-and-satans-throne.md)
+- Transcript: [4-177-revelation-pergamum-and-satans-throne.md](../Transcripts/4-177-revelation-pergamum-and-satans-throne.md)
 - [Revelation 2:12-17](https://www.biblegateway.com/passage/?search=Revelation%202%3A12-17&version=NIV)
 - [Revelation 2:13](https://www.biblegateway.com/passage/?search=Revelation%202%3A13&version=NIV)
 - [Revelation 2:14](https://www.biblegateway.com/passage/?search=Revelation%202%3A14&version=NIV)

@@ -1,7 +1,7 @@
 # A Kingdom of What?
 
 BEMA 25 · Session 1
-Source transcript: [1-25-a-kingdom-of-what.md](../transcripts/1-25-a-kingdom-of-what.md)
+Source transcript: [1-25-a-kingdom-of-what.md](../Transcripts/1-25-a-kingdom-of-what.md)
 Book: Leviticus — a **10,000-foot (or, per Brent, "100-kilometer on Blue Origin") overview** of the whole book in a single episode, not a verse-by-verse study
 Hosts: Marty Solomon & Brent Billings
 
@@ -120,7 +120,7 @@ flowchart TB
 
 ## Sources
 
-- Transcript: [1-25-a-kingdom-of-what.md](../transcripts/1-25-a-kingdom-of-what.md)
+- Transcript: [1-25-a-kingdom-of-what.md](../Transcripts/1-25-a-kingdom-of-what.md)
 - [Exodus 19:5–6 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019:5-6&version=NIV)
 - [Leviticus 1–7 (NIV)](https://www.biblegateway.com/passage/?search=Leviticus%201-7&version=NIV)
 - [Leviticus 8–10 (NIV)](https://www.biblegateway.com/passage/?search=Leviticus%208-10&version=NIV)
