@@ -1,5 +1,8 @@
 # Galatians - Paul's Gospel
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 144:** [bemadiscipleship.com/144](https://www.bemadiscipleship.com/144)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 144 · Session 4 · Source: [4-144-galatians-pauls-gospel.md](../Transcripts/4-144-galatians-pauls-gospel.md)
 
 Book(s): [Galatians 1:1-24](https://www.biblegateway.com/passage/?search=Galatians%201%3A1-24&version=NIV). Speakers: Marty Solomon, Brent Billings.
@@ -147,13 +150,13 @@ Registry: [through-lines.md](../Through%20Lines.md). Motifs below follow the ass
 
 ## Discussion Questions
 
-1. Marty says "there are no 'those people'" in the gospel community. Who are the "those people" in your own setting, and what makes them easy to keep at the edge?
-2. The Galatians were tempted by safety and acceptance, not by false theology. Where do safety and belonging pull on your community's reading of the gospel?
-3. Paul claims his gospel came by revelation and then went to Peter and James to be checked. What does that pattern say about how we should hold personal conviction and communal confirmation together?
-4. Marty says the gospel is "an announcement of a new king and new kingdom," not only a package of theology. How does that change what you tell someone "the gospel" is?
-5. Marty says inclusion does not mean universalism. Where would you draw the line between radical access to the table and avoiding a shallow reading of inclusion?
-6. Paul had to learn a new yoke after a world-class education. What would it cost you to unlearn something you are known for?
-7. Marty says Galatians reads best "out of the book of Acts." What do you see in Acts that makes Galatians' argument easier to follow?
+1. Marty says that in the gospel community, "there are no 'those people.'" Who are "those people" in your own setting, and what makes it easy to keep them at the edge?
+2. The Galatians were tempted by safety and acceptance, not merely by false theology. Where do safety and belonging pull on your community's reading of the gospel?
+3. Paul insists that his gospel came by revelation from Jesus, yet he still went to Peter and James in Jerusalem to have it checked. What does that pattern say about how we should hold personal conviction and communal confirmation together?
+4. The hosts define the gospel (*euangelion*) as "the pronouncement of a new king and a new kingdom," rather than simply a package of theological truths. How does that definition change what you tell someone the gospel is?
+5. Marty clarifies that radical inclusion does not mean universalism. How can a community offer radical access to the table without slipping into a shallow reading of inclusion?
+6. After a world-class education under Gamaliel, Paul had to learn a new rabbinic yoke under Jesus. What would it cost you to unlearn something you are respected or known for?
+7. Marty says Galatians is best understood in light of the book of Acts. What do you see in Acts that makes Paul's argument in Galatians easier to follow?
 
 ## Sources
 

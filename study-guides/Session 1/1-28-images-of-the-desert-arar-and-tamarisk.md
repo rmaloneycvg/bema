@@ -1,5 +1,8 @@
 # Images of the Desert — Ar'ar and Tamarisk
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 28:** [bemadiscipleship.com/28](https://www.bemadiscipleship.com/28)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Elle Grover Fricks (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 28 · Session 1
 Source transcript: [1-28-images-of-the-desert-arar-and-tamarisk.md](../Transcripts/1-28-images-of-the-desert-arar-and-tamarisk.md)
 
@@ -95,11 +98,11 @@ No chiasm is present. The episode's structure is a set of **paired desert images
 
 ## Discussion Questions
 
-1. **Ar'ar or acacia?** Where in your own life are you tempted to look like the *ar'ar* — vibrant and impressive on the outside while hollow or toxic inside? What would it look like to be more like the acacia: unremarkable, even "dead-looking," but genuinely "the gift of the desert"? (Jeremiah 17:5-8)
-2. **"How many tamarisk trees did you plant today?"** Name one thing you could invest in now whose benefit you will likely never see yourself. What makes that kind of long-horizon work hard — and what makes it worth doing anyway? (Genesis 21:33)
-3. **Trusting flesh vs. trusting God.** Jeremiah 17 contrasts the one who "draws strength from mere flesh" with the one "whose confidence is in" the LORD. Practically, how do you tell the difference in yourself between self-reliance and genuine trust? What "roots toward the water" are you putting down?
-4. **El Olam.** Abraham names God "the Eternal God" at the moment he plants for the future. How does believing God works "in perpetuity" change the way you make decisions today — about work, family, or faith community?
-5. **Dancing with the open question.** The hosts leave Brent's question unresolved: why does Jesus use some images (whitewashed tombs, the cup) and not the *ar'ar*/acacia contrast? Sit with it — what might Jesus have been doing with the images he *did* choose? (Matthew 23)
+1. In Jeremiah 17, the bright, soft-looking *ar'ar* bush turns out to be hollow and toxic inside, while the acacia looks dead on the outside yet serves as "the gift of the desert." Where in your life are you tempted to project outward vibrancy while feeling hollow or toxic inside, and what would it look like to become a quiet, durable gift to the people around you instead?
+2. Because a tamarisk tree takes roughly eighty years to mature, Marty asks, "How many tamarisk trees did you plant today?" Reflecting on Abraham planting a tamarisk in Genesis 21:33, what is one thing you could invest in now whose fruit you will likely never live to see, and what makes that kind of long-horizon work both difficult and worthwhile?
+3. Jeremiah 17 contrasts the person who trusts in flesh and their own strength with the person who trusts in the Lord and becomes like a tree planted by water. Practically, how do you tell the difference in yourself between self-reliance and genuine trust in God, and what habits are helping you put down deeper roots toward him?
+4. In Genesis 21, Abraham calls on God as *El Olam*—the Eternal God who works in perpetuity—at the very moment he plants a tamarisk tree for future generations. How does trusting that God will keep working long after you are gone change the way you make decisions today about your work, your family, or your faith community?
+5. The hosts leave Brent's question from Matthew 23 open: why did Jesus use images like whitewashed tombs and a dirty cup, rather than contrasting the *ar'ar* bush and the acacia tree? Sitting with that question, what do you think Jesus was accomplishing with the specific images he chose?
 
 ## Sources
 

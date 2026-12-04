@@ -1,5 +1,8 @@
 # Pastoral Epistles - Timid Timothy & Tough Titus
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 163:** [bemadiscipleship.com/163](https://www.bemadiscipleship.com/163)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 163 · Session 4 · Source transcript: [4-163-pastoral-epistles-timid-timothy-tough-titus.md](../Transcripts/4-163-pastoral-epistles-timid-timothy-tough-titus.md)
 
 ## Episode Flow
@@ -105,13 +108,13 @@ BEMA 163 · Session 4 · Source transcript: [4-163-pastoral-epistles-timid-timot
 
 ## Discussion Questions
 
-1. Timothy was legally excluded before he was ever called. Who plays the *mamzer* role in your community, and who plays Paul?
-2. Marty says "Don't let anyone look down on you" may be about status, not age. How does that change how you read the verse?
-3. By "worldly standards," who would you have put in Ephesus? What would it take for your group to choose differently?
-4. Capon says "Losing is what the Kingdom does." Where have you seen a loss become the place where resurrection began?
-5. Paul quotes a pagan prophet and says "this saying is true." How should that shape the way we talk with people outside the faith?
-6. Timothy's faith came through Lois and Eunice. Whose faith are you carrying, and whose are you handing down?
-7. What is the difference between a community that plants churches and one that makes disciples (compare [4-141-mathetes-or-talmidim.md](./4-141-mathetes-or-talmidim.md))?
+1. Because his father was Greek and his mother was Jewish, Timothy was legally considered a *mamzer*—an excluded outsider under Torah law—before Paul ever called him to be a disciple. Who are the excluded outsiders in your community today, and who is acting like Paul by welcoming them in?
+2. Marty suggests that Paul's charge to Timothy in 1 Timothy 4:12—"Don't let anyone look down on you because you are young"—may really be addressing his outsider status rather than only his age. How does that change how you read the verse?
+3. Paul sent "tough" Titus to the small island of Crete and stationed "timid" Timothy in Ephesus, the second-largest city in the Roman Empire. By worldly standards, whom would you have placed in Ephesus, and what would it take for your group to choose leaders the way Paul did?
+4. Summarizing Robert Farrar Capon, Marty says, "Losing is what the Kingdom does." Where have you seen a loss become the place where resurrection began?
+5. In Titus 1:12-13, Paul quotes a Cretan prophet and affirms that "this saying is true," echoing the way he affirmed pagan poets in Acts 17. How should the conviction that truth belongs to God wherever it is found shape the way we listen to and talk with people outside the faith?
+6. Timothy's sincere faith first lived in his grandmother Lois and his mother Eunice. Whose faith are you carrying forward, and to whom are you handing yours down?
+7. Marty notes that Paul shifted from mainly planting churches to investing deeply in making disciples like Timothy. What is the difference between a community that plants churches and one that makes disciples in the way a rabbi trains a *talmid*?
 
 ## Sources
 

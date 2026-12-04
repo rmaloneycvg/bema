@@ -1,5 +1,8 @@
 # A Dry Tree
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 137:** [bemadiscipleship.com/137](https://www.bemadiscipleship.com/137)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 137 · Session 4 — Source transcript: [4-137-a-dry-tree.md](../Transcripts/4-137-a-dry-tree.md) ([transcript](./4-137-a-dry-tree.md))
 
 Passages: Acts 7:54-60; Acts 8:1-40; Isaiah 53:7-8; Isaiah 56:1-5; Deuteronomy 23:1. Speakers: Marty Solomon, Brent Billings.
@@ -122,13 +125,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Jesus' cheek, cloak, and mile responses are "not pacifism" and "not redemptive violence." What does the "third way" look like in a conflict you face?
-2. Marty says forgiveness "has to win the day." What makes that hard when persecution comes from your own religious community?
-3. Philip's daughters pleaded with him not to deny Christ. How does that change what "zeal" means for you?
-4. Who are the "Samaritans" and "eunuchs" in your community, and what would it take for them to find a seat at the table?
-5. The eunuch asked, in effect, "Is there a place for me?" Where do people in your life hear that question and get no answer?
-6. Philip answers by reading on in the scroll. How does knowing the Text well equip you to welcome others?
-7. Marty offers a tentative reading of Jesus standing. How do you handle an interpretation that is possibly "too much"?
+1. In the Sermon on the Mount, Jesus teaches his followers to turn the other cheek, hand over their inner cloak as well as their outer cloak, and walk a second mile—responses Marty says are neither pacifism nor redemptive violence. What does that third way of confronting injustice look like in a conflict you face?
+2. Marty says that for the Kingdom to advance, forgiveness "has to win the day." What makes forgiveness especially hard when persecution comes from your own religious community?
+3. Church history records that when Philip of Hierapolis was martyred, his daughters pleaded with him not to deny Christ—a zeal redirected away from violence and toward faithfulness. How does their example reshape what "zeal" means to you?
+4. Who are the modern equivalents of the Samaritans and the Ethiopian eunuch in your community, and what would it take for them to find a seat at the table?
+5. The Ethiopian eunuch asked, in effect, "Is there a place for me?" Where are people in your life asking that question and getting no answer?
+6. Philip answers the eunuch by reading further on in the Isaiah scroll to Isaiah 56. How does knowing the Text well equip you to welcome others?
+7. Marty offers a tentative reading of Stephen seeing Jesus standing—rather than sitting—at the right hand of God, admitting he might be reading "too much" into the detail. How do you weigh an interpretation that feels meaningful yet possibly speculative?
 
 ## Sources
 

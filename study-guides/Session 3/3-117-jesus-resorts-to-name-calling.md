@@ -1,5 +1,8 @@
 # BEMA 117 — Jesus Resorts to Name Calling — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 117:** [bemadiscipleship.com/117](https://www.bemadiscipleship.com/117)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Christopher Gambino (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Episode 117**
 **Speakers:** Marty Solomon, Brent Billings, Dr. Christopher Gambino (guest)
 **Primary texts:** Matthew 15:1–28; Exodus 21:15–17; Isaiah 29:13; 1 Kings 17:7–16
@@ -212,11 +215,11 @@ Surface problems the episode raises, each with a classification tag, a cited quo
 
 ## Discussion Questions
 
-1. Jesus charges the leaders with using tradition to get around "the very heart of Torah," and Gambino notes the traditions were "really about your own little thing, not so much how to protect people." Where do our own religious practices risk becoming loopholes that let us trample over actual people?
-2. Jesus relocates defilement from the hands to the heart, and Brent observes that everything on Jesus's list "is something that hurts someone else." If cleanliness is measured by how you treat people, what does that change about how you'd assess your own "purity"?
-3. Marty asks us to consider that Jesus, in his human nature, *learned* — that the Canaanite woman may be where the scope of his mission clicks. How does the idea of a learning Jesus sit with you, and does holding it alongside his full divinity (Philippians 2) enrich or unsettle your reading?
-4. The outsider — a Gentile woman — turns out to know the Text well enough to answer Jesus with a remez to Elijah and the widow of Zarephath. What does it mean that the one with "great faith" here is the outsider, and where might the people we write off be reading the story better than we are?
-5. Jesus critiques the way the leaders handle Scripture *by going back to Scripture*. What would it look like for us to let the Text, rather than our opinions, do the critiquing in our own disputes?
+1. Jesus charges the religious leaders with using tradition to get around "the very heart of Torah," and guest Dr. Christopher Gambino notes their traditions were "really about your own little thing, not so much how to protect people." Where do our own religious practices risk becoming loopholes that let us trample over actual people?
+2. Jesus relocates defilement from the hands to the heart, and Brent observes that everything on Jesus's list "is something that hurts someone else." If cleanliness is measured by how you treat people, how does that change the way you assess your own spiritual purity?
+3. Marty asks us to consider that Jesus, in his human nature, *learned* things—and that his encounter with the Canaanite woman may be where he realizes his mission includes the Gentiles. How does the idea of Jesus learning sit with you, and does holding his humanity alongside his full divinity in Philippians 2 enrich or unsettle your reading?
+4. The outsider—a Gentile woman—turns out to know Scripture well enough to answer Jesus with an allusion (*remez*) to Elijah and the widow of Zarephath. What does it mean that the person with "great faith" here is the outsider, and where might the people we write off be reading God's story better than we are?
+5. Jesus critiques the way the leaders handle Scripture *by going back to Scripture*. What would it look like for us to let the Text, rather than our own opinions, do the critiquing in our disputes?
 
 ---
 

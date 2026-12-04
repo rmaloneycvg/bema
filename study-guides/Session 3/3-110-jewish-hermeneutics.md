@@ -1,5 +1,8 @@
 # Jewish Hermeneutics
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 110:** [bemadiscipleship.com/110](https://www.bemadiscipleship.com/110)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 110 · Session 3
 Source transcript: [3-110-jewish-hermeneutics.md](../Transcripts/3-110-jewish-hermeneutics.md)
 Book: Matthew (center text Matthew 13:24–30, the weeds and the wheat; with Matthew 13:11; Genesis 26:12; Isaiah 6; Matthew 16:16–17 referenced)
@@ -115,12 +118,12 @@ A sequential walkthrough of every teaching beat, in order. Used to verify full c
 
 ## Discussion Questions
 
-1. Jesus teaches in parables "so they won't understand." Where in your own faith life have you preferred an easy explanation over the harder work of discovery — and what might change if you let a text stay difficult?
-2. Marty insists p'shat is not shallow in value and that the deeper levels are "not more true, not more inspired." How does that reframe the way you've been taught to read the Bible — and does it relieve or unsettle you?
-3. The remez for the good soil ("a hundredfold") points to Isaac persevering in the land (Genesis 26). What is one teaching of Jesus you could take to biblegateway.com this week to hunt its remez — and what Hebrew Scripture might it be pointing you back to?
-4. Drash "has to be discussed, examined, critiqued as a group." Who is your havurah — and if you don't have one, what would it take to find even one other person to wrestle the Text with?
-5. Marty says "the answer really isn't that blasted important… wrestling with the Text is, because that's where the power lies." Is that freeing or frustrating to you, and why?
-6. In the Session 3 arc, the King is embodying Israel's story — "everything's based on the Hebrew Scriptures." How does hearing that Jesus is *continuing* the Session 1 partnership story (not starting a new one) change how you read the Gospels?
+1. Jesus tells his disciples that he teaches in parables so that people "won't understand." Where in your own faith life have you preferred an easy explanation over the harder work of discovery, and what might change if you let a text stay difficult?
+2. Marty insists that *p'shat*—the surface reading of Scripture—is not shallow in value, and that the deeper levels of interpretation are "not more true, not more inspired." How does that reframe the way you have been taught to read the Bible, and does it relieve or unsettle you?
+3. The *remez*, or hidden scriptural hint, for the good soil's "hundredfold" points back to Isaac persevering in the land in Genesis 26. What is one teaching of Jesus you could search on BibleGateway.com this week to hunt for its *remez*, and what Hebrew Scripture might it point you back to?
+4. Marty says that *drash*—the deeper truth hidden in a story—"has to be discussed, examined, critiqued as a group." Who is your *havurah*, or study community, and if you do not have one, what would it take to find even one other person to wrestle with the Text alongside you?
+5. Marty says, "The answer really isn't that blasted important… wrestling with the Text is, because that's where the power lies." Is that freeing or frustrating to you, and why?
+6. In Session 3, Jesus embodies Israel's story, rooting everything he says in the Hebrew Scriptures. How does hearing that Jesus is continuing the Session 1 partnership story, rather than starting a new one, change how you read the Gospels?
 
 ## Sources
 

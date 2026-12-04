@@ -1,5 +1,8 @@
 # BEMA 68 — Zechariah: Apocalyptic Literature — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 68:** [bemadiscipleship.com/68](https://www.bemadiscipleship.com/68)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 68 · "Zechariah — Apocalyptic Literature"
 **Hosts:** Marty Solomon & Brent Billings
@@ -216,12 +219,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Zechariah tells a weary remnant that deliverance will come on *God's* timetable, "full of a lot of waiting and a lot of perseverance and a lot of struggle." Where in your life are you being asked to stay faithful on a long, slow path rather than force a quick resolution?
-2. The remnant wanted rescue through military might; God offered "a different kind of revolution" through humility. Where do you instinctively look for power to fix things, and what would it mean to trust deliverance that comes "from places you wouldn't even expect"?
-3. Marty says we love to read "half of this passage" — the victorious king — and skip the broken chariots and the obedience they're tied to. What demanding half of a familiar promise do you tend to leave out?
-4. Apocalyptic literature "conveys hope to their present day" rather than mapping the future. How does reading Zechariah (or Revelation) this way change what you're listening for in it?
-5. The whole episode insists that the images of Revelation "have already been said centuries before" in the Hebrew Scriptures. What would it look like for you to become more familiar with the Scriptures the New Testament is quoting?
-6. Living "obediently within empire" was the remnant's calling. What does faithful obedience look like for you inside systems and structures you did not choose and cannot overthrow?
+1. Zechariah tells a weary remnant that deliverance will come on *God's* timetable—a season *"full of a lot of waiting and a lot of perseverance and a lot of struggle."* Where in your life are you being asked to stay faithful on a long, slow path rather than force a quick resolution?
+2. The remnant wanted rescue through military might, but God offered *"a different kind of revolution"* through humility. Where do you instinctively look for power to fix things, and what would it mean to trust deliverance that comes *"from places that you wouldn't even expect"*?
+3. Brent and Marty point out how easy it is to read only half of Zechariah 9:9–10—celebrating the victorious king on a donkey while skipping the promise that God will destroy the chariots and weapons of war if his people walk in obedience. What demanding half of a familiar promise do you tend to leave out?
+4. Apocalyptic literature *"utilizes symbols and images to convey hope to their present day,"* rather than serving as a blueprint for the distant future. How does reading Zechariah or Revelation this way change what you are listening for when you read them?
+5. Marty insists that the images of Revelation *"have already been said centuries before"* in the Hebrew Scriptures. What would it look like for you to become more familiar with the Scriptures that the New Testament is quoting?
+6. Living *"obediently within empire"* was the returned remnant's calling under Persia. What does faithful obedience look like for you inside systems and structures you did not choose and cannot overthrow?
 
 ---
 

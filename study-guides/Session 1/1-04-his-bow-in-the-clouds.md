@@ -1,5 +1,8 @@
 # His Bow in the Clouds
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 4:** [bemadiscipleship.com/4](https://www.bemadiscipleship.com/4)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Elle Grover Fricks (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 **BEMA 4 · Session 1** — Genesis (Noah and the Flood: Genesis 6–9)
 Source transcript: [1-4-his-bow-in-the-clouds.md](../Transcripts/1-4-his-bow-in-the-clouds.md)
 Speakers: Marty Solomon, Brent Billings, **Elle Grover Fricks** (guest — M.A., Bible in its ancient Near Eastern context, Hebrew University of Jerusalem)
@@ -156,12 +159,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. God hangs his war-bow in the clouds pointed back at himself — he gives away all his leverage. Where in your relationships are you tempted to keep "leverage" or the threat of consequence, and what would it look like to disarm the way God does?
-2. In Gilgamesh the gods destroy humanity for being *annoying*; in Genesis God grieves *violence*. How does it change your picture of God to see that his concern is harm done to people and the earth, not his own inconvenience?
-3. "Even though every inclination of the human heart..." — God commits to creation despite us, not because we've earned it. Where do you still assume God's commitment to you depends on your performance (your "tribute"), like a vassal paying taxes?
-4. The ark story is a re-creation that resolves in a Sabbath *from destroying*. What would it mean for you to "rest from destroying" — to stop a pattern of tearing down (yourself, others, or something you've built)?
-5. The hosts refuse the "did it literally happen?" question in favor of "who is this God?" When you read a hard or strange passage, which question do you default to — and what might you gain by sitting with the second one?
-6. The whole lesson depends on getting past the "lullaby effect" of an over-familiar story. What other stories have you heard so many times that you've stopped hearing them — and what might reopen them?
+1. In the flood covenant, God hangs his war-bow in the clouds pointed back at himself, giving away all his leverage. Where in your relationships are you tempted to hold onto leverage or the threat of consequences, and what would it look like to disarm yourself the way God does?
+2. In the *Epic of Gilgamesh*, the gods destroy humanity for being annoying, whereas in Genesis, God grieves over violence. How does it change your picture of God to see that his concern is the harm done to people and the earth, rather than his own inconvenience?
+3. In the covenant after the flood, God commits to never destroying creation again, even though humanity's heart is inclined toward evil. Where do you still assume God's commitment to you depends on your performance, like an ancient vassal paying taxes to keep a king's protection?
+4. The flood story mirrors the creation account and resolves in a Sabbath *from destroying*. What would it mean for you to rest from destroying—to stop a pattern of tearing down yourself, other people, or something you have built?
+5. The hosts refuse the "did it literally happen?" question in favor of asking "who is this God?" When you read a hard or strange passage of Scripture, which question do you naturally default to, and what might you gain by sitting with the question of who God is?
+6. The hosts point out that over-familiar Bible stories can create a "lullaby effect," where we know a story so well that we stop noticing its surprises. What other familiar Bible stories have you heard so many times that you have stopped truly hearing them, and what might help reopen them for you?
 
 ---
 

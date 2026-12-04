@@ -1,5 +1,8 @@
 # Trust the Story
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 1:** [bemadiscipleship.com/1](https://www.bemadiscipleship.com/1)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 1 · Session 1
 Source transcript: [1-1-trust-the-story.md](../Transcripts/1-1-trust-the-story.md)
 Book: Genesis (Genesis 1:1–2:3)
@@ -111,13 +114,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty insists "trust the story" means trusting Genesis 1 specifically, not "the story God is telling in your life." Why does he draw that line so firmly, and how does starting at Genesis 1 instead of Genesis 3 change the story you've been told about yourself?
-2. The Egyptian empire tied a slave's worth to brick production. Where does your own culture — or your own self-talk — tie worth to output? What would a weekly practice that *tells you the truth* instead look like?
-3. The center of the chiasm turns out to be *moadim* (festival/Sabbath), which Marty admits feels "anticlimactic." Why might God make *rest* the treasure at the heart of the creation poem?
-4. Marty distinguishes "creation was good/dynamic/loaded with potential" from the Greek idea of static "perfection." How does that distinction change the way you imagine God's intentions for the world — and for heaven?
-5. Try Marty's family mantra as a group lens: "We rest, we play, no work, God loves us." Which of those four is hardest for you, and what does that reveal?
-6. The 7th day has no "evening and morning." If that open-endedness is a standing invitation to trust, what are you being invited to trust right now that you'd rather resolve or control?
-7. Marty says creation is "endowed with the ability to keep creating" and humanity is told to "take it somewhere." How does framing the good creation as a *partnership* (Session 1's arc) rather than a finished product reshape how you read the rest of Genesis?
+1. Marty insists that "trust the story" means trusting Genesis 1 specifically, not "the story God is telling in your life." Why does he draw that line so firmly, and how does starting the Bible's story at Genesis 1 instead of Genesis 3 change the story you have been told about yourself?
+2. The Egyptian empire tied a Hebrew slave's worth to brick production. Where does your own culture—or your own self-talk—tie your worth to what you produce? What would a weekly Sabbath practice that tells you the truth that God loves you look like?
+3. The center of the Genesis 1 chiasm turns out to be *moadim*—sacred times, festivals, and Sabbath—rather than a climactic act of creation. Why might God place rest and celebration as the treasure at the heart of the creation poem?
+4. Marty says that *"creation wasn't perfect. Creation was good. It was dynamic. It was loaded with potential."* How does contrasting dynamic goodness with the Greek idea of static perfection change the way you imagine God's intentions for the world and for heaven?
+5. Consider Marty's family Sabbath mantra: *"We rest, we play, no work, God loves us."* Which of those four statements is hardest for you to live out, and what does that reveal?
+6. The seventh day has no closing refrain of "evening and morning." If that open-endedness is a standing invitation to trust God, what are you being invited to trust right now that you would rather resolve or control?
+7. Marty says that God *"endowed creation with the ability to keep creating"* and told humanity to *"take it somewhere."* How does viewing good creation as an ongoing partnership with God rather than a finished product reshape the way you read the rest of Genesis?
 
 ## Sources
 

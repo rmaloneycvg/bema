@@ -1,6 +1,9 @@
 # BEMA Study Guides
 
-Study guides for the BEMA Discipleship podcast (Marty Solomon, with co-host Brent Billings), one guide per episode, organized by session. Together the five sessions tell **one story**: God invites people to trust that creation is good and to partner with him, Empire keeps pulling the partner away, and God refuses to quit. Each session picks up the story at a new stage.
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and BEMA Podcast guests · *The BEMA Podcast* / Impact Campus Ministries
+
+Study guides for [The BEMA Podcast](https://www.bemadiscipleship.com) (Marty Solomon, with co-host Brent Billings), one guide per episode, organized by session. Together the five sessions tell **one story**: God invites people to trust that creation is good and to partner with him, Empire keeps pulling the partner away, and God refuses to quit. Each session picks up the story at a new stage.
 
 ## The five sessions at a glance
 

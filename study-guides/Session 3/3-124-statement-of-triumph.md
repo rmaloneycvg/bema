@@ -1,5 +1,8 @@
 # BEMA 124 — Statement of Triumph — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 124:** [bemadiscipleship.com/124](https://www.bemadiscipleship.com/124)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Episode 124**
 **Speakers:** Marty Solomon, Brent Billings
 **Primary texts:** Matthew 21:1–27; Zechariah 9:9–10; Zechariah 14:3–5, 16–21; Psalm 118:25–29; Luke 19:41–42; Proverbs 27:18
@@ -203,11 +206,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty argues the triumphal entry is a political maneuver — a counter-procession to Pilate's. If Pilate enters from the west with power and Jesus from the east with shalom, where do you find yourself standing on a given day, and why? *(Marty: "I think far too much of our American culture has us standing at the west side of Jerusalem, not the east.")*
-2. The crowd read Zechariah correctly but wanted the wrong kingdom — the warhorse-God of chapter 14 without the peace-proclaiming King of 9:10. Where might we be reading Scripture accurately yet still cheering for "a revolution that comes with my kind of power and my kind of might"?
-3. If the fig tree represents corrupt *leaders* rather than the people (Proverbs 27:18), what does Jesus's cursing of it say about how the King deals with the shepherds who have failed the sheep — and about leadership today?
-4. There is a riderless donkey in the story, inserted (Marty says) to invite you in. If you had to answer Jesus's over-the-shoulder question — "which kingdom do you really want?" — honestly, what would you say, and what would it cost you?
-5. Jesus grounds his authority in John's baptism rather than the formal system. What does it mean that the King's legitimacy comes from the margins, and where do we overvalue "letters after the name" over genuine prophetic authority?
+1. Marty argues that the triumphal entry is a deliberate counter-procession to Pilate's: Pilate enters from the west with military power, while Jesus enters from the east with shalom. Marty worries that "far too much of our American culture has us standing at the west side of Jerusalem, not the east." On a given day, which procession do you find yourself standing beside, and why?
+2. The crowd read Zechariah accurately, yet they wanted the wrong kingdom—hoping for the warrior of Zechariah 14 while skipping the peace-proclaiming King of Zechariah 9:10 who takes away the warhorses. Where might we be reading Scripture accurately yet still cheering for a kingdom built on power and might?
+3. If the fig tree represents corrupt *leaders* rather than the people (Proverbs 27:18), what does Jesus's cursing of it say about how the King deals with shepherds who have failed the sheep—and about leadership today?
+4. Matthew includes a second, riderless donkey in the story—inserted, Marty suggests, as an invitation to the listener. If Jesus glanced back at that empty donkey and asked you, "Which kingdom do you really want?", what would your honest answer be, and what would it cost you?
+5. When challenged, Jesus points to John's baptism rather than the formal religious system to ground his authority (*s'micha*). What does it mean that the King's legitimacy comes from the margins, and where do we value formal credentials over genuine prophetic authority?
 
 ---
 

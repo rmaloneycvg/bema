@@ -1,5 +1,8 @@
 # BEMA 129: The Final Week — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 129:** [bemadiscipleship.com/129](https://www.bemadiscipleship.com/129)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (Gospels) · Episode 129**
 **Hosts:** Marty Solomon & Brent Billings
 **Primary texts:** Matthew 26; Matthew 27; Psalm 22:1
@@ -173,11 +176,11 @@ Each tension states the problem, tags its type, cites the transcript, links the 
 
 ## Discussion Questions
 
-1. Marty says he resists making the cross "merely an academic exercise," yet also values rigorous historical study of it. Where is the line for you between studying the passion and *entering* it? Can you do both at once?
-2. Scot McKnight compares atonement theories to a bag of golf clubs — each with its proper use. Which "club" (ransom, Christus Victor, penal substitution, others) have you reached for most, and what might you be missing by only using one?
-3. Marty frames this episode as *setting the stage* and urges groups to read the parallel accounts in Mark, Luke, and John before analyzing them. Try it: read one other Gospel's crucifixion narrative aloud. What stands out that Matthew leaves out — and how does that change what you see?
-4. Jesus cries Psalm 22:1 from the cross. Read the whole of Psalm 22. How does knowing where the psalm *ends* shape how you hear its opening line on Jesus's lips? (Notice the episode deliberately leaves this open.)
-5. The king who taught the way of the kingdom now becomes the Passover lamb inside the festival of deliverance. How does Jesus *embodying* the story — rather than only teaching it — reframe what you thought the final week was about, given Session 1's partnership and Session 2's unfaithful partner whom God refuses to abandon?
+1. Marty says he resists making the cross "merely an academic exercise," yet he also values rigorous historical study of it. Where is the line for you between studying the passion and *entering* it? Can you do both at once?
+2. Author Scot McKnight compares atonement theories to a bag of golf clubs, each with its proper use. Which "club"—such as ransom theory, Christus Victor, or penal substitution—have you reached for most, and what might you be missing by using only one?
+3. Marty frames this episode as *setting the stage* and urges groups to read the parallel accounts in Mark, Luke, and John before analyzing them. Try it together: read one other Gospel's crucifixion narrative aloud. What stands out that Matthew leaves out, and how does that change what you see?
+4. From the cross, Jesus cries out the opening line of Psalm 22: "My God, my God. Why have you forsaken me?" Although the episode leaves the question open, read the rest of Psalm 22 together—how does knowing where the psalm *ends* shape the way you hear its opening line on Jesus's lips?
+5. The King who taught the way of the kingdom now becomes the Passover lamb inside the very festival of deliverance. Remembering God's call to partnership in Session 1 and his refusal to abandon an unfaithful partner in Session 2, how does seeing Jesus *embody* the story—rather than only teach it—reframe what his final week is all about?
 
 ---
 

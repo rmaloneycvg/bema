@@ -1,5 +1,8 @@
 # Faithful and Wise Steward
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 128:** [bemadiscipleship.com/128](https://www.bemadiscipleship.com/128)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 128 · Session 3
 Source transcript: [3-128-faithful-and-wise-steward.md](../Transcripts/3-128-faithful-and-wise-steward.md)
 Book: Matthew (Matthew 24:1-51; Matthew 25:1-46) — the Olivet discourse and three parables; with remez to Jeremiah 25:8-11, 2 Kings 22:3-7, Ezekiel 34:17-19
@@ -141,13 +144,13 @@ Strays with no better home above, parked here per the coverage rule:
 
 ## Discussion Questions
 
-1. Marty insists the whole Olivet discourse is about the destruction of Jerusalem, not the end times — and that reading it as prophecy-charting "completely ignore[s] Jesus's closing points about not knowing the future." How were you taught to read Matthew 24? What changes if Jesus's point is "keep watch *because* you'll never know," rather than "here are the signs to decode"?
-2. Jesus doesn't need "God Goggles" to see a corrupt system is doomed — he reads it the way a prophet reads his own world. Marty applies the same lens to modern "unsustainable" systems. Where might that prophetic reading apply today, and how do you tell a faithful critique from mere cynicism or partisanship?
-3. The faithful-and-wise steward is the priesthood — and they're "not getting the job done," so the stewardship passes to those who will. If God's people inherit the work the leaders won't do, what does "giving the household their food at the proper time" look like for you and your community?
-4. The talents map onto what you've been given — five (deep knowledge of the Text), two (basic knowledge), one (just an awareness of God). Which are you, honestly? And since "God expects you to use whatever you have," what does burying your one talent in the ground look like in your life — and what would investing it look like instead?
-5. The sheep and goats are divided by *mishpat* — whether they "heard the cry" of the marginalized. The king says "whatever you did for one of the least of these... you did for me." Who are "the least of these" in your actual proximity, and what would it mean that caring for them is caring for the king himself?
-6. Three times Jesus takes a parable and remezes a prophet (Jeremiah, 2 Kings, Ezekiel) so the "same teaching" explodes "with color." Pick one of the three remezes — how does knowing the Old Testament passage change the parable for you? What do you lose when you read the parable "in a vacuum"?
-7. Session 3 shows the king embodying the story and judging the faithless shepherds of Session 2. Jeremiah's remez frames even Rome's destruction as God tearing down "to bring us back on track" (as with Nebuchadnezzar). How do you hold together a God who judges a corrupt system *and* a God whose aim in judgment is restoration?
+1. Marty insists the entire Olivet discourse in Matthew 24 is about the coming destruction of Jerusalem rather than the end times, arguing that turning it into an end-times chart ignores Jesus's closing warning that no one can know the future. How were you taught to read Matthew 24, and what changes if Jesus's point is to keep watch because you will *never* know the day, rather than to decode signs?
+2. Jesus does not need supernatural foresight—what Marty calls "God Goggles"—to see that a corrupt system is doomed; he reads it the way a prophet reads his own world. Marty applies the same lens to modern systems that are "not sustainable." Where might that prophetic reading apply today, and how do you tell a faithful critique from mere cynicism or partisanship?
+3. In Matthew 24, the faithful and wise steward represents the priesthood—who, as Marty puts it, "are certainly not getting the job done," so the responsibility passes to those who will. If God's people inherit the care that corrupt leaders refuse to give, what does being a faithful steward look like for you and your community?
+4. In the parable of the talents, Marty suggests the amounts map onto your depth of knowledge—five talents for deep knowledge of Scripture, two for basic knowledge, and one (*echad*) for simply an awareness of God. Honestly, where do you see yourself right now, and since God expects you to use whatever you have been given, what does burying what you have look like versus investing it?
+5. The sheep and the goats are divided by justice (*mishpat*)—by whether they "hear the cry and... care for the marginalized." The king declares, "Whatever you did for one of the least of these... you did for me." Who are "the least of these" right around you, and how does it change things to realize that caring for them is caring for the king himself?
+6. Three times in Matthew 25, Jesus tells a parable that hints (*remez*) at an Old Testament passage—Jeremiah 25 for the bridesmaids, 2 Kings 22 for the talents, and Ezekiel 34 for the sheep and goats—so that "the same teaching" can "explode with color." Pick one of those three connections: how does knowing the Old Testament backdrop change the parable for you, and what do you lose when you read it "in a vacuum"?
+7. In the Gospels, the King embodies Israel's story and confronts the unfaithful leaders exposed by the prophets. The allusion to Jeremiah 25 frames even Rome's coming destruction of Jerusalem as God tearing down a corrupt system "in order to bring us back on track," just as he did with Nebuchadnezzar. How do you hold together a God who judges corrupt systems *and* a God whose goal in judgment is always restoration?
 
 ## Sources
 

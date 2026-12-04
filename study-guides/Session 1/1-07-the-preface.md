@@ -1,5 +1,8 @@
 # The Preface
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 7:** [bemadiscipleship.com/7](https://www.bemadiscipleship.com/7)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 7 · Session 1
 Source transcript: [1-7-the-preface.md](../Transcripts/1-7-the-preface.md)
 Book: Genesis (review of Genesis 1–11; center text Genesis 5:28–29)
@@ -112,12 +115,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty frames Genesis 1–11 as a "preface" that reframes the world before the plot starts. What assumptions did *you* bring to the opening chapters of Genesis — and how does reading them as a reframing preface (rather than a literal account of mechanics) change what you look for?
-2. The "chiasm of chiasms" is said to make the same point as the smallest chiasm: trust the story. Why do you think the biblical authors would build the same message into both the smallest unit and the overall structure? Where else have you seen form carry meaning?
-3. The center of the whole preface is a *name* — Noah / *noach*, "comfort/rest" — tucked inside a genealogy most readers skip. What might you be skimming past in Scripture that could turn out to be a center of gravity?
-4. Marty says he was taught the "Old Testament God" was angry and only Jesus made God loving, but insists God "has always been loving... from the opening pages." Where have you inherited a split like that, and what in Genesis 1–11 pushes back on it?
-5. Brent and Marty deliberately *leave* several chiasms unexplained so you can discover them (e.g., how Babel parallels Cain and Abel). Pick one of the eight stories and try to trace its chiasm or its parallel partner yourself — what did you find that the hosts didn't say?
-6. The breakthrough came from a *student* teaching the teacher. Where in your own learning community might the person with the least "authority" be the one seeing the pattern first — and how do you make room for that?
+1. Marty frames Genesis 1–11 as a "preface" that reshapes our view of the world before the main plot begins. What assumptions did you bring to the opening chapters of Genesis, and how does reading them as a theological preface rather than a literal account of mechanics change what you look for?
+2. In this episode, the "chiasm of chiasms" across Genesis 1–11 makes the same point as the smallest individual chiasm: trust the story. Why do you think the biblical authors would build the same message into both the smallest units and the overall structure, and where else have you seen literary form carry meaning?
+3. The center of the entire preface is a name—Noah, or *noach* in Hebrew, meaning comfort and rest—tucked inside a genealogy that most readers skip. What parts of Scripture do you tend to skim past that might actually hold a center of gravity?
+4. Marty says he grew up being taught that the Old Testament God was an angry God, yet he insists that *"God has always been loving. From the opening pages."* Where have you inherited a split between an "angry Old Testament God" and a loving New Testament God, and what in Genesis 1–11 pushes back on that assumption?
+5. Brent and Marty deliberately leave several chiasms and parallels unexplained—such as how the Tower of Babel parallels Cain and Abel—so listeners can discover them on their own. Pick one of the eight stories in Genesis 1–11 and trace its structure or its parallel partner yourself. What did you notice that the hosts did not point out?
+6. The "chiasm of chiasms" insight came when one of Marty's students, Paris Shewey, spotted the pattern on the whiteboard before Marty did. Where in your own learning community might someone with less formal authority be the one seeing the pattern first, and how can you make room for those voices?
 
 ## Sources
 

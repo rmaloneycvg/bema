@@ -1,5 +1,8 @@
 # Jonah — Potential (Patient Compassion)
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 52:** [bemadiscipleship.com/52](https://www.bemadiscipleship.com/52)  
+> **Original Content By:** Brent Billings (co-host) and Reed Dent (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 52 · Session 2
 Source transcript: [2-52-jonah-potential.md](../Transcripts/2-52-jonah-potential.md)
 Book: Jonah (with Exodus 34:6-7 as the controlling cross-reference)
@@ -130,13 +133,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Reed says the real scandal of Jonah is "that God can be forgiving of our worst enemies." Who is the "Nineveh" you would most struggle to see receive mercy — and what does your reaction reveal?
-2. God's closing question is deliberately unanswered and "left for me to answer." If the curtain fell on your life right now, how would you answer "should I not have concern for them?"
+1. Reed says the real scandal of Jonah is "that God can be forgiving of our worst enemies." Who is the "Nineveh" you would most struggle to see receive mercy, and what does your reaction reveal?
+2. God's closing question is deliberately unanswered and "left for me to answer." If the curtain fell on your life right now, how would you answer God's question, "Should I not have concern?"
 3. Jonah, the "son of truth," refuses to call God *faithful* because God loves the enemy. Where have you quietly redefined God's goodness so that it stays on *your* side of a line?
-4. The pagan sailors and the Assyrian king trust God more than the prophet does. Where might "the wrong people" around you be modeling faith you've grown too familiar (lullabied) to notice?
-5. God asks Jonah, "Do you do well to be angry?" — "how's that working out for you?" Name one resentment you are tending like a shade-plant. What is it actually costing you?
+4. The pagan sailors and the Assyrian king trust God more than the prophet does. Where might "the wrong people" around you be modeling faith you've grown too familiar—or numbed by the "lullaby effect"—to notice?
+5. Reed reads God's question to Jonah—"Do you do well to be angry?"—as asking, in effect, how bitterness and vengeance are working out for him. Name one resentment you are tending like a shade plant. What is it actually costing you?
 6. "They don't know what they're doing" diagnoses evil partly as ignorance without erasing responsibility. How do you hold both compassion and accountability toward someone who has genuinely harmed you?
-7. In the Session 2 arc, the covenant partner is unfaithful and God refuses to quit — here even on a bitter prophet *and* a brutal empire at once. Where do you need to trust that the God "who sticks with you no matter what" is also patiently bearing with the people you'd rather he judge?
+7. In the Session 2 arc, the covenant partner is unfaithful and God refuses to quit—here extending patience to a bitter prophet *and* a brutal empire at once. Where do you need to trust that the God who says, "I'm sticking with you no matter what," is also patiently bearing with the people you'd rather he judge?
 
 ## Sources
 

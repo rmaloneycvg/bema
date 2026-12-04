@@ -1,5 +1,8 @@
 # The Story Behind the Story
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 41:** [bemadiscipleship.com/41](https://www.bemadiscipleship.com/41)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 41 · Session 2
 Source transcript: [2-41-the-story-behind-the-story.md](../Transcripts/2-41-the-story-behind-the-story.md)
 Book: 2 Chronicles 1:14-17; Deuteronomy 17:14-17; 2 Samuel 24:1-4; 1 Chronicles 21:1-4 (with 2 Samuel 7 // 1 Chronicles 17; 1 Kings 10 in view)
@@ -138,12 +141,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty insists it's "not an either/or": Samuel/Kings (immorality) and Chronicles (Empire) are *both* true. Where in your own reading of Scripture have you been handed only one agenda — and what might the other source be trying to show you "behind the story"?
-2. "Buildings are amoral... but there is this horrible temptation to start to build empires and forget what it means to kiddush HaShem." Where in your church, work, or life has a good-intentioned "building project" quietly started to "look a little more like Empire and a little less like Shalom"?
-3. Solomon fulfills Deuteronomy 17's king-list in exact reverse — "forgot the word 'not.'" What are the "nots" you most easily edit out when success and splendor are on the line?
-4. The census shifts from "the Lord incited David" (a leader's personal sin) to "Satan... brought guilt on Israel" (a whole people's sin). When is it too easy to blame one bad leader rather than reckon with a communal drift you're part of?
-5. Marty warns that if God's people forget their story they can "become Pharaoh yourself." Where do you see former victims of oppression becoming oppressors — and what remembering ("the field... the rotem bush... slaves in Egypt") would guard against it?
-6. Brent says understanding where the prophets "fit in the story" made them "so much richer." How might reading the prophets through the Empire/injustice lens (not just personal morality) change which verses you reach for — and why?
+1. Marty insists it's "not an either/or": both Samuel and Kings (which focus on immorality and idolatry) and Chronicles (which focuses on Empire and injustice) are true. Where in your own reading of Scripture have you been handed only one agenda, and what might the other source be trying to show you "behind the story"?
+2. Marty argues that buildings themselves are amoral, "but there is this horrible temptation to start to build empires and forget what it means to kiddush HaShem"—to hallow God's name rather than our own. Where in your church, work, or life has a well-intentioned "building project" quietly started to look "a little bit more like Empire and a little bit less like Shalom"?
+3. Brent jokes that Solomon read Deuteronomy 17's instructions for a king and "forgot the word 'not,'" breaking every single rule. What are the "nots" you most easily edit out when success and splendor are on the line?
+4. The census shifts from "the anger of the Lord... incited David" (a leader's personal sin) to "Satan rose up against Israel" and brought "guilt on Israel" (a whole people's sin). When is it too easy to blame one bad leader rather than reckon with a communal drift you're part of?
+5. Marty warns that if you don't remember your story, "you may just become Pharaoh yourself." Where do you see former victims of oppression becoming oppressors, and what kind of remembering—like recalling the sheep field, the shade of the desert *rotem* bush, or slavery in Egypt—would guard against that drift?
+6. Brent says that seeing the backstory behind the prophets makes them "so much richer." How might reading the prophets through the lens of Empire and injustice, not just personal morality, change which verses stand out to you, and why?
 
 ## Sources
 

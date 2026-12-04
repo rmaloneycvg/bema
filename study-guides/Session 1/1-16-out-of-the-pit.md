@@ -1,5 +1,8 @@
 # Out of the Pit
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 16:** [bemadiscipleship.com/16](https://www.bemadiscipleship.com/16)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Elle Grover Fricks (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 16 · Session 1
 Source transcript: [1-16-out-of-the-pit.md](../Transcripts/1-16-out-of-the-pit.md)
 Book: Genesis (Genesis 41–50 — the conclusion of the Joseph narrative; read passages: 41:1–45; 43:1–10; 44:30–34; 45:1–15; 50:15–26)
@@ -134,12 +137,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Elle says Joseph's self-belief "that before was so grating is now something redemptive that God can use." Where is a trait in yourself (or someone you find difficult) that reads as a flaw in one setting but becomes a gift in another? What would it take to let God *use* it rather than suppress it with "abrasive humility"?
-2. Marty contrasts despair ("I'd fall into despair") and Elle's "pull an Elijah, head to a cave" with Joseph's choice to "fight back… against the circumstances." When you've received genuinely bad news, which instinct is yours — retreat or preparation — and what would "chutzpah that has a response to the bad news" look like in a situation you're facing now?
-3. The whole episode insists the hero is **Judah**, not Joseph — because Judah repented and offered his own life. Whose quiet, costly repentance has actually been the hinge of a reconciliation you've witnessed? Why do we so often credit the "benevolent" figure (Joseph) instead of the "transformed" one (Judah)?
-4. Elle grounds forgiveness not in "the acceptability of what his brothers did" but in "the all-sufficiency of God," and Marty calls forgiveness "the ultimate act of trusting the story." Where are you tempted to think forgiveness requires *excusing* the wrong? How does Joseph's groundedness reframe a hurt you're carrying?
-5. Marty asks whether we are "just passive members of a cycling narrative" or can "tell something new" — Joseph "will not replay the story of Cain and Abel." What inherited family pattern are you most at risk of simply repeating, and what would the first "new story" choice look like this week?
-6. Jacob's last act refuses to let the promise collapse into Egyptian comfort — "take my bones… bury them in Canaan." Where in your life is the "comfortable Egypt" option quietly replacing the harder "mission" God actually gave? Which "father figure's story" are you clinging to?
+1. Elle notes that in Joseph, *"that self-belief that before was so grating is now something redemptive that God can use."* What trait in yourself—or in someone you find difficult—looks like a flaw in one setting yet becomes a gift in another? What would it take to let God redirect and use that trait rather than trying to suppress it with *"abrasive humility"*?
+2. When facing a coming famine, Marty says he would fall into despair and Elle jokes she would *"pull an Elijah, head to a cave,"* whereas Joseph responds with active preparation. When you receive genuinely bad news, is your first instinct to retreat or to prepare? What would faithful, proactive *chutzpah* look like in a difficult situation you are facing right now?
+3. The whole episode insists the hero of the story is **Judah**, not Joseph, because Judah repented and offered his own life for Benjamin. Whose quiet, costly repentance has actually been the hinge of a reconciliation you have witnessed? Why do we so often credit the benevolent figure (Joseph) instead of the transformed one (Judah)?
+4. Elle says Joseph's forgiveness is centered not on *"the acceptability of what his brothers did,"* but on *"the all-sufficiency of God,"* and Marty calls forgiveness *"the ultimate act of trusting the story."* Where are you tempted to assume forgiveness means excusing the wrong? How does grounding forgiveness in God's sufficiency reframe a hurt you are carrying?
+5. Marty says that *"Joseph will not replay the story of Cain and Abel,"* and asks whether we are *"just passive members of a cycling narrative"* or whether we can *"tell something new in our own stories."* What inherited family pattern are you most at risk of repeating, and what would choosing a new story look like for you this week?
+6. Jacob's final heroic act refuses to let God's promise collapse into Egyptian comfort, insisting that his family carry his bones back to Canaan—forcing Joseph to choose between Pharaoh's Egypt and Jacob's mission. Where in your life is a comfortable "Egypt" quietly replacing the harder mission God has given you?
 
 ## Sources
 

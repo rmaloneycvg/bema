@@ -1,5 +1,8 @@
 # Betrayal
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 131:** [bemadiscipleship.com/131](https://www.bemadiscipleship.com/131)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 131 · Session 3
 Source transcript: [3-131-betrayal.md](../Transcripts/3-131-betrayal.md)
 Book: Zechariah 11:9–17 and Mark 16:4–8 — a thematic study of two characters (Judas and Peter) in Jesus's final week, not a single linear passage
@@ -117,12 +120,12 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Discussion Questions
 
-1. Marty says the real difference between Judas and Peter is that "one chooses to let a story end there, and the other chooses to let himself be reinstated." Where in your own life are you tempted to decide a story is over — and what would "trusting a new tomorrow" look like there?
-2. The disciples heard a Zealot revolution in a rabbi who spent three years teaching enemy-love. Marty asks, "how often I misread the intent of Jesus ... because of how I choose to hear some of his teachings while ignoring the text." Where might your lens be making Jesus say what you want to hear?
-3. Rabbinically, an honest mistake isn't betrayal, but public disassociation from the rabbi is. How does that reframe which of your failures actually damage your relationship with God — and which are "just" the learning process?
-4. Judas acts "out of the Text" even at his end, quoting Zechariah with his body. What does it look like for *you* to know the Text well enough that it scripts your instincts — for better or worse?
-5. The angel says "and Peter" so the women won't leave him out. Who in your community has quietly assumed they're "no longer a disciple," and what would it mean to name them back in?
-6. Marty insists "the only true betrayal of Jesus ... would be to believe that there's no tomorrow." Is there a place where believing in no coming-back has become, for you, the actual betrayal of the story?
+1. Marty says the real difference between Judas and Peter is that "one chooses to let a story end there, and the other chooses to let himself be reinstated." Where in your own life are you tempted to decide that your story is over, and what would trusting in a new tomorrow look like there?
+2. The disciples heard a Zealot revolution in a rabbi who spent three years teaching enemy-love, leading Marty to confess, "It makes me examine how often I might misunderstand what Jesus is trying to do in the world because of how I choose to hear some of his teachings while ignoring the text." Where might your own assumptions be making Jesus say what you want to hear?
+3. In the rabbinic world, an honest mistake is not betrayal, whereas publicly disassociating from your rabbi is. How does that distinction reframe which of your failures actually damage your relationship with God, and which are simply part of the learning process?
+4. Even at the end of his life, Judas acts out of Scripture, fulfilling Zechariah 11 by throwing the silver into the temple. What does it look like for you to know Scripture well enough that it shapes your instincts—for better or for worse?
+5. The angel tells the women, "Go, tell his disciples and Peter," so they will not leave Peter out. Who in your community has quietly assumed they are no longer a disciple, and what would it mean to name them back in?
+6. Marty insists that "the only true betrayal of Jesus and what he stood for would be to believe that there's no tomorrow, to believe that there's no coming back from this." Is there an area of your life where believing there is no coming back has kept you from trusting God's story?
 
 ## Sources
 

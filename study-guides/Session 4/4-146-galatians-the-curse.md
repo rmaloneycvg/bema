@@ -1,5 +1,8 @@
 # Galatians - The Curse
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 146:** [bemadiscipleship.com/146](https://www.bemadiscipleship.com/146)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 146 · Session 4 · Source: [4-146-galatians-the-curse.md](../Transcripts/4-146-galatians-the-curse.md)
 
 Book(s): [Galatians 3:1-29](https://www.biblegateway.com/passage/?search=Galatians%203%3A1-29&version=NIV); [Galatians 4:1-7](https://www.biblegateway.com/passage/?search=Galatians%204%3A1-7&version=NIV). Speakers: Marty Solomon, Brent Billings.
@@ -116,13 +119,13 @@ Book(s): [Galatians 3:1-29](https://www.biblegateway.com/passage/?search=Galatia
 
 ## Discussion Questions
 
-1. Marty says the "curse" is "the sheer weight of trying to live a perfect life." Where have you felt that weight in a community that measured belonging by performance? How does Paul's reading change how you read "cursed is everyone who does not continue"?
-2. Abraham was justified in Genesis 15 before any rules or circumcision. What does it change to think of the covenant as starting with promise and trust, and the law as coming "430 years later"?
-3. The *paidagogos* is a protector who brings an heir to his inheritance. In what ways has Torah, or any structure in your life, worked as a guardian rather than a prison? When does a guardian's work end?
-4. Marty insists the metaphor does not mean Jews should drop Torah. Why might that distinction be easy to lose, and what has it cost the church to lose it?
-5. Paul says the inheritance is the blessing of all nations. How does it change your picture of "the end of the story" if the inheritance is the inclusion of the outsider?
-6. Brent asks if Abraham was "abnormally spiritually mature." What do you think Genesis is doing by showing the whole story in miniature before Torah?
-7. The Galatians were tempted to convert to avoid suffering. What pressures today tempt people to give up the trust of the story for belonging or safety?
+1. Marty says the curse in Galatians 3 is "the sheer weight of trying to live a perfect life," not a curse God placed on Torah. Where have you felt that weight in a community that measured belonging by performance, and how does Paul's reading change the way you hear "all who rely on the works of the law are under a curse"?
+2. Abraham was justified in Genesis 15 before any rules or circumcision. What changes when we see the covenant as starting with promise and trust, and the law as coming "430 years later"?
+3. Paul compares the law to a *paidagogos*, a protector-guardian hired to bring an underage heir safely to his inheritance. In what ways has Torah, or any spiritual structure in your life, worked as a guardian rather than a prison, and when does a guardian's work end?
+4. Marty insists the *paidagogos* metaphor does not mean Jews should drop Torah. Why is that distinction so easy to lose, and what has it cost the church to lose it?
+5. Paul says the inheritance God promised Abraham is the blessing of all nations. How does it change your picture of the story's goal if the inheritance is the inclusion of the outsider?
+6. Brent asks if Abraham was "abnormally spiritually mature." What do you think Genesis is doing by showing the whole story in miniature before Torah was given?
+7. The Galatian believers were tempted to convert to avoid suffering. What pressures today tempt people to step back from trusting the story for the sake of belonging or safety?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # A King After God's Own Heart
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 39:** [bemadiscipleship.com/39](https://www.bemadiscipleship.com/39)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 39 · Session 2
 Source transcript: [2-39-a-king-after-god-s-own-heart.md](../Transcripts/2-39-a-king-after-god-s-own-heart.md)
 Book: 1 Samuel 17:1-54 (David & Goliath); with Judges 20:15-17 (Benjamin's left-handed slingers) and 1 Samuel 13:13-15 (Saul's rebuke / 600 men)
@@ -137,13 +140,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says Saul "may have had all the goods he needed, but never left his tent," while David was simply willing. Where in your life are you waiting to be "more educated, more experienced" before you "throw your stone" — and what might God do with the stone if you threw it now?
-2. The forty days were a test of "what's in your heart." When you've faced a defiance you kept avoiding, what did your inaction reveal — and what would acting out of concern for "God's reputation" (rather than your own safety) have looked like?
-3. David defends not his odds but God's name — "the whole world will know there is a God in Israel." How is *kiddush Hashem* (caring about God's reputation) different from the subtle trap of thinking "God needs us to protect him"?
-4. The hosts read Goliath as the serpent and David's blow as Genesis 3:15. How does seeing David-and-Goliath as part of the *one story* (not an isolated hero tale) change what the victory means?
-5. Marty insists "every vocation is a part of bringing order, shalom, to chaos" — even blacksmithing or accounting. What is your "blacksmithing," and are you using it to bless at the crossroads or (unintentionally) to oppress?
-6. David is called "a mess after God's own heart." How do you hold together his real sin and his real heart for the outsider — and where does that tension show up in the leaders (or the self) you're tempted to either idolize or write off?
-7. Saul is the *ar'ar* bush — impressive outside, "trusts his own strength," ultimately empty. Where are you tempted to rely on your own strength and look good doing it, instead of being the overlooked-but-rooted one who "knows where my help comes from"?
+1. Marty notes that Saul had all the equipment and training he needed "but never left his tent," while David was simply willing to step onto the field. Where in your life are you waiting to feel more qualified or more prepared before you "throw your stone," and what might God do if you threw it now?
+2. The forty days were a test of "what's in your heart." When you've faced a challenge or defiance you kept avoiding, what did your inaction reveal, and what would acting out of concern for God's reputation rather than your own safety have looked like?
+3. David defends not his odds but God's name—"the whole world will know there is a God in Israel." How is *kiddush Hashem* (caring about God's reputation) different from the subtle trap of thinking "God needs us to go protect his reputation"?
+4. The hosts read Goliath as the serpent and David's blow as the promise of Genesis 3:15. How does seeing the story of David and Goliath as part of the one larger story of Scripture, rather than an isolated hero tale, change what the victory means?
+5. Marty insists that "every vocation is a part of bringing order, shalom, to chaos"—even blacksmithing or accounting. What is your "blacksmithing," and are you using it to bless at the crossroads or, unintentionally, to oppress?
+6. David is called "a mess after God's own heart." How do you hold together his real sin and his real heart for the outsider, and where does that tension show up in the leaders—or even yourself—whom you're tempted to either idolize or write off?
+7. Marty compares Saul to the *ar'ar* bush—a desert shrub that looks healthy on the outside but produces empty, poisonous fruit—because he relies on his own strength. Where are you tempted to rely on your own strength and look impressive doing it, instead of trusting God as the overlooked one who knows where your help comes from?
 
 ## Sources
 

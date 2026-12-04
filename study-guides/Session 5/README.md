@@ -1,5 +1,8 @@
 # Session 5 — Church History: Where Are We Today?
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 Episodes 5-191 … 5-204. This README summarizes the overarching themes of the session and lists the recurring through-lines that appear in its study guides. The full cross-session registry (every motif, with every episode across Sessions 1–5) is in the [study-guides readme](../readme.md).
 
 ## Overarching themes

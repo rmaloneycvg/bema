@@ -1,5 +1,8 @@
 # Ephesians - Family Membership
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 158:** [bemadiscipleship.com/158](https://www.bemadiscipleship.com/158)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 158 · Session 4 · Source transcript: [4-158-ephesians-family-membership.md](../Transcripts/4-158-ephesians-family-membership.md)
 
 Speakers: Marty Solomon, Brent Billings. Passages: [Ephesians 1:3-14](https://www.biblegateway.com/passage/?search=Ephesians%201%3A3-14&version=NIV); [2:1-22](https://www.biblegateway.com/passage/?search=Ephesians%202%3A1-22&version=NIV); [3:1-6](https://www.biblegateway.com/passage/?search=Ephesians%203%3A1-6&version=NIV); [5:25-27](https://www.biblegateway.com/passage/?search=Ephesians%205%3A25-27&version=NIV); [6:10-20](https://www.biblegateway.com/passage/?search=Ephesians%206%3A10-20&version=NIV); [Isaiah 52:7](https://www.biblegateway.com/passage/?search=Isaiah%2052%3A7&version=NIV).
@@ -108,13 +111,13 @@ No other East/West category is engaged this episode.
 
 ## Discussion Questions
 
-1. Marty says "we always read them in our own context... with our own spiritual journeys in mind." How does reading "we" and "you" as peoples change how you hear Ephesians 1:4-5 and 2:8-9?
+1. Marty observes that we tend to read Paul's letters with only our own individual spiritual journeys in mind. How does reading "we" (Jewish believers) and "you" (Gentile believers) as whole peoples change how you hear Ephesians 1:4-5 and 2:8-9?
 2. Why might Paul keep both pronouns, "we" and "you also," rather than merging them at once? What would be lost if the Jewish story were skipped?
 3. Ephesians 2:14-16 speaks of a "dividing wall of hostility." What walls would Paul name in your church or community today?
-4. How does knowing about the Artemis festival change how you hear "wives, submit" and "husbands, love... cleansing her"? What stays true when the context changes?
-5. Marty asks: "what do we need to do in our church, in our context, to show this new humanity?" What would your answer be?
-6. Is the "we" in 2:10 Jews, all believers, or both? How do you weigh a tension the hosts leave open?
-7. What does "a new King and a new Kingdom" require of daily household life where you live?
+4. In Ephesus, the capital of Artemis worship, women were deeply objectified and the goddess's statue was ritually washed in the harbor during a fertility festival. How does knowing that context change how you hear Paul's instructions for wives to submit and husbands to love and cleanse their wives in Ephesians 5:22-27? What truths in that passage still hold when the cultural setting changes?
+5. Marty asks, "What do we need to do in our church, in our context, to show this new humanity?" How would you answer that question for your own community?
+6. In Ephesians 2:10 ("we are God's handiwork"), do you think "we" refers to Jewish believers, all believers, or both? How do you navigate a tension in the text that even Marty and Brent leave open?
+7. If Jesus is "a new King" announcing "a new Kingdom," what does that require of daily household life where you live?
 
 ## Sources
 

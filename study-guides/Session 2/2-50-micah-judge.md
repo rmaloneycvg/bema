@@ -1,5 +1,8 @@
 # Micah - Judge
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 50:** [bemadiscipleship.com/50](https://www.bemadiscipleship.com/50)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 50 · Session 2
 Source transcript: [2-50-micah-judge.md](../Transcripts/2-50-micah-judge.md)
 Book: Micah 1:1-16; 2:1-13; 5:2-6; 6:1-8; 7:8-12. The transcript prints the NET; Brent reads aloud from the NIV.
@@ -134,13 +137,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says the biblical judge is like Deborah or Gideon — one who both pronounces *and enacts* the verdict, "bringing about the execution of Shalom." How does picturing God as that kind of judge (rather than a gavel-and-wig figure) change the way you hear "judgment" in Scripture?
-2. In the Bible "both exist" — *diyn* (retribution) and *mishpat* (restoration) — "but which one is driving the big picture?" Where in your own instincts about justice does retribution tend to crowd out restoration, and what would it look like to let *mishpat* drive?
-3. On "Source A or Source B?" Marty answers "yes" — God wants "correct worship that's full of justice." Which half do you more easily neglect: the worship/obedience, or the justice? What does Micah 6:8 ask of the half you under-weight?
+1. Marty says the biblical judge is like Deborah or Gideon—someone who both pronounces the verdict and enacts it, bringing about the shalom being pronounced. How does picturing God as that kind of judge, rather than a figure with a gavel and powdered wig, change the way you hear the word "judgment" in Scripture?
+2. In the Bible, both retributive justice (*diyn*) and restorative justice (*mishpat*) exist, yet Marty asks, "Which one is driving the big picture?" Where in your own instincts about justice does retribution tend to crowd out restoration, and what would it look like to let *mishpat* drive?
+3. When asked whether Micah is focused on Source A (idolatry and immorality) or Source B (empire and injustice), Marty answers "yes"—God wants "correct worship that's full of justice." Which half do you more easily neglect: worship and obedience, or justice? What does Micah 6:8 ask of the half you neglect?
 4. Micah 5 is read every Christmas, but Marty argues its first meaning is a *Davidic* ruler and rescue from Assyria. How do you hold a text's original meaning *and* its later resonance without collapsing one into the other?
 5. "Out of lastness comes firstness. Out of smallness comes bigness." Where are you tempted to seek strength through empire and might rather than through the smallness Micah commends?
 6. Against the caricature that "the people never listen," Judah actually heeds Micah and is spared from Assyria. When has heeding a hard, prophetic word actually changed an outcome for you or your community?
-7. In Session 1 the question was whether the partner would say *yes* to the covenant; here, in the age of the failing partner, God files a courtroom case yet still ends in "a dusting of hope." What does it mean to you that the Judge prosecutes the marriage in order to *restore* it rather than end it?
+7. In Session 1, the question was whether the partner would say *yes* to the covenant; here, in the age of the failing partner, God files a courtroom case yet still ends in "a little dusting of hope." What does it mean to you that the Judge prosecutes the marriage in order to *restore* it rather than end it?
 
 ## Sources
 

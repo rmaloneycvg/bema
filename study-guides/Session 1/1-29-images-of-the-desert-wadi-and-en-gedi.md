@@ -1,5 +1,8 @@
 # Images of the Desert — Wadi and En Gedi
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 29:** [bemadiscipleship.com/29](https://www.bemadiscipleship.com/29)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Elle Grover Fricks (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 29 · Session 1
 Source transcript: [1-29-images-of-the-desert-wadi-and-en-gedi.md](../Transcripts/1-29-images-of-the-desert-wadi-and-en-gedi.md)
 Book: Numbers (the desert / wilderness), with Psalm 63; Jeremiah 2; Isaiah 32 & 58; Psalm 118; John 7; Matthew 7; Psalm 40
@@ -133,13 +136,13 @@ Marty signals the intentional ordering: *"The second image I want to talk about 
 
 ## Discussion Questions
 
-1. The wadi teaches you to "just worry about the next step, because you don't know what the next ten steps look like." Where in your life are you demanding to see the whole map before you'll take a step — and what would trusting "the next bend" look like this week?
-2. Marty found that *following* produced far more anxiety than *leading*, because the follower doesn't know what's next. When has not-knowing spiked your anxiety, and how might trusting "the intentions of the shepherd" change that?
-3. Jeremiah says God's people traded the flowing spring for "broken cisterns." What are the "dank cisterns" you've settled for instead of living water — and what would it look like to return to the source?
-4. The John 7 twist is that living water flows "from within *us*, not Jesus." Who has been "En Gedi" — a source of living water in your desert — and have you told them? And would anyone name *you* as theirs?
-5. Elle asks how much time we spend "being people who have everything right" versus "cultivating being shade... and water." Which have you been prioritizing lately, and why?
-6. Jesus' house-on-the-rock lesson is about *location*, not material — don't build at the bottom of a flood-prone wadi. Where might you be building something good in a dangerous *location*, and what would moving to "the rock" require?
-7. At Sukkot, worshipers "brandish" the lulav before God. Elle asks what we brandish — force, or our capacity to be shade and water. What are you actually brandishing in your life right now?
+1. Walking through a winding desert canyon (*wadi*) teaches you to "just worry about the next step, because you don't know what the next ten steps look like." Where in your life are you demanding to see the whole map before taking a step, and what would trusting God around the next bend look like this week?
+2. Marty found that following produced far more anxiety for him than leading, because the follower does not know what is coming next. When has not knowing what comes next spiked your anxiety, and how might trusting "the intentions of the shepherd" change how you experience that uncertainty?
+3. In Jeremiah 2, God's people forsake the spring of living water to dig "broken cisterns" that hold only stagnant, dank water. What broken cisterns have you settled for instead of living water, and what would it look like to return to the source?
+4. In John 7, the surprising twist is that, by the Spirit, streams of living water flow "from within us—not Jesus, but us." Who has been an En Gedi oasis of living water for you in a dry season, have you thanked them, and would anyone else name you as that kind of oasis?
+5. Elle challenges us to compare how much time we spend trying to be people who have everything right with how much time we spend cultivating being shade and living water for others. Which of those two have you been prioritizing lately, and why?
+6. In Matthew 7, Jesus's parable of the house on the rock is about location rather than building material: you do not build at the bottom of a flood-prone wadi. Where might you be building something good in a dangerous location, and what would moving onto the rock require of you?
+7. At the Festival of Tabernacles (*Sukkot*), worshipers wave—or "brandish"—a bundle of branches (*lulav*) before God, and Elle asks whether we come before God brandishing our own power or our willingness to be shade and water. What are you actually brandishing in your life right now?
 
 ## Sources
 

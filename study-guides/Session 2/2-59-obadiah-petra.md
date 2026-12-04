@@ -1,5 +1,8 @@
 # BEMA 59 — Obadiah: Petra — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 59:** [bemadiscipleship.com/59](https://www.bemadiscipleship.com/59)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 59 · "Obadiah — Petra"
 **Hosts:** Marty Solomon & Brent Billings
@@ -205,11 +208,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says Obadiah is unique because God condemns a nation *outside* the covenant — "Even from you I expect a decent treatment of how you treat people." Where do you tend to assume God's moral expectations only apply to "insiders," and how does Edom's brotherhood obligation challenge that?
-2. The indictment "starts off by just standing aloof and doing nothing, which is in itself a convicting lesson." Where in your own life or community is *doing nothing* while others suffer the real sin — before any active cruelty is even in view?
-3. Edom trusted an "impenetrable" rock fortress and told itself "who can bring me down to the ground?" What are the "clefts of the rock" — the securities and defenses — that most tempt you toward that same pride?
-4. Marty insists the prophets are "not just an academic exercise" and that "whatever your perspective is, you're being challenged to consider the way you treat people." Pick one concrete relationship or group you're tempted to treat with indifference. What would it look like to care instead?
-5. The book ends with hope for Jacob but Esau as stubble — Brent notes "not a lot of hope for Esau though." How do you hold God's fierce defense of the exploited *and* his care about all people together without resolving the tension too quickly?
+1. Marty says Obadiah is unique because God condemns a nation *outside* the covenant, saying, *"Even from you, I expect a decent treatment of how you treat people."* Where do you tend to assume God's moral expectations apply only to "insiders," and how does Edom's obligation as Israel's brother challenge that?
+2. The indictment *"starts off by just standing aloof and doing nothing, which is in itself a convicting lesson."* Where in your own life or community is simply doing nothing while others suffer the real sin, even before any active cruelty takes place?
+3. Edom trusted its "impenetrable" rock fortress at Petra and asked, *"Who can bring me down to the ground?"* What are the *"clefts of the rock"*—the securities and defenses—that most tempt you toward that same pride?
+4. Marty insists that studying the prophets should not be merely an academic exercise, but a challenge to consider what it means to care about people in our own day and age. Think of one concrete relationship or group you are tempted to treat with indifference. What would it look like to care for them instead?
+5. The book ends with hope for Jacob while Esau becomes stubble—as Brent notes, *"Not a lot of hope for Esau though."* How do you hold together God's fierce defense of the exploited and his care for all people without resolving the tension too quickly?
 
 ---
 

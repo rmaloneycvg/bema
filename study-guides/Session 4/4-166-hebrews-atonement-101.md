@@ -1,5 +1,8 @@
 # Hebrews - Atonement 101
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 166:** [bemadiscipleship.com/166](https://www.bemadiscipleship.com/166)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 166 · Session 4 · Source transcript: [4-166-hebrews-atonement-101.md](../Transcripts/4-166-hebrews-atonement-101.md)
 
 Passages: [Hebrews 8:1-13](https://www.biblegateway.com/passage/?search=Hebrews%208%3A1-13&version=NIV) · [Hebrews 9:1-28](https://www.biblegateway.com/passage/?search=Hebrews%209%3A1-28&version=NIV) · [Hebrews 10:1-25](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A1-25&version=NIV)
@@ -170,14 +173,14 @@ The outer elements say the work is finished. The middle is the argument that the
 
 ## Discussion Questions
 
-1. Marty says the central idea in Hebrews is a guilty conscience. Where do you see a guilty conscience keeping people (or yourself) from trusting that God loves us?
-2. If God "doesn't need the sacrifice and doesn't want the sacrifice" yet told Israel to bring it, what was the sacrificial system for? How does that change how you read Leviticus?
-3. Which of the six theories (ransom captive, Christus Victor, PSA, moral exemplar, solidarity, scapegoat) did you grow up with? Which do you find yourself needing in a given season, as McKnight's "golf clubs" suggest?
-4. Marty says the church's theories were shaped by their moments: persecution, the Crusades, the Reformation's legal world. What in our own moment shapes how we talk about the cross?
-5. How does "old, not obsolete" (Heb 8:13) change how Christians should speak about Torah and about Jewish people today?
-6. Marty says "Jesus absolutely had to die," but not to satisfy a legal code. What do you think the death accomplishes, and what do you want to leave as mystery?
-7. Marty links atonement back to Genesis: "restoring whatever was disrupted at the beginning." What was disrupted in Genesis 3-4, and how does a cleansed conscience restore it?
-8. Marty says PSA and the Jewish perspective of this podcast "don't work together." Is that a fair statement for your group, and how would you "wrestle with that"?
+1. Marty says the big idea in Hebrews is a guilty conscience. Where do you see a guilty conscience keeping you—or people around you—from trusting that God truly loves us?
+2. If "God doesn't need the sacrifice and God doesn't want the sacrifice," yet he commanded Israel to bring sacrifices, what was the sacrificial system actually for? How does that change how you read Leviticus?
+3. Which of the six atonement theories—ransom captive, Christus Victor, penal substitutionary atonement, moral exemplar, solidarity, or scapegoat—did you grow up with? Like Scot McKnight's image of different golf clubs in a bag, which one do you find yourself needing most in your current season?
+4. Marty notes that each theory of atonement was shaped by its historical moment, from Roman persecution to the Crusades to the Reformation's legal world. What in our own cultural moment shapes how we talk about the cross?
+5. Marty points out that the word translated "obsolete" in Hebrews 8:13 simply means "old," like an older model that paved the way for the newer one. How does reading the first covenant as old rather than obsolete change how Christians should speak about the Torah and about Jewish people today?
+6. Marty insists, "Jesus absolutely had to die," yet not to satisfy a legal code. What do you believe Jesus's death accomplishes, and what parts of it are you content to leave as mystery?
+7. Marty links atonement back to Genesis, saying it is about "restoring whatever was disrupted at the beginning of the Book of Genesis." What was broken in Genesis 3-4—including the fear and insecurity Cain experienced—and how does a cleansed conscience begin to restore it?
+8. Marty admits that penal substitutionary atonement and the Jewish perspective of this podcast "don't work together." Do you agree with that tension, and how is your group wrestling with it?
 
 ## Sources
 

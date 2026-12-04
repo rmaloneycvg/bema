@@ -1,5 +1,8 @@
 # Lead with Your Voice
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 30:** [bemadiscipleship.com/30](https://www.bemadiscipleship.com/30)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 30 · Session 1
 Source transcript: [1-30-lead-with-your-voice.md](../Transcripts/1-30-lead-with-your-voice.md)
 Book: Numbers (Numbers 20:1–13; with Exodus 17:5–7 and 1 Corinthians 10:1–4)
@@ -146,12 +149,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. "Lead with your voice, not your stick." Where do you have a "stick" — authority, position, the right to tell people what to do — and when are you tempted to use it instead of your voice?
-2. Moses had God's *heart* but reached for Empire's *tools*. Where in your life do you want the right thing but default to coercive or forceful methods to get it?
-3. God's complaint is that Moses failed to show God as *kadosh* — different. When your character is on display under pressure, does it make God look merciful and inviting, or just like every other power?
-4. Marty suggests Moses was undone by unmourned grief and anger. How have grief or anger led you to misdirect a "strike" at the wrong target?
-5. The Israelites "only complain about water twice," and may not even be wrong here. Where have you been quick to label others "rebels" when the real problem was in your own heart?
-6. The very next story is a donkey given a voice while a prophet wields a stick. What would it look like this week to lead someone by invitation rather than by force?
+1. Marty summarizes God's call to Moses in Numbers 20 as, "Lead with your voice, not your stick." Where in your life do you hold a "stick"—authority, position, or the power to make people comply—and when are you tempted to use it instead of leading with your voice?
+2. Moses had God's heart for justice, yet reached for empire's tools of violence. Where in your life do you want the right thing, yet default to coercive or forceful methods to get it?
+3. God's charge against Moses is that he failed to show God as holy and different (*kadosh*). When your character is on display under pressure, does it make God look merciful and inviting, or just like every other power in the world?
+4. Marty suggests Moses was undone by unmourned grief and anger after Miriam's death. How have grief or anger led you to misdirect a strike at the wrong target?
+5. Contrary to their reputation, the Israelites "only complain about water twice" in the wilderness, and Marty notes they may not even be in the wrong here. Where have you been quick to label others "rebels" when the real problem was brewing in your own heart?
+6. The very next story in Numbers is Balaam and his donkey, where a donkey is given a voice while a prophet wields a stick. What would it look like this week to lead someone by invitation rather than by force?
 
 ## Sources
 

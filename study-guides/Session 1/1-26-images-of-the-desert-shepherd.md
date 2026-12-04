@@ -1,5 +1,8 @@
 # Images of the Desert - Shepherd
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 26:** [bemadiscipleship.com/26](https://www.bemadiscipleship.com/26)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Elle Grover Fricks (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 26 · Session 1
 Source transcript: [1-26-images-of-the-desert-shepherd.md](../Transcripts/1-26-images-of-the-desert-shepherd.md)
 Book: Numbers (the desert / wilderness; read passage: Psalm 23)
@@ -114,12 +117,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty rereads Psalm 23 as a psalm of "just enough" rather than abundance. Where in your life have you confused God's provision with American-style comfort — and how would "just enough" change the way you pray or wait?
-2. The desert is the "place of the word" — a place of the ears, not the eyes, and a disorienting place where you "could get lost." When has a hard, disorienting season actually made you better at *hearing* God? What did losing clarity or control teach you?
-3. Elle insists the desert "isn't where they live forever… they're on their way." How does believing a desert season is *temporary and purposeful* — rather than punishment or destiny — change how you move through it?
-4. Sheep follow the shepherd's voice; goats "know a better way" and rely on their strength, yet both are in the same flock. Honestly, which are you right now, and in what specific area is God inviting you to listen rather than lean on your own strength?
-5. The biblical shepherd leads with *voice*, not a beating staff, and the rod and staff "comfort" because they mean protection, not discipline. Where have you pictured God's leadership as mostly correction or punishment — and how would hearing it as a guiding voice reshape that relationship?
-6. The shepherds of the biblical world were often teenage girls with little brothers in tow — not who we imagine. Where else might your mental picture of a familiar Bible story carry an unexamined cultural assumption, and how could checking it reshape the meaning?
+1. Marty rereads Psalm 23 as a psalm of "just enough" rather than abundance. Where in your life have you confused God's provision with American-style comfort, and how would trusting him for just enough change the way you pray or wait?
+2. The desert (*midbar*) is literally the "place of speaking"—a disorienting place of the ears rather than the eyes. When has a disorienting season actually made you better at hearing God, and what did losing clarity or control teach you?
+3. Elle reminds us that the desert is not where God's people live forever, because "they're on their way, they're going somewhere else" and have lessons to learn first. How does viewing a desert season as temporary and purposeful—rather than a punishment or a permanent home—change how you walk through it?
+4. Sheep follow the shepherd's voice, while goats "know a better way" and rely on their own strength, yet both are in the same flock. Honestly, which are you right now, and in what specific area is God inviting you to listen rather than lean on your own strength?
+5. The biblical shepherd leads with his voice, not a beating stick, and the rod and staff "comfort" because they mean leadership and protection rather than discipline. Where have you pictured God's leadership as mostly correction or punishment, and how would hearing it as a guiding voice reshape that relationship?
+6. The shepherds of the biblical world were often teenage girls with younger brothers tagging along—not who we typically imagine. Where else might your mental picture of a familiar Bible story carry an unexamined cultural assumption, and how could checking it reshape the meaning?
 
 ## Sources
 

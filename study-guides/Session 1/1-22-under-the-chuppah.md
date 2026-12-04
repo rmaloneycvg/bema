@@ -1,5 +1,8 @@
 # Under the Chuppah
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 22:** [bemadiscipleship.com/22](https://www.bemadiscipleship.com/22)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 22 · Session 1
 Source transcript: [1-22-under-the-chuppah.md](../Transcripts/1-22-under-the-chuppah.md)
 
@@ -128,11 +131,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty insists Sinai is a wedding, not a courtroom. How does hearing the Ten Commandments as *marriage vows* ("I am your husband... be satisfied with what we have together") change the way you relate to God's commands?
-2. The Jewish instinct is to treasure Torah as a *wedding gift* rather than resent it as a burden. Where have you been carrying God's instructions as "rules to follow" instead of "gifts that make the relationship possible"?
-3. The golden calf is framed as adultery committed in the middle of the ceremony — and God responds by making new tablets and resuming the wedding. What does it do to your picture of God that his first move after betrayal is "now, where were we?"
-4. Ray calls the Sabbath Israel's "wedding ring" — a weekly sign that must include the whole household, servants, animals, and even the foreigner. What would it look like for the "whole bride" in your life to be present to that sign, not just you individually?
-5. The groom "doesn't know the day or the hour" — only the father does — and the five foolish bridesmaids simply weren't ready. In what areas of your life are you living "ready," and where are you caught without oil?
+1. Marty insists that Mount Sinai is a wedding, not a courtroom, and that the Ten Commandments are a marriage covenant (*ketubah*) rather than cold rules. How does hearing them as wedding vows—such as "I am your husband" and "be satisfied with the stuff that we have together"—change the way you relate to God's commands?
+2. The Jewish instinct is to treasure Torah as a wedding gift rather than resent it as a burden. Where have you been carrying God's instructions as heavy rules to obey instead of gifts that make relationship with him possible?
+3. The golden calf is framed here as adultery committed in the middle of the wedding ceremony under the canopy (*chuppah*), yet God responds by carving new tablets and resuming the wedding. What does it do to your picture of God that, even after betrayal, he essentially asks, "Okay, now where were we?"
+4. Ray Vander Laan calls the Sabbath Israel's "wedding ring"—a weekly sign of the covenant that explicitly includes the whole household, servants, animals, and even the foreigner. What would it look like for your whole household and community, rather than just you as an individual, to enter into that Sabbath rest together?
+5. In Jesus's wedding imagery, "no one knows the day or hour" except the Father, and the five foolish bridesmaids in his parable simply were not ready when the groom arrived. In what areas of your life are you living ready for God's arrival, and where do you feel caught without oil?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # Innocent as Doves
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 104:** [bemadiscipleship.com/104](https://www.bemadiscipleship.com/104)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 104 · Session 3
 Source transcript: [3-104-innocent-as-doves.md](../Transcripts/3-104-innocent-as-doves.md)
 Book: Matthew (Matthew 10:1-42); Micah · Hosts: Marty Solomon, Brent Billings
@@ -136,14 +139,14 @@ Marty's own idea is that the parallel may run backwards (Deuteronomy, Numbers, L
 
 ## Discussion Questions
 
-1. Jesus sends the twelve to "the lost sheep of Israel," not to pagans. Who are the "lost sheep" among God's people near you? What would it mean to bring the Kingdom to them, not just a message?
+1. Jesus sends the twelve to "the lost sheep of Israel," not to pagans. Who are the "lost sheep" among God's people near you? What would it mean to bring the Kingdom to them, not just bring a message?
 2. Why would Jesus strip the disciples of money, bag, and staff? What does dependence on a host teach that self-sufficiency cannot?
-3. Marty says the hosts' hospitality is the test, as with Sodom. Where has your community been hospitable to the messenger, and where has it behaved like the "briars"?
-4. "Shrewd as serpents, innocent as doves": what does this look like when the opposition comes from fellow believers?
-5. Marty warns against "blacking out theologically" when we read the word "hell." How would reading the verse in its paragraph change how you hear it?
-6. Read Micah 7:1-7 aloud. How does Jesus' sword saying change once you hear "I watch in hope for the Lord" in the next breath?
+3. Marty says that how a town welcomes the disciples is the test of faithfulness, just as hospitality was the test in Sodom. Where has your community been hospitable to God's messengers, and where has it acted like Micah's "briars" instead?
+4. Jesus tells his disciples to be "shrewd as snakes and as innocent as doves" when sent out among wolves. What does that posture look like when opposition comes from fellow believers?
+5. Marty warns against "blacking out theologically" when we read the word "hell." How would reading Matthew 10:28 in its paragraph change how you hear it?
+6. Read Micah 7:1-7 aloud. How does Jesus's saying about bringing a sword change once you hear "I watch in hope for the Lord" in the next breath?
 7. What does being "all in" cost today? How do you tell Jesus' rabbinic demand apart from a call to reject your family?
-8. Marty wonders whether the Son of Man "coming" is about forgiveness. How does forgiveness become the way the disciples see the Kingdom arrive?
+8. In Matthew 10:23, Jesus promises the disciples they will not finish going through Israel's towns "before the Son of Man comes," and Marty wonders whether that refers to the Son of Man's authority to forgive. How does forgiveness become the way we see the Kingdom arrive?
 
 ## Sources
 

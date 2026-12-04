@@ -1,5 +1,8 @@
 # Revelation - Mother and Dragons
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 186:** [bemadiscipleship.com/186](https://www.bemadiscipleship.com/186)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 186 · Session 4 · Source transcript: [4-186-revelation-mother-and-dragons.md](../Transcripts/4-186-revelation-mother-and-dragons.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 12-13](https://www.biblegateway.com/passage/?search=Revelation%2012-13&version=NIV). (The transcript has no header block; title, number and session come from the filename and the session folder.)
@@ -122,14 +125,14 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 12-13](https://www.bi
 
 ## Discussion Questions
 
-1. Marty offers four readings of the woman (Mary, Israel, the early church, Eve). Which parts of the image does each reading explain best, and which does it break on?
-2. Marty says "these are not vague references to the unknown future." How does reading the dragon as Rome change what you expect from Revelation 12-13?
-3. Why do you think John, and other Jewish writers, equated the empire with Satan? What does that do to how the first readers saw Domitian?
-4. The Ephesians' own temple said the gods hold up Domitian. Where do you see our world's powers propped up by something else, and who pays for it?
-5. The mark was a permit to buy and sell. What are the equivalents today of "swearing allegiance to get access to the market"?
-6. Marty asks, "What marks of different beasts do I carry?" How would you answer, and what would it cost to stop?
-7. The saints "triumphed... by the blood of the lamb and by the word of their testimony." What does winning look like if it is endurance and testimony, not force?
-8. Against the one story: how does retelling the Eden promise as a woman, a child and a dragon show that God's desire for a faithful people and for the serpent's defeat has not changed?
+1. Marty offers four readings of the woman (Mary, Israel, the early church, Eve). Which parts of the image does each reading explain best, and where does each reading break down?
+2. Marty says that "these are not vague references to the unknown future." How does reading the dragon as Rome change what you expect from Revelation 12-13?
+3. Why do you think John and other Jewish writers equated the Roman Empire with Satan? What does that do to how the first readers saw Domitian?
+4. The Flavian Temple in Ephesus pictured the Roman gods holding up Domitian. Where do you see powers in our world propped up by cultural or spiritual claims, and who ends up paying the cost?
+5. The mark was a permit to buy and sell. What are the equivalents today of swearing allegiance in order to get access to the market?
+6. Marty asks, "What marks of different beasts do I carry?" How would you answer, and what would it cost to stop carrying them?
+7. The saints "triumphed over him by the blood of the lamb and by the word of their testimony." What does winning look like if it is endurance and testimony, not force?
+8. In the overarching biblical story, how does retelling the Eden promise through a woman, a child, and a dragon show that God's desire for a faithful people and the serpent's defeat has not changed?
 
 ## Sources
 

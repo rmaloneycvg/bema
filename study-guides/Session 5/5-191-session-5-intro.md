@@ -1,5 +1,8 @@
 # Session 5 Intro
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 191:** [bemadiscipleship.com/191](https://www.bemadiscipleship.com/191)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 191 · Session 5
 Source transcript: [5-191-session-5-intro.md](../Transcripts/5-191-session-5-intro.md)
 Book: Review — Genesis through Revelation (Sessions 1–4), opening Session 5 (church history)
@@ -177,13 +180,13 @@ Verse links use NIV. This is a review episode: the hosts summarize books and do 
 
 ## Discussion Questions
 
-1. Try the short review from memory: one word or phrase for each section. Which section was hardest to sum up?
-2. Marty says "Injustice is the product of a people that have lost the plot of the story." Where do you see that connection today?
-3. Hellenism was "a narrative of self-preservation." How does that narrative show up in your culture? In your own choices?
-4. Each response to Hellenism had a gift and a flaw (corrupt partnership, compromise, isolation, lost compassion, imperial means). Which flaw are you most prone to?
-5. Paul asks what Jesus looks like in Philippi, Ephesus and Corinth. What does Jesus look like where you live?
-6. Session 5 asks "where are we today and how did we get here." What do you hope to understand about the church by the end of it?
-7. Make a timeline (whiteboard or butcher paper) of the whole story. What do you notice when you see it all at once?
+1. Try the short review from memory by giving one word or phrase for each section. Which section was hardest to sum up?
+2. Marty says, "Injustice is the product of a people that have lost the plot of the story." Where do you see that connection today?
+3. Hellenism was "a narrative of self-preservation." How does that narrative show up in your culture, and how does it show up in your own choices?
+4. Each response to Hellenism had a gift and a flaw (corrupt partnership, compromise, isolation, lost compassion, and imperial means). Which flaw are you most prone to?
+5. Paul asks what Jesus looks like in Philippi, Ephesus, and Corinth. What does Jesus look like where you live?
+6. Session 5 asks, "Where are we today, and how did we get here?" What do you hope to understand about the church by the end of this session?
+7. Make a timeline of the whole story on a whiteboard or butcher paper. What do you notice when you see it all at once?
 
 ## Sources
 

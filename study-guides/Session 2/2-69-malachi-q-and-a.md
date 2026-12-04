@@ -1,5 +1,8 @@
 # BEMA 69 — Malachi: Q&A — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 69:** [bemadiscipleship.com/69](https://www.bemadiscipleship.com/69)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 69 · "Malachi — Q&A"
 **Hosts:** Marty Solomon & Brent Billings
@@ -220,12 +223,12 @@ Omitted — no chiasm is presented or claimed for Malachi in this episode.
 
 ## Discussion Questions
 
-1. Marty says the remnant was "robbed of [their] identity as partners of God" — not by brutal persecution but by a subtle, enticing cultural servitude. Where do you see that subtler kind of idolatry at work in your own context, and why is it "harder to identify and fight"?
-2. Rabbi Fohrman's question anchors the episode: "Do we imagine new tomorrows, or do we lie to ourselves about a better past?" Where are you tempted by a nostalgic "better past" that, honestly examined, "really wasn't what [you] remember it to be"?
-3. The hosts insist Malachi 3:10 is not a tithing formula but a diagnosis of apathetic unbelief. How does reading it as "when you don't believe in the promises of God… it has these larger consequences" change the way you hear it?
-4. Malachi is a *dialogue* — God accuses, the people ask "How have we…?", God answers. Where in your life would an honest Q&A with God surface a "How have we…?" you'd rather not ask?
-5. The book turns on a faithful remnant who "talked with each other" and wrote their names on a scroll of remembrance. What would it look like for you and a few others to "put [your] names on a scroll and set out to become people of the promise"?
-6. Marty confesses to wanting to "go back to how it was four years ago." You can only go forward, not backward. What is one forward step God may be inviting you into that nostalgia is keeping you from taking?
+1. Marty says the remnant was *"robbed of your identity as partners of God"*—not by brutal persecution, but by a subtle, enticing cultural servitude. Where do you see that subtler kind of idolatry at work in your own context, and why is it so much harder to fight than overt idolatry?
+2. Rabbi David Fohrman's question anchors the episode: *"Do we imagine new tomorrows, or do we lie to ourselves about a better past?"* Where are you tempted by a nostalgic "better past" that, honestly examined, *"really wasn't what we remember it to be"*?
+3. The hosts insist that Malachi 3:10 is not a transactional tithing formula, but a diagnosis of apathetic unbelief—warning that *"when you don't believe in the promises of God"* and take an apathetic approach to your walk, *"it has these larger consequences."* How does reading the verse in that context change the way you hear it?
+4. Malachi is structured as a dialogue: God brings an accusation, the people push back with an incredulous question like *"How have we shown contempt?"*, and God answers. Where in your life would an honest question-and-answer conversation with God surface a defensive question you would rather not ask?
+5. The book turns on a faithful remnant who *"talked with each other"* and were willing to *"put their names on a scroll and set out to become people of the promise."* What would it look like for you and a few others to commit yourselves together as people of God's promise?
+6. Marty confesses to wanting to *"go back to how it was four years ago."* Since you can only go forward and not backward, what is one forward step God may be inviting you into that nostalgia is keeping you from taking?
 
 ---
 

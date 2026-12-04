@@ -1,5 +1,8 @@
 # Silent Years - Welcome to Hellenism
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 75:** [bemadiscipleship.com/75](https://www.bemadiscipleship.com/75)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Jim Feicht (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 75 · Session 3
 Source transcript: [3-75-silent-years-welcome-to-hellenism.md](../Transcripts/3-75-silent-years-welcome-to-hellenism.md)
 Speakers: Marty Solomon, Brent Billings, Jim Feicht (guest)
@@ -116,12 +119,12 @@ No scripture passage is exegeted. Passing references only:
 
 ## Discussion Questions
 
-1. Marty says Hellenism is the water we swim in ("make your mornings about YOU"). Where do you see "all about me" in your own week, and does it feel like a worldview or just normal life?
-2. Alexander's four pillars (education, healthcare, entertainment, athletics) are not evil. How do you tell when a good thing is carrying a narrative you did not choose?
-3. The Hasmoneans had their land and temple back and still lost the story. What does that suggest about the difference between having the right structures and trusting the story?
-4. Which of the five responses (embrace and mix, abandon, sword, obedience) feels closest to your own instinct when culture presses against your faith? What does each get right and wrong?
-5. Marty says "Don't throw them under the bus" about the Sadducees and Herodians. What would it look like to be honest about our own "both/and" without condemning it too quickly?
-6. Brent says "In the desert, you know you need God." What is the modern equivalent of the desert, and what is the modern equivalent of walking into the Greco-Roman city?
+1. Marty says we live in a Hellenistic culture, illustrated by the coffee shop sign reading, "Make your mornings about YOU." Where do you see an "all about me" mindset in your own week, and does it feel like a worldview or just normal life?
+2. Alexander's four pillars—education, healthcare, entertainment, and athletics—are not evil in themselves. How do you tell when a good thing is carrying a narrative you did not choose?
+3. The Hasmoneans won back their land and temple and still lost the story. What does that suggest about the difference between having the right structures and trusting the story?
+4. Of the five Jewish responses to Hellenism—the Sadducees and Herodians who embraced and mixed with it, the Essenes who abandoned it, the Zealots who fought it with the sword, and the Pharisees who pursued strict obedience—which feels closest to your own instinct when culture presses against your faith? What does each response get right, and what does it get wrong?
+5. Marty warns us about the Sadducees and Herodians, saying, "Don't throw them under the bus." What would it look like to be honest about our own desire to have both God and worldly comfort without condemning ourselves or others too quickly?
+6. Brent says, "In the desert, you know you need God." What is the modern equivalent of the desert, and what is the modern equivalent of walking into a comfortable Greco-Roman city?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # Wisdom and Meaning
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 45:** [bemadiscipleship.com/45](https://www.bemadiscipleship.com/45)  
+> **Original Content By:** Brent Billings (co-host) and Reed Dent (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 45 · Session 2
 Source transcript: [2-45-wisdom-and-meaning.md](../Transcripts/2-45-wisdom-and-meaning.md)
 Book: Proverbs 2:21-22; 10:3; 20:21; 15:22; 19:21; 26:4-5; 3:5-6 · Ecclesiastes 7:13-14; 7:15; 7:1-4
@@ -137,13 +140,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Reed says the wisdom literature zooms from the grand communal epic down to "the family's caravan along the way" — your work, money, speech, and the people who annoy you. Where have you treated the "quotidian" as *less* spiritual than prayer or worship, and what would change if you didn't?
-2. "Wisdom is not knowing *what* is true, but *when* it's true." Take the back-to-back fool verses (Prov 26:4-5): describe a real situation where you had to decide whether to "answer the dolt" — what context made one response wise and the other foolish?
-3. Reed reframes his students' "is it a sin?" into "is it *wise* or *foolish*?" Try it on a decision you're facing. What context "opens up" when you stop asking only about right and wrong?
-4. The episode refuses to resolve Proverbs 3:5-6 ("he will make your paths straight") against Ecclesiastes 7:13-14 ("who can straighten what He has made crooked?"). Which text do you more naturally live by — and what does the *other* one have to teach you right now?
-5. *Hevel* is smoke: obscuring, impermanent, un-graspable — "the only way through is through." Where are you currently tempted to "explain the meaning of everything" instead of passing through the mist?
-6. The 85-year-old-on-the-porch thought experiment says meaning lives in what a life has *cost*, not in the pleasant endpoint. What costly, difficult stretch of your story turned out to carry the most meaning — and does "better the house of mourning" ring true to it?
-7. Session 1 asked whether the partner would say *yes*; Session 2 sits with a partner who has largely failed, sliding toward "anti-story." What does it mean that God still bothers to hand that failing partner a wisdom tradition for living well in the ordinary day?
+1. Reed says the wisdom literature zooms from the grand communal epic down to "the family's caravan along the way"—your work, money, speech, and the people who annoy you. Where have you treated the *quotidian*, the ordinary daily stuff of life, as less spiritual than prayer or worship, and what would change if you treated it as equally sacred?
+2. Rachel Held Evans writes, "Wisdom is not knowing *what* is true, but *when* it's true." Looking at the back-to-back commands about answering a fool in Proverbs 26:4–5, describe a real situation where you had to decide whether to "answer the dolt" or stay quiet—and what context made one response wise and the other foolish.
+3. Reed reframes his students' question "Is it a sin?" into "Is it *wise* or *foolish*?" Try that reframe on a decision you're facing. What context opens up when you stop asking only about right and wrong?
+4. The episode refuses to resolve Proverbs 3:5–6 ("he will make your paths straight") against Ecclesiastes 7:13–14 ("who can straighten what He has made crooked?"). Which text do you more naturally live by, and what does the *other* one have to teach you right now?
+5. Ecclesiastes' word *hevel* (often translated "meaningless") actually means smoke or mist—obscuring, impermanent, and ungraspable—so "the only way through is through." Where are you currently tempted to "explain the meaning of everything" instead of passing through the mist?
+6. Reed's thought experiment—imagining being teleported straight to your 85-year-old self on a porch surrounded by grandkids—suggests that meaning lives in what a life has *cost*, not in a pleasant endpoint. What costly, difficult stretch of your story turned out to carry the most meaning, and does Ecclesiastes' claim that it is "better to go to the house of mourning" ring true to it?
+7. Session 1 asked whether the partner would say *yes*; Session 2 sits with a partner who has largely failed, sliding toward the anti-story. What does it mean that God still bothers to hand that failing partner a wisdom tradition for living well in the ordinary day?
 
 ## Sources
 

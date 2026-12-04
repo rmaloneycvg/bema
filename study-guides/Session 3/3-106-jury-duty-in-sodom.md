@@ -1,5 +1,8 @@
 # Jury Duty in Sodom
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 106:** [bemadiscipleship.com/106](https://www.bemadiscipleship.com/106)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 106 · Session 3
 Source transcript: [3-106-jury-duty-in-sodom.md](../Transcripts/3-106-jury-duty-in-sodom.md)
 Book: Matthew 11:20-30 (with Ezekiel 28:11-19, Ezekiel 16:48-52, Exodus 33:14, Numbers 12:3, Jeremiah 6:16) · Hosts: Marty Solomon, Brent Billings
@@ -138,13 +141,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Jesus says the Triangle "did not repent," though they believed. What would it look like for a devoted, Text-knowing community today to believe fully and still not repent?
+1. Jesus says the towns of the Galilean Triangle—Chorazin, Bethsaida, and Capernaum—"did not repent," even though they believed. What would it look like for a devoted, Text-knowing community today to hold all the right beliefs and still fail to repent?
 2. Ezekiel 16 defines Sodom's sin as arrogance, abundance, and neglect of the poor. How does that change what you assumed Sodom was about?
 3. Why does Jesus use pagan Tyre and Sidon as the witness against God's own people? What does this say about who the "outsider" is in the story?
 4. Read Ezekiel 28 as Tyre, then as Adam. What does each reading emphasize?
-5. Walk through the three echoes (Exodus 33:14, Numbers 12:3, Jeremiah 6:16). What does each claim, and how would a first-century Jew in Capernaum hear them?
-6. Marty says the yoke is "light, not easy." What is the difference between a demanding road and a heavy load?
-7. Where might we be the Triangle: devoted, knowledgeable, and unaware of who we are pushing to the margins?
+5. Walk through the three echoes in Matthew 11:28-29 (Exodus 33:14, Numbers 12:3, and Jeremiah 6:16). What does each claim, and how would a first-century Jew in Capernaum hear them?
+6. Marty points out that Jesus's yoke is light, not easy. What is the difference between walking a demanding road and carrying a heavy load of guilt and shame?
+7. Where might we resemble the towns of the Galilean Triangle—devoted and knowledgeable, yet unaware of whom we are pushing to the margins?
 
 ## Sources
 

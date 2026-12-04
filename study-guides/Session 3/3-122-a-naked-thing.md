@@ -1,5 +1,8 @@
 # BEMA 122: A Naked Thing — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 122:** [bemadiscipleship.com/122](https://www.bemadiscipleship.com/122)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Episode 122**
 **Hosts:** Marty Solomon & Brent Billings
 **Primary text:** Matthew 19:1–30 · with Genesis 2:24, Deuteronomy 24:1, and allusions to Genesis 24 & 26
@@ -209,15 +212,15 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Jesus adopts Shammai's *strict* position on divorce but for Hillel's *merciful* reason — protecting the woman. Where in your own life or community do you see rules enforced with the right letter but the wrong heart? What would it look like to keep the rule *for the sake of the vulnerable* instead?
+1. Jesus adopts Rabbi Shammai's *strict* position on divorce, yet for Rabbi Hillel's *merciful* reason—protecting the woman. Where in your own life or community do you see rules enforced with the right letter but the wrong heart, and what would it look like to keep the rule *for the sake of the vulnerable* instead?
 
-2. Marty argues that this teaching has often been used to shame the very people (especially women) it was meant to protect. How should a community hold both the seriousness of covenant *and* the restoration of those who have been through divorce?
+2. Marty argues that this teaching has often been used to shame the very people—especially women—it was meant to protect. How should a community hold both the seriousness of covenant *and* the restoration of those who have been through divorce?
 
-3. The rich young man "kept all the commandments" yet went away sad. If his hidden issue was *coveting a different life* (commandment 5 ↔ 10, "be satisfied with your lot"), where might that same discontent be hiding in a life that looks obedient on the surface?
+3. The rich young man claimed he had kept the commandments, yet he went away sad. Drawing on Rabbi David Fohrman's parallel between the fifth commandment (honoring father and mother) and the tenth (not coveting), Marty suggests the young man's hidden issue was coveting a different life instead of being satisfied with his lot. Where might that same discontent be hiding in a life that looks obedient on the surface?
 
-4. Jesus says the twelve will "judge" the tribes — but judgment here means *mishpat*, putting the world back together. How does reframing judgment as restoration change the way you imagine the "age to come" and your own participation in it?
+4. Jesus tells the disciples they will "judge" the twelve tribes of Israel—but judgment here means *mishpat*, putting the world back together. How does reframing judgment as restoration change the way you imagine the age to come and your own participation in it?
 
-5. 122 episodes in, Marty insists every hard command traces back to "trust the story." Pick one command from Matthew 19 (protect the vulnerable, be satisfied with your lot, be radically generous). What would you have to *trust* about God's story in order to actually do it?
+5. Looking back over 122 episodes, Marty insists that every hard command traces back to the series' founding premise: "trust the story." Choose one hard command from Matthew 19—protecting the vulnerable, being satisfied with your lot, or practicing radical generosity—and ask yourself: what would you have to *trust* about God's story in order to actually live that out?
 
 ---
 

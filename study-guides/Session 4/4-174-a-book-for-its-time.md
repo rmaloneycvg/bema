@@ -1,5 +1,8 @@
 # Revelation — A Book for Its Time
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 174:** [bemadiscipleship.com/174](https://www.bemadiscipleship.com/174)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 174 · Session 4 · Source transcript: [4-174-a-book-for-its-time.md](../Transcripts/4-174-a-book-for-its-time.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 1:1-20](https://www.biblegateway.com/passage/?search=Revelation%201%3A1-20&version=NIV).
@@ -131,13 +134,13 @@ Links are title-and-author searches, not direct product pages, so a hit is not g
 
 ## Discussion Questions
 
-1. Marty says "nothing shapes a narrative more than the ending." How does what you believe about the ending change what you do this week?
+1. Marty says that "nothing shapes a narrative more than the ending." How does what you believe about the ending change what you do this week?
 2. If Revelation is "not written primarily about the future," what changes about how you read it? What would you lose, and what would you gain?
 3. The first hearers knew Daniel, Zechariah, and Ezekiel by heart. Which Old Testament passages do you need to know better to hear John as they did?
-4. The seven stars were a Roman image for who controls the universe. What images in our culture make the same claim, and how does Jesus "holding the stars" answer them?
+4. The seven stars were a Roman image for who controls the universe. What images in our culture make the same claim, and how does the picture of Jesus holding the seven stars answer them?
 5. John roots his vision in his own suffering. How does shared suffering make encouragement believable?
-6. Marty says silence on this topic is a way of letting ourselves "off the hook." Where is the line between humility and avoidance?
-7. How does this episode continue the story from Session 1's partnership through Jude's warning against compromise with Rome?
+6. Marty says that staying silent on Revelation can be a way of letting ourselves "off the hook." Where is the line between humility and avoidance?
+7. How does this episode continue the biblical story from God's call to partnership in Session 1, through Jude's warning against compromising with Rome, into Revelation?
 
 ## Sources
 

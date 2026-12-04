@@ -1,5 +1,8 @@
 # A Good Eye
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 98:** [bemadiscipleship.com/98](https://www.bemadiscipleship.com/98)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 98 · Session 3
 Source transcript: [3-98-a-good-eye.md](../Transcripts/3-98-a-good-eye.md)
 Book: Matthew (Matthew 6:19-34; 7:1-12) · Hosts: Marty Solomon, Brent Billings
@@ -148,14 +151,14 @@ Registry read before analysis: [through-lines.md](../Through%20Lines.md).
 
 ## Discussion Questions
 
-1. When you read the news or your own life, which do you find more easily, the good or the bad? What does "What you look for you will find" say about that habit?
+1. When you look at the news or examine your own life, which do you find more easily, the good or the bad? What does "What you look for you will find" say about that habit?
 2. Where in your own life has worry kept you from being generous with money, time, or attention? What are you afraid will run out?
-3. Marty says "Trusting the story is *ayin tovah*." What would it look like to practice Genesis 1 as a lens this week?
-4. Which of the three judgments (civil, discernment, valuing a person) do you most often confuse? Where has "don't judge" been used to shut down loving accountability?
+3. Marty says, "Trusting the story is *ayin tovah*," meaning a good, generous eye. What would it look like to start from the goodness of Genesis 1 as your lens this week?
+4. Which of the three kinds of judgment—civil judgment, discernment, or determining a person's value—do you most often confuse? Where has "don't judge" been used to shut down loving accountability?
 5. Marty says we don't forgive because we worry people won't get what they deserve. Is that true for you? What would it mean to give that worry back to God?
-6. Who are the "dogs" and "pigs" in your world, the people you quietly think haven't earned the pearls? How could you offer a witness of shalom instead of a lecture?
-7. How does reading Matthew 6:19 through 7:12 as one thread change what ask, seek, and knock mean to you?
-8. Marty says both sides of today's sociopolitical conversation are "bathed in worry." How might a good eye change one conversation you are having?
+6. In Matthew 7:6, "dogs" and "pigs" were figures of speech for outsiders who never signed up for Torah's "pearls." Who are the outsiders you are tempted to lecture with rules they never agreed to, and how could you offer a witness of shalom instead?
+7. How does reading Matthew 6:19 through 7:12 as one thread change what "ask, seek, and knock" mean to you?
+8. Marty points out that both sides of today's sociopolitical divide are driven by fear and worry. How might a good eye change one conversation you are having?
 
 ## Sources
 

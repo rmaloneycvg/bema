@@ -1,5 +1,8 @@
 # Uncut Corners
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 135:** [bemadiscipleship.com/135](https://www.bemadiscipleship.com/135)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 135 · Session 4
 Source transcript: [4-135-uncut-corners.md](../Transcripts/4-135-uncut-corners.md)
 Book: Acts (Acts 1:1-11; Acts 2:1-47) · Speakers: Marty Solomon (host), Brent Billings (co-host)
@@ -128,14 +131,14 @@ Book: Acts (Acts 1:1-11; Acts 2:1-47) · Speakers: Marty Solomon (host), Brent B
 
 ## Discussion Questions
 
-1. Octavian built a story to claim power, and the senators wrote in a clause to keep him in check. Where do you see "empire stories" shaping what we assume is normal, and how does the ascension story reframe the "ends of the earth" mission?
-2. Marty gives two hearings of "are you going to restore the kingdom to Israel?" Which sounds more natural to you after 40 days of Kingdom teaching, and what changes if Jesus leaves *because* they get it?
-3. Pentecost redeems the golden calf story (3,000 slain vs. 3,000 saved). What does it mean that the Spirit-filled community begins by mending a broken covenant rather than starting fresh?
-4. Marty says the 3,000 *repented*, not *converted*. How does hearing "repentance" as "come back" change how you think about the church's relationship to Israel's story?
-5. "If there are no uncut corners in your celebration of Jesus, you are not Pentecostal." What would uncut corners look like in your own community this month?
-6. Peter trusts his reinstatement and preaches. Where are you tempted to "get hung up on your failure" rather than trust the story?
-7. Marty asks whether this movement will become "a welcoming community for the mumzer." Who is the mumzer in your setting, and what would a welcome cost?
-8. Jesus is raised on First Fruits, "the poor man's sacrifice." How does that change how you hear the resurrection?
+1. Octavian built a story to claim power, and the senators kept a check on him by framing themselves as the witnesses carrying Rome's story outward. Where do you see empire stories shaping what we assume is normal, and how does Jesus's ascension reframe our mission to go "to the very ends of the earth"?
+2. Marty offers two ways of hearing the disciples' question, "Are you going to restore the kingdom to Israel?" Which hearing sounds more natural to you after forty days of Kingdom teaching, and what changes if Jesus leaves *because* they understand the partnership?
+3. At Pentecost, God redeems the golden calf story, turning 3,000 people slain at Sinai into 3,000 saved in Jerusalem. What does it mean that the Spirit-filled community begins by mending a broken covenant rather than starting a brand-new religion?
+4. Marty says the 3,000 people at Pentecost *repented* rather than *converted*. How does hearing repentance as a call to "come back" change how you think about the church's relationship to Israel's story?
+5. Marty quotes his teacher Ray: "If there are no uncut corners in your celebration of Jesus, you are not Pentecostal." Remembering the Torah command to leave the corners of a field unharvested for the alien, the orphan, and the widow, what would leaving uncut corners look like in your community this month?
+6. Marty notes that Peter was willing to "trust in his reinstatement... not get hung up on his failure." Where are you tempted to stay hung up on your failure rather than trust God's forgiveness and step back into the story?
+7. Marty asks whether this movement will become "a welcoming community for the mumzer," the outsider or outcast. Who is the outsider in your setting, and what would welcoming them cost?
+8. Jesus is raised on the festival of First Fruits, when barley—the poor man's grain—was offered, making him "the poor man's sacrifice." How does that change how you hear the resurrection?
 
 ## Sources
 

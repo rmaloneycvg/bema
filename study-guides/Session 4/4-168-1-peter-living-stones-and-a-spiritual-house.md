@@ -1,5 +1,8 @@
 # 1 Peter - Living Stones and a Spiritual House
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 168:** [bemadiscipleship.com/168](https://www.bemadiscipleship.com/168)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 168 · Session 4 · Source transcript: [4-168-1-peter-living-stones-and-a-spiritual-house.md](../Transcripts/4-168-1-peter-living-stones-and-a-spiritual-house.md)
 
 Passages: [1 Peter 1:1-2](https://www.biblegateway.com/passage/?search=1%20Peter%201%3A1-2&version=NIV); [1 Peter 3:8-16](https://www.biblegateway.com/passage/?search=1%20Peter%203%3A8-16&version=NIV); [1 Peter 4:12-19](https://www.biblegateway.com/passage/?search=1%20Peter%204%3A12-19&version=NIV)
@@ -106,13 +109,13 @@ Registry read for context only (targeted greps). Each motif links to where it is
 
 ## Discussion Questions
 
-1. Marty says we are many stones and one temple. What changes in your community when you picture perseverance as shared rather than individual?
-2. 1 Peter 3:9 says to repay evil with blessing. What would that look like in a conflict you face now?
+1. Marty emphasizes that believers are many living stones built into a single temple. What changes in your community when you picture perseverance as something shared rather than carried alone?
+2. First Peter 3:9 calls believers to "repay evil with blessing." What would that look like in a conflict you are facing right now?
 3. Marty draws a line between real persecution and culture-war discomfort. Where do you find it hard to tell them apart?
-4. Marty asks whether the church is "just about Supreme Court justices." What does the Kingdom look like if it "operates differently"?
-5. Peter moved from the sword to feeding sheep. What past failure of yours has become part of how you serve?
-6. Marty asks how to "carry the comfort and privilege" you have. What would doing that concretely mean for you?
-7. How does Peter's call to be ready with "the reason for the hope" fit with gentleness and respect?
+4. Marty contrasts trying to protect Christian influence through political power and Supreme Court appointments with choosing "forgiveness, love, and compassion at our own expense." What does it look like for the church to trust that the Kingdom "operates differently" from worldly power?
+5. Peter moved from taking up the sword and denying Jesus to being restored on a beach and feeding Jesus's sheep. How has a past failure in your own life become part of how you serve others today?
+6. Marty asks, "How do I carry the comfort and privilege that I still have?" in a way that serves others. What would using your comfort or privilege for the sake of others look like concretely this week?
+7. In 1 Peter 3:15, Peter tells believers to be ready to give a reason for their hope, yet to do so with gentleness and respect. Why do those two things—giving an answer and showing gentleness—belong together?
 8. If the church isn't meant to restore a "Christian world," what is its role as a minority voice?
 
 ## Sources

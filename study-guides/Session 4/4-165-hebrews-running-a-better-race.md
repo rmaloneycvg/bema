@@ -1,5 +1,8 @@
 # Hebrews - Running a Better Race
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 165:** [bemadiscipleship.com/165](https://www.bemadiscipleship.com/165)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 165 · Session 4 · Source transcript: [4-165-hebrews-running-a-better-race.md](../Transcripts/4-165-hebrews-running-a-better-race.md)
 
 Passages: [Hebrews 1:1-3](https://www.biblegateway.com/passage/?search=Hebrews%201%3A1-3&version=NIV), [Hebrews 10:19-39](https://www.biblegateway.com/passage/?search=Hebrews%2010%3A19-39&version=NIV)
@@ -151,14 +154,14 @@ Marty's note on the three claims: "The end of the inclusio takes the three point
 
 ## Discussion Questions
 
-1. Marty says Hebrews offers "a better version of everything they already hold dear" rather than "something new." How does that change what "better" means when you read it? What would it look like to say "better" without implying "replaces"?
-2. If the temple was destroyed and the community felt its center gone, what in your own life or church feels like "the temple" that holds your faith in place? What would it mean for that to be taken away?
-3. Marty says Jesus "showed us how to suffer." How does a high priest who "knows what it's like to be us" change how you pray or ask for help in suffering?
-4. The inclusio brackets chapters 1-10 so we read the argument before chapters 11-13. What would be lost if you read the Hall of Faith and "run the race" without the high-priest argument first?
-5. Marty says the faithfulness that matters is "faithfulness to the heart of God, which is loving others," not "eating kosher" or "wearing tassels." Which of our own "tassels" are we tempted to confuse with that heart?
-6. Hebrews ends with "let us go out beyond the city gates." Who are the people "on the fringes" you and your group are positioned to reach?
-7. Marty argues that faith-in-atonement-leads-to-justification-leads-to-salvation is "maybe not as biblical as we thought it was." What is at stake if that chain is a later systematization? What questions do you want next week's episode to answer?
-8. How does reading Hebrews as a post-temple sermon to a suffering Jewish community change your hearing of Hebrews 10:26-31?
+1. Marty explains that Hebrews does not introduce "something new," but presents Jesus as "a better version of everything they held dear in the Levitical system." How does that change what "better" means as you read Hebrews, and how can we talk about Jesus as "better" without implying that God replaced Israel?
+2. If the temple was destroyed and the Jewish community felt its center gone, what in your own life or church feels like "the temple" that holds your faith in place? What would it mean for that to be taken away?
+3. Marty says Jesus "showed us how to suffer." How does having a high priest who "knows what it's like to be us" change how you pray or ask for help in suffering?
+4. The author brackets Hebrews 1-10 as a single argument before turning to the Hall of Faith and "run the race" in chapters 11-13. What would be lost if we read those later chapters on perseverance without grounding ourselves in the high-priest argument first?
+5. Marty says the faithfulness that matters is "faithfulness to the heart of God, which is loving others," rather than "eating kosher" or "wearing tassels." Which of our own religious "tassels" are we tempted to confuse with that heart?
+6. Hebrews ends with the call, "Let us go out beyond the city gates." Who are the people "on the fringes" that you and your group are positioned to reach?
+7. Marty argues that linking atonement, justification, and salvation into a single theological chain was "formulated centuries later than the Bible authors." What might be at stake if those ideas are distinct conversations in the New Testament rather than one fused formula?
+8. How does reading Hebrews as a post-temple sermon to a suffering Jewish community change how you hear the warning in Hebrews 10:26-31 ("no sacrifice for sins is left but only a fearful expectation of judgment")?
 
 ## Sources
 

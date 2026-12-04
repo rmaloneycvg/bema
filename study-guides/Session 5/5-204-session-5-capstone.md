@@ -1,5 +1,8 @@
 # Session 5 Capstone
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 204:** [bemadiscipleship.com/204](https://www.bemadiscipleship.com/204)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 204 · Session 5
 Source transcript: [5-204-session-5-capstone.md](../Transcripts/5-204-session-5-capstone.md)
 Book: Closing readings for the five sessions (Sarah Bessey's "The Benediction" and "The Commissioning"), and what comes next
@@ -153,13 +156,13 @@ Verse links use NIV. The Scripture in this episode comes inside Sarah Bessey's r
 
 ## Discussion Questions
 
-1. The Benediction pictures faith as sorting through boxes on a journey. What have you left behind on your own journey through these five sessions? What turned out to be precious enough to keep?
+1. The Benediction pictures faith as sorting through boxes on a journey. What have you left behind on your own journey through these five sessions, and what turned out to be precious enough to keep?
 2. "Fear is not our motivator." Where does fear still motivate your faith or your choices?
-3. The prayer contrasts religion that has "it's all figured out" with being "an explorer." Which describes you better right now? Which would you like to describe you?
-4. "Plant gardens in your exile, work for the good of your city." What would that look like where you live?
+3. The prayer contrasts religion that "tells us that it's all figured out" with being "an explorer." Which describes you better right now, and which would you like to describe you?
+4. The prayer urges listeners to "plant gardens in your exile, work for the good of your city." What would that look like where you live?
 5. "You belong here. There's room for you." Who needs to hear that from you or your group?
 6. The hosts refuse to write discussion questions so groups can find their own way. What has your group learned about wrestling with the Text together?
-7. The Commissioning says "You are right now where you belong." Where are you being sent, right now, in your ordinary life?
+7. The Commissioning says, "You are right now where you belong." Where are you being sent, right now, in your ordinary life?
 
 ## Sources
 

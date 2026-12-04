@@ -1,5 +1,8 @@
 # Theosabes
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 139:** [bemadiscipleship.com/139](https://www.bemadiscipleship.com/139)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 139 · Session 4
 Source transcript: [4-139-theosabes.md](../Transcripts/4-139-theosabes.md)
 Book: Acts (Acts 12:25 and Acts 13:1-52); Psalms (Psalm 2:7); Isaiah (Isaiah 49:6)
@@ -143,12 +146,12 @@ Registry read as context only (`through-lines.md`). Each motif below is tagged (
 
 ## Discussion Questions
 
-1. The synagogue loved Paul's sermon and begged him to return, but resisted when the whole city came. Why is the guest list harder than the message? Where do you see that today?
-2. Marty says "We all have those people." Who are "those people" for you or your community, and what does the synagogue's reaction teach you about your own reaction?
-3. How does reading Isaiah 49:6 as a commission to "us" change how you hear "we now turn to the Gentiles"?
-4. Why might Hillel's "welcome but not family" be an easier position than the gospel's "children of God"? Where do we still hold a "distant cousin" category?
-5. Marty argues the Gospel has been reduced to "a message about heaven and hell and escaping a world of doom and destruction." What changes in your community if the story is about a God redeeming this world and a place at the table for all?
-6. What do the name changes (Saul to Paul, "Barnabas and Paul" to "Paul and Barnabas") say about humility and mission? What would it take for you to give someone else "the nod"?
+1. The synagogue loved Paul's sermon and begged him to return, yet resisted when the whole city came. Why is the guest list harder to accept than the message, and where do you see that tension today?
+2. Marty points out that every group has "those people" they are tempted to leave off the guest list. Who are those people for you or your community, and what does the synagogue's reaction in Pisidian Antioch teach you about your own instincts?
+3. How does reading Isaiah 49:6 as God's longstanding command to Israel—what the Lord commanded "us"—change how you hear Paul and Barnabas declare in Acts 13:46, "We now turn to the Gentiles"?
+4. Why might Rabbi Hillel's position—welcoming God-fearing Gentiles as "distant cousins" rather than full family—feel easier than the gospel's declaration that they are full-fledged children of God? Where do we still keep a "distant cousin" category today?
+5. Marty argues the Gospel has been reduced to "a message about heaven and hell and escaping a world of doom and destruction." What changes in your community if the story is instead about a God redeeming this world and offering a place at his table for all?
+6. What do the shifts in naming—from Saul to Paul, and from "Barnabas and Paul" to "Paul and Barnabas"—say about humility and mission? What would it take for you to step back and let someone else take the lead?
 7. Marty says the story is "a Sabbath rest available to all." How is Sabbath rest connected to who gets invited?
 
 ## Sources

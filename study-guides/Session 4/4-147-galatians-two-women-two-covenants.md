@@ -1,5 +1,8 @@
 # Galatians - Two Women, Two Covenants
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 147:** [bemadiscipleship.com/147](https://www.bemadiscipleship.com/147)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 147 · Session 4 · Source: [4-147-galatians-two-women-two-covenants.md](../Transcripts/4-147-galatians-two-women-two-covenants.md)
 
 Book(s): Galatians 4:8-31. Speakers: Marty Solomon, Brent Billings.
@@ -117,14 +120,14 @@ Book(s): Galatians 4:8-31. Speakers: Marty Solomon, Brent Billings.
 
 ## Discussion Questions
 
-1. Paul tells people who want to be "under the law" to listen to what the law says. Where might we use a standard to prove a point against the standard's own story?
-2. Marty says the circumcision party wanted to be Sarah and ended up as Hagar. How might a group with good intentions end up on the "slavery" side of the story without noticing?
-3. "Zeal is not the problem." What would zeal for the nations' blessing look like in your community, and how is it different from zeal for a boundary?
-4. Marty names "spiritual checkpoints" that people must pass to get justification. Which ones do we build today, and how would Paul's argument address them?
-5. Sarah is not named in the passage. What do you think is gained or lost by leaving her unnamed? What do you do when the hosts say "I don't know"?
-6. Paul calls the Gentile God-fearers "brothers" before making his case. What does the word do for the audience?
-7. Why does it matter that a Jew "would not cease to be a Jew" under Paul's gospel? How does that guard against replacement theology (see [4-142-calling-of-a-prophet](./4-142-calling-of-a-prophet.md))?
-8. Looking at the covenant diagram, which covenant do you instinctively think of yourself as standing under, and what changes if the answer is "adopted into Abraham's family by faith"?
+1. Paul challenges those who want to be "under the law" to listen to what the law actually says. Where might we use Scripture or a religious standard to prove a point that works against Scripture's own story?
+2. Marty says the circumcision party wanted to be Sarah and ended up as Hagar. How might a group with good intentions end up living on the side of slavery rather than promise without noticing?
+3. Marty says, "Zeal is not the problem." What would zeal for blessing the nations look like in your community, and how is it different from zeal for guarding boundaries?
+4. Marty warns that we often "create spiritual checkpoints that people have to get through in order to access justification." Which checkpoints do we build today, and how would Paul's argument dismantle them?
+5. Sarah is not named in Galatians 4:21-31. What do you think is gained or lost by leaving her unnamed, and how do you sit with mystery when the hosts themselves say, "I don't know"?
+6. Paul calls the Gentile God-fearers "brothers" and children of promise. What does that name do for an audience tempted to feel like second-class outsiders?
+7. Why does it matter that under Paul's gospel a Jew "would not cease to be a Jew"? How does that truth guard against replacement theology, the idea that the Church replaces Israel?
+8. Thinking about the biblical covenants—Noahic for all creation, Abrahamic for Abraham's descendants, and Sinai for Israel—which covenant do you instinctively imagine yourself standing under, and what changes if Paul's answer is that you are adopted into Abraham's family by faith?
 
 ## Sources
 

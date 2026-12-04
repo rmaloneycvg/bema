@@ -1,5 +1,8 @@
 # BEMA 40: One Story, Two Sources — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 40:** [bemadiscipleship.com/40](https://www.bemadiscipleship.com/40)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 2 (The Prophets) · Overview / context episode**
 Primary texts: none read verbatim. Discusses [1 Samuel](https://www.biblegateway.com/passage/?search=1%20Samuel%201&version=NIV), [2 Samuel](https://www.biblegateway.com/passage/?search=2%20Samuel%201&version=NIV), [1 Kings](https://www.biblegateway.com/passage/?search=1%20Kings%201&version=NIV), [2 Kings](https://www.biblegateway.com/passage/?search=2%20Kings%201&version=NIV), [1 Chronicles](https://www.biblegateway.com/passage/?search=1%20Chronicles%201&version=NIV), and [2 Chronicles](https://www.biblegateway.com/passage/?search=2%20Chronicles%201&version=NIV)
 Hosts: Marty Solomon (host), Brent Billings (co-host)
@@ -136,11 +139,11 @@ Motifs genuinely engaged in this episode (each with a cited quote):
 
 ## Discussion Questions
 
-1. Marty claims that for the Hebrew mind "history is prophetic" — written to wake people up, not merely to report. How does reading Samuel/Kings as a *message* rather than a neutral record change what you look for in those stories?
+1. Marty claims that for the Hebrew mind, "history is prophetic"—written to wake people up, not merely to report. How does reading Samuel and Kings as a *message* rather than a neutral record change what you look for in those stories?
 2. Brent says both sources are "right," just written from different perspectives with different limits. Where in your own life have you told the same true story two different ways depending on when and why you were telling it? Which telling was "more true"?
 3. The ancient world wrote history with an open agenda, unlike the Western ideal of unbiased reporting. Is a declared agenda more honest than a hidden one? What agenda do you bring when you tell your own history?
-4. Chronicles — the last word of the Hebrew Bible — was written in exile, looking back. What does it mean that the canon ends with a captive people still retelling their story rather than with a tidy resolution?
-5. Marty urges listeners to hold the Source A / Source B framework "loosely" and to beware teachers who say "this is the way that it is." Where are you gripping an interpretive tool too tightly, and what would loosening your grip look like?
+4. Chronicles—the last word of the Hebrew Bible—was written in exile, looking back. What does it mean that the canon ends with a captive people still retelling their story rather than with a tidy resolution?
+5. Marty urges listeners to hold the Source A and Source B framework "loosely" and to beware teachers who say, "This is the way that it is." Where are you gripping an interpretive tool too tightly, and what would loosening your grip look like?
 
 ---
 

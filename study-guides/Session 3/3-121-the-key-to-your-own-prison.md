@@ -1,5 +1,8 @@
 # BEMA 121: The Key to Your Own Prison — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 121:** [bemadiscipleship.com/121](https://www.bemadiscipleship.com/121)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Hosts: Marty Solomon & Brent Billings**
 **Primary texts:** [Matthew 18:1–35](https://www.biblegateway.com/passage/?search=Matthew%2018%3A1-35&version=NIV); [Luke 15:4–7](https://www.biblegateway.com/passage/?search=Luke%2015%3A4-7&version=NIV); [1 Corinthians 3:10–15](https://www.biblegateway.com/passage/?search=1%20Corinthians%203%3A10-15&version=NIV); [Genesis 4:23–24](https://www.biblegateway.com/passage/?search=Genesis%204%3A23-24&version=NIV)
 
@@ -210,12 +213,12 @@ Related text: [Ezekiel 34](https://www.biblegateway.com/passage/?search=Ezekiel%
 
 ## Discussion Questions
 
-1. Marty reframes "who is the greatest?" as the same worldview-jockeying we still do on social media. Where do you catch yourself arguing "I am the greatest" under the cover of defending a worldview — and what would it look like to "become like a little child" in those moments?
-2. The fire-of-hell sayings are read as qualitative images about not letting anything make you stumble, with [1 Corinthians 3](https://www.biblegateway.com/passage/?search=1%20Corinthians%203%3A10-15&version=NIV) as the lens. What are you building your life on that would be "refined" by fire — and what might be "wood, hay, or straw"?
-3. Marty's big point about the Matthew 18 process is "keep the circle as small as possible." Think of a current conflict: who have you already told that you didn't need to? What would keeping the circle small require of you?
-4. "Seventy-seven times" is a call to out-forgive the full lineage of evil ([Genesis 4:23–24](https://www.biblegateway.com/passage/?search=Genesis%204%3A23-24&version=NIV)). Is there a person or wound where you have quietly set a ceiling on forgiveness? What does removing the ceiling look like in practice?
-5. The unforgiving servant "left the presence of the King unchanged." Where have you received staggering mercy and then failed to pass it on — and where might you be holding "the key to your own prison"?
-6. Matthew's lost sheep celebrates "a God who loves finding lost things," not merely a sinner who repents. How does that subtle shift change the way you picture God's posture toward the outsider (the mamzer) — and toward you?
+1. Marty reframes the disciples' question, "Who is the greatest?" as the same worldview-jockeying we still do on social media. Where do you catch yourself arguing "I am the greatest" under the cover of defending a worldview, and what would it look like to "become like little children" in those moments?
+2. Jesus's warnings about "the fire of hell" are read here as qualitative images about removing whatever makes you stumble, using [1 Corinthians 3](https://www.biblegateway.com/passage/?search=1%20Corinthians%203%3A10-15&version=NIV) as a lens. What are you building your life on that will endure and be refined by fire, and what might turn out to be wood, hay, or straw?
+3. Marty's central point about the conflict-resolution process in Matthew 18 is to keep the circle as small as possible—"do not get more people involved than you need to." Think of a current conflict: who have you already brought in that you didn't need to, and what would keeping the circle small require of you?
+4. Jesus's call to forgive "seventy-seven times" echoes Lamech in [Genesis 4:23–24](https://www.biblegateway.com/passage/?search=Genesis%204%3A23-24&version=NIV), calling disciples to out-forgive the full lineage of evil. Is there a person or wound where you have quietly set a limit on forgiveness, and what would removing that limit look like in practice?
+5. The unforgiving servant "left the presence of the King unchanged." Where have you received staggering mercy and then failed to pass it on, and where might you be holding "the key to your own prison"?
+6. Matthew's parable of the lost sheep celebrates "a God who loves finding lost things," rather than focusing first on a sinner who repents. How does that subtle shift change the way you picture God's posture toward the outsider (the *mamzer*)—and toward you?
 
 ---
 

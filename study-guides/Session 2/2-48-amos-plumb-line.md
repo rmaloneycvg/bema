@@ -1,5 +1,8 @@
 # Amos - Plumb Line
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 48:** [bemadiscipleship.com/48](https://www.bemadiscipleship.com/48)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 48 · Session 2
 Source transcript: [2-48-amos-plumb-line.md](../Transcripts/2-48-amos-plumb-line.md)
 Book: Amos 1:1-2:16; 4:1; 5:4-15; 5:21-27; 6:1-7; 7:1-9; 8:1-6. The transcript prints the NET; Brent reads aloud from the NIV.
@@ -158,12 +161,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Amos spends six oracles letting Israel cheer the condemnation of their neighbors before turning the same standard on them. Where do you most easily cheer judgment on "them" — and what would it feel like for Amos to say "now it's us"?
-2. "It's B." The thing Amos is cranked up about is justice, stated on the surface. Reading your own tradition's "what we believe" page, how much of it is Source A (right belief) versus Source B (right treatment of the poor) — and what does that ratio reveal?
-3. Marty insists the biblical world reads sin "corporately, not just individually," and names cheap T-shirts and the iPhone supply chain as a modern "straw tax on the poor." Name one system you are "complicit in... some of which I don't really have a choice." What would it look like to *care*, even without clean answers?
-4. God says the festivals, assemblies, and harp-music are "a stench" while the poor are crushed (5:21-24). Where might our most heartfelt worship be undercut by injustice we tolerate — and what would it mean to "let justice roll on like a river"?
-5. In Amos 7, God relents from locusts and fire but will "spare them no longer" at the plumb line. How do you hold together a God who argues with his prophet *and* tells the hard truth about the crooked wall? Is the warning itself a mercy?
-6. Reed Dent refused to "pick" between Source A and Source B, insisting idolatry *produces* injustice. What idols ("the stories we buy into") in your own life quietly shape how you treat other people?
+1. Amos spends six oracles letting Israel cheer the condemnation of their neighbors before turning the same standard on them. Where do you most easily cheer judgment on "them," and what would it feel like for Amos to say, "Now it's us"?
+2. When Brent reads Amos 2, Marty concludes that the message is clearly Source B—justice and care for the poor, stated right on the surface. Looking at your own tradition's "what we believe" page, how much of it focuses on Source A (right belief and worship) versus Source B (right treatment of the poor), and what does that ratio reveal?
+3. Marty insists that the biblical world sees sin corporately, not just individually, and points to cheap T-shirts and the iPhone supply chain as a modern "straw tax on the poor." Name one system you are part of—or "complicit in"—where you feel trapped without easy alternatives. What would it look like to actually care about that system, even without clean answers?
+4. God says the festivals, assemblies, and harp music are "a stench" while the poor are crushed (Amos 5:21–24). Where might our most heartfelt worship be undercut by injustice we tolerate, and what would it mean to "let justice roll on like a river"?
+5. In Amos 7, God relents from sending locusts and fire, yet says he will "spare them no longer" at the plumb line. How do you hold together a God who argues with his prophet *and* tells the hard truth about the crooked wall? Is the warning itself a mercy?
+6. Reed Dent refused to "pick" between Source A and Source B, insisting idolatry *produces* injustice. What idols—"the stories we buy into"—in your own life quietly shape how you treat other people?
 7. Session 1 established the *partnership*; Amos opens the age of the partner's unfaithfulness. What does it tell you about God that his first move toward a failing partner is to *send a mouthpiece* with a warning rather than walk away?
 
 ## Sources

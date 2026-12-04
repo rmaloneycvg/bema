@@ -1,5 +1,8 @@
 # The Plot to Kill Jesus
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 130:** [bemadiscipleship.com/130](https://www.bemadiscipleship.com/130)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 130 · Session 3
 Source transcript: [3-130-the-plot-to-kill-jesus.md](../Transcripts/3-130-the-plot-to-kill-jesus.md)
 Book: Matthew; John — a thematic study of the characters behind Jesus's execution (Matthew 27:19; John 19:12-16)
@@ -128,12 +131,12 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Discussion Questions
 
-1. Marty calls "who killed Jesus?" a "ticking time bomb" because of how the answer has been weaponized against Jewish people for centuries. Why does *precision* here — chief priests, not "the Jews," not "the Pharisees" — matter morally, not just historically? Where else do sloppy, group-blaming answers to "who did this?" still do real-world harm?
-2. The episode argues Jesus knew he would die in Jerusalem "not because he has his God Goggles" but because he was walking knowingly into a confrontation with corrupt religious power that "nobody survives." How does framing Jesus's foreknowledge as *moral courage* rather than *supernatural prediction* change the way you read his final week?
-3. Jesus "spends three years confronting the Pharisees... and survives," but "less than one week confronting the corrupt rule of the chief priests and gets himself killed." What does it say that the deadliest opposition came not from theological debate but from *entrenched religious power and money*? Where do you see that same dynamic today?
-4. Marty distinguishes waging war on "Rome as a political empire" from waging war on "Empire itself" — a lie that can set up shop "in their own Jewish house." What would it look like to resist "Empire" in your own community or church *without* simply picking a political fight? What does "my servants would fight / but my kingdom is not of this world" rule out?
-5. The chief priests kept "just enough rules... that they are aligned with Torah" while breaking "over 15 commandments" about a fair trial — corruption that stays technically legal. How do you tell the difference between faithful obedience and a system that has "figured out how to live within all of these corrupt loopholes"?
-6. Marty openly loves the Coptic tradition of Pilate's repentance while admitting "that's not history, that's tradition" — "I am a sucker for happy endings and a stickler for hope." Is it healthy to cherish a hopeful legend you know may not be true? When does hope honor the story, and when does it rewrite it?
+1. Marty calls the question, "Who killed Jesus?" a "ticking time bomb" because of how the answer has been weaponized against Jewish people for centuries. Why does precision here—naming the corrupt chief priests rather than "the Jews" or "the Pharisees"—matter morally as well as historically? Where else do sweeping accusations that blame an entire group still cause real-world harm?
+2. The episode argues that Jesus knew he would die in Jerusalem not simply because he put on divine "God Goggles" to peer into the future, but because he walked knowingly into a confrontation with corrupt religious power that "nobody survives to tell that tale." How does viewing his foreknowledge as *moral courage* rather than *supernatural prediction* change the way you read his final week?
+3. Jesus spent three years confronting the Pharisees and survived, yet he spent less than one week confronting the corrupt rule of the chief priests and was killed. What does it reveal that the deadliest opposition came not from theological debate, but from *entrenched religious power and money*? Where do you see that same dynamic today?
+4. Marty distinguishes waging war on "Rome as a political empire" from waging war on "Empire itself"—a lie that had set up shop even inside the temple leadership. What would it look like to resist the ways of Empire in your own community or church without turning it into a worldly political fight, and what tactics does Jesus's statement—"My kingdom is not of this world because if it were, my servants would fight"—rule out?
+5. The chief priests kept "just enough rules... that they are aligned with Torah" while breaking "over 15 commandments" governing a fair trial—corruption dressed up as legality. How do you tell the difference between genuine obedience and a system that simply exploits legal loopholes?
+6. Marty openly loves the Coptic Church's legend of Pilate's repentance while acknowledging that it is tradition rather than history, admitting, "I am a sucker for happy endings and a stickler for hope." Is it healthy to cherish a hopeful tradition you know may not be historical? When does hope honor the biblical story, and when does it rewrite it?
 
 ## Sources
 

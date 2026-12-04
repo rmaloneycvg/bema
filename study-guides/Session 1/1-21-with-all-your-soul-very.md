@@ -1,5 +1,8 @@
 # With All Your Soul & "Very"
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 21:** [bemadiscipleship.com/21](https://www.bemadiscipleship.com/21)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Reed Dent (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 21 · Session 1
 Source transcript: [1-21-with-all-your-soul-very.md](../Transcripts/1-21-with-all-your-soul-very.md)
 
@@ -144,13 +147,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. The test of the *nephesh* asks whether God *has* you, or only when he meets your demands. Where do you catch yourself saying, in Marty's words, "Yeah, I'll follow God *as long as He ___*"? What would it look like for God to "have" that part of you unconditionally? *(Ex 17:1-7.)*
-2. Marty distinguishes *testing God* (an ultimatum — "unless you do X, I won't move") from *asking for reassurance* (Gideon — "help me in my unbelief"). Think of a recent prayer: were you making a demand or honestly asking for help to trust? How can you tell the difference in yourself? *(Ex 17:2; Judges 6:36-40.)*
-3. At the rock, the elders watch "Moses trying to kill the Holy One of Israel," and the scene "screams Jesus" — a God who steps between us and the blow. How does seeing God as the one who *takes* the strike (rather than delivering it) reshape your picture of God's character? *(Ex 17:6; compare the bow in the clouds and the blood path.)*
-4. Marty's rabbi says you can diagnose Empire vs. Shalom by *where the weak and marginalized are* — on the fringes, on the bottom, or protected in the middle. Where are the weak located in the communities you belong to (church, workplace, family), and what would "circling the wagons" around them require of your *meod*? *(Ex 17:8-13; Deut 25:17-19.)*
-5. The rabbis read "choose men who will fight *for us*" alongside Gideon's soldiers who drank from their hands to make way for others. Where is your strength currently spent mostly on yourself, and where could it be spent "for us" — for those who cannot do for themselves? *(Ex 17:9.)*
-6. Reed argues all three tests are finally one test: "what the community is doing with those who can't do for themselves." If God were measuring your community by that single question right now, what would the "test strip" read — and what one change would move it? *(Ex 17; the Jesus Shema.)*
-7. Moses names the altar *Adonai Nissi* — "The LORD is my Banner" — because the banner points past itself to God. What "banners" in your life are meant to point beyond themselves, and are people looking at the banner or at the God behind it? *(Ex 17:15-16.)*
+1. In Exodus 17, the test of the soul (*nephesh*) asks whether God truly has all of you, or only has you as long as he meets your demands. Where do you catch yourself placing conditions on your allegiance to God, and what would it look like for God to have that part of you unconditionally?
+2. Marty distinguishes putting God to the test—issuing an ultimatum that you will not move unless God acts on your terms—from Gideon's honest prayer for reassurance in Judges 6 when he was having a hard time believing. Think of a recent prayer of your own: were you making a demand of God, or honestly asking him to help you trust, and how can you tell the difference?
+3. In Exodus 17:6, as God stands before the rock, the elders watch what Reed calls "Moses trying to kill the Holy One of Israel," a scene Marty says "screams Jesus"—a God who steps between us and the blow, just as in the bow in the clouds and the blood path. How does seeing God as the one who takes the strike rather than delivering it reshape your picture of his character?
+4. Marty's rabbi teaches that you can tell a community of empire from a community of shalom by where the weak and marginalized are placed: left on the fringes, pushed to the bottom, or protected in the middle. Where are the weak located in your church, workplace, or family, and what would circling the wagons around them require of your strength and resources (*meod*)?
+5. In Exodus 17:9, the rabbis read "choose men who will fight for us" alongside Gideon's soldiers who drank from their hands so others could get water too. Where is your strength currently spent mostly on yourself, and where could it be spent for those who cannot do for themselves?
+6. Reed argues that all three wilderness tests come down to one question: what the community is doing with those who cannot do for themselves. If God were measuring your community by that single standard right now, what would it reveal, and what one change would move you closer to loving God and loving your neighbor?
+7. At the end of Exodus 17, Moses names the altar *Adonai Nissi*—"The LORD is my Banner"—because an ancient banner pointed past itself to where the god resided. What practices, gifts, or ministries in your life are meant to be banners pointing beyond themselves, and are people stopping at the banner or seeing the God behind it?
 
 ## Sources
 

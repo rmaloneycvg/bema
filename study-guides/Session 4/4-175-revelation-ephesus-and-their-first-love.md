@@ -1,5 +1,8 @@
 # Revelation - Ephesus and Their First Love
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 175:** [bemadiscipleship.com/175](https://www.bemadiscipleship.com/175)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 175 · Session 4 · Source transcript: [4-175-revelation-ephesus-and-their-first-love.md](../Transcripts/4-175-revelation-ephesus-and-their-first-love.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 2:1-7](https://www.biblegateway.com/passage/?search=Revelation%202%3A1-7&version=NIV).
@@ -110,13 +113,13 @@ None identified. The hosts describe no mirrored structure in the letter to Ephes
 ## Discussion Questions
 
 1. The Ephesians tested false apostles and kept right practice, yet Christ says they forsook their first love. How can a community do the right things and still lose something?
-2. Marty offers three hunches: love for Jesus, for each other, or for inclusion of the Gentile. Which seems best supported by the Text, and why?
+2. Marty offers three hunches for what that first love was: love for Jesus, love for each other, or love for including Gentiles. Which seems best supported by the Text, and why?
 3. Brent describes the Nicolaitan argument as "God knows what's in my heart." Where do we hear versions of that today?
-4. What changed between Ephesians and Revelation? How does persecution change what it costs to love the "other"?
-5. Why might John begin a letter about the whole empire in the city the emperor chose as his seat?
+4. What changed between Paul's letter to the Ephesians and John's letter in Revelation? How does persecution change what it costs to love the "other"?
+5. Why might John begin a letter about the whole empire in Ephesus, the city the emperor chose as his seat?
 6. Marty says Ephesus is "the wrong church letter" for learning John's method. What do we gain by learning a method slowly?
 7. What is your community's first love, and what would it look like for it to cool?
-8. How does Revelation 2 continue the arc from Session 3's Hellenism and Session 4's false teachers to the church's calling as God's partner?
+8. How does the letter to Ephesus continue the thread from Hellenism in Session 3 and the false teachers in Session 4 to the church's calling as God's partner?
 
 ## Sources
 

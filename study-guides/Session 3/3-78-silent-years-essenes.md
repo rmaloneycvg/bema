@@ -1,5 +1,8 @@
 # Silent Years - Essenes
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 78:** [bemadiscipleship.com/78](https://www.bemadiscipleship.com/78)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 78 · Session 3 · Source transcript: [3-78-silent-years-essenes.md](../Transcripts/3-78-silent-years-essenes.md)
 
 Speakers: Marty Solomon, Brent Billings · Header passages: [Jeremiah 6:16](https://www.biblegateway.com/passage/?search=Jeremiah%206%3A16&version=NIV), [Isaiah 40:1-5](https://www.biblegateway.com/passage/?search=Isaiah%2040%3A1-5&version=NIV)
@@ -159,14 +162,14 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. The Essenes left because the temple system seemed beyond saving, while Zachariah stayed. Where do you see yourself, and what would it cost to choose the other path?
+1. The Essenes left Jerusalem because the temple system seemed beyond saving, while Zachariah stayed and kept serving as a priest. Which posture comes more naturally to you, and what would it cost you to choose the other path?
 2. Marty says the Essenes' commitment is to "know the path and walk the path." What is the difference between knowing the text and walking it, and which is harder for you?
-3. The Essenes built a dam and a canal so their mikvahs had living water. What is a "dam and canal" in your life, something costly you do to do the right thing in God's way?
-4. Marty says the Essenes' bet on Isaiah 40 paid off within three miles of Qumran. What does this suggest about God's faithfulness during the "silent" years?
-5. "They're not talking to anybody." What does withdrawing from people protect, and what does it forfeit? How does this connect to the crossroads calling in Session 2?
-6. Marty says God is "looking for some Essenes," but in the middle of the action. What would an engaged Essene community look like in your setting?
-7. Jeremiah 6:16 ends with "We will not follow it!" How does this change the Essenes' hope that Israel will someday ask for the path?
-8. John the Baptist looks Essene but goes to the people. What does his move say about how to keep the path and bless others?
+3. In the desert heat, the Essenes built a dam and a canal so their immersion pools would have "living water" from rain rather than water carried by human hands. What is a costly effort in your own life that you take on just to do the right thing in God's way?
+4. Marty notes that the Essenes' bet on Isaiah 40 paid off when Jesus was baptized in the Jordan less than three miles from Qumran. What does this suggest about God's faithfulness during the years that seemed silent?
+5. Brent says the problem with the Essenes is that "they're not talking to anybody." What does withdrawing from surrounding culture protect, what does it forfeit, and how does this contrast with God's call for his people to live at the crossroads of the nations?
+6. Marty says God is "looking for some Essenes," but "right in the middle of the action" rather than hidden in the desert. What would an engaged Essene-style community look like in your setting?
+7. In Jeremiah 6:16, God tells the people to ask for the ancient paths, yet the verse ends with their refusal: "We will not follow it!" How does that refusal complicate the Essenes' hope that Israel would someday wake up and ask for the path?
+8. John the Baptist looks Essene in his devotion, yet he goes out to the people. What does his move say about how to keep the path and bless others?
 
 ## Sources
 

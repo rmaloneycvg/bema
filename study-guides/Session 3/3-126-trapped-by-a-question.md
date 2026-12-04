@@ -1,5 +1,8 @@
 # BEMA 126 — Trapped by a Question — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 126:** [bemadiscipleship.com/126](https://www.bemadiscipleship.com/126)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 3 (The Gospels)
 **Episode:** 126 · "Trapped by a Question"
 **Hosts:** Marty Solomon & Brent Billings
@@ -258,12 +261,12 @@ flowchart TB
 
 ## Discussion Questions
 
-1. Jesus tells the trap-setters to "give Caesar his coin, but never your worship," then asks (by implication) "whose image is on *you*?" What "empires" today collect your coin — and where is the line past which they must never collect your worship?
-2. Jesus takes Hillel's yoke of love and pushes it *past* even Hillel, making the hated Samaritan the hero. Who is the "Samaritan" your own circle would find hardest to call neighbor, and what would it look like to let love go that far?
-3. Marty insists "only the one who does something is a neighbor... orthopraxy" over orthodoxy. Where in your life is your theology correct but your practice absent — and what one act would turn belief into neighbor-love?
-4. The Good Samaritan is a *remez* to 2 Chronicles 28 — "the story has already happened." How does discovering that Jesus is reactivating an older Scripture, rather than inventing a new moral tale, change the way you read the parable?
-5. Jesus's Psalm 110 riddle leaves the "son of David / is this divinity?" question open on purpose. What is gained by sitting with that unresolved — "dancing with it" — rather than rushing to a tidy answer?
-6. The same week in which Jesus out-interprets every faction is the week that gets him killed. What does it mean that the Messiah embodies the story not by winning arguments into safety, but by confronting corruption all the way to the cross?
+1. Jesus tells the questioners, "Give Caesar his stupid coin, but don't you ever give him your worship," and then implies a deeper question: "Whose image and whose inscription is on you?" What modern empires collect your money or allegiance today, and where is the line past which they must never collect your worship?
+2. Jesus takes Rabbi Hillel's interpretive lens—the yoke of love—and pushes it *past* even Hillel, making the hated Samaritan the hero. Who is the "Samaritan" your own circle would find hardest to call a neighbor, and what would it look like to let love go that far?
+3. Marty insists that "only the one who does something is a neighbor," valuing right practice (*orthopraxy*) over mere right belief (*orthodoxy*). Where in your life is your theology correct while your practice is absent, and what concrete action would turn your belief into neighbor-love?
+4. The Good Samaritan is an allusion (*remez*) to 2 Chronicles 28, where Samaritan leaders clothed, fed, and carried Judean captives back to Jericho—as Marty notes, "The story has already happened." How does discovering that Jesus is reactivating an older Scripture, rather than inventing a new moral tale, change the way you read the parable?
+5. Jesus's riddle from Psalm 110 about how the Messiah can be both David's son and David's Lord leaves the question of the Messiah's divinity open on purpose. What is gained by sitting with an unresolved question—what Marty calls dancing with the text—rather than rushing to a tidy answer?
+6. The same week in which Jesus out-interprets every faction is the week that gets him killed. What does it mean that the Messiah embodies the story not by winning arguments to stay safe, but by confronting corruption all the way to the cross?
 
 ---
 

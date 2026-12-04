@@ -1,5 +1,8 @@
 # BEMA 62 — Daniel: Son of Man — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 62:** [bemadiscipleship.com/62](https://www.bemadiscipleship.com/62)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 62 · "Daniel — Son of Man"
 **Hosts:** Marty Solomon & Brent Billings
@@ -253,11 +256,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Daniel's message is "a persistent and sometimes hidden message of perseverance." Where in your own season of "exile" — a place you did not choose and cannot yet leave — is the call simply to *stand strong* rather than to escape?
-2. The center of Chiasm A puts the confession "everything he does is right, and all his ways are just" into the mouth of the prideful, evil Nebuchadnezzar. Why might the author stage the justice-of-God claim through the villain, and where do you most struggle to say those words yourself?
-3. Marty insists prophecy "must have meant something" to its original audience before it means anything to us. How does reading Daniel 9's "sevens" *with* its first hearers — rather than as a timeline for our own day — change what you take from it?
-4. Daniel promises "protection and rescue... presence... a future and hope," yet to a people still suffering under empire. How do you hold God's deferred justice ("there is coming a day") together with the real suffering of the present without collapsing one into the other?
-5. The book says the kingdoms that look invincible "will fail and they will fall," brought down by pride, while the lasting kingdom belongs to the humble son of man who comes in the clouds. What "empires" in your life look permanent, and what would it mean to refuse to bow to them?
+1. Daniel's message is *"a persistent and sometimes hidden message of perseverance."* Where in your own season of "exile"—a place you did not choose and cannot yet leave—is the call simply to *stand strong* rather than to escape?
+2. At the structural center of Daniel's Aramaic half (Daniel 4:37), the prideful and evil King Nebuchadnezzar confesses, *"Everything he does is right, and all his ways are just."* Why might the author put this confession of God's justice into the mouth of the villain, and where do you most struggle to say those words yourself?
+3. Marty insists that prophecy must have had meaning for its original audience before it means anything to us. How does reading the apocalyptic "sevens" of Daniel 9 alongside its first hearers—rather than as a timeline for our own day—change what you take from it?
+4. Daniel promises protection, God's presence, and *"a future and hope"* to a people still suffering under empire. How do you hold God's promise of future justice (*"there is coming a day"*) together with the real suffering of the present without letting one erase the other?
+5. The book declares that the kingdoms that look invincible *"will fail and they will fall,"* brought down by pride, while the lasting kingdom belongs to the humble *"one like a son of man"* coming in the clouds. What "empires" in your life look permanent, and what would it mean to refuse to bow to them?
 
 ---
 

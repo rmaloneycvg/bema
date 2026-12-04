@@ -1,5 +1,8 @@
 # Jeremiah - Weeping
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 56:** [bemadiscipleship.com/56](https://www.bemadiscipleship.com/56)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 56 · Session 2
 Source transcript: [2-56-jeremiah-weeping.md](../Transcripts/2-56-jeremiah-weeping.md)
 Book: Jeremiah 2:1-3, 2:13, 2:20-37; 3:14-18; 7:1-11; 7:30–8:3; 19:10-15; 25:1-14 (with 2 Chronicles 36:20-21). The transcript prints the NET; Brent reads aloud from the NIV.
@@ -146,13 +149,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Jeremiah's image is *weeping*, and he accuses God, "You seduced me... and I was seduced." Where in your own life has a genuine calling turned out to be a far harder, lonelier thing than you signed up for — and what does it mean that God weeps alongside the one who carries it?
-2. Marty says Jeremiah brings a word with "no Hezekiah moment" — the time for repentance has passed and the discipline is now inevitable. How do you tell the difference between a season to *resist and reverse* and a season to *accept and humble yourself*? What makes the latter so hard to hear?
-3. Jeremiah reads the whole crisis through *broken covenant relationship* — "You are God's bride and you've broken relationship" — rather than through abstract theology. How would your sense of sin change if you framed it primarily as a betrayed relationship instead of a broken rule?
-4. Marty retires the Source A / Source B game because "idolatry is what's driving their injustice." Name one modern idol (consumerism, security, comfort) and trace honestly how serving it comes "at the expense of the foreigner, the fatherless and the widow." What would reversing that catch-22 cost you?
-5. The "two sins" are forsaking "the Spring of Living Water" *and* digging "broken cisterns that cannot hold water." What cracked cisterns have you dug — self-reliant substitutes that promise security but hold nothing?
-6. *Gehenna* in Jeremiah is a real valley of desolation, and Marty frames hell as "the utter desolation of choosing to not be a part of what God's doing" — "a very present-tense image." How does reading hell as present-tense desolation (rather than only a future destination) change how you hear Jeremiah's warning?
-7. In Session 1 the question was whether the partner would say *yes* to the covenant. In Jeremiah the partner's *no* has reached its consequence — yet God still says "Return, faithless people... for I am your husband" and tucks "a little bit of hope" inside the exile. Where do you most need to trust that God's refusal to quit survives even his discipline?
+1. Jeremiah's image is *weeping*, and he cries out to God, *"You seduced me, God, and I was seduced."* Where in your own life has a genuine calling turned out to be far harder and lonelier than you signed up for, and what does it mean to you that God weeps alongside the one who carries it?
+2. Marty says Jeremiah brings a word with *"no Hezekiah moment"*—unlike earlier days in Judah when repentance spared the city from Assyria, the window for repentance has closed and Babylon's discipline is now inevitable. How do you tell the difference between a season to *resist and reverse* and a season to *accept and humble yourself*, and what makes the latter so hard to hear?
+3. Jeremiah reads the whole crisis through *broken covenant relationship*—*"You are God's bride and you've broken relationship"*—rather than through abstract theology. How would your sense of sin change if you viewed it primarily as a betrayed relationship instead of a broken rule?
+4. Marty retires his running comparison between idolatry (Source A) and injustice (Source B) because in Jeremiah, *"their idolatry is what's driving their injustice."* Name one modern idol—such as consumerism, security, or comfort—and trace honestly how serving it comes *"at the expense of the foreigner, the fatherless and the widow."* What would it cost you to break that cycle by actively caring for the vulnerable instead?
+5. In Jeremiah 2:13, God names Israel's *"two sins"*: forsaking him, *"the Spring of Living Water,"* and digging *"broken cisterns, that cannot hold water."* What cracked cisterns have you dug—self-reliant substitutes that promise security but hold nothing?
+6. In Jeremiah, *gehenna* (*Gei Hinnom*) refers to an actual valley of desolation outside Jerusalem, and Marty frames hell as *"the utter desolation of choosing to not be a part of what God's doing"*—a *"very present tense image."* How does hearing hell as present desolation, rather than only a future destination, change the way you hear Jeremiah's warning?
+7. Earlier in Israel's story, the question was whether God's partner would say *yes* to the covenant. In Jeremiah, the partner's *no* has reached its consequence, yet God still calls his *"faithless people"* to return because *"I am your husband,"* and tucks *"a little bit of hope"* inside the sentence of exile. Where do you most need to trust that God's refusal to quit survives even his discipline?
 
 ## Sources
 

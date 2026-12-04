@@ -1,5 +1,8 @@
 # Revelation - Let the Games Begin
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 184:** [bemadiscipleship.com/184](https://www.bemadiscipleship.com/184)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 184 · Session 4 · Source transcript: [4-184-revelation-let-the-games-begin.md](../Transcripts/4-184-revelation-let-the-games-begin.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 8-9](https://www.biblegateway.com/passage/?search=Revelation%208-9&version=NIV) (the seven trumpets). (The transcript has no header block; title, number and session come from the filename and the session folder.)
@@ -142,12 +145,12 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 8-9](https://www.bibl
 ## Discussion Questions
 
 1. Marty says Revelation's numbers are "qualitative statements." What is communicated by "a third, a third, a third" that a literal reading cannot capture?
-2. If threeness is Shalom across God, people and creation, which of the three do you see breaking in your own city or community?
+2. If threeness is Shalom across God, people, and creation, which of those three relationships do you see breaking in your own city or community?
 3. Rome opened its games with the emperor presented as "king of kings and god most high." What does it say about John that he reuses that ceremony for God and the Lamb?
-4. Marty says "the way we run our race is what will tell the world who our God is." What would a watching world conclude about God from how your community handles opposition?
-5. The Olympic outline is pieced together with "liberty." How much weight should a reconstructed cultural pattern carry in an interpretation, and what would make you hold it loosely?
-6. The trumpets echo the Exodus plagues and Joel. What changes in your reading when the trumpets are an Exodus and not a forecast?
-7. Marty says some details "I'm not prepared to give you more insight into." How do you practice holding a question open ("dance with it") instead of forcing an answer?
+4. Marty says that "the way we run our race is what will tell the world who our God is." What would a watching world conclude about God from how your community handles opposition?
+5. Marty admits that his reconstruction of the Olympic opening ceremony takes some liberties with scattered historical evidence. How much weight should a reconstructed cultural pattern carry in an interpretation, and what would make you hold it loosely?
+6. The trumpets echo the Exodus plagues and Joel. What changes in your reading when you read the trumpets as a new Exodus rather than a forecast of the end of the world?
+7. When asked about details that break the pattern, Marty admits, "I'm not prepared to give you more insight." How do you practice holding a question open ("dance with it") instead of forcing an answer?
 8. The survivors "did not repent." How does John's honesty about this speak to people who expected disaster to turn the world toward God?
 
 ## Sources

@@ -1,5 +1,8 @@
 # Son of Man
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 102:** [bemadiscipleship.com/102](https://www.bemadiscipleship.com/102)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 102 · Session 3
 Source transcript: [3-102-son-of-man.md](../Transcripts/3-102-son-of-man.md)
 Book: Mark 2:1-12; Matthew 9:9-17; Hosea 6:4-9 · Hosts: Marty Solomon, Brent Billings
@@ -161,14 +164,14 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says Jesus's miracles serve his teaching rather than fixing everyone's problem. How does that change how you hear stories of healing, and what do you do with the "what about my brother?" problem?
-2. In the three Gospels the text says Jesus "saw their faith." What does faith look like when someone can see it, and who carries yours?
-3. Marty imagines the crowd saying "I don't want forgiveness, I want justice." Where do you feel that pull? What would it take to want what Jesus wants?
+1. Marty says Jesus's miracles serve his teaching rather than fixing everyone's problem. How does that change how you hear stories of healing, and what do you do with the "What about my brother?" problem when someone you love is not healed?
+2. In the three Gospels, the text says Jesus "saw their faith." What does faith look like when someone can see it, and who carries yours when you cannot carry yourself?
+3. Marty imagines the crowd saying, "I don't want forgiveness, I want justice." Where do you feel that pull, and what would it take to want what Jesus wants?
 4. How does the idea that Abel returns to forgive Cain, rather than to judge, change your picture of "Son of Man"? Is it convincing as a reading of Daniel?
-5. Matthew ends with "authority to man." What does it mean that God shares the work of forgiveness with people, and how does that connect to the Lord's Prayer?
+5. Matthew 9:8 ends with the crowd praising God for giving such "authority to man." What does it mean that God shares the work of forgiveness with people, and how does that connect to the Lord's Prayer?
 6. When Jesus eats with tax collectors and "sinners," what is a meal saying? Who sits at your table, and who would the Pharisees object to?
 7. Jesus quotes Hosea 6:6 and expects the Pharisees to hear the whole passage. What would change if we read the verses behind the quotes in Jesus's teaching?
-8. Marty says new ideas fit only people who are "yearning for new ideas and new wineskins." Where are you an old wineskin? What would "looking out for the outsider" cost in your setting?
+8. Marty says you cannot force new ideas into an old worldview. Where have you become an "old wineskin," and what would "looking out for the outsider" cost you in your current setting?
 
 ## Sources
 

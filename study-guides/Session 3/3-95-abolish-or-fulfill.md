@@ -1,5 +1,8 @@
 # Abolish or Fulfill
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 95:** [bemadiscipleship.com/95](https://www.bemadiscipleship.com/95)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 95 · Session 3
 Source transcript: [3-95-abolish-or-fulfill.md](../Transcripts/3-95-abolish-or-fulfill.md)
 Book: Matthew (Matthew 5:17-20; also Luke 24:44 and Matthew 7:28-29) · Hosts: Marty Solomon, Brent Billings
@@ -136,14 +139,14 @@ The hosts describe no chiasm in this episode. Omitted.
 
 ## Discussion Questions
 
-1. Which picture of "fulfill" did you grow up with: prophecy, a completed game, or something else? How does "interpret it and walk it out" change what Jesus is saying?
-2. Marty says abolishing Torah can mean right belief without right walk. Where might a person be right on paper and still abolishing?
-3. If Isaiah 53 and Amos are "fulfilled" by being walked out, which prophet is waiting for you to walk it out?
-4. Marty says the center of the Beatitudes is "righteousness looks like mercy." How would verse 20, about surpassing the Pharisees, read with that in mind?
-5. What does it mean to read the Bible "under the s'micha of the rabbi"? Which passage do you have to re-read through "love God and love others"?
-6. Brian McLaren's line says we make Jesus our Savior and Paul our Lord. In practice, whose reading do you reach for first?
-7. Brent's crowds-versus-disciples question has two valid readings. What do you do when two readings both seem faithful to the Text?
-8. How does this episode fit the story from Sinai to now: what did God want at Sinai, and what does Jesus show us about it?
+1. Which picture of "fulfill" did you grow up with: prophecy, a completed game, or something else? How does understanding fulfillment as interpreting Torah correctly and walking it out change what Jesus is saying?
+2. Marty says abolishing Torah can happen when someone has the right interpretation without walking it out. Where might a person be right on paper and still be abolishing Torah in practice?
+3. If Jesus fulfilled Isaiah 53 and Amos by walking their words out, which prophetic message is waiting for you to walk it out?
+4. Marty says that in the Beatitudes, "righteousness looks like mercy." How would Matthew 5:20, about surpassing the righteousness of the Pharisees, read with that in mind?
+5. What does it mean to read the Bible under the authority (*s'micha*) of Rabbi Jesus? Which difficult passage do you need to reread through the lens of loving God and loving others?
+6. Brian McLaren observes that Christians often make Jesus their Savior and Paul their Lord. In practice, whose teachings do you reach for first?
+7. Matthew 5:1 says Jesus taught his disciples, yet Matthew 7:28 says the crowds were amazed, and Marty notes two valid ways to read that tension. What do you do when two different readings both seem faithful to the Text?
+8. How does this episode connect Sinai to the Gospels? What did God want at Sinai, and what does Jesus show us about it?
 
 ## Sources
 

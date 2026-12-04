@@ -1,5 +1,8 @@
 # Revelation - The Fall of Greatness
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 188:** [bemadiscipleship.com/188](https://www.bemadiscipleship.com/188)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 188 · Session 4 · Source transcript: [4-188-revelation-the-fall-of-greatness.md](../Transcripts/4-188-revelation-the-fall-of-greatness.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: Revelation 17-20 ([17](https://www.biblegateway.com/passage/?search=Revelation%2017&version=NIV), [18](https://www.biblegateway.com/passage/?search=Revelation%2018&version=NIV), [19](https://www.biblegateway.com/passage/?search=Revelation%2019&version=NIV), [20](https://www.biblegateway.com/passage/?search=Revelation%2020&version=NIV)).
@@ -142,11 +145,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 1. Marty says John wrote a funeral dirge for an empire nobody saw falling. What systems today look invincible, and how would we live differently if we believed they would end?
 2. Revelation 18 lists merchants who grew rich from Babylon, down to "human beings sold as slaves." Where does our own security and comfort depend on a system like that?
 3. Marty suggests the invitation to "come out of her" falls on us as much as ever. What would it look like to leave Babylon without leaving the world?
-4. How does reading the lake of fire as images of empire, through Daniel 7, change the way you hear the judgment scenes?
+4. How does reading the lake of fire through Daniel 7—as an image of empire and false imperial narratives being destroyed—change the way you hear Revelation's judgment scenes?
 5. Marty calls the millennium "about as fictional as an Ewok" while taking John's hope seriously. What do we lose when we argue about the timeline and miss the point?
-6. Imprecatory prayers hand vengeance to God rather than casting curses. How does that compare with what we do with our anger at injustice?
-7. How does the Word of God, as rider, sword and last word, fit the God of the earlier story (partnership, patience, the refusal to quit)?
-8. The one story begins in Genesis 1 with chaos ordered and ends here with *Tehom* sealed. What does this show you about what God wants?
+6. Imprecatory prayers voice honest anger at injustice while handing vengeance over to God rather than casting curses. How does that compare with what we usually do with our anger at injustice?
+7. How does the picture of Jesus as the Word of God—the rider on the white horse whose sword is his word—fit with the God we have seen throughout Scripture's story of partnership, patience, and refusing to quit on his people?
+8. The biblical story begins in Genesis 1 with God ordering primordial chaos (*Tehom*) and arrives here in Revelation 20 with the abyss sealed. What does that bookend show you about what God wants for creation?
 
 ## Sources
 

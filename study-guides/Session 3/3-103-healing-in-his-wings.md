@@ -1,5 +1,8 @@
 # Healing in His Wings
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 103:** [bemadiscipleship.com/103](https://www.bemadiscipleship.com/103)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 103 · Session 3
 Source transcript: [3-103-healing-in-his-wings.md](../Transcripts/3-103-healing-in-his-wings.md)
 Book: Matthew 9:18-38 (with Mark 5, Numbers 15, Malachi 4, 2 Samuel 5, Ezekiel 34, Jeremiah 25) · Hosts: Marty Solomon, Brent Billings
@@ -131,11 +134,11 @@ Registry read before analysis: [through-lines.md](../Through%20Lines.md).
 ## Discussion Questions
 
 1. The woman reached for the tassel, not the rabbi. What does that say about how much of the Text she had absorbed while excluded from the assembly? Whose faith in your community is built on a Text they have had to hold alone?
-2. Marty says "every time Jesus does something, it's a commentary on Text." Pick one Jesus action from a recent reading. What Text might it be commenting on, and how does that change what you think he did?
+2. Marty says that whenever Jesus teaches, speaks, or acts, "it's a commentary on Text." Pick one action of Jesus from a recent reading. What Scripture might it be commenting on, and how does that change how you read the story?
 3. Why might Jesus say "tell everybody" in the Decapolis and "tell no one" in the Galilee? What does that suggest about who is ready for the story, and does it describe any group today?
 4. Ezekiel 34 lists what shepherds are supposed to do: strengthen the weak, heal the sick, bind the injured, bring back the strays. Which of these does your community do best? Which does it neglect?
 5. Marty reads "harvest" as God's blessing that hasn't reached the overlooked. Does that change how you hear "workers are few"? What would it look like to "find the people that need access to this harvest"?
-6. Marty: "We don't know our Text well enough." What is one practical step your group could take to know it better together?
+6. Marty admits, "We don't know our Text well enough." What is one practical step your group could take to know Scripture better together?
 7. Jesus enters a house where mourners are already performing grief. What does your culture provide for grieving, and where does it leave people on their own?
 
 ## Sources

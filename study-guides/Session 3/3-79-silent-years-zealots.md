@@ -1,5 +1,8 @@
 # Silent Years - Zealots
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 79:** [bemadiscipleship.com/79](https://www.bemadiscipleship.com/79)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Megan Gambino (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 79 · Session 3 · Source transcript: [3-79-silent-years-zealots.md](../Transcripts/3-79-silent-years-zealots.md)
 
 Speakers: Marty Solomon, Brent Billings, Megan Gambino (guest) · Header passages: [Numbers 25:6-9](https://www.biblegateway.com/passage/?search=Numbers%2025%3A6-9&version=NIV), [Numbers 25:11-13](https://www.biblegateway.com/passage/?search=Numbers%2025%3A11-13&version=NIV), [Acts 5:34-37](https://www.biblegateway.com/passage/?search=Acts%205%3A34-37&version=NIV)
@@ -175,13 +178,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says God's jealousy is a lover's passion, not envy. What changes in how you read "I am a jealous God" if the word is relational rather than a vice?
-2. God honors Phinehas with a "covenant of peace" after a violent act. How do you hold that alongside Marty's statement that redemptive violence "is not the way of the kingdom"?
-3. Of the Sadducees, Herodians, Essenes, and Zealots, which do you relate to most? What is the pro and the con for that group in your own life?
-4. Ray said that with a "true appreciation for the oppression of Rome" he might be "the first one off the cliff." Whose circumstances have you judged too quickly?
-5. Megan's embers-vs-flames image: where is your zeal burning people? What would "embers" look like?
-6. Marty says the church needs Zealots who will "lay their life down." How can zeal be channeled into love, mercy, and compassion rather than force?
-7. The Zealots carried a legitimate grief into a violent method. How does this episode move the story from Hellenism to the king who calls Zealots into his group?
+1. Marty says God's jealousy is a lover's passion, not envy. What changes in how you read "I am a jealous God" if the word describes relational devotion rather than a vice?
+2. In Numbers 25, God honors Phinehas with a "covenant of peace" after a violent act, yet Marty says the Zealots' redemptive violence "is not the way of the kingdom." How do you wrestle with both of those truths together?
+3. Of the Sadducees, Herodians, Essenes, and Zealots, which group do you relate to most? What is the pro and the con for that group in your own life?
+4. Standing at the fortress of Gamla, where thousands of Zealots leaped to their deaths rather than surrender, Ray told Marty that with a "true appreciation for the oppression of Rome," he might be "the first one off the cliff." Whose extreme choices or circumstances have you judged too quickly without understanding their pain?
+5. Megan describes channeling her passion into steady "embers" rather than flames that burn people. Where is your own zeal burning others, and what would healthy embers look like in your life?
+6. Marty says, "Jesus and God need Elijahs. They need Zealots, cause they're the ones that are going to get stuff done." How can zeal be channeled into "the weapons of love and of mercy and of compassion" rather than force?
+7. The Zealots took legitimate grief over oppression and turned it into violent resistance, yet Jesus still called Zealots into his own circle of disciples. Why do you think Jesus wanted Zealots in his group, and how does that shape the way we understand his kingdom?
 
 ## Sources
 

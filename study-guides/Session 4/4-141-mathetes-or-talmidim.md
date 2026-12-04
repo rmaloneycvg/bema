@@ -1,5 +1,8 @@
 # Mathetes or Talmidim
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 141:** [bemadiscipleship.com/141](https://www.bemadiscipleship.com/141)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 141 · Session 4 · Source: [4-141-mathetes-or-talmidim.md](../Transcripts/4-141-mathetes-or-talmidim.md)
 
 Book(s): Acts 16:1-10; 16:16-24; 17:1-15; 17:22-34; 18:1-17; 18:24-28; 19:1-7; 20:13-38. Speakers: Marty Solomon, Brent Billings.
@@ -126,14 +129,14 @@ Registry context only (read via targeted greps). Existing guides are linked with
 
 ## Discussion Questions
 
-1. Marty says "the message of the Gospel is whoever is being pushed out is welcome in." Who is being pushed out in your community, and what would "reversing" that look like?
-2. Paul circumcises Timothy and argued Gentiles need not be circumcised. How do those fit one logic, and why does that matter for how we read Paul?
-3. Paul starts with "I see that in every way you are very religious," not "you are a sinner." What would it look like to start from what is good in your neighbors' world?
-4. Marty says truth "just is wherever we find it," and also "think critically about" everything. How do you hold both?
-5. Paul waited days before casting out the spirit. When have you felt pressure to fix everything, and how do you discern timing?
-6. What is the difference between a student (*limud*) and a disciple (*talmid*)? Which are you, and who is following you?
-7. Marty contrasts planting churches with making disciples. Do you agree that the two can come apart? What would "rabbinic" discipleship look like in your setting?
-8. Luke's "about 12" is a signal that Paul looks like Jesus. What other details in Acts 13-20 echo Jesus' life?
+1. Marty says that the message of the Gospel is that "whoever is being pushed out is welcome in." Who is being pushed out in your community, and what would reversing that exclusion look like?
+2. In Acts 15, Paul argues that Gentiles do not need to be circumcised, yet in Acts 16 he circumcises Timothy, who as a half-Jewish *mumzer* had been barred from circumcision. How do both actions fit one consistent logic, and why does that matter for how we read Paul?
+3. In Athens, Paul begins his speech by saying, "I see that in every way you are very religious," rather than starting by condemning his listeners' sin. What would it look like to begin spiritual conversations by calling out what is good in your neighbors' world?
+4. Marty says of truth, "It just is wherever we find it," while also insisting that we must "think critically about" everything we study or consume. How do you hold together openness to truth outside the church and careful discernment?
+5. Paul waited days before casting the spirit out of the slave girl in Philippi. When have you felt pressure to fix everything at once, and how do you discern the right timing?
+6. In Hebrew, a *limud* is a student who learns content, while a *talmid* is a disciple who follows a rabbi to become like them in every way. Which describes you right now, and who is learning by following your life?
+7. Marty contrasts planting churches or expanding Christendom with making disciples the way Jesus did. Do you agree that the two can become separated, and what would making disciples rabbinically look like in your setting?
+8. Marty suggests that Luke's mention of Paul having "about 12" disciples in Ephesus signals that Paul is beginning to look like Jesus. What other details in Acts 13 through 20 echo Jesus's life?
 
 ## Sources
 

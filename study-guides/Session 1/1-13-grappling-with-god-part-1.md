@@ -1,5 +1,8 @@
 # Grappling with God, Part 1
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 13:** [bemadiscipleship.com/13](https://www.bemadiscipleship.com/13)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Reed Dent (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 13 · Session 1
 Source transcript: [1-13-grappling-with-god-part-1.md](../Transcripts/1-13-grappling-with-god-part-1.md)
 Book: Genesis (Genesis 25:19–34; 28:10–22; 31:43–55; walking through chs. 25–31)
@@ -111,13 +114,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty keeps asking why God is "stupidly gracious" to a man who "certainly doesn't deserve it." Where in your own life has grace shown up *before* any change on your part — and what did it do to you that earning it never could?
-2. Marty frames the choice as "a guy who wants it but doesn't have it together" (Jacob) versus "a guy who has it together but doesn't care" (Esau). Which are you more often — and does the claim that it's "easier to steer the momentum of a Jacob" sit comfortably or uncomfortably with you?
-3. The birthright is "a double portion of responsibility," not just a double inheritance. How does seeing the chosen role as *weight* rather than *reward* change how you think about being "chosen" or called?
-4. In their world, a spoken blessing could not be taken back — words "go to work." If you took the binding power of your own words that seriously, what would you say differently this week?
-5. Reed asks whether knowing "what God wants to have happen" ever justifies "doing underhanded things to make it happen." Rebekah's plot "backfires" even as it "works." Where are you tempted to force a good outcome by crooked means?
-6. Jacob meets God in the "middle of nowhere's nowhere" and only realizes it afterward — "God was in this place and I did not know it." Where might God have been present in an ordinary, in-between stretch of your life that you only recognize now?
-7. The hosts deliberately leave Jacob "hanging" with few conclusions, insisting the mess is "true to our experience." What is lost when we rush a messy story into a clean "good box / bad box" — and what might be gained by sitting in the tension?
+1. Marty keeps asking why God is *"stupidly gracious"* to Jacob, a man who *"certainly doesn't deserve it."* Where in your own life has grace shown up before any change on your part, and what did that grace do in you that earning it never could?
+2. Marty frames God's choice as between Jacob, a man who wants the mission even though he does not have it together, and Esau, a man who seems to have it together but simply does not care. Which one are you more often? How does Marty's claim that *"it's easier to steer the momentum of Jacob than it is to light a fire under an Esau"* sit with you?
+3. The birthright is *"a double portion of responsibility,"* not just a double inheritance. How does seeing the chosen role as weight rather than reward change the way you think about being chosen or called?
+4. In their world, a spoken blessing could not be taken back—those words *"go to work."* If you took the binding power of your own words that seriously, what would you say differently this week?
+5. Rebekah knows the prophecy that the older will serve the younger, and Reed asks whether knowing what God wants justifies *"doing underhanded things in order to make that happen."* Rebekah's plot succeeds materially yet backfires relationally. Where are you tempted to force a good outcome through underhanded or controlling means?
+6. Jacob meets God in the "middle of nowhere's nowhere" and only realizes it afterward, saying, *"God was in this place and I did not know it."* Where might God have been present in an ordinary, in-between stretch of your life that you only recognize now?
+7. The hosts deliberately leave Jacob's story hanging without tidy conclusions, insisting that its messiness is *"very true to our experience."* What is lost when we rush a complicated story into neat good and bad boxes, and what might be gained by sitting in the tension?
 
 ## Sources
 

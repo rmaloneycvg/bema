@@ -1,5 +1,8 @@
 # 1 John - Love and Truth
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 170:** [bemadiscipleship.com/170](https://www.bemadiscipleship.com/170)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 170 · Session 4 · Source transcript: [4-170-1-john-love-and-truth.md](../Transcripts/4-170-1-john-love-and-truth.md)
 
 Passages: [1 John 1:5-7](https://www.biblegateway.com/passage/?search=1%20John%201%3A5-7&version=NIV); [1 John 2:3-6](https://www.biblegateway.com/passage/?search=1%20John%202%3A3-6&version=NIV); [1 John 2:9-11](https://www.biblegateway.com/passage/?search=1%20John%202%3A9-11&version=NIV); [1 John 4:7-12](https://www.biblegateway.com/passage/?search=1%20John%204%3A7-12&version=NIV); [1 John 4:16-21](https://www.biblegateway.com/passage/?search=1%20John%204%3A16-21&version=NIV)
@@ -120,13 +123,13 @@ Coverage: 18 segments, all represented below.
 
 ## Discussion Questions
 
-1. Marty says "if it's not love, it is not truth." What would change in how you speak about a disagreement if you believed that?
+1. Marty says, "If it's not love, it is not truth, period, according to John." What would change in how you speak during a disagreement if you truly believed that?
 2. John makes one test of knowing God visible: love of the brother or sister you can see. Where is that test hardest for you?
-3. How does "walk as Jesus walked" shift if we ask first how Jesus walked, as the talmid would?
-4. Marty says we qualify love with truth while the Bible qualifies truth with love. Where have you seen each, and what did it produce?
-5. How is the Essene language of light and darkness reshaped by John, and what is gained when love is the measure?
-6. If God "doesn't need any more cosmic policeman," what is left for us to do?
-7. Marty invites you to wrestle with what made you uncomfortable. What did? How might Avram, Joseph, or David have wrestled with it?
+3. John calls believers to "walk as Jesus walked," just as a Jewish disciple (*talmid*) imitated every habit of their rabbi. How does that command shift when we pay close attention to how Jesus actually treated people?
+4. Marty observes that we often feel pressure to qualify our love with truth, whereas the Bible consistently qualifies our truth with love. Where have you seen each approach in practice, and what kind of fruit did it produce?
+5. In 1 John, the Essene language of walking in the light rather than darkness is reshaped around loving your brother or sister. What is gained when love—rather than rule-keeping or exclusion—becomes the measure of walking in the light?
+6. Marty says that God does not need any more "cosmic policemen" defending the Bible or policing others. If that is not our job, what is left for us to do?
+7. At the end of the episode, Marty invites listeners to wrestle with whatever made them uncomfortable. What challenged or unsettled you in this study, and how might biblical wrestlers like Avram, Joseph, or David have brought that tension to God?
 
 ## Sources
 

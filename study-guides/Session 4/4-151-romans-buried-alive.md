@@ -1,5 +1,8 @@
 # Romans - Buried Alive
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 151:** [bemadiscipleship.com/151](https://www.bemadiscipleship.com/151)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 151 · Session 4 · Source transcript: [4-151-romans-buried-alive.md](../Transcripts/4-151-romans-buried-alive.md)
 
 Passages: [Romans 5:6-21](https://www.biblegateway.com/passage/?search=Romans%205%3A6-21&version=NIV); [Romans 6:1-23](https://www.biblegateway.com/passage/?search=Romans%206%3A1-23&version=NIV). Marty and Brent cover Romans 5:6 through 6:19 on air.
@@ -123,13 +126,13 @@ Passages: [Romans 5:6-21](https://www.biblegateway.com/passage/?search=Romans%20
 
 ## Discussion Questions
 
-1. How does it change Romans 5:6-8 to read "good" as "worth saving" instead of "righteous"? What does it say about how God sees us?
-2. Marty says our image-of-God-ness is "more true than our depravity." Where have you been taught the reverse? What would change if you held both, with the image first?
-3. Walk through Romans 5:15-19 as a kal va'chomer. What is the "light" case and what is the "heavy" case? Why does the form matter?
-4. Marty says grace kills the fear behind sin. Where does fear or scarcity drive your own choices? What would "dying to that way of thinking" look like?
-5. How is baptism as a "forsaking" different from baptism as only a sign of belief? What does your community teach?
-6. If "eternal life starts now," what is one concrete way your group could live it this week?
-7. How did the Genesis 1 story shape Paul's thinking here? Where else have you seen Paul return to Session 1 themes?
+1. In Romans 5:7, Paul distinguishes a "righteous" person from a "good" person, which Marty reads as someone whose life has inherent worth and is worth saving. How does that distinction change the way you hear Romans 5:6-8, and what does it say about how God sees us?
+2. Marty says our image-of-God identity is "more true than our depravity," even while sin remains destructive. Where have you been taught the reverse, and what would change if you held both truths together with the image of God first?
+3. Read Romans 5:15-19 as a *kal va'chomer*, a Jewish lesser-to-greater ("how much more") argument. What is the lesser case and what is the greater case, and why does that argument form matter?
+4. Marty says grace kills the fear behind sin. Where does fear or scarcity drive your own choices, and what would "dying to that way of thinking" look like?
+5. How is understanding baptism as a "forsaking" of an old way of life different from treating it only as a sign of belief, and what does your community teach?
+6. Brent says, "Eternal life starts now," pointing to a present quality of life rather than just life after death. What is one concrete way your group could live out that life this week?
+7. How did the Genesis 1 story shape Paul's thinking in Romans 5 and 6, and where else have you seen Paul return to Session 1 themes?
 
 ## Sources
 

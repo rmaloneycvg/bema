@@ -1,5 +1,8 @@
 # Revelation - Waking Up in Sardis
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 179:** [bemadiscipleship.com/179](https://www.bemadiscipleship.com/179)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 179 · Session 4 · Source transcript: [4-179-revelation-waking-up-in-sardis.md](../Transcripts/4-179-revelation-waking-up-in-sardis.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 3:1-6](https://www.biblegateway.com/passage/?search=Revelation%203%3A1-6&version=NIV). (The transcript has no header block; title, number and session come from the filename and the session folder. Marty uses a slide presentation; the photos are in the chapter artwork.)
@@ -123,13 +126,13 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 3:1-6](https://www.bi
 
 ## Discussion Questions
 
-1. Sardis had a reputation of being alive and was dead. What is your church's (or community's) reputation, and what would "wake up" mean there?
+1. Sardis had a reputation of being alive and was dead. What is your church or community's reputation, and what would it mean to "wake up" there?
 2. The city fell twice because it trusted its defenses. What do we trust in the way Sardis trusted its acropolis?
 3. John uses Obadiah for a city Obadiah never addressed. What does it show about how God's earlier words get reused? How should that change the way we read Revelation?
 4. Marty says Revelation is "not primarily a look into the future." What do you gain from reading it as a word to its first hearers first? What do you worry you lose?
-5. A synagogue stood inside a Greek gymnasium with lions and eagles. How do you tell compromise from mission? Which evidence would convince you?
-6. The church was built on the corner of Cybele's temple, and robes were stained with blood in the festival. What would it look like for you to "walk with him dressed in white" in a place like that?
-7. Marty ends with "no pig bones" and no retreat to the Judah mountains. Where do you feel that tension today?
+5. A synagogue stood inside a Greek gymnasium with lions and eagles. How do you tell compromise from mission, and what evidence would help you tell the difference?
+6. The church was built on the corner of Cybele's temple, where robes were stained with blood in the festival. What would it look like for you to "walk with him dressed in white" in a place like that?
+7. Marty ends with the tension of the shephelah—living faithfully among the nations ("no pig bones") without retreating to the safety of the Judah mountains. Where do you feel that tension between mission and compromise today?
 
 ## Sources
 

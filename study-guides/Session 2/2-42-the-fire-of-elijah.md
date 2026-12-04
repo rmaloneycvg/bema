@@ -1,5 +1,8 @@
 # The Fire of Elijah
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 42:** [bemadiscipleship.com/42](https://www.bemadiscipleship.com/42)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Reed Dent (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 42 · Session 2
 Source transcript: [2-42-the-fire-of-elijah.md](../Transcripts/2-42-the-fire-of-elijah.md)
 Book: 1 Kings 17:1-9; Deuteronomy 11:16-18; 1 Kings 18:1-2; 1 Kings 18:16-46; 1 Kings 19:1-18
@@ -148,13 +151,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Reed distinguishes right-handed power (the hammer — force that gets compliance) from left-handed power (fresh bread — invitation that changes the heart). Where in your own life or leadership do you default to the hammer, and what would the "fresh bread" alternative actually look like in that exact situation?
-2. The contest "worked" on everyone *except* Ahab — the one person it was for. Where have you poured energy into a flashy, convincing effort that moved a crowd but never reached the one heart it was meant to change? What does that reveal about the limits of being persuasive?
-3. God is pointedly "not in the fire" — the very thing the story is famous for and the thing Elijah (and Reed's Pentecostal upbringing) most loved. What "fire" are you most attached to as the sign of God's presence, and how might you be missing the "gentle whisper"?
-4. Elijah repeats his complaint — "I alone am left" — word-for-word even after the mountaintop encounter. What is a complaint or wound you keep repeating unchanged, and what would it take for the still small voice, rather than more proof, to actually move you?
-5. God's answer to a faithless partner is not to quit but to change methods — reserve a faithful 7,000 and *make a disciple*. If love-trained-in-discipleship is how God means to win his partner back, who is the one person (not the crowd) God might be asking you to invest in that way?
-6. Reed calls zeal "atomic energy" — able to power a city or blow it up. Where is your zeal currently powering good, and where is it at risk of detonating? What would "zeal in moderation" look like without becoming apathy?
-7. The hosts refuse to flatten Saul, David, Solomon, Jezebel — even Elijah — into simple heroes and villains. Pick a "villain" in your own story: what does turning the lens of complexity (as Reed does with his own motives) change about how you'd respond to them?
+1. Reed distinguishes right-handed power (the hammer—force that gets compliance) from left-handed power (fresh bread—invitation that changes the heart). Where in your own life or leadership do you default to the hammer, and what would the "fresh bread" alternative actually look like in that situation?
+2. The contest "worked" on everyone *except* Ahab—the one person it was for. Where have you poured energy into a flashy, convincing effort that moved a crowd but never reached the one heart it was meant to change? What does that reveal about the limits of being persuasive?
+3. God is pointedly "not in the fire"—the very thing the story is famous for and the thing Elijah (and Reed's Pentecostal upbringing) most loved. What "fire" are you most attached to as the sign of God's presence, and how might you be missing the "gentle whisper"?
+4. Elijah repeats his complaint—"I alone am left"—word-for-word even after the mountaintop encounter. What is a complaint or wound you keep repeating unchanged, and what would it take for the still small voice, rather than more proof, to actually move you?
+5. God's answer to a faithless partner is not to quit, but to change methods—reserving a faithful remnant of 7,000 and telling Elijah to make a disciple. If love trained through discipleship is how God means to win his partner back, who is one person—rather than a crowd—whom God might be asking you to invest in that way?
+6. Reed calls zeal "atomic energy"—able to power a city or blow it up. Where is your zeal currently powering good, and where is it at risk of detonating? What would zeal in moderation look like without becoming apathy?
+7. The hosts refuse to flatten Saul, David, Solomon, Jezebel, or even Elijah into simple heroes and villains. Think of someone you tend to view as a "villain" in your own life: how does looking at them through that same lens of human complexity change how you would respond to them?
 
 ## Sources
 

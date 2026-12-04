@@ -1,5 +1,8 @@
 # Session 4 Intro
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 134:** [bemadiscipleship.com/134](https://www.bemadiscipleship.com/134)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 134 · Session 4
 Source transcript: [4-134-session-4-intro.md](../Transcripts/4-134-session-4-intro.md)
 Book: Review — Torah through the Gospels (Sessions 1–3), opening Session 4 (Acts through Revelation)
@@ -152,13 +155,13 @@ Verse links use NIV. This is a review episode: the hosts summarize books and do 
 
 ## Discussion Questions
 
-1. Marty says the sessions are "designed to work on a linear journey." What has the journey so far given you that you would need to understand the letters?
-2. Of the seven review summaries (partnership through "the story in the flesh"), which one has changed your reading of the Bible most?
-3. "We can't go backwards, we can only go forwards." When have you wanted to return to "the glory days" of your faith or your church? What would going forward look like?
-4. Marty says we often "interpret all of our Gospels and our Jesus through our Romans." How would reading Romans through the story of the Gospels change it?
-5. "We're not trying to build a BEMA Empire." Where do ministries you know slide toward empire? What does a Shalom way of running a group look like?
+1. Marty says the sessions are "designed to work on a linear journey." What has the journey so far given you that prepares you to understand the New Testament letters?
+2. Of the seven review summaries—from partnership in Torah through "the story in the flesh" in the Gospels—which one has changed your reading of the Bible most?
+3. Speaking of the remnant, Marty says we "can't go backwards, we can only go forwards." When have you wanted to return to "the glory days" of your faith or your church, and what would going forward look like instead?
+4. Marty says we often "interpret all of our Gospels and our Jesus through our Romans." How would reading Romans through the story of the Gospels change how you understand Paul's letter?
+5. Marty insists, "We're not trying to build a BEMA Empire." Where do you see ministries slide toward empire, and what does a Shalom way of running a group look like?
 6. Marty claims that "what we understand about how the story ends has everything to do with how we live in the story today." What did you grow up believing about Revelation, and how did it shape how you lived?
-7. Brent frames Session 4 as applying "the reality of Christ into their own context." What is your context, and what would that application look like there?
+7. Brent frames Session 4 as how God's people "apply the reality of Christ into their own context." What is your context, and what would that application look like there?
 
 ## Sources
 

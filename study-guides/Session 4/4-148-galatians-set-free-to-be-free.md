@@ -1,5 +1,8 @@
 # Galatians - Set Free to Be Free
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 148:** [bemadiscipleship.com/148](https://www.bemadiscipleship.com/148)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 148 · Session 4 · Source: [4-148-galatians-set-free-to-be-free.md](../Transcripts/4-148-galatians-set-free-to-be-free.md)
 
 Book(s): [Galatians 5:1-26](https://www.biblegateway.com/passage/?search=Galatians%205%3A1-26&version=NIV); [Galatians 6:1-18](https://www.biblegateway.com/passage/?search=Galatians%206%3A1-18&version=NIV). Speakers: Marty Solomon, Brent Billings.
@@ -130,12 +133,12 @@ flowchart TD
 ## Discussion Questions
 
 1. Marty says freedom applies to "Jew and Gentile" equally. What is each group freed from, and what does each get to show the world?
-2. Is the Pint o' Bacon story about kosher, or about love? When might love outrank a rule in your community?
-3. If a list of rules is "nice and tidy," why does Paul give a fruit list instead? What fruit would your friends or family say they see in you?
-4. How do you test your own actions before correcting someone else? How would that change the way we restore people "gently"?
+2. In Marty's "Pint o' Bacon" thought experiment—where a friend serves bacon out of pure hospitality—is the lesson about kosher rules or about love? When might love outrank a rule in your community?
+3. If a defined list of rules feels safe and tidy, why does Paul give us a list of the fruit of the Spirit instead? What fruit would your friends or family say they see in you?
+4. In Galatians 6, Paul tells believers to test their own actions and to restore others gently. How do you examine your own heart before correcting someone else, and how does that change the way you restore people?
 5. Marty says inclusion and absolute truth are not mutually exclusive. Where have you seen them set against each other as a false choice?
-6. What are our own "circumcision and uncircumcision" today, the markers that decide who may sit at the table?
-7. Marty says *sarx* means our "animal appetites," not a "sinful nature." What changes if you are "more than" your appetites rather than defined by them?
+6. What are our own versions of "circumcision and uncircumcision" today—the markers we use to decide who may sit at the table?
+7. Marty says *sarx* means our "animal appetites," not a "sinful nature." What changes if you see yourself as more than your appetites rather than defined by them?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # BEMA 36: The Redemption Cycle — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 36:** [bemadiscipleship.com/36](https://www.bemadiscipleship.com/36)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 2 (The Prophets) · Book of Judges**
 Primary texts: [Judges 2:10–19](https://www.biblegateway.com/passage/?search=Judges%202%3A10-19&version=NIV), [Judges 3:7–15](https://www.biblegateway.com/passage/?search=Judges%203%3A7-15&version=NIV), [Judges 4:1–5](https://www.biblegateway.com/passage/?search=Judges%204%3A1-5&version=NIV), [Judges 6:1–10](https://www.biblegateway.com/passage/?search=Judges%206%3A1-10&version=NIV)
 Hosts: Marty Solomon (host), Brent Billings (co-host)
@@ -141,11 +144,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Why do you think the Western, Bible-college tradition instinctively names this the "sin cycle" rather than the "redemption cycle"? What changes in your reading when the title changes but the data stays the same?
-2. Brent distinguishes "forgetting" from "willfully ignoring" God. Where in your own life do you *willfully ignore* what you already know — and how does it reframe grace to know God keeps forgiving that?
-3. Marty draws a line between *trying and failing* (endless patience) and *becoming the anti-story* (what rouses God to action). How do you tell the difference in practice, personally or communally?
-4. Are you engaged enough in the "shephelah" to be making mistakes? If not, what comfortable mountain or compromising plain are you living in instead?
-5. "A thousand to three." How does hearing God's self-description as overwhelmingly patient — rather than quick to judge — reshape the way you read the hard, violent end of Judges?
+1. Why do you think the Western, Bible-college tradition instinctively names the recurring pattern in Judges the "sin cycle" rather than the "redemption cycle"? What changes in your reading when the title changes but the data stays the same?
+2. Brent distinguishes "forgetting" from "willfully ignoring" God. Where in your own life do you *willfully ignore* what you already know, and how does it reframe grace to know God keeps forgiving that?
+3. Marty draws a line between trying and failing—which God meets with endless patience—and becoming the "anti-story" by working directly against God's mission and harming the vulnerable, which rouses God to action. How do you tell the difference in practice, personally or in community?
+4. Brent suggests that if you aren't making mistakes, you may not be engaging the *shephelah*—the "in-between" lowlands between comfort and compromise—deeply enough. Are you engaged enough in that in-between space to be making mistakes, or what comfortable mountain or compromising plain are you living in instead?
+5. In Exodus 34, God describes himself to Moses using the ratio "a thousand to three," not "a thousand to zero." How does hearing God's self-description as overwhelmingly patient, rather than quick to judge, reshape the way you read the hard, violent end of Judges?
 
 ---
 

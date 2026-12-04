@@ -1,5 +1,8 @@
 # Philemon - Faith Works
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 164:** [bemadiscipleship.com/164](https://www.bemadiscipleship.com/164)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 164 · Session 4 · Source transcript: [4-164-philemon-faith-works.md](../Transcripts/4-164-philemon-faith-works.md)
 
 Passages: [Philemon 1-25](https://www.biblegateway.com/passage/?search=Philemon%201-25&version=NIV)
@@ -112,14 +115,14 @@ Registry read for context only (targeted greps). Each motif is tagged and linked
 
 ## Discussion Questions
 
-1. Marty asks of several lines, "law works or faith works?" Where in your own life do you obey out of consequences, and where out of conviction that it is right?
-2. Paul could have ordered Philemon but chose to appeal. When have you been led more by an appeal than by a command? What did it do to you?
-3. The letter is CC'd to the whole church. What does public accountability add to, or take away from, "voluntary" obedience?
-4. Marty imagines Onesimus afraid for his life. Who is in a position like his in your community, and what would a "patron's letter" for them look like?
-5. Marty says whether we set people free from debts and mistakes "shouldn't be an argument for people who follow Jesus." What makes it an argument today?
-6. Paul says "charge it to me." What would it cost you to take on someone else's debt, in the sense Paul does here?
-7. Marty hopes the church can "smile and elbow our neighbor about what we ought to do." What would it take for our communities to carry that lightness without losing the seriousness?
-8. The transcript never has Paul say "free him." How does "no longer as a slave, but... a dear brother" change a relationship without a legal act?
+1. Marty contrasts obeying out of fear of consequences ("law works") with obeying out of love and conviction that God's way is best ("faith works"). Where in your own life do you find yourself operating from fear of consequences rather than trust that the right thing is truly good?
+2. Paul could have ordered Philemon, yet he chose to appeal to him on the basis of love. When have you been moved more by a loving appeal than by a command, and how did that affect your response?
+3. Paul addresses the letter not only to Philemon, but to the whole church meeting in his home. What does public accountability add to—or take away from—"voluntary" obedience?
+4. Marty imagines the runaway slave Onesimus returning home terrified for his life, carrying Paul's letter like a Roman patron's recommendation. Who is in a vulnerable position like his in your community, and how might you use your own standing or influence to advocate for them?
+5. Marty says that whether we set people free from their debts and mistakes "shouldn't be an argument for people who follow Jesus." What makes forgiveness so contested among Christians today?
+6. Paul writes to Philemon about Onesimus's wrongs, "Charge it to me." What would it cost you to absorb someone else's debt or mistake in the way Paul offers to do here?
+7. Marty hopes the church can carry enough confidence in Jesus's way to "smile and elbow our neighbor about what we ought to do." What would it take for our communities to carry that kind of lightness without losing the seriousness of what is at stake?
+8. Paul never directly writes the words "free him," yet he tells Philemon to welcome Onesimus back "no longer as a slave, but better than a slave, as a dear brother." How does treating someone as a brother or sister transform a relationship even before any legal status changes?
 
 ## Sources
 

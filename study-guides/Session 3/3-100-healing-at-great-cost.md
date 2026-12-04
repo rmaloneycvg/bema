@@ -1,5 +1,8 @@
 # Healing at Great Cost
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 100:** [bemadiscipleship.com/100](https://www.bemadiscipleship.com/100)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 100 · Session 3
 Source transcript: [3-100-healing-at-great-cost.md](../Transcripts/3-100-healing-at-great-cost.md)
 Book: Matthew (Matthew 8:1-22) · Hosts: Marty Solomon, Brent Billings
@@ -162,17 +165,17 @@ Review note: Brent had the remnant words in an older order; Marty confirms the S
 
 ## Discussion Questions
 
-1. Marty says a rabbi's students ask: "Whatever He just talked about, I better see it in the next encounter." Where in your own life would a watcher test whether your teaching and your next encounter match?
+1. Marty says a rabbi's students ask, "Whatever He just talked about, I better see it in the next encounter." Where in your own life would someone watching test whether your teaching and your next encounter match?
 2. Who is the "practical outsider" or "practical outcast" in your community today, the person kept at the edge because being near them is inconvenient?
-3. Marty says Torah "wasn't given to keep you away from people... [it] just tells you what to do if you touch a leper." What rules or customs in your life are doing the job of keeping people away?
-4. Jesus is willing to be unclean for six days "because touching the leper is more important than My convenience." What inconvenience are you willing to take on for someone this week?
+3. Marty says Torah "wasn't given to keep you away from people," noting that it simply tells you what to do if you touch a leper. What rules or customs in your life are doing the job of keeping people at a distance?
+4. Jesus is willing to become ritually unclean for six days because touching the leper is "more important than My convenience." What inconvenience are you willing to take on for someone this week?
 5. Marty distinguishes uncleanness from sin. How does it change the way you think about people (or yourself) when "everybody takes a turn being unclean"?
 6. Jesus sends the leper to a corrupt temple system. When have you had to honor a good command through a flawed institution? What did you do with your frustration?
-7. The centurion's faith is: "I understand how authority works." What does it look like to trust Jesus' word without needing his physical presence?
+7. Marty summarizes the centurion's faith as, "I understand how authority works." What does it look like to trust Jesus's word without needing his physical presence?
 8. Jesus warns the "subjects of the kingdom" that the feast may seat East and West while they are left outside. Who might surprise you at Abraham's table, and how does that unsettle your assumptions?
 9. Marty reads Isaiah 53 as fulfilled in Jesus' living, not only his dying. What would it look like for you to "suffer on behalf of other people" in a small, daily way?
-10. The would-be disciples are told to give everything now. Where are you holding back a day's worth of following Jesus? What is your "bury my father" (a reasonable-sounding delay)?
-11. Brent closes: "the story is good and... Jesus is showing us how to live in that story." After the whirlwind review, what one thread of the whole story would you most like to carry through the rest of Matthew?
+10. The would-be disciples are told to give everything now. Where are you holding back from following Jesus fully, and what reasonable-sounding delay functions like your excuse to "bury my father" first?
+11. Brent closes by reminding us that "the story is good" and that "Jesus is showing us how to live in that story." After the whirlwind review, what one thread of the whole story would you most like to carry through the rest of Matthew?
 
 ## Sources
 

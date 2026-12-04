@@ -1,5 +1,8 @@
 # Setting the Stage
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 88:** [bemadiscipleship.com/88](https://www.bemadiscipleship.com/88)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 88 · Session 3
 Source transcript: [3-88-setting-the-stage.md](../Transcripts/3-88-setting-the-stage.md)
 Book: The Gospels (the geography of the Galilee) · Hosts: Marty Solomon, Brent Billings
@@ -107,13 +110,13 @@ Registry read before analysis (`through-lines.md`). Motifs below have a genuine 
 
 ## Discussion Questions
 
-1. Marty says Westerners "don't read the Bible for geography." What changes in a story when you know the places are 20-45 minutes apart?
-2. Jesus sets up home in Capernaum, close to Herod. What does it say about the Kingdom of God that he moves toward the powers instead of away?
-3. Which spot on the map feels like where you live: the triangle, Tiberias, Gamla, or somewhere else? What does the group notice about its own worldview?
-4. Why would a Pharisee consider even saying "Decapolis" unclean? Where do we have words or places we treat that way?
-5. "Go tell everybody" for pagans, "don't tell anybody" for the religious. What does it say about who is ready to hear and who is not?
-6. Marty says the religious "think they have it all figured out... just like so many of us listening to this podcast." How do we guard against that?
-7. Does the metaphor of the four Gospels on the map help you hear each author's agenda? Which one would you move?
+1. Marty says Westerners "just don't read the Bible for geography." What changes in how you picture the Gospel stories when you realize the key towns and regions around the Sea of Galilee are only a twenty-to-forty-five-minute walk apart?
+2. Jesus makes his home in Capernaum, right next door to Herod Antipas's capital in Tiberias. What does it say about the Kingdom of God that Jesus moves toward earthly power rather than running away from it?
+3. Which spot on the Galilean map feels closest to where you live—the religious Pharisaic triangle, Herodian Tiberias, Zealot Gamla, or the pagan Decapolis—and what does that tell your group about its own worldview?
+4. Why would a Pharisee consider even saying the word "Decapolis" unclean? Where do we have words or places we treat that way today?
+5. In the pagan Decapolis, Jesus tells the healed man, "Go tell everybody," while in Jewish Galilee he often says, "Don't tell anybody." What does that contrast say about who is ready to hear the good news and who is not?
+6. Marty says the religious insiders often "think they have it all figured out" and are not ready for what Jesus is bringing. Where are we tempted to assume we already have God figured out, and how do we guard against that posture?
+7. Does Marty's metaphor of mapping the four Gospels onto the communities around the Sea of Galilee help you hear each author's agenda, and would you place any of the four differently?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # BEMA 63: Job — Perspective — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 63:** [bemadiscipleship.com/63](https://www.bemadiscipleship.com/63)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 2 (The Prophets) · Book of Job**
 Primary text: [Job 28:1–28](https://www.biblegateway.com/passage/?search=Job%2028%3A1-28&version=NIV)
 Hosts: Marty Solomon (host), Brent Billings (co-host)
@@ -175,12 +178,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says the thing we most lack in suffering is not an answer but **perspective**. Where in your own suffering have you demanded an explanation when what you actually needed was a wider vantage?
-2. Job's friends begin by **sitting shiva** — silent presence — and then ruin it by talking. When someone you love is grieving, what is harder for you: staying silent, or offering explanations? Why?
-3. The book deliberately gives Job (and us) **no explanation** at the end. Does that frustrate you or free you? How does it change the way you hold your own unanswered questions?
-4. Only the reader knows about the **heavenly wager**. If you knew your suffering rested on hidden backstory you could never see, how might that reshape how you endure it — and what are the dangers of over-reading that idea?
-5. Marty holds Job as ancient tale, wisdom literature, *and* exilic retelling all at once, and calls it inspired either way. How comfortable are you holding **both/and** about a biblical book's origins? What's at stake for you in needing one answer?
-6. Placed as an **exilic prophet**, Job is the story a failing, suffering people reach for. How does reading Job as a word to the unfaithful-yet-not-abandoned partner (Session 2) change it from a private story about one man's pain into part of the one larger story?
+1. Marty says the thing we most lack in suffering is not an answer, but **perspective**. Where in your own suffering have you demanded an explanation when what you actually needed was a wider perspective?
+2. Job's friends begin by **sitting shiva**—sitting in silent presence with a mourner without speaking—and then ruin it by talking. When someone you love is grieving, is your instinct to sit in silence or to offer explanations? What makes silent presence so difficult?
+3. The book deliberately gives Job (and the reader) **no explanation** at the end. Does that frustrate you or free you, and how does it change the way you hold your own unanswered questions?
+4. In Job's prologue, only the reader—not Job—knows about the **heavenly wager** between God and Satan. If you knew your suffering rested on a hidden backstory you could never see, how might that reshape the way you endure it, and what are the dangers of taking that idea too literally?
+5. Marty holds that Job can be an ancient tale, Solomonic wisdom literature, and an exilic retelling all at once, and he receives it as inspired Scripture either way. How comfortable are you holding multiple possibilities together about a biblical book's origins, and what feels at stake for you in needing a single answer?
+6. Placed as an **exilic prophet**, Job is the story a failing, suffering people reach for. How does reading Job as a word to an unfaithful yet not abandoned covenant partner change it from a private story about one man's pain into part of God's larger story?
 
 ---
 

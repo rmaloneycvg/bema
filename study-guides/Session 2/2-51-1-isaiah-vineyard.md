@@ -1,5 +1,8 @@
 # BEMA 51 — 1 Isaiah: Vineyard — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 51:** [bemadiscipleship.com/51](https://www.bemadiscipleship.com/51)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 51 · "1 Isaiah — Vineyard"
 **Hosts:** Marty Solomon & Brent Billings
@@ -208,11 +211,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. The people of Judah were "doing worship rightly" — offerings, festivals, prayers — yet God found it detestable because "your hands are full of blood." Where might our communities be most tempted to let correct religious practice stand in for actual justice toward the vulnerable?
-2. The terraced vineyard reframes accountability as cooperation, not judgment: "if Brent doesn't take care of his terrace, I lose my terrace." What would it look like to both *care for your neighbor's wall* and *let your neighbor care for yours* in your own context?
-3. In the Song of the Vineyard, God asks, "What more could have been done for my vineyard than I have done for it?" If the failure is the partner's and not God's, how does Isaiah 4's chapter of hope keep this from collapsing into despair — and what does that reveal about God's refusal to quit?
-4. The Source A / Source B test keeps returning a Source B verdict (injustice, not idolatry). Why might it matter for how we read the Prophets that God's complaint is so consistently about how people are treated rather than about ritual purity?
-5. Isaiah hears za'aqah (the cry of the oppressed) where God planted for tzedakah (righteousness). Whose za'aqah might be rising around us today, and what would it mean to produce the "good grapes" of justice instead?
+1. The people of Judah were "doing worship rightly"—offerings, festivals, prayers—yet God found it detestable because "your hands are full of blood." Where might our communities be most tempted to let correct religious practice stand in for actual justice toward the vulnerable?
+2. The terraced vineyard reframes accountability as cooperation, not judgment. As Marty puts it, "If Brent doesn't take care of his terrace, I lose my terrace." What would it look like to both *care for your neighbor's wall* and *let your neighbor care for yours* in your own context?
+3. In the Song of the Vineyard, God asks, "What more could have been done for my vineyard than I have done for it?" Even though the failure is the partner's and not God's, how does Isaiah 4's promise of desert shelter and refuge keep the story from collapsing into despair—and what does that reveal about God's refusal to quit?
+4. When the hosts test Isaiah 1–5 against Source A (idolatry and immorality) and Source B (empire and injustice), it keeps returning a Source B verdict. Why might it matter for how we read the Prophets that God's complaint is so consistently about how vulnerable people are treated rather than about ritual purity?
+5. Isaiah hears *za'aqah* (the cry of the oppressed) where God planted for *tzedakah* (righteousness). Whose *za'aqah* might be rising around us today, and what would it mean to produce the "good grapes" of justice instead?
 
 ---
 

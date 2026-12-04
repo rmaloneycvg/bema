@@ -1,5 +1,8 @@
 # Session 4 Capstone
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 190:** [bemadiscipleship.com/190](https://www.bemadiscipleship.com/190)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 190 · Session 4
 Source transcript: [4-190-session-4-capstone.md](../Transcripts/4-190-session-4-capstone.md)
 Book: Review — Acts through Revelation (Session 4), told as a retelling of the whole Bible
@@ -249,10 +252,10 @@ Verse links use NIV. Passages marked *unspecified reference* are named loosely b
 
 1. Marty describes a "hopscotch awareness" of the Bible. Which parts of the story are you least familiar with, and what would change if you knew where they sit in the whole narrative?
 2. The hosts say two kingdoms run "from Exodus to Revelation." Where in your own week do you see Empire's tools (force, the stick) and where do you see Shalom's (invitation, voice)?
-3. Story A blames "immorality and idolatry"; Story B finds "a thing behind the thing, behind the thing" (lust for empire). What might sit underneath a failure in your community that is usually blamed on something more obvious?
-4. If remembering where you came from leads you to notice the alien, the orphan and the widow, whom do you tend not to notice, and what have you forgotten?
+3. In Samuel and Kings (Story A), the collapse of Israel is blamed on "immorality and idolatry," while Chronicles (Story B) points to "a thing behind the thing, behind the thing"—a lust for empire. What deeper root might sit underneath a failure in your community that is usually blamed on something more obvious?
+4. If remembering where you came from leads you to notice the alien, the orphan, and the widow, whom do you tend not to notice, and what have you forgotten?
 5. The hosts call Judges a "Redemption Cycle," not a "sin cycle." What changes when you look at your own repeated patterns through God's patience rather than your failure?
-6. Both the Pharisees and the Zealots had real devotion and zeal. What went wrong, and how does "Text and context" help guard against it?
+6. Both the Pharisees and the Zealots had real devotion and zeal, yet the Pharisees lost compassion and the Zealots used Empire's tools for God's purposes. How does keeping the full biblical story ("Text and context") help guard against those same traps today?
 7. Session 4's theme is "Text and context." How would you explain the difference between a letter that *adds* a new story and one that *applies* the old story to a new setting?
 8. Marty revised his view of Colossians and Gnosticism in light of recent scholarship. What does it look like to hold a long-held reading loosely without abandoning the story?
 

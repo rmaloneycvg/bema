@@ -1,5 +1,8 @@
 # Philippians - Joy
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 159:** [bemadiscipleship.com/159](https://www.bemadiscipleship.com/159)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 159 · Session 4 · Source transcript: [4-159-philippians-joy.md](../Transcripts/4-159-philippians-joy.md)
 
 Passages: [Philippians 1:3-11](https://www.biblegateway.com/passage/?search=Philippians%201%3A3-11&version=NIV); [1:18-20](https://www.biblegateway.com/passage/?search=Philippians%201%3A18-20&version=NIV); [1:27-28](https://www.biblegateway.com/passage/?search=Philippians%201%3A27-28&version=NIV); [4:8](https://www.biblegateway.com/passage/?search=Philippians%204%3A8&version=NIV); [4:10-20](https://www.biblegateway.com/passage/?search=Philippians%204%3A10-20&version=NIV)
@@ -112,14 +115,14 @@ Registry read for context only (targeted greps). Each motif is tagged and linked
 
 ## Discussion Questions
 
-1. Paul writes with joy from chains. What would it take for joy like that to be a settled posture in your community, not a mood?
-2. Marty says without love for each other the church has "very little to say to the world." Where does your group's love, or lack of it, speak louder than its words?
-3. Philippi was small, possibly poor, and generous. What does that suggest about what makes a church strong?
-4. Read Phil 4:13 in its context. How does "contentment in any circumstance" change how you have used or heard the verse?
-5. Marty wants "to stand on their shoulders well." Whose faithfulness are you standing on, and what would "only together with us" mean for your generation?
-6. Paul says "imitate me as I imitate Christ." Who are you imitating, and who might be imitating you?
-7. Rabbinic discipleship is "more about the doing," Greek "more about the data." Which does your faith community tend toward, and what would shift if it balanced the two?
-8. How does this episode advance the Session 4 stage, the new-covenant community living the story, compared with the conflict in Galatians and Corinth?
+1. Paul writes with joy while in chains. What would it take for joy like that to be a settled posture in your community, rather than a passing mood?
+2. Marty warns that without love for each other, the church has "very little to say to the world around them." Where does your group's love—or lack of love—speak louder than its words?
+3. The church in Philippi was small, possibly poor, yet deeply generous. What does their example suggest about what actually makes a church strong?
+4. Read Philippians 4:13 ("I can do all this through Him who gives me strength") alongside verses 11 and 12. How does reading it in the context of learning to be content in every situation change the way you have heard or used that verse?
+5. Quoting Hebrews 11:40, Marty notes that the faithful saints before us have their work completed "only together with us," and he wants "to stand on their shoulders well." Whose faithfulness are you standing on, and what responsibility does that place on your generation?
+6. Marty highlights the rabbinic call, "Imitate me as I imitate Christ." Who are you imitating, and who might be imitating you?
+7. Marty contrasts rabbinic discipleship, which is "more about the doing," with Greek discipleship, which is "more about the data." Which emphasis does your faith community lean toward, and what would shift if it balanced the two?
+8. How does Paul's letter to the Philippians advance the Session 4 story—the new-covenant community learning to live out the gospel—compared with the conflicts in Galatians and 1 Corinthians?
 
 ## Sources
 

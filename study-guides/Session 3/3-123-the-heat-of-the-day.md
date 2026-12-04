@@ -1,5 +1,8 @@
 # BEMA 123 — The Heat of the Day — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 123:** [bemadiscipleship.com/123](https://www.bemadiscipleship.com/123)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Episode 123**
 **Speakers:** Marty Solomon, Brent Billings
 **Primary texts:** Matthew 20:1–34; Isaiah 61:1–7
@@ -186,14 +189,14 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty insists "God is not fair... horribly unfair in a beautifully, generous, and benevolent way." Where have you quietly assumed the Kingdom runs on fairness, and what in you resists a God who lavishes generosity on people "who don't deserve it"?
-2. The owner pays the last-hired *first, in front of everyone,* on purpose. Why might God *want* his generosity to be seen and provoke us, rather than quietly avoiding the offense?
-3. Run Marty's thought-exercise: picture whoever "those people" are for you being ushered into a better seat than yours and given the same reward. What does your gut reaction reveal about the transformation this parable is inviting?
-4. The "double portion" turns out to be *everything set right / everyone blessed* — and only the transformed heart wants it. Is that a reward you actually long for? What would have to change in you for it to feel like good news?
-5. Marty reads the parable through "bearing the burden in the heat of the day" as a Jew-and-Gentile story. How does the Session 1 idea — Israel "agreeing to work for a denarius so that all the Gentiles could get a denarius" — reshape what you think the people of God are *for*?
-6. James and John answer "we can" drink the cup, and Marty defends it as a faithful talmid's response. When has believing "my rabbi called me, so I can be like him" led you to say "we can" to something costly?
-7. The blind men — fellow outsiders — are the ones who clearly name Jesus "Son of David." Why do you think the marginalized so often see the King most clearly, and where might that pattern be true in your own community?
-8. Marty leaves "raised on the third day" as an open question he can't resolve. How do you hold a text that genuinely puzzles you without either forcing an answer or dismissing it?
+1. Marty insists that "God is not fair. God is horribly unfair in a beautifully, generous, and benevolent way." Where have you quietly assumed the Kingdom runs on fairness, and what in you resists a God who lavishes generosity on people "we think don't deserve it"?
+2. The landowner pays the last-hired workers *first, in front of everyone,* on purpose. Why might God *want* his generosity to be seen and provoke us, rather than quietly avoiding the offense?
+3. Try Marty's thought exercise: picture whoever "those people" are for you being ushered into a better seat than yours and given the same reward. What does your gut reaction reveal about the transformation this parable is inviting?
+4. In Isaiah 61, the firstborn's "double portion" turns out to be everything in its proper place and everyone blessed—and only a transformed heart wants that kind of reward. Is that a reward you actually long for, and what would have to change in you for it to feel like good news?
+5. Marty reads the parable's phrase "bearing the burden in the heat of the day" as making this a story about Jews and Gentiles. How does the idea that Israel "agreed to work for a denarius... so that all the Gentiles could get a denarius" reshape what you believe the people of God are *for*?
+6. When Jesus asks James and John if they can drink the cup of suffering, they answer, "We can," and Marty defends that as the faithful response of a disciple (*talmid*). When has trusting that your rabbi believes you can become like him led you to say yes to something costly?
+7. The two blind men—fellow outsiders—are the ones who clearly recognize Jesus as "Son of David." Why do you think the marginalized so often see the King most clearly, and where might that pattern be true in your own community?
+8. Marty leaves the question of how Jesus foresaw being "raised on the third day" from the Old Testament as an open puzzle he cannot resolve. How do you hold a biblical question that genuinely puzzles you without either forcing an answer or dismissing it?
 
 ---
 

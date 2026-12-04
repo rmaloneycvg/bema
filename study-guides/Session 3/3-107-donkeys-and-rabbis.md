@@ -1,5 +1,8 @@
 # Donkeys and Rabbis
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 107:** [bemadiscipleship.com/107](https://www.bemadiscipleship.com/107)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 107 · Session 3
 Source transcript: [3-107-donkeys-and-rabbis.md](../Transcripts/3-107-donkeys-and-rabbis.md)
 Book: Matthew 12:1-21 (with 1 Samuel 21:1-6, Numbers 28:9-10, Isaiah 42:1-9) · Hosts: Marty Solomon, Brent Billings
@@ -137,15 +140,15 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says Jesus never broke Torah but did break halakhah. Where do we treat inherited tradition as if it were God's command? What is the difference in practice?
-2. Moshe calls going beyond the minimum "my gift to Adonai." What would it look like to hold personal disciplines as a gift and not as a requirement for others?
+1. Marty says Jesus never broke Torah, though he deliberately broke *halakhah*—the rabbinic traditions and fences built around it. Where do we treat inherited tradition as if it were God's command, and how does that difference show up in practice?
+2. In Marty's story about buying extra oranges for his wife, Moshe calls going beyond the minimum "my gift to Adonai." What would it look like to hold personal disciplines as a gift and not as a requirement for others?
 3. Sabbath was summed up as "We rest. We play. No work. God loves us." How would our week change if we took that as the test of our Sabbath rules?
-4. Hillel's second-greatest commandment is love of neighbor; Shammai's is obeying the Sabbath. Which yoke do you instinctively read Scripture through? What does Jesus choosing Hillel's yoke ask of you?
-5. When two commandments seem to collide (the attic at the Nazi's door, a hungry man and holy bread), how do we decide which is weightier? Why does Marty say not to see it as "breaking" a commandment?
-6. David lies and the priest still feeds him. How do you hold a story that is "very human and gray and messy" alongside the moral lesson Jesus draws from it?
-7. Marty reads "Lord of the Sabbath" as "a human being is lord of the Sabbath." What changes if Sabbath is a gift to us and not a duty we serve?
+4. Hillel's second-greatest commandment is love of neighbor; Shammai's is obeying the Sabbath. Which yoke, or interpretive lens, do you instinctively read Scripture through, and what does Jesus choosing Hillel's yoke ask of you?
+5. When two commandments seem to collide—such as lying to protect people hiding in an attic when Nazis are at the door, or giving consecrated bread to a hungry fugitive—how do we decide which is weightier? Why does Marty say not to see it as "breaking" a commandment?
+6. David lies to the priest Ahimelech, and the priest still feeds him the consecrated bread. How do you hold a messy, morally complicated story like that alongside the lesson Jesus draws from it?
+7. Marty reads "Son of Man is Lord of the Sabbath" to mean that ordinary human beings have authority over the Sabbath because it was made for us. What changes if Sabbath is a gift to us and not a duty we serve?
 8. Isaiah 42's servant "will not break a bruised reed." How does Jesus's withdrawal after the Pharisees' plot show that gentleness? Where in your life do you want to win the argument instead?
-9. What do you make of the open question about the reed and the prison link to John the Baptist? What would you look for in the Text?
+9. Marty wonders whether Isaiah 42's bruised reed and releasing prisoners point back to John the Baptist in prison, but he leaves the connection open. What do you make of that possible link, and what would you look for in the Text?
 
 ## Sources
 

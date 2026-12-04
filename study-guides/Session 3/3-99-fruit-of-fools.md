@@ -1,5 +1,8 @@
 # Fruit of Fools
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 99:** [bemadiscipleship.com/99](https://www.bemadiscipleship.com/99)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 99 · Session 3
 Source transcript: [3-99-fruit-of-fools.md](../Transcripts/3-99-fruit-of-fools.md)
 Book: Matthew (Matthew 7:13-29) · Hosts: Marty Solomon, Brent Billings
@@ -136,12 +139,12 @@ The prose: both ends say the Kingdom way costs something, and both define faithf
 ## Discussion Questions
 
 1. Marty says we project heaven and hell onto the narrow gate. What changes in your reading when "life" and "destruction" mean a way of living now?
-2. Where in your own week do you need the "blinker on" intention of the freeway interchange?
+2. Marty illustrates the narrow gate with a freeway interchange that requires three deliberate lane changes to make the exit. Where in your own week do you need that kind of intentionality to stay on the path of life?
 3. If a teacher is known by fruit, which fruits of the Spirit would you look for first? How do you weigh doctrine against fruit?
 4. Which of the three Kingdom pieces (God moves, we call him Lord, we obey) does your community talk about least? What does the missing piece cost?
 5. The Pharisees said and did right things yet bore little fruit. How can a person with the right words and deeds still be off in the heart?
 6. Why is the wise builder not simply the "smart" one? What makes Jesus' reading of Torah hard to trust?
-7. Marty says there is no "part A, part B." How does this episode sound like the Genesis and Sinai story you studied in Session 1?
+7. Marty says the Bible is one continuous story, with no "part A, part B" where God changes his mind in the New Testament. How does Jesus's teaching at the end of the Sermon on the Mount echo the Genesis and Sinai story you studied in Session 1?
 
 ## Sources
 

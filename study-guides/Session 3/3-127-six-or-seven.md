@@ -1,5 +1,8 @@
 # Six or Seven?
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 127:** [bemadiscipleship.com/127](https://www.bemadiscipleship.com/127)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 127 · Session 3
 Source transcript: [3-127-six-or-seven.md](../Transcripts/3-127-six-or-seven.md)
 Book: Matthew (Matthew 23:1-39) with Isaiah (Isaiah 5:8-23)
@@ -132,12 +135,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Jesus affirms the Pharisees' devotion to Scripture *before* he condemns them — "do what they say, just don't do what they do." Where in your own faith community do you need to separate *good teaching of the Text* from a *way of walking it out* that burdens or displays? What would honoring the first while refusing the second look like?
-2. The episode redefines "hypocrite" as *actor* — you can do exactly what you preach and still be performing for an audience. Where in your own practice of faith are you most tempted to do the right thing "to be seen"? How would the same act change if literally no one could ever know you did it?
-3. Marty insists Jesus is saying "do both" — don't drop the tithe of mint *or* the justice, mercy, and faithfulness. In reaction against legalistic religion, where have you been tempted to "throw the baby out with the bathwater," rejecting something good because of its abuse?
-4. The hinge of the episode is that **self-righteousness is worse than greed** because it "puts a counterfeit God on display." Marty applies this to a "generation bent on restoring justice." If you care deeply about justice, where might pride be "lurking just under the surface" of your own rightness — and who would be honest enough to tell you?
-5. "Go ahead then and complete what your ancestors started." Marty names his own fundamentalist upbringing and resolves not to "complete what my fathers have started." What did your spiritual (or family) heritage hand you that is genuinely good — and what pattern are you in danger of *completing* if you're not careful?
-6. The episode ends not with a verdict but with a hen longing to gather her chicks who "were not willing." How does picturing the Messiah's confrontation as *grief* rather than mere condemnation change the way you hear the seven woes — and the way you'd speak hard truth to someone you love?
+1. Jesus affirms the Pharisees' devotion to Scripture before he condemns them, telling the crowd to follow what they teach from the Text while refusing to imitate how they live it. Where in your own faith community do you need to separate *good teaching of Scripture* from a *way of living it out* that burdens people or puts righteousness on display? What would honoring the first while refusing the second look like?
+2. The episode redefines "hypocrite" (*hupocritos*) as an *actor*—meaning you can do exactly what you preach and still be performing for an audience. Where in your own practice of faith are you most tempted to do the right thing "to be seen"? How would that same act change if literally no one could ever know you did it?
+3. Marty insists Jesus is saying, "You should do both"—neither dropping small acts of faithfulness like tithing mint nor neglecting justice, mercy, and faithfulness. In reacting against legalistic religion, where have you been tempted to "throw the baby out with the bathwater," rejecting something good because of how it was abused?
+4. The hinge of the episode is that **self-righteousness is worse than greed** because it puts "a completely counterfeit version of God on display." Marty applies this warning to "a generation bent on restoring justice." If you care deeply about justice, where might pride be lurking "just under the surface" of your own rightness, and who in your life would be honest enough to tell you?
+5. Reflecting on Jesus's words, "Complete what your ancestors have started," Marty honors his own fundamentalist upbringing while resolving not to repeat its failures. What did your spiritual or family heritage hand you that is genuinely good, and what harmful pattern are you in danger of *completing* if you are not careful?
+6. The episode ends not with a verdict, but with Jesus picturing himself as a mother hen longing to gather her chicks who "were not willing." How does seeing the Messiah's confrontation as *grief* rather than mere condemnation change the way you hear the seven woes—and the way you speak hard truth to someone you love?
 
 ## Sources
 

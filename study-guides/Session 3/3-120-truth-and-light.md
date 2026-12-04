@@ -1,5 +1,8 @@
 # BEMA 120: Truth and Light — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 120:** [bemadiscipleship.com/120](https://www.bemadiscipleship.com/120)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Episode 120**
 **Hosts:** Marty Solomon & Brent Billings
 **Primary text:** Matthew 17:1–27 (the Transfiguration, the demon-afflicted boy, and the temple tax)
@@ -179,12 +182,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty refuses to reduce the Transfiguration to a single "takeaway" and admits he can't "land the plane." Where in your own reading do you feel pressure to force a lesson out of a story — and what might change if you let the story simply echo earlier stories instead?
-2. The Father's voice quotes the Writings (Psalm 2), the Prophets (Isaiah 42), and the Torah (Deuteronomy 18) to identify Jesus. How does the claim that "all three parts of Tanakh testify about Messiah" shape the way you'd read the Old Testament — as background, or as the story the king is embodying?
-3. The episode rehabilitates Peter from "bumbling idiot" to a disciple who "knows his Text better than we do." How does assuming competence rather than foolishness in a biblical character change the lessons you draw from him?
-4. Marty reads the failed exorcism as an idolatry of power — trying to act "with authority" rather than "out of humility." Where might that same temptation show up in how we try to do "Kingdom work" today?
-5. Two threads are left genuinely open: the fire/water boy as a possible golden-calf remez, and the four-drachma coin in the fish. Pick one and sit with it. What possibilities can you surface — and are you comfortable leaving it unresolved?
-6. The Transfiguration marks the hinge from teaching to dying — from "give it to other people" to "it's time to live this out." What does it mean that the king embodies the story not by seizing a throne but by walking toward a cross?
+1. Marty refuses to reduce the Transfiguration to a single "takeaway" and admits he cannot "land the plane." Where in your own reading do you feel pressure to force a lesson out of a story, and what might change if you let the story simply echo earlier stories instead?
+2. The Father's voice quotes the Writings (Psalm 2), the Prophets (Isaiah 42), and the Torah (Deuteronomy 18) to identify Jesus. How does the Jewish expectation that all three parts of the Hebrew Scriptures (*Tanakh*) testify about the Messiah shape the way you read the Old Testament—as mere background, or as the story the king is embodying?
+3. The episode rehabilitates Peter from a bumbling caricature to a disciple who "knows his Text better than we do." How does assuming competence rather than foolishness in a biblical character change the lessons you draw from him?
+4. Marty reads the failed exorcism as an idolatry of power—trying to act "with authority" rather than "out of humility." Where might that same temptation show up in how we try to do Kingdom work today?
+5. Two threads are left genuinely open in this episode: the boy thrown into fire and water as a possible allusion (*remez*) to the golden calf, and the four-drachma coin found in the fish's mouth. Pick one and sit with it: what possibilities can you surface, and are you comfortable leaving it unresolved?
+6. The Transfiguration marks the turning point in Matthew from teaching to dying—as Marty puts it, "Okay, guys, it's time to live this out. I will go to Jerusalem to die." What does it mean that the king embodies the story not by seizing a throne, but by walking toward a cross?
 
 ---
 

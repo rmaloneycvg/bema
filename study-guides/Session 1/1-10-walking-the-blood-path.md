@@ -1,5 +1,8 @@
 # Walking the Blood Path
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 10:** [bemadiscipleship.com/10](https://www.bemadiscipleship.com/10)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 10 · Session 1
 Source transcript: [1-10-walking-the-blood-path.md](../Transcripts/1-10-walking-the-blood-path.md)
 Book: Genesis (Genesis 15:1–21; Genesis 16 [summarized]; Genesis 17:1–21)
@@ -154,13 +157,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty argues God sometimes withholds answers because having them would let us "screw our own story up." When has an *unanswered* prayer or an unresolved question turned out to protect you? How do you tell the difference between God's silence and God's absence?
-2. In the blood path covenant, the lesser party walks first — and Abram refuses because he knows he'll fail. Where do you hesitate to "step into" a commitment because you're sure you can't keep it? What changes if the covenant depends on God's faithfulness, not yours?
-3. God walks the path for both parties: "When you fail, Avram, I got you." Where do you still live as if the covenant depends on your performance? What would it look like to trust that God has already walked it for you?
-4. The hosts insist God "has always been a God of grace," correcting the "angry Old Testament God" caricature. Where did that caricature come from in your own formation, and how does Genesis 15 challenge it?
-5. Grace didn't erase consequences — "Egypt came out with" Abram and shaped the Hagar tragedy. Hold these together: how do you receive forgiveness *and* take real responsibility for the fallout of your choices without collapsing into guilt?
-6. The Genesis 17 chiasm removes "exaltedness" and "possession" and levels everyone through circumcision — "we're all just people." Where is there a "power pyramid" in a family, church, or workplace you're part of, and what would God's leveling look like there?
-7. God shapes his partner "one story, one mistake at a time." What's the next "little wrinkle" you sense God adding to form your character — and are you willing to be sanctified gradually rather than all at once?
+1. Marty argues that God sometimes withholds answers because having them would let us *"screw our own story up."* When has an unanswered prayer or an unresolved question turned out to protect you? How do you tell the difference between God's silence and God's absence?
+2. In the blood path covenant, the lesser party walks first—and Abram refuses because he knows he will fail. Where do you hesitate to step into a commitment because you are sure you cannot keep it? What changes if the covenant depends on God's faithfulness rather than yours?
+3. God walks the blood path for both parties, saying in effect, *"When you fail, I got you."* Where do you still live as if your relationship with God depends on your performance? What would it look like to trust that God has already walked the path for you?
+4. The hosts insist that *"God has always been a God of grace,"* pushing back against the caricature of an "angry Old Testament God." Where did that caricature come from in your own formation, and how does Genesis 15 challenge it?
+5. God's grace did not erase the consequences of Abram's trip to Egypt; Egypt came out with him and shaped the tragedy with Hagar. How can we hold forgiveness and real responsibility together—receiving God's grace while owning the fallout of our choices without collapsing into guilt?
+6. In the Genesis 17 chiasm, God removes "exaltedness" from Abram's name and "possession" from Sarai's name, and uses circumcision to level the whole household so that, as Marty says, *"we're all just people."* Where do you see a power pyramid in a family, church, or workplace you are part of, and what would God's leveling look like there?
+7. Marty observes that God shapes his covenant partner gradually—*"one story, one mistake at a time."* Where do you sense God adding "one more little wrinkle" to form your character right now, and are you willing to grow gradually rather than all at once?
 
 ## Sources
 

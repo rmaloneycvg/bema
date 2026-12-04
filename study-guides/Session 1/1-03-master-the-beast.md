@@ -1,5 +1,8 @@
 # Master the Beast
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 3:** [bemadiscipleship.com/3](https://www.bemadiscipleship.com/3)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **BEMA 3 · Session 1** — Genesis (Cain and Abel: Genesis 4:1-12)
 Source transcript: [1-3-master-the-beast.md](../Transcripts/1-3-master-the-beast.md)
 
@@ -153,12 +156,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. God tells Cain, "sin is crouching at the door... but you must rule over it." Where is the "beast" crouching at your own door right now, and what would it look like to say "enough" to it this week rather than be ruled by it?
-2. Cain's fear turned his brother into a competitor for a limited supply of God's favor. Where do you operate from scarcity — treating someone else's blessing as a threat to yours — and how would trusting that there is "enough" change how you see that person?
-3. The hosts say God's view of humanity never changed; only humanity's view of itself did. What have you come to believe about yourself (shame, "I'm a lost cause") that God may simply not agree with?
-4. God's remedy to Cain is startlingly simple: "do the next right thing." When you've blown it, do you spiral into self-condemnation or take the next concrete right step? What makes the difference?
-5. Brent asks whether Cain even knew what to do, and Josh Bossé suggests Cain should have reconciled *before* "going out to the field." Is there a relationship you need to settle before you cross a threshold into a situation where fear and anger could take over?
-6. Session 1's arc is about God seeking *partnership* with humanity — a God who stays in the story and keeps showing up outside the garden. Where have you assumed God left the room after you failed, when the story suggests he's "right there" having a conversation?
+1. God tells Cain, *"Sin is crouching at your door; it desires to have you, but you must rule over it."* Where is that "beast" of unchecked desire crouching at your own door right now, and what would it look like to say "enough" to it this week rather than being ruled by it?
+2. Cain's fear turned his brother into a competitor for a limited supply of God's favor. Where are you tempted to operate out of scarcity—treating someone else's blessing as a threat to yours—and how would trusting that there is enough of God's favor to go around change how you see that person?
+3. The hosts emphasize that God's view of humanity never changed after Eden—only humanity's view of itself did. What negative beliefs about yourself, rooted in shame or fear, have you come to accept that God may simply not agree with?
+4. God's remedy for Cain is startlingly simple: *"If you do what's right... everything will be fine"*—or, as Marty summarizes it, *"just do the next right thing."* When you have blown it, do you tend to spiral into self-condemnation, or can you take the next concrete right step? What makes the difference for you?
+5. Brent wonders whether Cain even knew what to do, and BEMA teacher Josh Bossé suggests Cain missed a chance to reconcile before "going out to the field" with Abel. Is there a relationship you need to settle before you step into a situation where fear and anger could take over?
+6. Throughout these early stories, God keeps seeking partnership with humanity—staying in the story and showing up even outside the garden. Where have you assumed God walked away after you failed, when this story suggests he is still right there, wanting to have a conversation with you?
 
 ---
 

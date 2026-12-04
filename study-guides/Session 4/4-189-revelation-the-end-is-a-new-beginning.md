@@ -1,5 +1,8 @@
 # Revelation - The End Is a New Beginning
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 189:** [bemadiscipleship.com/189](https://www.bemadiscipleship.com/189)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 189 · Session 4 · Source transcript: [4-189-revelation-the-end-is-a-new-beginning.md](../Transcripts/4-189-revelation-the-end-is-a-new-beginning.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: Revelation 21:1-22:21 ([NIV](https://www.biblegateway.com/passage/?search=Revelation%2021%3A1-22%3A21&version=NIV)). This is the last book episode of the New Testament.
@@ -122,12 +125,12 @@ How this advances the arc: the one story began with God making a good creation a
 
 1. Marty says Revelation 21 picks up where Genesis 3 left off, with soil and spirit reunited. How does a hope for a renewed earth differ from a hope to leave it?
 2. Marty laments that we "argue about so many of the apocalyptic details" and miss "the driving image of worship and hope." What details have you argued about, and what would it mean to start from the hope?
-3. The city is 12,000 stadia on a side, "just under 1400 miles," and "There is enough heaven to go around for everyone." Who do we tend to leave out of "everyone"?
+3. The city is 12,000 stadia on a side—as Marty notes, "just under 1400 miles"—and he adds, "There is enough heaven to go around for everyone." Who do we tend to leave out of "everyone"?
 4. John is "getting his material from other apocalyptic prophets." What changes for you when the last chapters of the Bible are an echo of promises already made?
 5. The first readers were facing Domitian. What does "keep running the race and not give up" look like in a setting where the cost is lower but the pull to quit is real?
 6. Marty says Revelation 21:8 is "a reference to Old Testament text" and not "eternal torment." How does that change how you read the warnings in this ending?
 7. John falls at the angel's feet a second time and is told, "Worship God." What do we reach for to worship that is not God?
-8. Marty asks, "Were they wrong?" about the expectation that Jesus would return soon. How would you respond, and what would you want the next session to address?
+8. Looking at the early church's expectation that Jesus would return soon, Marty asks, "Were they wrong?" How would you respond to that tension, and what questions do you hope the next session on church history addresses?
 9. If the whole Bible is one story, what does it mean that the last page is a prayer ("Come, Lord Jesus") and not an explanation?
 
 ## Sources

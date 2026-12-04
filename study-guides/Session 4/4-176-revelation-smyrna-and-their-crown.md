@@ -1,5 +1,8 @@
 # Revelation - Smyrna and Their Crown
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 176:** [bemadiscipleship.com/176](https://www.bemadiscipleship.com/176)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 176 · Session 4 · Source transcript: [4-176-revelation-smyrna-and-their-crown.md](../Transcripts/4-176-revelation-smyrna-and-their-crown.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 2:8-11](https://www.biblegateway.com/passage/?search=Revelation%202%3A8-11&version=NIV). (The transcript has no header block; title, number and session come from the filename and the Session 4 numbering.)
@@ -97,11 +100,11 @@ How this advances the one story: Session 4 has moved from the epistles to the Re
 ## Discussion Questions
 
 1. Smyrna's name and economy came from myrrh and death. What does it say about Jesus that he introduces himself to them as the one "who died and came to life again"?
-2. Marty says "Context is everything." What from the city's history changed how you heard "I know your afflictions and your poverty, yet you are rich"?
+2. Marty says, "Context is everything." What from Smyrna's history changed how you hear "I know your afflictions and your poverty, yet you are rich"?
 3. The letter calls those who excluded Gentiles "a synagogue of Satan." How does reading it as a charge about exclusion, not about Judaism, change how it should be taught today?
-4. What do we lose when "ten days" becomes a literal count? What do we gain from reading it as completeness?
-5. Where does your community face a cost, economic or social, for refusing a "Caesar" of its own? What would "be faithful" look like there?
-6. Polycarp, John's disciple, later faced the same city. How does a later martyr help us read this letter without turning it into a prediction?
+4. What do we lose when "ten days" becomes a literal count? What do we gain from reading it as a symbol of completeness?
+5. Where does your community face an economic or social cost for refusing a "Caesar" of its own? What would it look like to be faithful there?
+6. Polycarp, John's disciple, later faced martyrdom in the same city. How does a later martyr help us read this letter without turning it into a prediction?
 7. Marty says he wants to teach us "how to engage the book" more than give answers. What is one habit from this episode you could use on the next letter?
 
 ## Sources

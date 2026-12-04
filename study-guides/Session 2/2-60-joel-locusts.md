@@ -1,5 +1,8 @@
 # BEMA 60 — Joel: Locusts — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 60:** [bemadiscipleship.com/60](https://www.bemadiscipleship.com/60)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 60 · "Joel — Locusts"
 **Hosts:** Marty Solomon & Brent Billings
@@ -208,11 +211,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty insists that even in the worst devastation "God has not left their side... God is at work right here in their midst of this horrible metaphor of a locust plague." Where in your own hardest season is it most difficult to believe God has not deserted you — and what would it change to read that season as discipline oriented toward restoration?
-2. God's call is to "rend your heart, not your garments" — "actually tear your heart in two, care about what's going on. Be changed." Where are you tempted to perform grief or repentance outwardly without letting your heart actually be torn and changed?
-3. Joel deliberately blurs the locust plague and the Babylonian army so you "don't know whether or not he's talking about locust plague or Babylonian army." Why might a prophet *want* that ambiguity, and what does it do to how you read God's role in the disaster?
-4. The hope-vision pours out the Spirit on "sons and daughters, men and women, adults and children" — "women included." How does Joel's inclusiveness, centuries before Pentecost, challenge assumptions about who gets to carry God's Spirit and voice?
-5. The book bookends new wine *snatched away* with new wine *dripping from the mountains*, and ends by watering the acacias of the exodus story. Marty asks: "Will we remember our own story?" What is *your* "own story" that the discipline is meant to call you back to?
+1. Marty insists that even in the worst devastation, *"God has not left their side"* and is still *"at work right here in their midst."* Where in your own hardest season is it most difficult to believe God has not deserted you, and what would it change to read that season as discipline oriented toward restoration?
+2. In Joel 2:13, God calls the people to *"rend your heart, not your garments"*—which Marty explains as a call to *"actually tear your heart in two, care about what's going on,"* and *"be changed."* Where are you tempted to perform grief or repentance outwardly without letting your heart actually be torn and changed?
+3. Joel deliberately blurs the imagery of a locust plague and the Babylonian army so that the reader cannot tell which one he is describing. Why might a prophet *want* that ambiguity, and how does it shape the way you understand God's role in the disaster?
+4. Joel's vision of hope promises that God will pour out his Spirit on *"all people"*—*"sons, and daughters, men and women, adults and children,"* with *"women included."* How does Joel's inclusiveness, centuries before Pentecost, challenge assumptions about who gets to carry God's Spirit and voice?
+5. The book opens with new wine *snatched away* and closes with new wine *dripping from the mountains*, ending with a fountain watering the desert acacia trees that recall the exodus from Egypt. Marty asks, *"Will we remember our own story?"* What is your foundational story with God that hard seasons are meant to call you back to?
 
 ---
 

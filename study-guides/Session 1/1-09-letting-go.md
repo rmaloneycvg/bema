@@ -1,5 +1,8 @@
 # Letting Go
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 9:** [bemadiscipleship.com/9](https://www.bemadiscipleship.com/9)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **BEMA 9 · Session 1** — Genesis (The call of Abram and his first adventures: Genesis 12:1–14:24)
 Source transcript: [1-9-letting-go.md](../Transcripts/1-9-letting-go.md)
 
@@ -150,12 +153,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. God's call is "blessed to be a blessing" — missional, not transactional. Where are you tempted to treat God's blessing as something *for you* rather than something flowing *through* you to others?
+1. God's call to Abram is to be blessed in order to be a blessing—a missional partnership, not a transactional deal. Where are you tempted to treat God's blessing as something meant only *for* you rather than something meant to flow *through* you to others?
 2. Abram builds altars and pitches tents: he makes God permanent and himself mobile, the inverse of Babel. What in your life are you trying to make permanent that God might be asking you to hold loosely?
-3. The chiasm's lesson is that "you can't control the circumstances like you think you can." Where have you built a shrewd, "foolproof" plan that worked and failed at the same time — and what did it teach you about control?
-4. Marty names the real tension: "What does it mean to be responsible and faithful? And what does it mean to trust?" In your current decisions, how do you tell the difference between faithful action and grasping for control?
-5. Abram lets Lot — his best logical plan for the promise — simply walk away, and later hands him back again. What is the "Lot" you are holding onto as *your* way of securing God's promise, and what would letting go look like?
-6. The episode's heart is that "Avram makes a mistake... and does not let the mistake define him." Name a mistake you've let become your story. What would "doing the next right thing" look like as a way of trusting the story instead?
+3. Marty says that the lesson of the Egypt chiasm is that *"you can't control the circumstances like you think you can."* Where have you built a shrewd, supposedly foolproof plan that seemed to work and yet backfired at the same time, and what did it teach you about control?
+4. Marty names the real tension: *"What does it mean to be responsible and faithful? And what does it mean to trust?"* In your current decisions, how do you tell the difference between faithful action and grasping for control?
+5. Abram lets Lot—his most logical plan for fulfilling God's promise—walk away in Genesis 13, and later rescues him only to hand him back to the king of Sodom. What is the "Lot" you are holding onto as your own plan for securing God's promise, and what would letting go look like?
+6. At the heart of the episode is Marty's insight that *"Avram makes a mistake, learns a lesson and does not let the mistake define him."* Is there a mistake you have let become your defining story? What would doing the next right thing look like as a way of trusting the story instead?
 
 ---
 

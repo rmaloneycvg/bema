@@ -1,5 +1,8 @@
 # Revelation - Thyatira and Their Jezebel
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 178:** [bemadiscipleship.com/178](https://www.bemadiscipleship.com/178)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 178 · Session 4 · Source transcript: [4-178-revelation-thyatira-and-their-jezebel.md](../Transcripts/4-178-revelation-thyatira-and-their-jezebel.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 2:18-29](https://www.biblegateway.com/passage/?search=Revelation%202%3A18-29&version=NIV). (The transcript has no header block; title, number and session come from the filename and the session folder.)
@@ -129,13 +132,13 @@ Marty: "We have Solomon, first reference, linked to Jezebel, second reference, l
 ## Discussion Questions
 
 1. Marty says every line of the Thyatira letter matches the city's culture. What does it change to read a hard book as addressed to a real city before reading it as a forecast?
-2. Thyatira is blue-collar and guild-dependent. What is the modern equivalent of the guild: a place where belonging and livelihood come with a price in loyalty?
+2. Thyatira is blue-collar and guild-dependent. What is our modern equivalent of the guild—a place where belonging and livelihood come at the price of divided loyalty?
 3. John's praise (service, perseverance, growing deeds) sits next to the charge of tolerating Jezebel. Why might a hard-working church be most at risk of tolerating a compromised teacher?
-4. Follow the chain Solomon, Hiram, Jezebel, Asherah. How do small, practical decisions made for good reasons (quality, politics) end up shaping generations?
+4. Trace the chain from Solomon's deal with Hiram to Ahab's marriage to Jezebel and the rise of Asherah worship. How do small, practical decisions made for seemingly good reasons—such as craftsmanship or political alliance—end up shaping generations?
 5. Daniel stands for perseverance and Balaam stands for sexual immorality and idolatry. Why would John pick these two stories for this city?
 6. Marty says John uses culture and Text in the same words. Pick one line from the letter and try to find both the city detail and the Old Testament story behind it.
 7. Marty warns against reading Revelation by matching headlines. What did you assume Revelation was for before this episode, and what changes now?
-8. Against the one story: how does this letter show God's wants (a faithful partner set apart from idolatry and immorality) staying the same from the golden calf to Thyatira?
+8. In the overarching biblical story, how does this letter show that God's desire for a faithful partner—set apart from idolatry and sexual immorality—stays the same from the golden calf to Thyatira?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # Falling on Joyful Faces
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 23:** [bemadiscipleship.com/23](https://www.bemadiscipleship.com/23)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 23 · Session 1
 Source transcript: [1-23-falling-on-joyful-faces.md](../Transcripts/1-23-falling-on-joyful-faces.md)
 Book: Exodus (Exodus 24–40 covered; with Genesis 2, Leviticus 9, 2 Chronicles 7, Acts 2)
@@ -115,12 +118,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty reads the Tabernacle's exhaustive detail as God's *delight* ("don't you just love picking out the polished silver?"), not tedium. Where have you treated a "boring" part of Scripture as something to endure rather than a place where God is lovingly present?
-2. The Tabernacle is built as a mobile Genesis 1–3 — seven sayings, a seventh-day Sabbath, finished-and-blessed work, cherubim and the Tree of Life. Which of these echoes most surprises you, and what does it suggest about why the "boring" section is there?
-3. The chiasm's center is Exodus 33:14: "My presence will go with you, and I will give you rest." If *rest in God's presence* is the heart of all 50 chapters of Tabernacle instruction, what competes with that rest in your own life?
-4. At every grand opening the people fall on their faces for *joy*, not fear, because they had come to know God's goodness in the desert. Where has your experience of God shaped whether you approach him with fear or with joy?
-5. Ray Vander Laan says *we* are the new temple opened at Pentecost. Marty admits the church is "known for instilling fear, not joy." Honestly: are the people and communities you're part of places where others fall on *joyful* faces? What would need to change?
-6. Marty "didn't trust himself" to name a chiasm no one had taught him. When have you noticed a real pattern in a text (or your life) but talked yourself out of trusting it? What validated it later?
+1. Marty reads the Tabernacle's exhaustive instructions as God's delight—imagining God asking, "Don't you just love picking out the polished silver?"—rather than tedious detail. Where have you treated a seemingly boring part of Scripture as something to endure rather than a place where God is lovingly present?
+2. In this episode, the Tabernacle is presented as a mobile retelling of Genesis 1 through 3—complete with seven divine sayings, a seventh-day Sabbath, finished and blessed work, and cherubim guarding the Tree of Life. Which of these echoes surprises you most, and what does it suggest about why those detailed chapters are in Exodus?
+3. At the center of the Exodus 24–40 chiasm sits Exodus 33:14: "My presence will go with you, and I will give you rest." If rest in God's presence is the heart of all those chapters of Tabernacle instruction, what competes most fiercely with that rest in your own life?
+4. At the grand openings of both the Tabernacle and the Temple, the people fall on their faces in joy rather than fear, because they have come to know God's goodness. How has your own experience of God shaped whether you approach him with fear or with joy?
+5. Ray Vander Laan teaches that God's people are the new temple opened at Pentecost, yet Marty admits the church is too often "known for instilling fear, not joy." Honestly, are the Christian communities you belong to places where people fall on their faces with joy, and if not, what would need to change?
+6. Marty admits he initially did not trust himself to point out a chiasm that no teacher had shown him yet. When have you noticed a real pattern in Scripture or in your own life but talked yourself out of trusting what you saw, and what later confirmed it?
 
 ## Sources
 

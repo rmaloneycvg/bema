@@ -1,5 +1,8 @@
 # Jude - False Teachers
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 173:** [bemadiscipleship.com/173](https://www.bemadiscipleship.com/173)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 173 · Session 4 · Source transcript: [4-173-jude-false-teachers.md](../Transcripts/4-173-jude-false-teachers.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Jude 1-25](https://www.biblegateway.com/passage/?search=Jude%201-25&version=NIV).
@@ -124,14 +127,14 @@ flowchart TD
 
 ## Discussion Questions
 
-1. Jude says the teachers turned grace into "a license." Where do we hear that move today? What would it sound like in our workplaces?
-2. The guilds offered security in exchange for compromise. What are our versions of the guild feast?
+1. Jude says the teachers turned grace into "a license for immorality." Where do we see people making that move today, and what does it sound like in our workplaces?
+2. Roman trade guilds offered economic security in exchange for compromise. What are our versions of the guild feast today?
 3. Why might Jude choose triads from Israel's story rather than arguing doctrine? What does that say about how he expects his readers to think?
-4. Marty says Jude is "full of Midrash" and still in the canon. How does that change how you read Jude's quotations of 1 Enoch and the Testament of Moses?
-5. Sodom in the rest of the Old Testament is about pride and neglect of the poor, but Jude pairs it with sexual immorality. What does Marty's explanation ("Jude bridges that gap because of his context") suggest about applying the story to our context?
-6. Cain's name means "to acquire." Where does the drive to acquire put a "threat" in your way, as Abel was for Cain?
+4. Marty says Jude is "full of Midrash" (Jewish interpretive storytelling) and is still in the canon. How does that change how you read Jude's quotations of 1 Enoch and the Testament of Moses?
+5. Sodom in the rest of the Old Testament is about pride and neglect of the poor, but Jude pairs it with sexual immorality. What does Marty's explanation ("Jude bridges that gap because of his context") suggest about applying the biblical story to our context?
+6. Cain's name means "to acquire," and Abel became a threat to his acquiring. Where does the drive to acquire make other people feel like a threat to you?
 7. Jude ends with purity, respect for authority, and hospitality. Which of the three is hardest for your community right now?
-8. How does Jude advance the arc from Session 3's Hellenism to the church's calling as God's partner?
+8. How does Jude show the pressure of Hellenism from Session 3 now threatening the church's calling to be God's faithful partner?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # With All Your Heart
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 20:** [bemadiscipleship.com/20](https://www.bemadiscipleship.com/20)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Reed Dent (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 20 · Session 1
 Source transcript: [1-20-with-all-your-heart.md](../Transcripts/1-20-with-all-your-heart.md)
 
@@ -130,12 +133,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty distinguishes "stand and watch" faith (do nothing, let God act) from a later faith that must "move first." Where are you being asked to *be still*, and where might God actually be saying "Why are you crying to me? Move"? How do you tell the difference? *(Ex 14:13-15.)*
-2. Reconsider the "test" image: a hot-tub test strip measures where the water *is*, not whether it passes or fails. If God's tests are opportunities to *show* and to *grow* rather than to pass or fail, how does that change the way you read your own hard seasons? *(Deut 8:2-3; Marty: "an opportunity to show God... and to grow in God.")*
-3. The rabbis read the manna miracle as *communal generosity* — the strong gathering extra so the weak lack nothing — and the hidden Marah statute as "the weak and the marginalized go first." Who in your community "cannot go out to gather," and what would it look like for everyone to end the day "with exactly what they needed"? Compare 2 Corinthians 8. *(Ex 16:17-18.)*
-4. Reed and Marty both confess they would likely have hoarded manna "just to be safe." Where does anxious self-provision show up in your life, and what would "living by every word" instead of "bread alone" look like concretely? *(Ex 16:19-20; Deut 8:3.)*
-5. Marty names three things that must come together for the Kingdom to be experienced — the finger of God moving, people calling him Lord, and people responding in obedience — and notes communities that have one or two but not all three. Which do you/your community tend to emphasize, and which is most often missing? *(Marty's threefold Kingdom teaching.)*
-6. Chapters 14 and 15 tell the same crossing with different "levers" (plain narrative vs. poetic song). Does holding history and poetry together as "both/and" strengthen or weaken your trust in the story — and why? *(Reed/Sternberg/Buber.)*
+1. In Exodus 14, Marty distinguishes early "stand and watch" faith, where Israel does nothing and lets God act, from a later faith that must move first—when God asks, "Why are you crying to me? Move." Where in your life are you being asked to be still, where might God actually be telling you to move, and how do you tell the difference?
+2. Marty compares a biblical test in Deuteronomy 8 not to a pass-or-fail school exam, but to a hot-tub test strip that simply measures where the water is, calling every test "an opportunity to show God and to grow in God." If God's tests are meant to reveal and grow your heart rather than pass or fail you, how does that change the way you read your hardest seasons?
+3. In Exodus 16, the rabbis understand the manna miracle as communal generosity—those who could gather more shared with those who could not gather at all, living out the hidden Marah principle that the weak and marginalized drink first. Who in your community struggles to gather what they need, and how could your group practice the kind of sharing Paul points to in 2 Corinthians 8 so that everyone has enough?
+4. Marty confesses he would have been an anxious worrywart hoarding manna for tomorrow, even though hoarded manna only bred maggots. Where does anxious self-provision show up in your life, and what would it look like in practice to trust Deuteronomy 8:3—that people do not live "on bread alone, but on every word that comes from the mouth of the Lord"?
+5. Marty says the Kingdom of God arrives in fullness when three things happen together: the finger of God moves, people call him Lord, and people respond in obedience. Which of those three do you and your community tend to emphasize most, and which one is most often missing?
+6. Exodus 14 and 15 tell the same sea crossing in two different ways—one as straightforward narrative and the other as poetic song. Rather than forcing an either-or choice between history and poetry, how does holding both together strengthen or challenge your trust in the story?
 
 ## Sources
 

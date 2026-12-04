@@ -1,5 +1,8 @@
 # Each One
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 136:** [bemadiscipleship.com/136](https://www.bemadiscipleship.com/136)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 136 · Session 4 · Source transcript: [4-136-each-one.md](../Transcripts/4-136-each-one.md)
 Speakers: Marty Solomon, Brent Billings · Book(s): Acts; John; Isaiah
 
@@ -124,13 +127,13 @@ Registry source: [through-lines.md](../Through%20Lines.md).
 
 ## Discussion Questions
 
-1. Marty says the apostles were "in the middle of a process," not changed in one instant. Where in your own life has the Spirit's work felt like "not quite, but kind of"? How does that change how you view people around you?
-2. The pattern in Acts 3-6 is doing the Kingdom, then being persecuted, repeatedly. What does that suggest about measuring a faithful community by comfort or success?
-3. Marty says Ananias and Sapphira "bothers" him. How should a group hold the harsh stories in Scripture without explaining them away or abandoning them? What does the "new chapter" pattern help with, and what does it leave open?
-4. In Isaiah 32 there is one king and plural rulers, and the signs follow ("then"). What would it look like for your group to be "each one... a shelter" and "shade in a thirsty land"?
-5. Marty's friend Moshe asks, "Where is it? I don't see it." How would you answer him honestly? What do you think "on us" means in practice?
-6. The widows dispute in Acts 6 was met with "fixing together." Where is your community divided, and what would a "fix together" response look like?
-7. Marty thinks Peter's shadow is Luke quoting Isaiah 32. What other odd details in Acts or the Gospels might be deliberate echoes?
+1. Marty says the apostles were "in the middle of a process" rather than changed in one instant. Where in your own life has the Spirit's work felt gradual and unfinished, and how does that perspective change how you view the people around you?
+2. Throughout Acts 3 through 6, the early church repeatedly does the work of the Kingdom and immediately faces persecution. What does that pattern suggest about measuring a community's faithfulness by its comfort or visible success?
+3. Marty admits that the story of Ananias and Sapphira bothers him. How can a group sit with harsh stories in Scripture without explaining them away or abandoning them? How does recognizing the "new chapter" pattern—like Achan after Jericho or the firewood-gatherer in the wilderness—help, and what questions does it still leave open?
+4. In Isaiah 32, there is one king and many rulers, and only after those rulers govern with justice do the signs of healing follow. What would it look like for the members of your group to live as those rulers—each one becoming a shelter and "a shade in a thirsty land" for others?
+5. Marty's friend Moshe, a Hasidic shopkeeper in Jerusalem, argues that if the Messiah has come, there should be peace in the chaos and healing among the nations, and he asks, "Where is it? I don't see it." How would you answer him honestly, and what does Marty's claim that the Kingdom's visibility is "on us" mean in practice?
+6. In Acts 6, the church responds to the dispute over the neglected widows by solving the problem together rather than dividing. Where is your community divided, and what would a "fixing together" response look like?
+7. Marty suggests that Peter's shadow healing the sick in Acts 5 is Luke deliberately echoing Isaiah 32's "shadow of a great rock." What other odd details in Acts or the Gospels might be deliberate echoes of the Hebrew Scriptures?
 
 ## Sources
 

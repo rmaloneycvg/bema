@@ -1,5 +1,8 @@
 # BEMA 118: Eyes That Cannot See — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 118:** [bemadiscipleship.com/118](https://www.bemadiscipleship.com/118)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Hosts: Marty Solomon & Brent Billings**
 **Primary texts:** [Matthew 15:29–39](https://www.biblegateway.com/passage/?search=Matthew%2015%3A29-39&version=NIV); [Matthew 16:1–12](https://www.biblegateway.com/passage/?search=Matthew%2016%3A1-12&version=NIV); [Mark 8:14–26](https://www.biblegateway.com/passage/?search=Mark%208%3A14-26&version=NIV)
 
@@ -178,11 +181,11 @@ This points ahead to the demanding journey (Caesarea Philippi) in the next episo
 
 ## Discussion Questions
 
-1. Marty claims the feeding numbers are "a gigantic remez" and that even the switch from Jewish numbers (5,000) to Gentile numbers (4,000) is intentional. Where do you land on the "I'm struggling with the whole numerology thing" tension — and does Jesus reciting the numbers back in [Mark 8:19–20](https://www.biblegateway.com/passage/?search=Mark%208%3A19-20&version=NIV) change your read?
-2. The "yeast of the Pharisees" is defined here as the *sin* of refusing the outsider. Where might a modern faith community draw its covenant lines too tightly, teaching people *not* to go to its "Decapolis"?
-3. Jesus treats the Bethsaida blind man as a teaching "prop." Does reading miracles primarily as teaching tools (rather than as proofs of power) change how you hear the Gospel healing stories? What's gained or lost?
-4. The disciples are read as partners entrusted with "the complete Law," not lackeys. If you take that seriously, what does it imply about your own role in "bringing Kingdom" rather than waiting for it to be handed to you?
-5. The episode ends by diagnosing the disciples' blindness ("eyes but fail to see"). Where do you suspect you have "eyes that cannot see" about who is actually *in* the Kingdom?
+1. Marty claims the numbers in the feeding miracles are "a gigantic remez" (a layered Scriptural hint) and that the shift from Jewish numbers in the feeding of the 5,000 to Gentile numbers in the feeding of the 4,000 is intentional. How do you respond when symbolic numbers feel like a stretch, and does Jesus reciting those exact numbers back to his disciples in [Mark 8:19–20](https://www.biblegateway.com/passage/?search=Mark%208%3A19-20&version=NIV) change how you read these stories?
+2. The "yeast of the Pharisees" is defined here as the *sin* of refusing the outsider. Where might a modern faith community draw its boundaries too tightly, teaching people *not* to enter the "Decapolis" of the outsiders around them?
+3. Jesus half-heals the blind man at Bethsaida as a living teaching "prop." Does reading miracles primarily as teaching tools, rather than as proofs of power, change how you hear the Gospel healing stories? What is gained or lost?
+4. The disciples are portrayed not as mere lackeys, but as partners entrusted with distributing "the complete Law." If you take that partnership seriously, what does it imply about your own active role in bringing God's Kingdom rather than waiting for it to be handed to you?
+5. The episode ends by diagnosing the disciples' spiritual blindness: "Do you have eyes but fail to see?" Where do you suspect you fail to see who is actually welcome in the Kingdom?
 
 ---
 

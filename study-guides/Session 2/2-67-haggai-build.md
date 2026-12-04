@@ -1,5 +1,8 @@
 # BEMA 67: Haggai — Build! — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 67:** [bemadiscipleship.com/67](https://www.bemadiscipleship.com/67)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 2 (The Prophets) · Book of Haggai**
 Primary texts: [Haggai 1:1–15](https://www.biblegateway.com/passage/?search=Haggai%201%3A1-15&version=NIV) · [Haggai 2:1–23](https://www.biblegateway.com/passage/?search=Haggai%202%3A1-23&version=NIV)
 Hosts: Marty Solomon (host), Brent Billings (co-host)
@@ -164,12 +167,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Haggai's refrain is **"give careful thought to your ways"** — essentially *how is that working out for you?* Where in your own life have you worked hard, "eaten but never been full," and avoided asking that question honestly?
-2. Marty insists Haggai is "not about God's house at all" but about the **heart**. What are the "paneled houses" in your life — the things you've finished and furnished while something God has asked of you "remains a ruin"?
-3. God promises the humble second temple a **greater glory** than Solomon's because glory is presence, not grandeur. How does defining glory as God's presence rather than impressiveness change how you measure a church, a ministry, or your own faith?
-4. The consecration riddle teaches that **impurity spreads more easily than holiness**. Where have you seen that asymmetry at work — and what does it mean that the "narrow way" takes more intention than drifting?
-5. Marty says God "seems to prefer" the **humblest of temples** and that "we don't have to have all our ducks in a row." Is that comforting or uncomfortable for you? Why?
-6. Placed near the low end of Session 2's arc — a dispirited remnant rebuilding on ruins — Haggai still hears God say "I am with you" and "be strong." How does reading Haggai as a word to the **unfaithful-yet-not-abandoned partner** change it from a motivational building sermon into part of the one larger story?
+1. Haggai's refrain is, **"Give careful thought to your ways"**—which Marty compares to asking, *"How's that working out for you?"* Where in your own life have you worked hard, felt like *"you're eating, but you're never full,"* and avoided asking that question honestly?
+2. Marty insists that Haggai is *"not about God's house at all"* but about the hearts of the people. What are the "paneled houses" in your life—the things you have finished and furnished while something God has asked of you *"remains a ruin"*?
+3. God promises the humble second temple a **greater glory** than Solomon's because glory is God's presence, not architectural grandeur. How does defining glory as God's presence rather than impressiveness change how you measure a church, a ministry, or your own faith?
+4. In Haggai 2:10–14, the Levitical riddle about consecrated meat and defilement teaches that **impurity spreads more easily than holiness**. Where have you seen that asymmetry at work, and what does it mean that staying on the "narrow way" takes more intention than drifting?
+5. Marty says that God *"seems to prefer"* the humblest of temples and that *"we don't have to have all our ducks in a row."* Is that comforting or uncomfortable for you? Why?
+6. Speaking to a dispirited remnant rebuilding on ruins, Haggai brings God's word: *"I am with you"* and *"Be strong."* How does reading Haggai as a word to an unfaithful yet not abandoned covenant partner change it from a motivational building sermon into part of God's larger story?
 
 ---
 

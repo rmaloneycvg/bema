@@ -1,5 +1,8 @@
 # The Epilogue
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 143:** [bemadiscipleship.com/143](https://www.bemadiscipleship.com/143)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 143 · Session 4 · Source: [4-143-the-epilogue.md](../Transcripts/4-143-the-epilogue.md)
 
 Book(s): John 14:12 (header passage); Acts (wrapped up as a whole); the New Testament letters (previewed). Speakers: Marty Solomon, Brent Billings.
@@ -121,13 +124,13 @@ flowchart LR
 
 ## Discussion Questions
 
-1. The hosts say the Bible should read as one story with a preface, introduction, narrative, and epilogue. Which of those five parts do you spend the most time in, and which do you neglect?
-2. Marty says "Full restoration has not been realized, only as potential." How does an unfinished epilogue change the way you think about your own place in the story?
-3. Marty calls the letters "inspired midrash." Does that raise or lower the weight you give the letters? Why does he say it does the opposite of "taking their authority away"?
-4. Think of a passage of Paul you tend to treat as a freestanding command. What would change if you asked "who was he writing to, and what was happening there?" first?
-5. "We have welcomed Jesus as our Savior, but have made Paul our Lord." Where do you see this happening in the church or in your own reading?
-6. John 14:12 promises "even greater things." What do you think "greater" means for a Spirit-indwelt community, and what would it look like in your context?
-7. The ecclesia is still "far from clean," like Abraham's messy family. How does that honesty about God's people help or complicate your trust in the story?
+1. The hosts say the Bible should be read as one cohesive story with five parts: a preface, an introduction, the main narrative, a climax in the Gospels, and an epilogue in Acts. Which of those five parts do you spend the most time in, and which do you tend to neglect?
+2. Marty says, "Full restoration has not been realized, only as potential." How does viewing Acts as an unfinished epilogue change the way you think about your own place in the story?
+3. Marty calls the New Testament letters "inspired midrash"—authoritative applications of God's narrative to specific communities. Does thinking of the letters that way raise or lower the weight you give them, and why does Marty insist it honors rather than diminishes their authority?
+4. Think of a passage in Paul's letters that you tend to treat as a freestanding command. What would change if you first asked, "Who was he writing to, and what was happening there?"
+5. Marty quotes Brian McLaren's critique: "We have welcomed Jesus as our Savior, but have made Paul our Lord." Where do you see this happening in the church or in your own reading of Scripture?
+6. In John 14:12, Jesus promises that his followers will do "even greater things than these." What do you think "greater" means for a Spirit-indwelt community, and what would it look like in your context?
+7. Marty notes that the *ecclesia*—the church—is still "far from clean," much like Abraham's messy family. How does Scripture's honesty about the flaws of God's people help or complicate your trust in the story?
 
 ## Sources
 

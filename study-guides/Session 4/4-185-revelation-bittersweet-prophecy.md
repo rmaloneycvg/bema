@@ -1,5 +1,8 @@
 # Revelation - Bittersweet Prophecy
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 185:** [bemadiscipleship.com/185](https://www.bemadiscipleship.com/185)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 185 · Session 4 · Source transcript: [4-185-revelation-bittersweet-prophecy.md](../Transcripts/4-185-revelation-bittersweet-prophecy.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 10-11](https://www.biblegateway.com/passage/?search=Revelation%2010-11&version=NIV) (the angel and the little scroll; the two witnesses; the seventh trumpet).
@@ -114,13 +117,13 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 10-11](https://www.bi
 
 ## Discussion Questions
 
-1. Marty says the scroll is "sweet to the taste, but... hard to hear and digest." Where have you found God's word sweet and then hard to digest?
+1. Marty says the scroll represents God's words that are "sweet to the taste," yet "hard to hear and digest" under oppression. Where have you found God's word sweet and then hard to digest?
 2. John quotes Ezekiel's scroll rather than inventing a new image. What does it say about God that his later messages sound like his earlier ones?
-3. The rainbow in the cloud recalls Noah. How does that detail change your reaction to trumpets, thunder and earthquakes in the same chapter?
+3. The rainbow in the cloud recalls Noah. How does that detail change your reaction to trumpets, thunder, and earthquakes in the same chapter?
 4. Marty says the two witnesses are not two end-times individuals. How does reading them as Moses and Elijah, or as the whole Jew-and-Gentile community, change what the passage asks of you?
 5. The doubled numbers (24 elders, two olive trees, two lampstands) point to Jew and Gentile together. Where does your community act as a united witness, and where does it fall short?
-6. The witnesses look finished for "three and a half days." What does a "finite" defeat do for people who feel their witness is "all for naught"?
-7. Ezekiel was sent to Israel and John is sent to "many peoples, nations, languages, and kings." Who is the "many peoples" in your setting?
+6. The witnesses look finished for "three and a half days." What does knowing that defeat is temporary do for people who feel their witness is "all for naught"?
+7. Ezekiel was sent to Israel and John is sent to "many peoples, nations, languages, and kings." Who are the "many peoples" in your setting?
 8. Marty says the question is whether God's people "stand sure and persevere." What does persevering look like where you live?
 
 ## Sources

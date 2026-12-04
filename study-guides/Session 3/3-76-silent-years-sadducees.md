@@ -1,5 +1,8 @@
 # Silent Years - Sadducees
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 76:** [bemadiscipleship.com/76](https://www.bemadiscipleship.com/76)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 76 · Session 3
 Source transcript: [3-76-silent-years-sadducees.md](../Transcripts/3-76-silent-years-sadducees.md)
 Book: Historical context (the Silent Years / the Sadducees); center text Galatians 4:4
@@ -123,12 +126,12 @@ Registry read immediately before analysis; entries added below were applied to `
 
 ## Discussion Questions
 
-1. Marty says every group has a strength God wants to use and a struggle. Which group, and which struggle, do you see in your own life or community so far?
-2. The Sadducees "wore their Judaism well, and they wore their corruption even better." Where do you see religious activity used as cover today? How would you tell the difference from the inside?
-3. Hellenism makes "man the measure of all things" and the gods serve me. Where do your comfort, security, or luxury quietly set the terms of your faith?
-4. Jews had one temple and could not simply "go to another church." How do you hold participation in a flawed system you cannot leave? What did the faithful priest Zachariah's example look like?
-5. Why does it matter that the Chief Priests, rather than "the Jews" or "the Pharisees and Sadducees," killed Jesus? How would careless readings of the Gospels change how we treat people?
-6. What does "just the right time" tell us about God's timing, given that the right time included corruption and Roman occupation?
+1. Marty says every group has a strength God wants to use and a struggle to overcome. Which group's strength, and which struggle, do you see in your own life or community so far?
+2. The Sadducees "wore their Judaism well, and they wore their corruption even better." Where do you see religious activity used as cover today, and how can you tell the difference from the inside?
+3. Hellenism makes "man the measure of all things," so that the gods seem to serve human desire. Where do your comfort, security, or luxury quietly set the terms of your faith?
+4. First-century Jews had only one temple and could not simply go to another church. How do you remain faithful inside a flawed system you cannot leave, and what might it have looked like for a "righteous priest" like Zachariah to serve there without becoming corrupt?
+5. Why does it matter that the Chief Priests, rather than "the Jews" or "the Pharisees and Sadducees," killed Jesus? How do careless readings of the Gospels change the way we treat people?
+6. What does Galatians 4:4's "at just the right time" tell us about God's timing, given that the right time included priestly corruption and Roman occupation?
 7. In what ways is the Sadducee story a continuation of the priesthood the Torah envisioned, and in what ways does it betray it?
 
 ## Sources

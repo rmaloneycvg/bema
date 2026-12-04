@@ -1,5 +1,8 @@
 # An Explosive Kingdom
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 105:** [bemadiscipleship.com/105](https://www.bemadiscipleship.com/105)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 105 · Session 3
 Source transcript: [3-105-an-explosive-kingdom.md](../Transcripts/3-105-an-explosive-kingdom.md)
 Book: Matthew (11:1-19; with Malachi 3:1 and Micah 2:12-13) · Hosts: Marty Solomon, Brent Billings
@@ -155,13 +158,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Is John the Baptist's judgment-and-fire message true, partly true, or wrong? How does Marty's "indirectly there's a yes component" fit with Jesus's praise?
-2. What does it say about Jesus that he answers John with a list of healings from the Text instead of a defence? Why leave out "captives set free"?
-3. Which picture of the Kingdom shapes how you live now: the axe-and-winnowing-fork (two-part) or the seed-and-yeast (three-part)? What would change if you held the other?
-4. "The world is getting better, not worse": how do you respond? What do the weeds-and-wheat parable and the Essene/Pharisee split add to your answer?
-5. Marty reads *biazo* as "explosive." What does it mean to be at the gate, ready to run out, in your community? What does it look like to be the one "in the back"?
+1. Is John the Baptist's judgment-and-fire message true, partly true, or wrong? How does Marty's view—that John's message and Jesus's mission fit together only indirectly—square with Jesus's high praise of John?
+2. What does it say about Jesus that he answers John's question from prison with a list of healings from Isaiah instead of a direct defense? Why might he have left out "captives are set free"?
+3. Which picture of the Kingdom shapes how you live right now: John's two-part expectation of an axe and winnowing fork, or Jesus's three-part picture of a mustard seed and yeast? What would change in your life if you leaned into the other?
+4. Marty argues that for a follower of Jesus, "the world is getting better, not worse." How do you respond to that claim, and how do the parable of the weeds and wheat or the debate between the Essenes and the Pharisees shape your answer?
+5. In Matthew 11:12, Marty reads the Greek word *biazo* as describing an "explosive" Kingdom bursting open like sheep rushing out of a gate. What does it look like in your community to burst out through the gate rather than hanging back to see if the coast is clear?
 6. Jesus corrects John and honors John in the same breath. When have you needed to disagree with a teacher without dishonoring them?
-7. Marty says Jesus "buried treasure" in "he who has ears, let them hear." What treasure have you found by digging into a passage the way Marty digs into Micah?
+7. Marty says that when Jesus says, "He who has ears, let them hear," he is signaling that he has buried treasure for listeners to find. What treasure have you discovered by digging into a passage the way Marty digs into Micah 2?
 8. The marketplace children sing about salvation while missing it. Where might a church service, or your own routines, be "singing about" the Kingdom instead of taking hold of it?
 
 ## Sources

@@ -1,5 +1,8 @@
 # Revelation - Philadelphia and Their New Name
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 180:** [bemadiscipleship.com/180](https://www.bemadiscipleship.com/180)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 180 · Session 4 · Source transcript: [4-180-revelation-philadelphia-and-their-new-name.md](../Transcripts/4-180-revelation-philadelphia-and-their-new-name.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 3:7-13](https://www.biblegateway.com/passage/?search=Revelation%203%3A7-13&version=NIV). (The transcript has no header block; title, number and session come from the filename and the session folder.)
@@ -93,11 +96,11 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 3:7-13](https://www.b
 
 ## Discussion Questions
 
-1. A city renamed three times by emperors receives a promise of God's name, God's city and Jesus's new name. What names do powerful forces try to put on people today, and what would it mean to be named by God instead?
+1. A city known by three names—two of them imposed by emperors—receives a promise of God's name, God's city, and Jesus's new name. What names do powerful forces try to put on people today, and what would it mean to be named by God instead?
 2. Marty says the letter's lines come from both city history and Isaiah. How does knowing both change how you hear "I am coming soon"?
 3. Isaiah 45 shows God opening doors through a Gentile. Where does your own community decide who is "in" and who is "out," and how does Isaiah push back?
 4. Why might John choose a temple image (pillars with names) for a church that has "little strength"?
-5. Marty suggests the Old Testament is the most important thing to bring to Revelation. What would change in how you read it if you started there?
+5. Marty suggests the Old Testament is the most important thing to bring to Revelation. What would change in how you read Revelation if you started there?
 
 ## Sources
 

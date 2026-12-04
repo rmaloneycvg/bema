@@ -1,5 +1,8 @@
 # Hope of the World
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 94:** [bemadiscipleship.com/94](https://www.bemadiscipleship.com/94)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 94 · Session 3
 Source transcript: [3-94-hope-of-the-world.md](../Transcripts/3-94-hope-of-the-world.md)
 Book: Matthew (Matthew 5:11-16) · Hosts: Marty Solomon, Brent Billings
@@ -116,12 +119,12 @@ Marty only mentions the structure in passing: "the back half of what could be a 
 ## Discussion Questions
 
 1. Matthew 5:11 shifts from "those" to "you." What changes for you when the blessing is something you carry, not just a thing you receive?
-2. Marty says "Jesus plans on being the hope of the world by working through his followers." Where does your community match that? Where does it fall short?
-3. The city on a hill was where the poor found "extra rations." What would the equivalent of the city gate look like where you live?
+2. Marty says, "Jesus plans on being the hope of the world by working through his followers." Where does your community match that, and where does it fall short?
+3. The city on a hill was where the poor found extra rations. What would the equivalent of the city gate look like where you live?
 4. If people look at your church, do they find "sustenance, compassion, mercy, and justice" (*mishpat*)? What would a visitor find first?
 5. Salt and light are meant to point people to the Father, not to you. How do you tell the difference?
-6. Marty says the Gehenna image warns the religious that they might "find yourself out at Gehenna." Whom does that warning protect, and whom does it unsettle?
-7. How does the "circling back" to Session 1's partnership theme change how you read the Sermon on the Mount?
+6. Marty notes that Jesus uses Gehenna—the smoldering trash dump outside the city—to warn religious people that they may end up on the outside. Whom does that warning protect, and whom does it unsettle?
+7. How does circling back to Session 1's partnership theme change how you read the Sermon on the Mount?
 
 ## Sources
 

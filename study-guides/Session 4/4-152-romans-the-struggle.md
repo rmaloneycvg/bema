@@ -1,5 +1,8 @@
 # Romans - The Struggle
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 152:** [bemadiscipleship.com/152](https://www.bemadiscipleship.com/152)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 152 · Session 4 · Source: [4-152-romans-the-struggle.md](../Transcripts/4-152-romans-the-struggle.md)
 
 Book(s): [Romans 6:19-23](https://www.biblegateway.com/passage/?search=Romans%206%3A19-23&version=NIV); [Romans 7:1-25](https://www.biblegateway.com/passage/?search=Romans%207%3A1-25&version=NIV); [Romans 8:1-39](https://www.biblegateway.com/passage/?search=Romans%208%3A1-39&version=NIV). Speakers: Marty Solomon, Brent Billings.
@@ -123,14 +126,14 @@ Book(s): [Romans 6:19-23](https://www.biblegateway.com/passage/?search=Romans%20
 
 ## Discussion Questions
 
-1. Marty asks, "What benefit did you reap at that time of the things you are now ashamed of?" What have you done for a "paycheck" that left you with nothing but shame, and what did it cost?
-2. Paul says we "died to the law" yet "the law is holy." What is the difference between honoring Torah and trying to earn justification by it? Where do you see the second sneaking in to your own practice?
-3. Marty says "The sin is in us, but it is not us." How would your view of yourself change if you started from "image of God" and treated the appetites as the "intruder"? What would stay hard?
-4. Read Romans 7:14-20 with "animal appetites" in place of "sinful nature" or "flesh." What changes? Does it make mastery feel more or less possible?
-5. Paul sets the mind on the Spirit over the *sarx*: "Our lives become a practice of self-sacrifice instead of self-preservation." What would that look like in a family, a workplace, or a church this week?
-6. Paul moves from "slaves" to "adoption." Which image better describes how you approach God on an ordinary day, and why?
-7. Romans 8 says the groaning belongs to "this world," not "some other place." How does that change how we think about caring for creation, for neighbors, and for our own bodies?
-8. Marty lists failures, addictions, expectations, and desires, and says "nothing could separate us from the love of God." Which item on that list do you most need to hear it about?
+1. In Romans 6:21, Paul asks what benefit his readers reaped from the things they are now ashamed of. What have you chased for a "paycheck" that left you with nothing but shame, and what did it cost?
+2. Paul says we "died to the law," yet "the law is holy." What is the difference between honoring Torah and trying to earn justification by it, and where do you see that earning mindset sneaking into your own practice?
+3. Marty says, "The sin is in us, but it is not us." How would your view of yourself change if you started from the image of God and treated sin as the "intruder"? What would still be hard?
+4. Read Romans 7:14-20 with "animal appetites" in place of "sinful nature" or "flesh." What changes in how you hear Paul's struggle, and does it make mastering desire feel more or less possible?
+5. Paul contrasts a mind set on the Spirit with a mind set on the *sarx* (our animal appetites), calling believers to self-sacrifice rather than self-preservation. What would choosing self-sacrifice look like in a family, a workplace, or a church this week?
+6. Paul moves from the metaphor of "slaves" to "adoption." Which image better describes how you approach God on an ordinary day, and why?
+7. Romans 8 says the groaning belongs to "this world," not "some other place where everything is made right." How does that change how we think about caring for creation, for neighbors, and for our own bodies?
+8. In Romans 8:31-39, Paul insists that nothing—not even Caesar's condemnation or a Roman sword—can separate us from God's love. Where in your life or circumstances do you most need to hear that promise today?
 
 ## Sources
 

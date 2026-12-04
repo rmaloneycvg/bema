@@ -1,5 +1,8 @@
 # BEMA 64 — 3 Isaiah: Servant — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 64:** [bemadiscipleship.com/64](https://www.bemadiscipleship.com/64)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 64 · "3 Isaiah — Servant"
 **Hosts:** Marty Solomon & Brent Billings
@@ -206,11 +209,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. God re-names the exiled, failed partner "my servant... whom I have chosen and have not rejected." Where in your own life or community is it hardest to believe that God refuses to quit on a partner who has clearly failed?
-2. The episode insists the suffering servant of Isaiah 53 first means *Israel in exile*, and only then is fulfilled in Jesus. How does reading the chapter in the context of the whole 40–54 discourse change what it asks of you?
-3. Marty calls Isaiah 53 "an invitation, not an exemption" — Jesus shows us *how* to suffer on behalf of others rather than suffering so we wouldn't have to. What would it look like to accept the servant vocation instead of only receiving its benefits?
-4. Brent names "the rut of how you've always thought" and how hard it is to step back from Isaiah 53 and "not just see Jesus and see nothing else." What is one long-held reading you are being invited to hold more spaciously — and what makes that hard?
-5. The Jewish communal reading says "*we* were in Egypt, *we* did it." How might entering the story as a participant rather than an abstract observer reshape the way your community reads Scripture together?
+1. God names the exiled, failed covenant partner *"my servant,"* declaring, *"I have chosen you and have not rejected you."* Where in your own life or community is it hardest to believe that God refuses to quit on a partner who has clearly failed?
+2. The episode insists that the suffering servant of Isaiah 53 first refers to *Israel in exile*, and only then is fulfilled in Jesus. How does reading Isaiah 53 in the context of chapters 40 through 54—where Israel is repeatedly called God's servant—change what the passage asks of you?
+3. Marty insists that Isaiah 53 is an invitation rather than an exemption: Jesus shows us *how* to suffer on behalf of others, rather than suffering so that we would not have to. What would it look like to accept the servant vocation instead of only receiving its benefits?
+4. Brent names *"the rut of how you've always thought"* and how hard it is to step back from Isaiah 53 and *"not just see Jesus and see nothing else."* What is one long-held interpretation of Scripture that you are being invited to hold more spaciously, and what makes that hard?
+5. The Jewish communal reading of Scripture says, *"We were in Egypt; we did it."* How might entering the biblical story as a participant rather than an abstract observer reshape the way your community reads Scripture together?
 
 ---
 

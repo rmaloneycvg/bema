@@ -1,5 +1,8 @@
 # The Other Side
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 101:** [bemadiscipleship.com/101](https://www.bemadiscipleship.com/101)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 101 · Session 3
 Source transcript: [3-101-the-other-side.md](../Transcripts/3-101-the-other-side.md)
 Book: Mark 4:35-5:20 (standing in for Matthew's narrative), Psalms 107 and 89, Joshua 3:10 · Hosts: Marty Solomon, Brent Billings
@@ -124,11 +127,11 @@ Book: Mark 4:35-5:20 (standing in for Matthew's narrative), Psalms 107 and 89, J
 
 ## Discussion Questions
 
-1. Marty says "everything that Jesus does is a reference to the Text." What changes in the storm story when you hear Jonah and Psalms 107 and 89 behind it? What other details might you have skipped?
-2. The disciples hear the lesson as "we should turn back." What lesson are we tempted to take from hard seasons that is not the lesson Jesus is teaching?
-3. Who is the Decapolis for you, the place you were taught not even to name? What would it cost to go there on purpose?
-4. The people of Hippos asked Jesus to leave because of the pigs. Marty says "we don't want the Kingdom of God" when it is practical. Where do we protect our systems and comfort from the Kingdom?
-5. The healed man has no theological training, only his story, and Jesus sends him. What does that free you from, and what does it not excuse (Marty still argues "we ought to memorize our Text")?
+1. Marty says that "everything that Jesus does is a reference to the Text." What changes in the storm story when you hear Jonah and Psalms 107 and 89 behind it, and what other details might you have skipped?
+2. The disciples assume the lesson of the storm is that they should turn back. What lesson are we tempted to take from hard seasons that is not the lesson Jesus is teaching?
+3. Who represents the Decapolis for you—the people or places you were taught not even to name? What would it cost to go there on purpose?
+4. The people of Hippos asked Jesus to leave because of the pigs, and Marty warns that we often do not want the Kingdom of God when it becomes practical and disrupts our world. Where do we protect our systems and comfort from the Kingdom?
+5. The healed man has no theological training, only his story, yet Jesus sends him home as a witness. What does that free you from, and—given Marty's reminder that "we ought to memorize our Text"—what does it not excuse?
 6. How does this episode extend the arc from Abraham's calling to bless the nations, through the Prophets' rejected partner, to the King crossing the lake?
 
 ## Sources

@@ -1,5 +1,8 @@
 # 2 John - The "Woman"
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 171:** [bemadiscipleship.com/171](https://www.bemadiscipleship.com/171)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 171 · Session 4 · Source transcript: [4-171-2-john-the-woman.md](../Transcripts/4-171-2-john-the-woman.md)
 
 Speakers: Marty Solomon, Brent Billings. Passage: [2 John 1-13](https://www.biblegateway.com/passage/?search=2%20John%201-13&version=NIV).
@@ -88,8 +91,8 @@ Speakers: Marty Solomon, Brent Billings. Passage: [2 John 1-13](https://www.bibl
 2. Does it matter whether the "chosen lady" is a woman, a church, or both? What changes in how we read the letter?
 3. Marty says truth without love makes a person "a liar." How does that reshape how we handle disagreements over doctrine?
 4. How does the incarnation ("Jesus Christ coming in the flesh") guard against treating spiritual life as separate from daily conduct?
-5. Brent notes obedience is love. In what ways does your obedience look like love, and where does it look like duty?
-6. How does a Hebraic view of community (a church as a "woman" with "daughters") change how we think about our own congregation's reach?
+5. Brent notes that obedience is love. In what ways does your obedience look like love, and where does it look like mere duty?
+6. In a Hebraic view of community, a central city or congregation is pictured as a "woman" with surrounding villages as her "daughters." How does that image change the way you think about your own congregation's relationship to its surrounding neighborhoods?
 
 ## Sources
 

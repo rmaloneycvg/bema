@@ -1,5 +1,8 @@
 # Calling of a Prophet
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 142:** [bemadiscipleship.com/142](https://www.bemadiscipleship.com/142)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 142 · Session 4 · Source: [4-142-calling-of-a-prophet.md](../Transcripts/4-142-calling-of-a-prophet.md)
 
 Book(s): Acts 9:3-9; Acts 26:12-18; Galatians 1:15-16; Ezekiel 1:25-2:8; Jeremiah 1:5-8; Isaiah 49:5-6. Speakers: Marty Solomon, Brent Billings.
@@ -140,13 +143,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty argues Paul "doesn't change teams." What is lost or gained when we call Damascus a conversion rather than a calling?
-2. Which of the four echoes (goads, "stand on your feet," the radiance, the commission) is most convincing to you, and which feels like a stretch? Why?
-3. Marty says "I don't want to think like a Western apologist, I want to think like an Eastern Jew." What does each approach do with the Acts 9/Acts 26 gap?
-4. Paul casts himself as Jonah (running), then as Ezekiel, Jeremiah and Isaiah (sent). What does it say about how he sees his past and his future?
+1. Marty argues that on the road to Damascus, Paul "doesn't change teams" or change religions. What is lost or gained when we call that moment a conversion rather than a prophetic calling?
+2. In Acts 26, Paul retells his Damascus-road encounter with four prophetic echoes: kicking against the goads, the command to "stand on your feet," a light brighter than the sun, and a long commission to the Gentiles. Which of those echoes is most convincing to you, and which feels harder to see? Why?
+3. Marty says, "I don't want to think like a Western apologist, I want to think like an Eastern Jew." How does each approach handle the differences between Luke's account in Acts 9 and Paul's retelling in Acts 26?
+4. In his retellings, Paul echoes both Jonah, the prophet who ran from God, and Ezekiel, Jeremiah, and Isaiah, the prophets who were sent. What does that pairing say about how Paul views his past and his future?
 5. How does Paul's calling continue Israel's calling as "a kingdom of priests and a light to the Gentiles"? What does that do to the idea of the Church replacing Israel?
-6. If Agrippa would not catch the references, why might Paul still tell it this way? What do you make of Marty's claim about the power of Scripture in context?
-7. Where have you been tempted to "kick against the goads"?
+6. If King Agrippa would likely not catch these prophetic references, why might Paul still tell his story this way? What do you make of Marty's claim that God's words in context carry a power beyond human logic?
+7. In your own life, where have you been tempted to resist God's direction and "kick against the goads"?
 
 ## Sources
 

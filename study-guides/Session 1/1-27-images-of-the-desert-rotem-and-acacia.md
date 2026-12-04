@@ -1,5 +1,8 @@
 # Images of the Desert — Rotem and Acacia
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 27:** [bemadiscipleship.com/27](https://www.bemadiscipleship.com/27)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 27 · Session 1
 Source transcript: [1-27-images-of-the-desert-rotem-and-acacia.md](../Transcripts/1-27-images-of-the-desert-rotem-and-acacia.md)
 Hosts: Marty Solomon & Brent Billings
@@ -84,12 +87,12 @@ No chiasm or narrative structure — this is a two-image devotional. The organiz
 
 ## Discussion Questions
 
-1. The rotem offers only "just enough" shade for one. Where are you waiting for abundant, comfortable relief when God is offering just-enough refuge for *this* moment, "never further away than you can reach"?
-2. Marty admits he avoided grief, lament, and hospital visits because he thought he had to be "an oak tree of shade" with all the answers. Where could you show up as a "rotem bush" — just-enough shade — for someone in their desert right now?
-3. The acacia can look dead for a decade before it blooms. What area of your life or ministry feels dormant, and what would faithful "showing up" look like while you wait for the season (think of Mitch's two-and-a-half years, or South Bend's long drought)?
-4. *Hagah* means to growl over the word like a hungry lion over its kill — not "a cappuccino and an Instagram post that says #blessed." How does that reframe your picture of "meditating on Scripture," and what would ravenous engagement with the Text look like for you?
-5. Isaiah 30 warns against running to "Pharaoh's shade" (empire) for refuge instead of to God. Where are you tempted to find your security in the wrong shade?
-6. Isaiah 32 says *each one* of God's people becomes shade and refuge — the kingdom of priests. Who are the one or two young adults you could "pursue, model, and teach," discipling them in these desert lessons even while you are still learning them yourself?
+1. The desert broom bush (*rotem*) offers only "just enough" shade for one person. Where in your life are you waiting for abundant, comfortable relief while God is offering just-enough refuge right at your right hand for this moment?
+2. Marty admits he avoided grief, lament, and hospital visits because he thought he had to be "an oak tree of shade" with all the answers. Where could you show up as a *rotem* bush—offering just-enough shade—for someone in their desert right now?
+3. The acacia tree can sit dormant and look dead for a decade before the rains bring it to life. What area of your life or ministry feels dormant right now, and what would it look like to keep showing up faithfully while you wait for God's timing?
+4. In Psalm 1, to meditate (*hagah*) means to growl over the word like a hungry lion over its prey, rather than simply having a quiet morning on the front porch with a cappuccino. How does that image reframe your picture of meditating on Scripture, and what would hungry, attentive engagement with the Bible look like for you?
+5. Isaiah 30 warns God's people against running to "Pharaoh's shade"—the false refuge of empire—instead of trusting God. Where are you tempted to look for security in the wrong shade?
+6. Isaiah 32 says *each one* of God's people becomes shade and refuge, living out their calling as a kingdom of priests. Who are one or two young adults you could "pursue, model, and teach," discipling them in these desert lessons even while you are still learning them yourself?
 
 ## Sources
 

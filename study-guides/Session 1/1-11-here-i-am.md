@@ -1,5 +1,8 @@
 # Here I Am
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 11:** [bemadiscipleship.com/11](https://www.bemadiscipleship.com/11)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Josh Bossé (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 11 · Session 1
 Source transcript: [1-11-here-i-am.md](../Transcripts/1-11-here-i-am.md)
 Book: Genesis (Genesis 18:1–15; 21:1–21; 22:1–14; with Genesis 19–20 summarized)
@@ -136,12 +139,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. God argues *with* Abraham over Sodom and seems to *want* the pushback. Where in your life have you offered God "chutzpah" — and where have you defaulted to silent, "blind" compliance instead?
-2. The episode's climax is Abraham's willingness to *be seen* in the middle of his trauma, contrasted with Hagar creating distance. Where are you more like Hagar (running, masking) and where are you learning to be seen?
-3. The hosts refuse to tidy up the hardest problems — the expulsion of Hagar and the command to sacrifice Isaac. What is gained by letting a biblical "problem" stay a problem rather than explaining it away?
-4. "The LORD will provide" is literally "the LORD will *see*." How does imagining a God who *sees* you (rather than merely supplies you) change the way you pray in a crisis?
-5. Sarah reframes her laughter "with a good eye" in Genesis 21. Is there a painful chapter of your story you could learn to *tell* differently without lying about it?
-6. Abraham "went on together as one" (*echad*) with Isaac only *after* letting his son see him unsure and vulnerable. Where might honesty about your own uncertainty actually deepen — rather than fracture — a relationship?
+1. God argues with Abraham over Sodom and seems to *want* the pushback. Where in your life have you offered God that kind of holy audacity, or *chutzpah*, and where have you defaulted to silent, blind compliance instead?
+2. The episode's climax is Abraham's willingness to be seen in the middle of his trauma, contrasted with Hagar pulling away in despair. Where in your life are you tempted to run or hide behind a mask, and where are you learning to let yourself be seen?
+3. The hosts refuse to tidy up the hardest problems in the text—the expulsion of Hagar and the command to sacrifice Isaac. What is gained by letting a biblical problem stay a problem rather than explaining it away?
+4. In the binding of Isaac, "The LORD Will Provide" literally uses the Hebrew word for "see"—meaning God will see what is needed. How does trusting in a God who sees you, rather than a God who merely supplies what you want, change the way you pray in a crisis?
+5. In Genesis 21, Sarah reframes her earlier, cynical laughter *"with a good eye,"* telling her story the way she believes God sees it. Is there a painful chapter of your own story that you could learn to tell differently without pretending the pain wasn't real?
+6. Abraham and Isaac *"went on together as one"* (*echad*) only after Abraham dropped his mask and let his son see him unsure and vulnerable. Where might honesty about your own uncertainty actually deepen, rather than fracture, a relationship?
 
 ## Sources
 

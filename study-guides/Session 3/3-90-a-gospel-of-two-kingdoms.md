@@ -1,5 +1,8 @@
 # A Gospel of Two Kingdoms
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 90:** [bemadiscipleship.com/90](https://www.bemadiscipleship.com/90)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 90 · Session 3
 Source transcript: [3-90-a-gospel-of-two-kingdoms.md](../Transcripts/3-90-a-gospel-of-two-kingdoms.md)
 Book: Matthew (Matthew 2:13-23) and Luke (Luke 2:1) · Hosts: Marty Solomon, Brent Billings
@@ -133,12 +136,12 @@ Matthew's side of the pair is Herod; Luke's side is Augustus. Both point to the 
 ## Discussion Questions
 
 1. Herod built mountains; God arrived in a stable. What does God's choice say about where he thinks power and greatness are found?
-2. Marty says our Christmas songs are "all about wealth and comfort. That's Herod." Where does your own Christmas sit between the two kingdoms?
-3. "Would I even have noticed the King of the universe, born in a stable, or would I simply have been looking for a better Caesar?" Honestly, what would you have looked for?
-4. Marty contrasts a narrative driven by fear, power and force with one driven by invitation and self-sacrifice. Where do you see each in your church, your politics and your family?
-5. Matthew shows Jesus as a "new Israel" coming "out of Egypt." How does knowing the older story (the first Joseph, the Exodus) change how you read the flight to Egypt?
-6. Luke gives Augustus's titles to the baby. Which titles do people give to modern rulers or systems, and how does this story challenge them?
-7. Which of the unresolved items (Nazarene, Rachel in Ramah) would you want to study through the original contexts?
+2. Marty says that many American Christmas songs are "all about wealth and comfort. That's Herod." Where do your own Christmas traditions sit between the kingdoms of Empire and Shalom?
+3. Marty asks, "Would I even have noticed the King of the universe... or would I simply have been looking for a better Caesar?" If you had lived in first-century Judea, what kind of ruler would you honestly have been looking for?
+4. Marty contrasts a narrative driven by fear, power, and force with one driven by invitation and self-sacrifice. Where do you see each in your church, your politics, and your family?
+5. Matthew presents Jesus as "a new Israel" coming "out of Egypt." How does knowing the older stories of Joseph the dreamer and the Exodus change the way you read the flight to Egypt?
+6. Luke takes imperial titles used for Caesar Augustus—like "son of God," "Prince of Peace," and "King of Kings"—and gives them to a baby born in a stable. What grand titles or promises do people attach to modern rulers or systems, and how does Luke's Gospel challenge them?
+7. Which of the passages Marty left open—such as Jesus being called a Nazarene or Rachel weeping in Ramah—would you want to study in its original Old Testament context?
 
 ## Sources
 

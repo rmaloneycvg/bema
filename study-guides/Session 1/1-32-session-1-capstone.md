@@ -1,5 +1,8 @@
 # Session 1 Capstone
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 32:** [bemadiscipleship.com/32](https://www.bemadiscipleship.com/32)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 32 · Session 1
 Source transcript: [1-32-session-1-capstone.md](../Transcripts/1-32-session-1-capstone.md)
 Book: Torah (Genesis–Deuteronomy) — a capstone/review episode; no single passage is worked
@@ -141,12 +144,12 @@ flowchart LR
 
 ## Discussion Questions
 
-1. If you had thirty seconds in a church lobby to say what the whole Torah is about, could you? Try it: what single word or sentence would you use — and does "partnership" fit your own reading of Genesis through Deuteronomy?
-2. The arc moves from *choosing* (Exodus) to *defining* (Leviticus) to *becoming* (Numbers). Marty says "it's one thing to choose... it's another thing to become." Where in your own relationship with God are you still at "choosing" or "knowing," and what would "becoming" require?
-3. Leviticus starts with atonement because "if your identity isn't in the fact that you are forgiven, beloved, accepted... all the fear and insecurity is going to mess the story up." Where is your sense of identity actually anchored right now, and how does that show up in your fears?
-4. Marty says the parties in Leviticus exist so God's people "don't forget that the story is good." What are the "parties" in your life that keep you from getting "lost in all the rules" — and are you actually keeping them?
-5. Deuteronomy ties remembering your own rescue to noticing the foreigner, orphan, and widow. Who are the "A-O-W" people in your context, and how would remembering your own story change the way you treat them?
-6. The hosts urge listeners not to skip the prophets on the way to Jesus because "it is one continuous story." Where are you tempted to shortcut the "boring middle" of a story — in Scripture or in life — and what context might you lose by doing so?
+1. If you had thirty seconds in a church lobby to say what the whole Torah is about, could you do it? What single word or sentence would you use, and does "partnership" fit your own reading of Genesis through Deuteronomy?
+2. In this overview, Exodus is about choosing the partnership, Leviticus defines it, and Numbers shapes the partner—and Marty observes, "It's one thing to choose, and it's one thing to know. It's another thing to become." Where in your relationship with God do you feel stuck at choosing or knowing, and what would becoming require?
+3. Leviticus begins with atonement because, as Marty says, "If your identity isn't in the fact that you are forgiven, beloved, accepted, valued by God, all the fear and insecurity is going to mess the story up." Where is your sense of identity actually anchored right now, and how does that show up in your fears?
+4. Marty says the commanded festivals in Leviticus exist so God's people remember that the story is good and that God's love defines the relationship, not our performance. What celebrations or rhythms in your life remind you that the story is good, and are you actually keeping them?
+5. Deuteronomy ties remembering your own rescue to noticing the foreigner, orphan, and widow. Who are the foreigners, orphans, and widows—those on the margins—in your context, and how would remembering your own story change the way you treat them?
+6. The hosts urge listeners not to skip the prophets on the way to Jesus because "it is one continuous story." Where are you tempted to shortcut the "boring middle" of a story, whether in Scripture or in life, and what context might you lose by doing so?
 
 ## Sources
 

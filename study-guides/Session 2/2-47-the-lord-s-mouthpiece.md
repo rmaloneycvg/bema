@@ -1,5 +1,8 @@
 # The Lord's Mouthpiece
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 47:** [bemadiscipleship.com/47](https://www.bemadiscipleship.com/47)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 47 · Session 2
 Source transcript: [2-47-the-lord-s-mouthpiece.md](../Transcripts/2-47-the-lord-s-mouthpiece.md)
 Book: N/A (overview/orientation episode — introduces the prophets; no passage read verbatim)
@@ -117,12 +120,12 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Discussion Questions
 
-1. Marty's reframe is that a prophet is a **mouthpiece** with "a present-day message for a present-day audience," not a crystal-ball future-teller. How does reading the prophets as *speaking to their own moment* (rather than predicting ours) change the way you'd approach a book like Amos or Isaiah?
-2. The hosts refuse to pick between **Source A** (idolatry/immorality) and **Source B** (justice/empire), insisting "both are correct." Which agenda were *you* taught to hear in the prophets — and what might you be missing by leaning on only one?
-3. The prophetic era moves **warning → woe → hope**. This session's arc is the partner's unfaithfulness and God's refusal to quit. Where in your own life or community can you name a season of "warning" that went unheeded into "woe" — and what would it look like to trust that the story "doesn't end with destruction," but "moves to hope"?
-4. Heschel says the prophet is more than a passive messenger — "an active partner" who has "experienced the very heart of God." If sharing God's *pathos* (his heart) is what makes a prophet, what injustice or sorrow do you sense God's heart stirring about, and what would it cost you to speak into it *now*?
-5. Marty holds his five-period framework and his four-voice Isaiah *loosely* — "you can disagree with this. It's okay." Where are you tempted to treat a particular reading of Scripture as the *only* way, and what might it free up to hold a strong framework with an open hand?
-6. Marty insists on calling it a **redemption cycle**, not a "sin cycle" — naming the pattern for God's rescuing action rather than human failure. How would re-naming a repeated struggle in your own story around God's faithfulness (instead of your failure) change how you live inside it?
+1. Marty's reframe is that a prophet is a **mouthpiece** with "a present-day message for a present-day audience," not a crystal-ball future-teller. How does reading the prophets as *speaking to their own moment*—rather than predicting ours—change the way you'd approach a book like Amos or Isaiah?
+2. The hosts refuse to pick between **Source A** (idolatry and immorality) and **Source B** (justice and empire), insisting "both are correct." Which agenda were *you* taught to hear in the prophets, and what might you be missing by leaning on only one?
+3. The prophetic era moves from warning to woe to hope, and this session's arc is the partner's unfaithfulness and God's refusal to quit. Where in your own life or community can you name a season of "warning" that went unheeded into "woe"—and what would it look like to trust that the story "doesn't end with destruction," but "moves to hope"?
+4. Heschel says the prophet is more than a passive messenger—"an active partner" who has "experienced the very heart of God." If sharing God's *pathos* (his heart) is what makes a prophet, what injustice or sorrow do you sense God's heart stirring about, and what would it cost you to speak into it *now*?
+5. Marty holds his five-period framework and his four-voice reading of Isaiah loosely, calling them a helpful handle rather than "the one way to look at Isaiah." Where are you tempted to treat a particular reading of Scripture as the *only* way, and what might open up if you held a strong framework with an open hand?
+6. Marty insists on calling it a **redemption cycle**, not a "sin cycle"—naming the pattern for God's rescuing action rather than human failure. How would renaming a repeated struggle in your own story around God's faithfulness, instead of your failure, change how you live inside it?
 
 ## Sources
 

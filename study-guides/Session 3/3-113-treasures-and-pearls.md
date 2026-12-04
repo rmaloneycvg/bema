@@ -1,5 +1,8 @@
 # BEMA 113 — Treasures and Pearls — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 113:** [bemadiscipleship.com/113](https://www.bemadiscipleship.com/113)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Corey Knadler (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Episode 113**
 **Speakers:** Marty Solomon, Brent Billings, Corey Knadler (guest)
 **Primary texts:** Matthew 13:44–46; Proverbs 2:1–8; Ezekiel 16:1–7
@@ -206,12 +209,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Corey's p'shat was that both parables are "weird" and that the characters give up everything. Where in your own life has the kingdom felt counterintuitive or "backwards" — small and hidden rather than loud and arriving "with trumpets"?
-2. Marty says that if we read only Proverbs 2, "then I'm the man" — and that quietly makes the Gospel about *our* search for wisdom. How does the reading change when God, not you, is the one searching the field? What do you gain and what do you lose?
-3. Ezekiel 16 pictures God finding a castaway infant "thrown out into the open field" and saying "Live!" If this is the controlling image behind the treasure and the pearl, how does being *the found treasure* rather than *the finder* reshape how you hear "the kingdom of heaven is like..."?
-4. Marty claims the parables are "obviously the story of the Gospel" — God selling everything to acquire his people. Within the Session 3 arc of a King who embodies the story, what does it mean that the Messiah's pursuit looks like costly buying rather than conquest?
-5. The hosts hold two remezes (Proverbs 2 and Ezekiel 16) together instead of choosing. When is it faithful to let two readings of a text stand in tension, and when do you need to decide between them?
-6. Marty argues the Septuagint "does not help us" and that Matthew's word-play only works in Hebrew. How much should the original language shape how we read the Gospels, and what might non-Hebrew readers miss or need help recovering?
+1. Corey's surface reading (*p'shat*) was that both parables are "weird" and that the characters give up everything. Where in your own life has the kingdom of heaven felt counterintuitive or "backwards"—small and hidden rather than loud and coming with trumpets?
+2. Marty says that if we read these parables only through Proverbs 2, "then I'm the man" searching the field—which quietly makes the Gospel about *our* search for wisdom. How does the reading change when God, not you, is the one searching? What do you gain, and what do you lose?
+3. Ezekiel 16 pictures God finding a castaway infant "thrown out into the open field" and saying, "Live!" If this is the controlling image behind the treasure and the pearl, how does being *the found treasure* rather than *the finder* reshape how you hear Jesus's opening words, "The kingdom of heaven is like..."?
+4. Marty claims the parables are "obviously the story of the Gospel"—God selling everything to acquire his people. Within Session 3's theme of a King who embodies Israel's story, what does it mean that the Messiah's pursuit looks like costly sacrifice rather than conquest?
+5. The hosts hold two Scriptural allusions (*remez* connections)—Proverbs 2 and Ezekiel 16—together instead of choosing between them. When is it faithful to let two readings of a text stand in tension, and when do you need to decide between them?
+6. Brent and Marty note that the Greek Septuagint "does not help us in this situation," arguing that Matthew's wordplay connecting "jewel" and "pearl" only works in Hebrew. How much should the original language shape how we read the Gospels, and what might non-Hebrew readers miss or need help recovering?
 
 ---
 

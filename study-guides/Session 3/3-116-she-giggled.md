@@ -1,5 +1,8 @@
 # BEMA 116: She Giggled — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 116:** [bemadiscipleship.com/116](https://www.bemadiscipleship.com/116)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Episode 116**
 **Hosts:** Marty Solomon & Brent Billings
 **Primary text:** Matthew 14:22–36 (Peter walking on the water)
@@ -247,15 +250,15 @@ Minor items from the episode not central to the lessons above, parked here for c
 
 ## Discussion Questions
 
-1. Marty reframes "you of little faith, why did you doubt?" from a scolding into the rabbi *insisting* that Peter is capable. How does hearing that line as belief-in-you rather than disappointment-in-you change the way you read the Peter story — and the way you imagine God speaking to you after a failure?
+1. Marty reframes "You of little faith, why did you doubt?" from a scolding into the rabbi *insisting* that Peter is capable. How does hearing that line as Jesus expressing belief in you rather than disappointment in you change the way you read the Peter story, and the way you imagine God speaking to you after a failure?
 
-2. In first-century discipleship, being *called* was itself the rabbi's declaration that "you have what it takes to become just like me." Where in your life have you assumed God is only tolerating you, when the invitation might actually be a vote of confidence?
+2. In first-century discipleship, being *called* was itself the rabbi's declaration, "I believe you have what it takes to become just like me." Where in your life have you assumed God is only tolerating you, when his invitation might actually be a vote of confidence?
 
-3. Marty asks whether Peter lost faith in Jesus or in *himself*. When you "start to sink," which faith tends to fail first for you — and what difference does it make to name the right one?
+3. Marty asks whether Peter lost faith in Jesus or in *himself*. When you start to sink, do you tend to lose faith in Jesus or in yourself first, and what difference does it make to name the right one?
 
-4. The daughter on the slope falls twenty-plus times and *giggles* instead of crying. Marty guards this against trivializing sin while still saying he's "tired of being immobilized by [his] failures." What's the difference between taking failure seriously and being paralyzed by it, and where do you need to "learn how to giggle"?
+4. Marty's young daughter falls twenty or more times on a grassy slope and *giggles* instead of crying. Marty is careful not to trivialize sin, yet he rejects being immobilized by failure. What is the difference between taking failure seriously and being paralyzed by it, and where in your life do you need to "learn how to giggle"?
 
-5. Marty contrasts a God who says "you of little faith" from the boat with a Father who watches his child learn to walk from a park bench. Which image has shaped your picture of God — and how would relating to the park-bench Father change the risks you'd be willing to take?
+5. Marty contrasts a God who sits in the boat and says, "You of little faith," with a Father who sits on a park bench watching his child learn to walk. Which image has shaped your picture of God, and how would relating to the Father on the park bench change the risks you are willing to take?
 
 ---
 

@@ -1,5 +1,8 @@
 # Session 2 Capstone
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 72:** [bemadiscipleship.com/72](https://www.bemadiscipleship.com/72)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 72 · Session 2
 Source transcript: [2-72-session-2-capstone.md](../Transcripts/2-72-session-2-capstone.md)
 Book: Review — Tanakh (Torah, the history books, the prophets and the writings), closing Session 2
@@ -202,13 +205,13 @@ Verse links use NIV. This is a review episode: the hosts summarize books and do 
 
 ## Discussion Questions
 
-1. Marty wants listeners to explain the narrative of the Old Testament in two minutes. Try it. Where does your version get vague?
-2. Marty links trusting that creation is good with being able to "lay our life down." Where does fear or self-preservation shape your choices?
-3. Solomon "became the new Pharaoh," probably with good intentions. Where do good intentions in your church, workplace or family slide into "the Imperial method"?
-4. Samuel/Kings blames idolatry and immorality; Chronicles blames the lust for empire. Which diagnosis is easier for you to see in your own culture, and why?
-5. Jonah and Nahum disagree about what God will do with Israel's enemies. How do you hold God's mercy and God's justice together?
-6. Ruth, an outsider, models righteousness in a book "outside the big narrative." Who are the outsiders in your community whose faithfulness you might be overlooking?
-7. Tanakh ends asking "what are we going to do in light of God's mission as his partner." How would you answer that question where you live?
+1. Marty challenges listeners to be able to explain the narrative arc of the Old Testament in two minutes. If you tried to tell that story right now, where would your version get vague?
+2. Marty links trusting that creation is good with being able to *"lay our life down."* Where does fear or self-preservation shape your choices instead?
+3. Solomon *"became the new Pharaoh,"* probably with good intentions. Where do good intentions in your church, workplace, or family slide into *"the Imperial method"*?
+4. Samuel and Kings blame idolatry and immorality for Israel's collapse, whereas Chronicles blames *"the lust for empire."* Which diagnosis is easier for you to see in your own culture, and why?
+5. Jonah emphasizes God's patience toward Israel's enemies, while Nahum insists that God will confront their injustice. How do you hold God's mercy and God's justice together?
+6. Ruth, an outsider, models righteousness in a book *"outside the big narrative."* Who are the outsiders in your community whose faithfulness you might be overlooking?
+7. The Hebrew Scriptures (*Tanakh*) end with an open question: *"What are we going to do in light of God's mission as his partner?"* How would you answer that question where you live?
 
 ## Sources
 

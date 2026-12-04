@@ -1,5 +1,8 @@
 # Knowing When to Say "Enough"
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 2:** [bemadiscipleship.com/2](https://www.bemadiscipleship.com/2)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **BEMA 2 · Session 1** — Genesis (Garden of Eden: Genesis 2:4–3:24)
 Source transcript: [1-2-knowing-when-to-say-enough.md](../Transcripts/1-2-knowing-when-to-say-enough.md)
 
@@ -158,11 +161,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. If being made in the image of God means "knowing when to say enough," where in your own life is the hardest place to say enough — and what would self-restraint there look like as *imaging God* rather than mere willpower?
-2. The story works to blur the line between the human and the beast (a talking, reasoning, walking serpent). If reasoning and relating don't define humanity, and *mastering desire* does, how does that reframe what "sin" is for you?
-3. God answers the fall with "Who told you that you were naked?" — i.e., "What other voices have you been listening to?" What voices have shaped your shame, and how does God meeting people *in* their shame (clothing them) rather than arguing them out of it change how you relate to your own?
-4. *Ezer k'negdo* is "the help that opposes." Where have you experienced support that came through loving opposition — someone calling out your best by pushing back — and how is that different from either flattery or hostility?
-5. The hosts insist the "problems" in the text are there on purpose. Pick one tension above you'd rather resolve neatly. What might you lose if you forced it closed instead of "dancing with it"?
+1. If being made in the image of God means "knowing when to say enough," where in your own life is it hardest to say "enough"? What would practicing self-restraint there look like as a way of imaging God rather than relying on mere willpower?
+2. In Eden, the story blurs the line between human and beast by presenting a talking, reasoning, walking serpent. If reasoning and relating are not what set humanity apart, and mastering desire is, how does that reframe what sin is for you?
+3. God responds to Adam and Eve's hiding by asking, "Who told you that you were naked?"—which Marty translates as asking, *"What other voices have you been listening to?"* What voices have shaped your own sense of shame? Instead of arguing Adam and Eve out of their shame, God meets them in it and clothes them; how does that change the way you relate to your own shame?
+4. The Hebrew phrase used to describe Eve, *ezer k'negdo*, means a helper who supports by opposing. Where have you experienced support that came through loving opposition—someone calling out your best by pushing back—and how is that different from flattery or hostility?
+5. The hosts insist that the apparent problems in the Eden story are placed there on purpose. Think of one tension in Genesis 2–3 that you would rather resolve neatly—such as the two creation accounts, the forbidden tree being placed within reach, or God asking "Where are you?" What might you lose if you forced that question closed instead of "dancing with it," as Marty puts it?
 
 ---
 

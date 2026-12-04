@@ -1,5 +1,8 @@
 # BEMA 54: Zephaniah — T'shuvah — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 54:** [bemadiscipleship.com/54](https://www.bemadiscipleship.com/54)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 2 (The Prophets) · Episode 54**
 **Hosts:** Marty Solomon & Brent Billings
 **Primary text:** Zephaniah (read in full, every verse)
@@ -170,11 +173,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty argues something is immoral "because of what it does to the wholeness of the human experience," not because of "an arbitrary morality code in the sky." Where do you tend to locate morality — in a code, or in its effect on people — and how would Zephaniah's fusion of worship and justice challenge that?
-2. T'shuvah is framed as a *return* to your "truest, whole self" rather than condemnation of your "wretched" self. How does calling repentance a homecoming rather than a verdict change the way you'd invite someone (or yourself) to turn?
-3. Brent imagines a Judahite nodding along — "of course, not us" — until the prophet names Jerusalem. Where might you be hearing a prophetic word as being "for somebody else"? What would it mean for the list to circle back to you?
-4. The hosts leave "the humble/poor of the land" (2:3) unresolved — remnant or whole nation? Sit in that ambiguity: which reading do you find more faithful to the Day-of-the-LORD context, and why does it matter for how the story advances?
-5. Zephaniah's judgment ends in song: "Sing, Daughter Zion." How does seeing the discipline as *aimed at restoration* reshape your reading of the harsh opening chapters — and the Session 2 claim that God refuses to quit on an unfaithful partner?
+1. Marty argues that something is immoral *"because of what it does to the wholeness of the human experience,"* not because it violates an *"arbitrary, abstract morality code."* Where do you tend to locate morality—in a rulebook or in its effect on people—and how does Zephaniah's fusion of worship and justice challenge that?
+2. The Hebrew word *t'shuvah* (repentance) is framed as a *return* to your whole, truest self rather than a verdict that you are *"wretched to the core."* How does calling repentance a homecoming rather than a condemnation change the way you invite yourself or someone else to turn back to God?
+3. Brent imagines a Judahite nodding along to the judgment on neighboring nations—*"of course, not us"*—until the prophet names Jerusalem. Where might you be hearing a prophetic warning as meant for someone else, and what would it look like for the list to circle back to you?
+4. The hosts leave *"the humble of the land"* in Zephaniah 2:3 unresolved: is Zephaniah addressing a sheltered remnant, or is he calling the whole nation back to its true self? Sitting in that ambiguity, which reading do you find more faithful to the Day of the LORD context, and why does it matter for how God's story moves forward?
+5. Zephaniah's judgment ends in song: *"Sing, Daughter Zion."* How does seeing God's discipline as *aimed at restoration* reshape your reading of the harsh opening chapters and deepen your trust that God refuses to quit on an unfaithful partner?
 
 ---
 

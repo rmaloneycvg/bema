@@ -1,5 +1,8 @@
 # Revelation - Pergamum and Satan's Throne
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 177:** [bemadiscipleship.com/177](https://www.bemadiscipleship.com/177)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 177 · Session 4 · Source transcript: [4-177-revelation-pergamum-and-satans-throne.md](../Transcripts/4-177-revelation-pergamum-and-satans-throne.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 2:12-17](https://www.biblegateway.com/passage/?search=Revelation%202%3A12-17&version=NIV).
@@ -112,9 +115,9 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 2:12-17](https://www.
 ## Discussion Questions
 
 1. Marty says the letter's references are "direct references," not "vague references to future entities." How does reading Revelation as a letter to a real city change what you expect from the rest of the book?
-2. Pergamum had thrones for Caesar, Zeus and Dionysus, each tied to power or pleasure. What are the "thrones" in your city or culture that ask for allegiance?
-3. The teaching of Balaam says "You can have both." Where do you hear that message today, and how does it sound reasonable?
-4. Marty asks: "Can a follower of the God of Israel use the hospital?" How would you answer, and what does your answer assume about where healing comes from?
+2. Pergamum had thrones for Caesar, Zeus, and Dionysus, each tied to power or pleasure. What are the "thrones" in your city or culture that ask for allegiance?
+3. The teaching of Balaam says, "You can have both." Where do you hear that message today, and how does it sound reasonable?
+4. In a city whose healing center (the Asclepion) required offering incense to a pagan god, Marty asks, "Can a follower of the God of Israel use the hospital?" How would you answer, and what does your answer assume about where healing comes from?
 5. John takes the Asclepion's white stone with a name and gives it to the faithful as a "new name." What do you think is gained by reclaiming a symbol rather than just rejecting it?
 6. Marty says John is "using Tanakh to talk exactly about their culture." Pick a modern cultural image and try to find the Old Testament story it echoes.
 7. How does this letter continue the story from Jude and 2 Peter, where the church is pulled toward compromise with Greco-Roman culture?

@@ -1,5 +1,8 @@
 # Introductory Lesson
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 0:** [bemadiscipleship.com/0](https://www.bemadiscipleship.com/0)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Logan Daily (piano illustration) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 0 · Session 1
 Source transcript: [1-0-introductory-lesson.md](../Transcripts/1-0-introductory-lesson.md)
 
@@ -82,12 +85,12 @@ A context episode with no single text, so there are no in-text "doesn't-make-sen
 
 ## Discussion Questions
 
-1. Marty says, *"When we ask questions the Bible isn't asking, we always get the wrong answers."* Where have you personally brought a "how/what" question to a text that was really answering "who/why"? What changed when you tried the other question?
-2. The piano illustration claims you might not even *recognize the song* when it's played with only the Western "left hand." Pick a familiar passage — what might you have been missing by hearing only the bass chords?
-3. God is described as loving *"unity, not uniformity"* and as *"always been interested in all nations."* How does trusting that God's priorities never change reshape the way you read a hard or strange passage?
-4. The episode ends with "dancing" when you don't know something, versus getting angry or frustrated. What is one unanswered question you could choose to *dance with* rather than force to a conclusion?
-5. Eastern thought starts with the **community** and then the individual — including on sin. How might that reorder the way your group reads passages you have always read individually?
-6. Marty warns that pouring "new wine into old wineskins" eventually bursts the skins. What is one "old wineskin" (a long-held reading or assumption) you suspect this journey may stretch?
+1. Marty says, *"When we ask questions the Bible isn't asking, we always get the wrong answers."* Where have you personally brought a "how" or "what" question to a passage that was really answering "who" or "why"? What changed when you tried asking those questions instead?
+2. The piano illustration suggests you might not even recognize the song when it is played with only the Western "left hand." Think of a familiar Bible passage: what might you have been missing by hearing only the bass chords?
+3. Marty describes God as loving *"unity, not uniformity"* and says that God *"has always been interested in all nations."* How does trusting that God's priorities never change reshape the way you read a hard or strange passage?
+4. The episode ends with the Jewish posture of "dancing" when you don't know something, rather than getting angry or frustrated. What is one unanswered question about Scripture or faith that you could choose to *dance with* rather than force to a conclusion?
+5. Eastern thought starts with the **community** and then moves to the individual, including how it understands sin. How might that shift reorder the way your group reads passages you have always read as being only about individuals?
+6. Marty warns that pouring "new wine into old wineskins" eventually bursts the skins. What is one "old wineskin"—a long-held reading or assumption—that you suspect this study journey may stretch?
 
 ## Sources
 

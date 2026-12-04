@@ -1,5 +1,8 @@
 # Revelation - The Throne Room
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 182:** [bemadiscipleship.com/182](https://www.bemadiscipleship.com/182)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 182 · Session 4 · Source transcript: [4-182-revelation-the-throne-room.md](../Transcripts/4-182-revelation-the-throne-room.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 4-5](https://www.biblegateway.com/passage/?search=Revelation%204-5&version=NIV). (The transcript has no header block; title, number and session come from the filename and the session folder.)
@@ -126,10 +129,10 @@ Speakers: Marty Solomon, Brent Billings. Book: [Revelation 4-5](https://www.bibl
 
 1. Marty says Revelation 4 tells persecuted readers, "I've been to the throne room of God and Domitian isn't on it." Who or what claims the throne in your world, and how would your life change if you believed it was not on the throne?
 2. The elder announces a Lion and John sees a slain Lamb. How does the Passover and Exodus background change what you think "worthy" and "victory" mean?
-3. The Sardis plaque says "Only he who is worthy, take, open, read." How does it change the scene to know John's readers already believed that God's scroll required a worthy reader?
+3. The Sardis synagogue plaque says, "Only he who is worthy, take, open, read." How does it change the scene to know John's readers already believed that God's scroll required a worthy reader?
 4. Brent says we don't read ourselves into the story the way a first-century Jew read the Exodus. What would it take for your group to read the Exodus as "we were there"?
 5. Marty says we worry about the future because we lack the experience of persecution. What does "we've been in Egypt, Assyria and Babylon before" offer you as hope?
-6. The hosts refuse to list passages and ask listeners to "do the work." Which remez in this episode (Psalm 141, Isaiah 6, Exodus 15) will you look up first, and what did you find?
+6. The hosts refuse to list passages and ask listeners to "do the work." Take a moment to look up one of the Old Testament allusions (*remez*) from this episode, such as Psalm 141, Isaiah 6, or Exodus 15. When you read it in its fuller context, what stands out?
 
 ## Sources
 

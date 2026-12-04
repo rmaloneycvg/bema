@@ -1,5 +1,8 @@
 # Matthew - Mumzer
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 84:** [bemadiscipleship.com/84](https://www.bemadiscipleship.com/84)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 84 · Session 3
 Source transcript: [3-84-matthew-mumzer.md](../Transcripts/3-84-matthew-mumzer.md)
 Book: Matthew · Header passage: [Matthew 1:1-17](https://www.biblegateway.com/passage/?search=Matthew%201%3A1-17&version=NIV) · Hosts: Marty Solomon, Brent Billings
@@ -139,14 +142,14 @@ Checked against the current registry (`through-lines.md`).
 
 ## Discussion Questions
 
-1. If Matthew had wanted to prove Jesus' pedigree, which names would he have left out? Why would he include Tamar, Rahab, Ruth, and Uriah's wife instead?
+1. If Matthew had wanted to prove Jesus's pedigree, which names would he have left out? Why would he include Tamar, Rahab, Ruth, and Uriah's wife instead?
 2. Matthew's agenda comes from his own story as a tax collector. Where does your own story shape what you most want others to hear?
 3. Marty says, "You think that you're in, but you are in the greatest danger of missing out on the whole thing." Who are the "insiders" in your community, and how might this warning apply to you?
-4. Who is today's mumzer in your congregation or neighborhood, the person who is "supposed to be out"? What would it take to "give them a place to belong"?
-5. Why does Marty warn against harmonizing the Gospels? What is lost when we ask "two donkeys or one?" before asking what each author wants us to see?
-6. Marty says Matthew's agenda matches God's earlier priorities (a Kingdom of priests for the nations). Where in Sessions 1-2 did you see God already working with outsiders?
-7. Brent says we are entering material "where we thought we knew what was going on." What would help you read familiar New Testament stories as if you had not heard them?
-8. Marty says "I don't have a good answer" about the number 14. How do you handle questions the hosts leave open?
+4. Who is today's mumzer—the outcast or outsider—in your congregation or neighborhood, and what would it take to "give them a place to belong"?
+5. Why does Marty warn against harmonizing the Gospels? What is lost when we focus on reconciling details—like whether there were two donkeys or one—before asking what each author wants us to see?
+6. Marty says Matthew's focus on the outsider matches God's earlier priority to form a kingdom of priests for the nations. Where in the Torah and the Prophets did you see God already welcoming outsiders?
+7. Brent says we are entering material "where we thought we knew what was going on." What would help you read familiar New Testament stories as if you had not heard them before?
+8. Marty admits, "I don't have a good answer," regarding why Matthew structures the genealogy into groups of fourteen. How do you handle questions in Scripture that the hosts leave open?
 
 ## Sources
 

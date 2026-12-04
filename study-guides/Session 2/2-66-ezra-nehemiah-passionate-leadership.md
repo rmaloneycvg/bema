@@ -1,5 +1,8 @@
 # BEMA 66 — Ezra/Nehemiah: Passionate Leadership — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 66:** [bemadiscipleship.com/66](https://www.bemadiscipleship.com/66)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 66 · "Ezra/Nehemiah — Passionate Leadership"
 **Hosts:** Marty Solomon & Brent Billings
@@ -225,11 +228,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty names three leaders — the pioneer (Zerubbabel), the shepherd/exhorter (Ezra), and the fiery prophet (Nehemiah) — and insists all three were "blessed... because they are working as God has created them to work." Which of the three is closest to how God made *you* to lead, and where have you tried to lead like someone you're not?
-2. The one constant across every leader was hardship: "if you want to go rebuild anything in your life, it is not going to be easy." Where are you in a rebuilding season right now, and how does it reframe things to expect the testing instead of being surprised by it?
-3. Ezra "leads with his voice" — letters, a town-hall meeting, a shared list — while Nehemiah leads with fire. Marty is careful that Nehemiah's hair-pulling is "not a justification for how a leader should act today." How do you discern what to carry forward from a biblical figure and what belongs to its own moment in history?
-4. Marty points to the *quiet* passion of Ezra — getting up each morning to "write another letter only to wait for a delayed response from some Persian king." Where is God calling you to an unglamorous, un-applauded passion that nobody will put on a highlight reel?
-5. "You are a leader of something" — a parent, a mentor, the colleague someone is quietly watching. Who is watching you that you may not have noticed, and what would it look like to lead them "as the leader God created you to be"?
+1. Marty names three leaders—the pioneer (Zerubbabel), the shepherd and exhorter (Ezra), and the fiery prophet (Nehemiah)—and notes that both Ezra and Nehemiah are blessed by God *"because they are working as God has created them to work."* Which of those three leadership styles is closest to how God made *you* to lead, and where have you tried to lead like someone you are not?
+2. The one constant across every leader was hardship: *"If you want to go rebuild anything in your life, it is not going to be easy."* Where are you in a rebuilding season right now, and how does it reframe things to expect testing instead of being surprised by it?
+3. Ezra *"leads with his voice"*—using letters, a town-hall meeting, and a shared list—while Nehemiah leads with fire. Marty is careful to emphasize that Nehemiah's beard- and hair-pulling is *"not a justification for how a leader should act today."* How do you discern what to carry forward from a biblical figure and what belongs to its own moment in history?
+4. Marty points to the *quiet* passion of Ezra—getting up each morning to *"write another letter only to wait for a delayed response from some Persian king."* Where is God calling you to an unglamorous, unrecognized faithfulness that nobody will put on a highlight reel?
+5. Marty reminds listeners, *"You are a leader of something"*—whether as a parent, a mentor, or a colleague someone is quietly watching. Who is watching you that you may not have noticed, and what would it look like to lead them as the leader God created you to be?
 
 ---
 

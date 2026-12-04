@@ -1,5 +1,8 @@
 # BEMA 65: 4 Isaiah — Hope — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 65:** [bemadiscipleship.com/65](https://www.bemadiscipleship.com/65)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 2 (The Prophets) · Book of Isaiah (4 Isaiah, chapters 55–66)**
 Primary texts: [Isaiah 55:1–9](https://www.biblegateway.com/passage/?search=Isaiah%2055%3A1-9&version=NIV) · [Isaiah 58](https://www.biblegateway.com/passage/?search=Isaiah%2058&version=NIV)
 Hosts: Marty Solomon (host), Brent Billings (co-host)
@@ -165,12 +168,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty insists "my ways are not your ways" is about **scandalous grace**, not divine mysteriousness. How have you heard (or used) that verse? Does reading it as forgiveness-that-makes-no-sense change anything for you?
-2. Isaiah 58 rejects fasting that coexists with exploiting workers. Where in your own religious life might **performed piety** be covering for a failure to care for "the underbelly of society"?
-3. The hope of 4 Isaiah is "Noah-rainbow hope," not "Care Bear hope" — real but **rooted in warning and hard work**. What is the difference between sentimental hope and the kind that comes with a charge?
-4. God's word to the **remnant** is simply "come back home." Who are the "leftover" people — in your community or your own story — most in need of hearing that invitation without conditions?
-5. The episode lands on **Sabbath** as the bookend of the whole story and, following Brueggemann, as present-day resistance. What would it cost you to keep a real Sabbath — and what might it release?
-6. 4 Isaiah circles all the way back to 1 Isaiah's vineyard, promising the remnant will become "**Repairer of Broken Walls**." Read against Session 2's arc — an unfaithful partner God won't abandon — how does restoration here mean returning to the original mission rather than escaping it?
+1. Marty insists that *"my ways are not your ways"* (Isaiah 55:8) is about **scandalous grace**, not divine mysteriousness. How have you heard or used that verse in the past, and does reading it as forgiveness that makes no human sense change anything for you?
+2. Isaiah 58 rejects fasting that coexists with exploiting workers. Where in your own religious life might outward piety be covering up a failure to care for the vulnerable people on the margins of society?
+3. The hope of Fourth Isaiah is *"rainbow-Noah hope,"* not *"Care Bear hope"*—real hope that is **rooted in warning and hard work**. What is the difference between sentimental hope and hope that comes with a call to faithful action?
+4. God's word to the **remnant** is simply, *"Come back home."* Who are the leftover, overlooked people—in your community or your own story—most in need of hearing that invitation without conditions?
+5. The episode lands on **Sabbath** as the bookend of the whole story (opening Genesis 1 and closing both Isaiah 58 and the Hebrew Scriptures) and, following scholar Walter Brueggemann, as present-day resistance. What would it cost you to keep a real Sabbath, and what might it release?
+6. Fourth Isaiah circles all the way back to First Isaiah's vineyard, promising that the remnant will become a **Repairer of Broken Walls**. Set against the prophetic story of an unfaithful partner whom God refuses to abandon, how does restoration here mean returning to Israel's original mission rather than escaping it?
 
 ---
 

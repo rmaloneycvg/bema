@@ -1,5 +1,8 @@
 # Creating a Space
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 24:** [bemadiscipleship.com/24](https://www.bemadiscipleship.com/24)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Josh Bossé (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 24 · Session 1
 Source transcript: [1-24-creating-a-space.md](../Transcripts/1-24-creating-a-space.md)
 Book: Exodus (the Tabernacle) — but this is a *practical* episode, not a verse-by-verse exegesis. It steps back from the Tabernacle story to teach spiritual practices, with passing reflection on Genesis 1–3, the woman at the well (John 4), and the Shema (Deuteronomy 6).
@@ -142,12 +145,12 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Discussion Questions
 
-1. Marty frames the whole episode on Ray Vander Laan's reversal: in creation God made the space and said "you fill it"; now God says "you create the space, and I'll fill it." Where in your life right now are you waiting for God to "fill" something you haven't actually made space for?
-2. Josh says ignoring God through the noise "isn't a relationship" — like earbuds in while your spouse is talking. What is the "noise" that most reliably keeps you from hearing God, and what one practice from this episode could begin to turn it down?
-3. Impact's definition of success refuses to measure fruit, impact, or numbers — only "intimacy with God and community with each other." If you quietly measured your spiritual life that way for a season, what would you stop doing, and what would you start?
-4. Marty counsels a *handful* of practices for a season — some life-giving, one or two that stretch you — not the whole list. Which practice here are you most drawn to (comes easily), and which one scares or bores you enough that it might be exactly the stretch you need?
-5. Scot McKnight reframes fasting as a *response* to something, not a transaction to get something; the practices draw us toward humility, not spiritual "hardcore" status. Where might a practice of being broken down (fasting, submission, silence) be more honest for your current season than a practice of producing?
-6. Josh describes practices that "co-inform each other" (a breath of silence before prayer; a Shabbat that's "nice, but also simple"). Pick two practices from this episode — how could one deepen the other for you over the next 90 days?
+1. Marty frames this episode around Ray Vander Laan's reversal: in creation, God made the space and said, "You fill it," whereas at the Tabernacle God says, "You create the space, and I'll fill it." Where in your life right now are you waiting for God to fill something you have not actually made space for?
+2. Josh points out that ignoring God through constant noise "isn't a relationship," comparing it to leaving earbuds in while your spouse is talking. What noise most reliably keeps you from hearing God, and which spiritual practice from this episode could begin to turn it down?
+3. Impact Campus Ministries' definition of success refuses to measure fruit, impact, or numbers—only "intimacy with God and community with each other." If you quietly measured your spiritual life that way for a season, what would you stop doing, and what would you start?
+4. Marty counsels choosing a manageable handful of spiritual practices for a season rather than trying the whole list. Which practice from this episode naturally gives you life, and which one stretches or intimidates you enough that it might be exactly what you need right now?
+5. Scot McKnight describes fasting as a response rather than a transaction, and Josh reminds us that spiritual practices lead us toward humility rather than making us "spiritually hardcore." Where might a practice of humility—such as fasting, submission, or silence—be more honest for your current season than striving to produce more?
+6. Josh notes that spiritual practices "co-inform each other," such as taking a breath of silence before prayer or keeping a Sabbath meal "nice, but also simple." Pick two practices from this episode: how could one deepen the other for you over the next ninety days?
 
 ## Sources
 

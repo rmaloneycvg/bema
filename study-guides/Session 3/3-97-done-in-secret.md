@@ -1,5 +1,8 @@
 # Done in Secret
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 97:** [bemadiscipleship.com/97](https://www.bemadiscipleship.com/97)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 97 · Session 3
 Source transcript: [3-97-done-in-secret.md](../Transcripts/3-97-done-in-secret.md)
 Book: Matthew (Matthew 6:1-18) · Hosts: Marty Solomon, Brent Billings
@@ -142,11 +145,11 @@ The same pattern appears inside the Beatitudes: if you hunger and thirst for rig
 
 1. Marty says a hypocrite can "say one thing, do that very thing, and still be a hypocrite." Where do you see religious "acting" that matches words and deeds exactly yet misses the heart?
 2. Why does Jesus open the Sermon with "let your light shine" and then ask for secrecy? How would you explain the difference to a friend?
-3. Marty reads the reward as present: "if we do things in secret, we'll get rewarded now." What would it look like to receive that reward in your own life this week?
-4. The prayer was already the one they prayed daily. Does it change how you pray to know Jesus said, "You know how to pray. Just pray"?
+3. Marty reads the Father's reward as present transformation, saying that "if we do things in secret, we'll get rewarded now." What would it look like to receive that reward in your own life this week?
+4. The Lord's Prayer closely followed the Amidah, a prayer Jesus's listeners already prayed daily. Does it change how you pray to hear Marty paraphrase Jesus's message as, "You know how to pray. Just pray"?
 5. Jesus added "as we forgive our debtors" to a prayer that did not have it. What does that addition ask of you, and who comes to mind?
-6. Matthew 6:14-15 ties our forgiveness to our forgiving. How would you hold this alongside God's grace? Does Marty's "invited into the forgiveness process" help or leave a question open?
-7. If the center of the Sermon is the Lord's Prayer and forgiveness, how does that change how you read the Beatitudes and "you've heard it said"?
+6. Matthew 6:14-15 ties God forgiving us to our willingness to forgive others. How do you hold that alongside God's grace, and does Marty's idea of being "invited into the forgiveness process" help or leave a question open for you?
+7. If the center of the Sermon is the Lord's Prayer and forgiveness, how does that change how you read the Beatitudes and the "you've heard it said" teachings?
 8. Brent first read "babbling" as a reason to leave a liturgical tradition. When has repeated prayer numbed you, and when has it "talked back"?
 9. Marty says the Sermon is "all about other people." What is a practice you do alone that you would want a community around?
 

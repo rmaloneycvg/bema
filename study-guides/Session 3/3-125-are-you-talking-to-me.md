@@ -1,5 +1,8 @@
 # Are You Talking to Me?
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 125:** [bemadiscipleship.com/125](https://www.bemadiscipleship.com/125)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **BEMA 125 · Session 3** — Matthew (Jesus's final week: three parables aimed at the corrupt priesthood — Matthew 21:28–22:14)
 Source transcript: [3-125-are-you-talking-to-me.md](../Transcripts/3-125-are-you-talking-to-me.md)
 
@@ -132,13 +135,13 @@ The table below also serves as the episode's coverage backbone, walking the text
 
 ## Discussion Questions
 
-1. Marty insists it was a corrupt priesthood — not Judaism or the Pharisees — that killed Jesus. Where do we flatten "the enemy" in a story (or in our own church world) into a whole group, and what changes when we name the actual corruption instead?
-2. Jesus spent "three years" partnering and only "one week" confronting. In your own relationships and communities, what is the ratio of your patience to your confrontation — and does it look like "bottomless patience"?
-3. The priests had "the enemy backwards," expecting God to evict the outsiders when outsiders in the vineyard were God's good design. Who are the "foreigners in the field" you assume are the problem but who might be part of God's intended world?
-4. Marty's reflection questions, posed directly to listeners: *Am I insistent that God throw the kind of party I would throw? Am I blinded by the fact that God's definition of a party isn't my definition? Am I so distracted by my own agenda and the idolatry of self that I don't even see the party God is throwing?* Sit with one of these.
-5. The guest wanted the party but not the king's wedding clothes — he "wants to be a part of God's will, he just doesn't want to do it God's way." Where are you trying to attend God's party on your own terms?
-6. Brent's Easter dinner became "just Kingdom" when the invited canceled and a stranger came. When have you watched a plan collapse and the Kingdom show up through the unexpected guest instead?
-7. "Weird is a clue." Where in Scripture (or in your own life) have you been tempted to skip past something that doesn't fit — and what might it be pointing you toward if you treated it as a remez?
+1. Marty insists it was a corrupt priesthood—not Judaism or the Pharisees—that killed Jesus. Where do we flatten "the enemy" in a story, or in our own church world, into an entire group, and what changes when we name the actual corruption instead?
+2. Jesus spent three years partnering with the Pharisees and only one week confronting the corrupt priesthood. In your own relationships and communities, what is the balance between patience and confrontation, and does your life reflect God's "bottomless patience"?
+3. The priests got the enemy backwards, expecting God to evict the Romans when Isaiah 61 pictures foreigners tending the fields as part of God's good design. Who are the "foreigners" in your world that you assume are the problem, when they might actually be part of God's intended blessing?
+4. Marty asks listeners to examine themselves with a hard question: "Am I so distracted by the worries of this world, my own personal agenda, and the idolatry of self to hear the invitation to God's party? Do I even see the party that God's throwing?" Which part of that self-examination hits closest to home for you, and why?
+5. The guest without wedding clothes wanted to be at the celebration, but as Marty puts it, he "wants to be a part of God's will, he just doesn't want to do it God's way." Where are you trying to attend God's party on your own terms?
+6. Brent's Easter dinner became "just Kingdom" when the invited guests canceled and a stranger came. When have you watched a plan collapse and seen the Kingdom show up through an unexpected guest instead?
+7. "Weird is a clue." Where in Scripture—or in your own life—have you been tempted to skip past something that doesn't fit, and what might it be pointing you toward if you treated it as a clue (*remez*) pointing to a deeper connection?
 
 ---
 

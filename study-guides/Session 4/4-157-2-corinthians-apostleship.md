@@ -1,5 +1,8 @@
 # 2 Corinthians - Apostleship
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 157:** [bemadiscipleship.com/157](https://www.bemadiscipleship.com/157)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 157 · Session 4 · Source transcript: [4-157-2-corinthians-apostleship.md](../Transcripts/4-157-2-corinthians-apostleship.md)
 
 Passages: [2 Corinthians 7:8-13](https://www.biblegateway.com/passage/?search=2%20Corinthians%207%3A8-13&version=NIV); [12:1-10](https://www.biblegateway.com/passage/?search=2%20Corinthians%2012%3A1-10&version=NIV); [10:1-10](https://www.biblegateway.com/passage/?search=2%20Corinthians%2010%3A1-10&version=NIV); [11:5-11](https://www.biblegateway.com/passage/?search=2%20Corinthians%2011%3A5-11&version=NIV); [13:5-14](https://www.biblegateway.com/passage/?search=2%20Corinthians%2013%3A5-14&version=NIV)
@@ -119,12 +122,12 @@ Registry read for context only (targeted greps).
 
 ## Discussion Questions
 
-1. Marty finds hope in 2 Cor 7 that "things can change, even in Corinth." Where have you seen a community change after a painful confrontation? What marked the sorrow as godly rather than worldly?
-2. Paul will not boast in his pedigree, only in suffering and self-sacrifice. What credentials do we prop up today, and what would it look like to boast in weakness?
-3. Marty says he bristles against spiritual authority and also feels "bathwater in hand." How do we hold both the reality of abuse and the call to respect leaders who "look like Jesus"?
-4. Of the three theories about the thorn (blindness, a deserted wife, the Gentile call), which does the text best support, and why does Paul's answer ("My grace is sufficient") matter more than the identification?
-5. How do "building up" and "tearing down" (10:8; 13:10) work as a test for any leader's use of authority?
-6. Marty declines to rule on modern spiritual gifts. How can a group hold differing convictions on this while staying one body, as Paul urged in 1 Corinthians?
+1. Marty finds hope in 2 Corinthians 7 that "things can change, even in Corinth." Where have you seen a community change after a painful confrontation, and what marked the sorrow as godly rather than worldly?
+2. Paul refuses to boast in his pedigree and boasts only in suffering and self-sacrifice. What credentials do we prop up today, and what would it look like to boast in weakness instead?
+3. Marty admits he bristles against spiritual authority, yet warns against throwing the baby out with the bathwater. How do we hold together the real danger of spiritual abuse and the call to honor humble leaders who look like Jesus?
+4. Of the three theories about Paul's "thorn in the flesh"—poor eyesight, a deserted wife, or opposition in his Gentile mission—which do you think the text best supports, and why does God's answer ("My grace is sufficient for you") matter more than identifying the thorn?
+5. How do "building up" and "tearing down" in 2 Corinthians 10:8 and 13:10 work as a test for any leader's use of authority?
+6. Marty declines to take a firm stance on modern spiritual gifts. How can a church hold differing convictions on spiritual gifts while remaining one body, as Paul urged in 1 Corinthians?
 
 ## Sources
 

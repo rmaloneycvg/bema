@@ -1,5 +1,8 @@
 # BEMA 70 — Esther: Purim — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 70:** [bemadiscipleship.com/70](https://www.bemadiscipleship.com/70)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 70 · "Esther — Purim"
 **Hosts:** Marty Solomon & Brent Billings
@@ -241,12 +244,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Esther is the one book of the Bible that never names God, yet "God is everywhere in the book." Where in your own life has God seemed absent in the moment but recognizable "in disguise" only in hindsight?
-2. Mordecai tells Esther that "doing nothing is the same as condoning the action." Where are you tempted to treat silence or inaction as neutral when it is actually a choice?
-3. Marty's "Take A" sermon angered some but gave hope to others who "got where they are through some pretty sketchy stories." Does it comfort or trouble you that God might use someone "for such a time as this" regardless of how they arrived there — and why?
-4. Esther doesn't confront the empire head-on; she is "as shrewd as a serpent," working the king's own ego and machinery against the injustice. Where might faithfulness require wisdom and strategy, not just moral courage or blunt confrontation?
-5. The episode insists Purim is really about the lots *Esther* cast before God — "if I die, I die; if I live, I live." What would it look like for you to "throw your lot before God" in a decision you're currently avoiding?
-6. This book was written for the Jews who *stayed* in Persia — faithful people living permanently inside an empire not their own. How do you practice covenant faithfulness inside systems and cultures you did not choose and cannot leave?
+1. Esther is the one book of the Bible that never names God, yet *"God is everywhere in the book."* Where in your own life has God seemed absent in the moment, only to become recognizable *"in disguise"* in hindsight?
+2. Marty summarizes Mordecai's charge to Esther: *"doing nothing is the same as condoning the action."* Where are you tempted to treat silence or inaction in the face of injustice as neutral when it is actually a choice?
+3. Marty notes one reading of Esther—that she entered the king's court by questionable, *"pretty sketchy means,"* yet was still placed there *"for such a time as this."* Does it comfort or trouble you that God might use someone in a critical moment regardless of the broken path that brought them there, and why?
+4. Esther does not confront the empire head-on; instead, she is *"as shrewd as a serpent,"* working the king's own ego and machinery against the injustice. Where might faithfulness require wisdom and strategy, not just moral courage or blunt confrontation?
+5. The episode explains that the festival of Purim ("lots") is really about the lots *Esther* cast before God when she said, *"If I die, I die; if I live, I live."* What would it look like for you to throw your lot before God in a decision you are currently avoiding?
+6. This book was written for the Jews who *stayed* in Persia—faithful people living permanently inside an empire not their own. How do you practice covenant faithfulness inside systems and cultures you did not choose and cannot leave?
 
 ---
 

@@ -1,5 +1,8 @@
 # Revelation - The Blessed and Faithful Fallen
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 187:** [bemadiscipleship.com/187](https://www.bemadiscipleship.com/187)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 187 · Session 4 · Source transcript: [4-187-revelation-the-blessed-and-faithful-fallen.md](../Transcripts/4-187-revelation-the-blessed-and-faithful-fallen.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: Revelation, read through [Revelation 14-16](https://www.biblegateway.com/passage/?search=Revelation%2014-16&version=NIV) (the header lists 14:1-20, 15:1-8 and 16:1-21).
@@ -117,14 +120,14 @@ Read against `through-lines.md` as context. Each is tagged and states how this e
 
 ## Discussion Questions
 
-1. Marty says the first readers heard judgment and thought "Oh yes!" rather than "Oh no!" Which images in Revelation do you hear as terror, and what changes if you hear them as the deliverance promised since Exodus?
+1. Marty says the first readers heard these judgment images and thought, "Oh yes!" rather than "Oh no!" Which images in Revelation do you hear as terror, and what changes if you hear them as the deliverance promised since Exodus?
 2. Marty calls God's wrath "a purifying fire leaving that which ought to remain." How does that reading change what you hope for from justice?
-3. The angels seem "to be celebrating a bit early." What does it mean to live in a story whose ending is already settled?
-4. "May we believe the deeds we engage in today matter as well and ripple throughout eternity." What deeds of yours have a ripple you cannot see?
-5. The 144,000 passage is left unresolved here. What would you want to ask about it, and how would you check your answer against the Text?
-6. The plagues seem to move "backwards" toward Eden. What would it mean for the whole Bible's story to end where it began?
+3. The angels "seem to be celebrating a bit early." What does it mean to live in a story whose ending is already settled?
+4. Marty prays, "May we believe the deeds we engage in today matter as well and ripple throughout eternity." What everyday acts of faithfulness in your life feel small right now, and how would trusting that they have eternal ripples change how you stick with them?
+5. The episode leaves unresolved why Revelation 14 describes the 144,000 as men "who did not defile themselves with women." What questions does that phrasing raise for you, and how would you look to the wider biblical Text to explore it?
+6. The bowl plagues echo the Exodus plagues in reverse, moving "backwards" toward Eden. What would it mean for the whole Bible's story to end where it began?
 7. Marty argues for Domitian over Nero. Why might it matter to the church which emperor stood behind the book?
-8. The saints refuse the beast's mark and sing the song of Moses. Where are you pressed to take a mark you shouldn't?
+8. The saints refuse the beast's mark and sing the song of Moses. Where do you feel pressure to compromise and take a mark of allegiance you shouldn't?
 
 ## Sources
 

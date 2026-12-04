@@ -1,5 +1,8 @@
 # A Misplaced Curse
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 5:** [bemadiscipleship.com/5](https://www.bemadiscipleship.com/5)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Reed Dent (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 **BEMA 5 · Session 1** — Genesis (Noah's vineyard and curse: Genesis 9:18–29; with Deuteronomy 22:30)
 Source transcript: [1-5-a-misplaced-curse.md](../Transcripts/1-5-a-misplaced-curse.md)
 Speakers: Marty Solomon (host), Brent Billings (co-host), **Reed Dent** (guest — BEMA teaching team; campus minister, Campus Christian Fellowship, Truman State University)
@@ -141,12 +144,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. The hosts argue the real offender in this story is **Noah**, not Ham — the lesson is the danger of vengeance, not someone else's sin. Where are you more comfortable focusing on another person's wrong than on your own reaction to it?
-2. Noah "plays the God character" and does it badly — grasping the role of judge instead of God's restraint (who, in Eden, would not curse the people). Where are you tempted to take up a role (judge, avenger, fixer) that isn't yours to hold?
-3. The curse lands on Canaan — a grandson who did nothing. How have you seen vengeance or bitterness "sneak out" and fall on people (children, coworkers, whole communities) who were never part of the original offense?
-4. Reed praises the Hebrew Scriptures' "capacity for self-criticism" — the willingness to say "maybe we were wrong." What would it look like for you, your family, or your community to tell your own story that honestly?
-5. After the curse, Noah "lived 350 years and then he died" — Brent notes he "just sat in his bitterness." What does unresolved vengeance cost over a long life, and where might you need to let a cycle "stop with me"?
-6. The Midrash leads you "around the block to go right next door" — making you discover the point rather than handing it to you. How does being made to *discover* meaning change the way a passage sticks with you, compared to being told the answer?
+1. The hosts argue that the real offender in Noah's vineyard story is Noah, not Ham, and that the lesson is about the danger of vengeance rather than someone else's sin. Where are you more comfortable focusing on another person's wrong than on your own reaction to it?
+2. Noah "plays the God character" and does it badly, grasping the role of judge rather than imitating the restraint God showed in Eden by refusing to curse the people. Where are you tempted to step into a role—such as judge, avenger, or fixer—that is not yours to hold?
+3. Noah's curse lands on Canaan, a grandson who was not even part of the action. How have you seen vengeance or bitterness "sneak out" and fall on innocent people—such as children, coworkers, or whole communities—who were never part of the original offense?
+4. Guest teacher Reed Dent praises the Hebrew Scriptures for their *"capacity for self-criticism"*—their willingness to say, *"Maybe we were wrong."* What would it look like for you, your family, or your community to tell your own story that honestly?
+5. After the curse, Noah lived another 350 years and then died, and Brent notes that he seems to have just sat in his bitterness. What does unresolved vengeance cost over the course of a life, and where might you need to say, as Marty puts it, that *"the cycle's going to stop with me"*?
+6. Marty says that Jewish Midrash takes you *"all the way around the block to go right next door,"* leading you to discover the point rather than handing it to you. How does being invited to discover meaning for yourself change the way a passage sticks with you, compared to simply being told the answer?
 
 ---
 

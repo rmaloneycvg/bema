@@ -1,5 +1,8 @@
 # Unclean Sheets
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 138:** [bemadiscipleship.com/138](https://www.bemadiscipleship.com/138)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 138 · Session 4 — Source transcript: [4-138-unclean-sheets.md](../Transcripts/4-138-unclean-sheets.md) ([transcript](./4-138-unclean-sheets.md))
 
 Passages: Acts 9:1-19; Acts 10; Acts 11:1-18. Speakers: Marty Solomon, Brent Billings.
@@ -136,12 +139,12 @@ Passages: Acts 9:1-19; Acts 10; Acts 11:1-18. Speakers: Marty Solomon, Brent Bil
 
 ## Discussion Questions
 
-1. Marty says Peter's vision "has nothing to do with food." What is gained and lost by reading it as a food-law repeal? What does Peter's own interpretation (Acts 10:28) show?
-2. Is Saul's experience a conversion, a repentance, or "something else entirely"? What would change in how we read Paul if it stays inside Judaism?
-3. What "little-l laws" (traditions and unwritten rules) in your community sit between you and people God cares about? How would you tell a protective fence from a barrier?
+1. Marty says Peter's vision "has nothing to do with food." What do people think is gained—and what is actually lost—by reading it simply as a repeal of food laws, and what does Peter's own interpretation in Acts 10:28 show?
+2. Was Saul's encounter on the road to Damascus a conversion to a new religion, a repentance within his existing faith, or something else? How would our reading of Paul change if his calling stayed inside Judaism?
+3. What "little-l laws"—human traditions and unwritten rules—in your community sit between you and the people God cares about? How can you tell when a protective fence has turned into a barrier?
 4. Peter refuses three times and yet obeys God in the end. When has your obedience to a rule made it harder to hear what God was doing?
-5. Brent suggests Acts 10 is a "now I say" form of *shephelah*: invite Gentiles in as family. How does that match Abraham's calling to bless "all nations"?
-6. How does reading *ioudaioi* as "Judeans" change how you hear Peter's sermons? Where else have we assumed a translation without asking?
+5. Brent suggests that Acts 10 reframes the *shephelah*—the borderland between worlds—from simply blessing Gentiles across the boundary to inviting them in as part of the family. How does that move match Abraham's calling to bless "all nations"?
+6. How does translating the Greek word *ioudaioi* as "Judeans"—a regional leadership group rather than "the Jews" as a whole—change how you hear Peter's sermons? Where else in Scripture have we assumed a familiar translation without questioning it?
 7. The early church had hard disagreements and found a path through them. What practices from Acts 11 could a group like ours borrow?
 
 ## Sources

@@ -1,5 +1,8 @@
 # Romans - Therefore
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 154:** [bemadiscipleship.com/154](https://www.bemadiscipleship.com/154)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 154 · Session 4 · Source transcript: [4-154-romans-therefore.md](../Transcripts/4-154-romans-therefore.md)
 
 Passages: [Romans 12:1-21](https://www.biblegateway.com/passage/?search=Romans%2012%3A1-21&version=NIV); [Romans 13:1-14](https://www.biblegateway.com/passage/?search=Romans%2013%3A1-14&version=NIV). Speakers: Marty Solomon, Brent Billings.
@@ -119,14 +122,14 @@ Registry: [through-lines.md](../Through%20Lines.md).
 
 ## Discussion Questions
 
-1. Romans 1-11 ends with mercy and chapter 12 begins with "therefore." How does your own community move from what God has done to how it lives?
+1. Romans 1-11 ends with mercy, and chapter 12 begins with "therefore." How does your own community move from remembering what God has done to shaping how it lives?
 2. If the "living sacrifice" is one body offered together, what does a shared act of worship look like beyond a Sunday service?
-3. Marty says no group is better than another and each has something to give. Whose gifts does your group undervalue?
-4. How does reading "burning coals" as God's presence change the way you would respond to someone who wronged you?
-5. Marty says both political sides quote Romans 13 when convenient. When have you done the same?
-6. Where is the line between "reverence for authorities" and the early church's refusal to obey Rome against God? How would you decide?
-7. Love is "the fulfillment of the law." What debts, other than love, are you still carrying?
-8. What would it mean this week to "master your *sarx*" for the sake of a neighbor, a leader, or an enemy?
+3. Marty says that no group is better than another and that each has something to give. Whose gifts does your group tend to undervalue?
+4. In Romans 12:20, Paul quotes Proverbs on heaping "burning coals" on an enemy's head, which Marty connects to bringing God's presence into their lives rather than taking revenge. How does reading the image that way change how you respond to someone who has wronged you?
+5. Marty notes that people across the political spectrum quote Romans 13 only when it suits them. When have you been tempted to use Romans 13—or another passage—the same way?
+6. Where is the line between showing reverence for governing authorities and following the early church's example of refusing to obey the state over God? How would you discern that line?
+7. Paul writes in Romans 13:8-10 that "love is the fulfillment of the law," and Marty urges us to make sure the only thing we owe other people is love and dignity. What other debts, grudges, or expectations are you still carrying toward people in your life?
+8. What would it mean this week to master your *sarx*—your animal appetites and self-serving impulses—for the sake of a neighbor, a leader, or even an enemy?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # Into the Pit
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 15:** [bemadiscipleship.com/15](https://www.bemadiscipleship.com/15)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Elle Grover Fricks (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 15 · Session 1
 Source transcript: [1-15-into-the-pit.md](../Transcripts/1-15-into-the-pit.md)
 Book: Genesis (Genesis 37; 38; 39; 40 — the opening of the Joseph narrative, with the Judah/Tamar story embedded)
@@ -130,12 +133,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty insists Joseph is no flawless superhero but a self-focused son "giving Jacob." Where do you most easily cast yourself (or someone you admire) as the hero of a story the text is actually telling more honestly — and what changes if you let the character stay flawed?
-2. The "second coat" is a public signal that detonates a family. Where have you seen favoritism — or being favored — quietly wreck relationships, and how does naming it as *inherited* dysfunction (not just one bad decision) change how you'd address it?
-3. Elle reframes God's favor as "light and hope in the darkest of places," not a "yellow brick road paved with gold." Where have you been waiting for the gold-paved road, and what would it mean to look instead for the kindness of the "prison warden" right where you are?
-4. Judah, caught, could have crushed, defamed, or blackmailed Tamar — and instead confessed, "she is more righteous than I." Think of a moment you were "caught." What would Judah's kind of public, costly honesty have cost you, and what might it have opened?
-5. The whole episode hangs on one question: *does history simply repeat itself, or can the cycle be broken?* What inherited "cycle of deception" (or fear, or grasping) runs in your own family or community — and what would the first *nakar*-breaking act of honesty actually look like this week?
-6. The hosts read Shechem as a loaded place — mission, sacrifice, *and* violence all at once. Is there a place or situation in your life that is simultaneously your calling and your danger zone? How do you "check on the welfare of your brothers" there without pretending the danger isn't real?
+1. Marty insists that Joseph is no flawless superhero, but a self-focused son repeating his father Jacob's patterns. Where do we most easily turn a biblical figure—or someone we admire—into a tidy hero when the story is telling the truth more honestly, and what changes when we let them stay flawed?
+2. Jacob's gift of a "second coat" is a public signal of favoritism that detonates the family. Where have you seen favoritism—or being the favored one—quietly damage relationships, and how does recognizing it as an inherited family pattern rather than a single bad choice change how you might address it?
+3. Elle reframes God's favor as *"finding light and finding hope in the darkest of places,"* not *"the yellow brick road being paved with gold."* Where have you been waiting for a gold-paved road, and what would it mean to look instead for the kindness of the "prison warden" right where you are?
+4. When Judah is caught by Tamar, he could have crushed, defamed, or blackmailed her, yet instead he confesses, *"She is more righteous than I."* Recall a moment when you were caught in the wrong. What would Judah's kind of public, costly honesty have required of you, and what reconciliation or growth might it have opened up?
+5. The whole episode hangs on one question: does history simply repeat itself, or can a family break its inherited cycle? What cycle of deception, fear, or grasping have you noticed in your own family or community, and what would a first courageous act of honesty look like this week?
+6. The hosts read Shechem as a loaded place—representing mission, sacrifice, and violence all at once. Is there a place or situation in your life that is simultaneously your calling and your danger zone? How do you stay faithful to your mission there without pretending the danger is not real?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # Romans - The Potter
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 153:** [bemadiscipleship.com/153](https://www.bemadiscipleship.com/153)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 153 · Session 4 · Source: [4-153-romans-the-potter.md](../Transcripts/4-153-romans-the-potter.md)
 
 Book(s): [Romans 8:28-30](https://www.biblegateway.com/passage/?search=Romans%208%3A28-30&version=NIV); [Romans 9:1-33](https://www.biblegateway.com/passage/?search=Romans%209%3A1-33&version=NIV); [Romans 10:1-21](https://www.biblegateway.com/passage/?search=Romans%2010%3A1-21&version=NIV); [Romans 11:1-36](https://www.biblegateway.com/passage/?search=Romans%2011%3A1-36&version=NIV). Speakers: Marty Solomon, Brent Billings.
@@ -159,15 +162,15 @@ Book(s): [Romans 8:28-30](https://www.biblegateway.com/passage/?search=Romans%20
 
 ## Discussion Questions
 
-1. Marty says "When you ask questions the Bible isn't asking, you always get the wrong answers." What questions about election and free will have you asked that Paul may not be asking?
-2. How does the oracle formula ("if you do Y, then Z is predestined") change what Romans 8:28-30 asks of you?
-3. If Romans 9 is about "whom God accepts, not whom God rejects," how does that change the way you read "Jacob I loved, Esau I hated"? How does it connect to Exodus 34 and "a thousand to three"?
-4. Paul says God "bore with great patience" the "vessels prepared for destruction." Who in your life looks like that vessel? What if God is "showering his grace on all of those people in our lives just to remind us of what He's up to"?
-5. Marty warns that zeal that is "not based on knowledge" can produce "a righteousness of their own." Where might your church community seek "a righteousness that comes from behavior rather than a righteousness that comes from God"?
-6. Paul calls Israel "the cultivated olive tree" and Gentiles "wild." What practical forms does arrogance take for long-time believers, and what would "tremble" look like?
-7. Why does replacement theology contradict Paul's picture of "the same original tree"? What does it cost the church to forget "whose story it is"?
-8. Marty says we "hoard all this grace to ourselves." What would it look like to become "beautiful feet" in your setting?
-9. The episode ends with a doxology instead of a solution. What mysteries of grace do you need to "dance with" rather than resolve?
+1. Marty says, "When you ask questions the Bible isn't asking, you always get the wrong answers." What questions about election and free will have you asked that Paul may not be asking?
+2. Marty explains that first-century predestination worked like an oracle: if you offer the right sacrifice and obey the instructions, a promised outcome is predestined. How does reading Romans 8:28-30 that way change what the passage asks of you?
+3. If Romans 9 is about "whom God accepts, not whom God rejects," how does that change the way you read "Jacob I loved, Esau I hated"? How does it connect to God's character in Exodus 34 and the grace ratio Marty calls "a thousand to three"?
+4. Paul says God "bore with great patience" the vessels "prepared for destruction." Who in your life looks like one of those vessels, and how would your posture toward them change if God wanted "to shower mercy and acceptance" on them too?
+5. Marty warns that zeal "not based on knowledge" can lead people to establish "a righteousness of their own." Where might your church community be tempted to pursue "a righteousness that comes from behavior rather than a righteousness that comes from God"?
+6. Paul pictures Israel as the cultivated olive tree and Gentiles as wild branches grafted into it. What practical forms does arrogance take among long-time believers, and what would it look like to heed his warning, "Do not be arrogant, but tremble"?
+7. Why does replacement theology contradict Paul's picture of Gentiles being grafted into "that same original tree"? What does it cost the church when we forget whose story this is?
+8. Marty warns that we can "hoard all this grace to ourselves" and miss God's primary mission. What would it look like to have "beautiful feet"—to be heralds of good news—in your setting?
+9. Romans 11 and this episode both end with a doxology instead of a neat explanation. What mysteries of God's grace do you need to live with and worship through, rather than trying to resolve?
 
 ## Sources
 

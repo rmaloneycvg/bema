@@ -1,5 +1,8 @@
 # A Kingdom of What?
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 25:** [bemadiscipleship.com/25](https://www.bemadiscipleship.com/25)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 25 · Session 1
 Source transcript: [1-25-a-kingdom-of-what.md](../Transcripts/1-25-a-kingdom-of-what.md)
 Book: Leviticus — a **10,000-foot (or, per Brent, "100-kilometer on Blue Origin") overview** of the whole book in a single episode, not a verse-by-verse study
@@ -111,12 +114,12 @@ flowchart TB
 
 ## Discussion Questions
 
-1. Marty says if you don't "start with atonement," everything else becomes "performative... production based." Where in your spiritual life do your practices feel attached to earning God's acceptance rather than flowing from it?
-2. The call is to a *whole kingdom* of priests. Taking the fourfold role (put God on display, help people navigate atonement, intercede, distribute resources), which comes most naturally to you — and which do you most avoid?
-3. "Something should set us apart... when people look at my life, they would be like, 'Man, that's different.'" What, concretely, makes your life visibly different from "the nations" — in how you consume, relate, or spend — and is anything actually distinct?
-4. Marty was taught to "beware the party"; Leviticus commands it ("you will party or you will die"). Do you find it harder to practice self-denial or genuine, God-honoring celebration — and what does that reveal?
-5. The priest "stands in the gap" and fights "for any loophole you can possibly think of to get them in." Where are you more inclined to make clear who's "out" than to intercede for them?
-6. Brent reread "once you had not received mercy, but now you have received mercy" as about *taking mercy in*, not just being offered it. Where have you been offered God's mercy but not yet "been willing to hold onto" it?
+1. Marty warns that if our life with God does not start with atonement and grace, everything else becomes performative and production-based. Where in your spiritual life do your practices still feel tied to earning God's acceptance rather than flowing from already having it?
+2. God calls Israel—and, in 1 Peter 2, the church—to be a whole kingdom of priests who put God on display, help people navigate atonement, intercede for others, and distribute resources to those in need. Of those four priestly roles, which one comes most naturally to you, and which one do you most avoid?
+3. Marty argues that Leviticus's holiness laws are meant to form a distinct people who put God on display, echoing God's refrain, "All the nations do this. I want you to be different." Concretely, what makes your life visibly different from the culture around you—in how you consume, relate, or spend—and where do you blend right in?
+4. Marty grew up being taught to beware the party, yet Leviticus commands God's people to celebrate sacred festivals—"you will party or you will die." Do you find it harder to practice self-denial or genuine, God-honoring celebration, and what does that reveal about how you picture God?
+5. A priest "stands in the gap" between God and people, just as Moses pleaded for Israel after the golden calf instead of protecting his own standing. Where are you more inclined to draw lines showing who is on the outside than to intercede on their behalf?
+6. In 1 Peter 2:9–10, the royal priesthood is told, "once you had not received mercy, but now you have received mercy." Where in your life has God offered you mercy that you still struggle to actually take in and live from?
 
 ## Sources
 

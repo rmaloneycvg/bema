@@ -1,5 +1,8 @@
 # Galatians - Right Hand of Fellowship
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 145:** [bemadiscipleship.com/145](https://www.bemadiscipleship.com/145)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 145 · Session 4 · Source: [4-145-galatians-right-hand-of-fellowship.md](../Transcripts/4-145-galatians-right-hand-of-fellowship.md)
 
 Book(s): [Galatians 2:1-21](https://www.biblegateway.com/passage/?search=Galatians%202%3A1-21&version=NIV). Speakers: Marty Solomon, Brent Billings.
@@ -118,12 +121,12 @@ Book(s): [Galatians 2:1-21](https://www.biblegateway.com/passage/?search=Galatia
 
 ## Discussion Questions
 
-1. Fourteen years later Paul still returns to Jerusalem for confirmation. Why does he say he would be "running in vain" without the pillars' blessing? Who plays that role for you?
-2. Peter and Barnabas did what they knew was wrong because of the "men from James." When have you adjusted yourself to match a group? How would Paul's rebuke feel in that room?
-3. Marty distinguishes salvation (always by grace) from justification (why God declares someone righteous). How does this change how you read "works of the law"?
-4. The ban on eating with Gentiles was *halakhah*, not Torah. What "oral traditions" in your community could crowd out what God actually asked?
+1. Fourteen years later, Paul still returns to Jerusalem for confirmation from the church's pillars—Peter, James, and John. Why does he say he would be "running in vain" without their blessing, and who holds that kind of communal authority for you?
+2. Peter and Barnabas backed away from what they knew was right because of the "men from James." When have you adjusted how you treat others to fit in with a group, and how would Paul's public rebuke feel in that room?
+3. Marty distinguishes salvation, which is always by God's grace, from justification, which asks why God declares someone righteous. How does separating those two ideas change the way you read "works of the law"?
+4. The ban on eating with Gentiles was *halakhah*—oral tradition—rather than written Torah. What unwritten traditions in your community risk crowding out what God actually asked of us?
 5. What does it mean that Paul "died to the law" through the law and yet stayed Jewish? How does that reshape what "Jewish" and "Christian" mean?
-6. How do you honor the leaders in your life without putting them "on some pedestal they don't belong on"?
+6. Paul respects the Jerusalem leaders while insisting God shows no favoritism. How do you honor the leaders in your life without putting them on a pedestal they do not belong on?
 
 ## Sources
 

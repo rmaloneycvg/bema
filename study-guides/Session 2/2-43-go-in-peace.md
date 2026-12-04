@@ -1,5 +1,8 @@
 # Go in Peace
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 43:** [bemadiscipleship.com/43](https://www.bemadiscipleship.com/43)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 43 · Session 2
 Source transcript: [2-43-go-in-peace.md](../Transcripts/2-43-go-in-peace.md)
 Book: 2 Kings 5:1-19 — Naaman the Aramean commander, his leprosy, and Elisha's "Go in peace"
@@ -95,13 +98,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Elisha answers bad theology and latent idolatry with "Go in peace," not "turn or burn." Who in your life is "running hard after God" in a complicated situation where you've been tempted to demand a clean answer instead of a blessing?
-2. Marty says Naaman "totally gets it and totally doesn't" — and that's allowed to stand. Where in your own faith might God be extending grace to parts of you that aren't theologically "finished" yet?
-3. The king sees a cry for help and reads a threat (the "bad eye"). When has your own insecurity turned someone's need into a problem you only wanted to defend against?
-4. Deliverance runs through a nameless, traumatized slave girl rather than the great man's gold. Who are the overlooked "slave girls" in your world whom God might be using — and are you positioned to listen to them?
-5. Naaman wanted spectacle and got a dirty crick. Where do you resist God's quiet, unimpressive instructions because they don't match the grandeur you expected?
-6. "It's not about the answer to the question. It's about the relationship you have with the God who's going to be with you." Where do you need to trade the pressure to resolve everything for the freedom of "go with God, it will be okay"?
-7. In Session 2, Israel's own kings keep rejecting God — yet here a pagan Aramean comes to real *yada* of Adonai. What does it say about the God "who won't quit" that outsiders find Him in the very era the covenant partner is most unfaithful?
+1. Elisha answers Naaman's bad theology and latent idolatry with "Go in peace," not "turn or burn." Who in your life is genuinely seeking God inside a complicated situation, where you've been tempted to demand a clean theological answer instead of offering a blessing?
+2. Marty says Naaman "totally gets it" and "totally doesn't"—and that's allowed to stand. Where in your own faith might God be extending grace to parts of you that aren't theologically "finished" yet?
+3. The king of Israel sees a cry for help and reads it as a threat—what Marty calls the "bad eye" of insecurity. When has your own insecurity turned someone's need into a problem you only wanted to defend against?
+4. Deliverance runs through a nameless, traumatized slave girl rather than the great man's gold. Who are the overlooked "slave girls" in your world whom God might be using, and are you positioned to listen to them?
+5. Naaman wanted spectacle and got an unimpressive, "dirty crick." Where do you resist God's quiet, unimpressive instructions because they don't match the grandeur you expected?
+6. Marty says, "It's not about the answer to the question. It's about the relationship you have with the God who's going to be with you." Where do you need to trade the pressure to resolve everything for the freedom of "go with God, it will be okay"?
+7. In Session 2, Israel's own kings keep rejecting God, yet here a pagan Aramean comes to real *yada*—deep, experiential knowing—of Adonai. What does it say about the God who refuses to quit that outsiders find him in the very era the covenant partner is most unfaithful?
 
 ## Sources
 

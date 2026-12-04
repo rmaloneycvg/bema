@@ -1,5 +1,8 @@
 # 3 John - Diotrephes
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 172:** [bemadiscipleship.com/172](https://www.bemadiscipleship.com/172)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 172 · Session 4 · Source transcript: [4-172-3-john-diotrephes.md](../Transcripts/4-172-3-john-diotrephes.md)
 
 Speakers: Marty Solomon, Brent Billings. Passage: [3 John 1-14](https://www.biblegateway.com/passage/?search=3%20John%201-14&version=NIV).
@@ -101,13 +104,13 @@ Registry context only: [through-lines.md](../Through%20Lines.md).
 
 ## Discussion Questions
 
-1. Marty says "If it's not love, it just ain't truth." What changes in your church if truth is measured by love?
+1. Marty says, "If it's not love, it just ain't truth." What changes in your church if truth is measured by love?
 2. Why does John name hospitality, not doctrine, as Diotrephes' failing? Where do we reverse that order?
 3. How does welcoming a stranger "sanctify the Name" in practice for your group?
 4. Gaius's love is established before the shared work of truth. What would "love first" look like in a disagreement you are in?
-5. Marty says opposition comes "with a Jesus t-shirt on." How do you tell a Diotrephes from a faithful dissenter?
-6. Who are your Gaius and Demetrius? Where does "Gaius is not alone" help?
-7. Marty admits the Jupiter reading of the name is a stretch. How do we hold speculative readings loosely?
+5. Marty says that opposition often comes "with a Jesus t-shirt on." How do you tell a Diotrephes from a faithful dissenter?
+6. Who are the people like Gaius and Demetrius in your community, and how does the reminder that "Gaius is not alone" help when you feel isolated?
+7. Marty admits that reading pagan roots into the name Diotrephes ("loved by Jupiter") is a stretch. How do we hold speculative readings like that loosely?
 
 ## Sources
 

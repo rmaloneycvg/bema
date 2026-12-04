@@ -1,5 +1,8 @@
 # A Tale of a Tower
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 6:** [bemadiscipleship.com/6](https://www.bemadiscipleship.com/6)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Josh Bossé (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 6 · Session 1
 Source transcript: [1-6-a-tale-of-a-tower.md](../Transcripts/1-6-a-tale-of-a-tower.md)
 Book: Genesis (Genesis 11:1–9; with 10:32 and 10:8–10)
@@ -148,12 +151,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. If the scattering is a "strategic move," not a punishment, how does that change the way you've understood Babel? What is God actually protecting humanity *from* — and *for*?
-2. Marty says technology is amoral: God had "nothing to say" about the brick, only about the tower. Name a modern technology (the hosts use the internet). What would it look like to use it "to build God's world, God's way"?
-3. "The only way I can learn a language is to completely empty myself." Where is self-emptying the price of listening to someone unlike you? Where do you resist paying it?
-4. The lesson lands on tribalism — "as long as there is heavy lines about us and them, just enjoy being scattered." Where are the "us and them" lines in your own context, and what's the first step across one?
-5. Nimrod means "rebel" and may have built the tower to be beyond even God's reach after the flood. How is a tower against the flood a *failure to trust the story*? Where do you build towers of control against fear?
-6. Marty admits he's scored low on teamwork for years and still struggles with the "lesson of Babel." What recurring lesson do you keep having to relearn — and why is it so hard to change?
+1. If the scattering at Babel is a *"strategic move"* rather than a punishment, how does that change the way you have understood the story? What is God actually protecting humanity from, and what is he protecting them for?
+2. Marty says that technology is amoral: God had nothing to say about making bricks, and only intervened when the bricks were used for the tower. Think of a modern technology, like the internet that the hosts mention. What would it look like to use a technology like that *"to build God's world, God's way"*?
+3. Marty observes that *"the only way I can learn a language is to completely empty myself, start from scratch, and learn from somebody else."* Where is that kind of self-emptying the price of truly listening to someone unlike you, and where do you resist paying it?
+4. This lesson speaks directly to tribalism, with Marty warning that *"as long as there is heavy lines about us and them, just enjoy being scattered all over the earth."* Where do you see "us and them" lines in your own context, and what would be a faithful first step across one?
+5. The name Nimrod means "rebel," and Josh suggests the tower may have been an attempt to build a kingdom beyond even God's reach after the flood. How is building a tower against another flood a failure to trust the story? Where in your own life do you build "towers" of control out of fear?
+6. Marty admits he has scored low on teamwork for years and still struggles with the "lesson of Babel." What recurring lesson do you keep having to relearn in your life, and why do you think it is so hard to change?
 
 ## Sources
 

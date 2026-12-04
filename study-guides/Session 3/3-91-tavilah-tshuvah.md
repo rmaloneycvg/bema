@@ -1,5 +1,8 @@
 # Tavilah T'Shuvah
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 91:** [bemadiscipleship.com/91](https://www.bemadiscipleship.com/91)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 91 · Session 3
 Source transcript: [3-91-tavilah-tshuvah.md](../Transcripts/3-91-tavilah-tshuvah.md)
 Book: Matthew (3:1-12; with 2 Kings 1:5-8)
@@ -143,13 +146,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. John says nothing about being Elijah and just wears the costume. What "costumes" (habits, symbols, places) tell people who we are, and what are they saying?
-2. Marty says fire and passion have "a spot," but don't change the heart. Where have you seen zeal help, and where did it fail to transform anything?
-3. The Essenes washed before writing God's name, and the hosts think this feels "pharisaical." When does a ritual express devotion, and when is it only "going through the motions"?
-4. John rejects "We have Abraham as our father." What inheritances (family, church, tradition) do we lean on instead of fruit?
-5. John tells the tax collector, soldier, and the person with two cloaks different things. What would he say to your job or situation?
-6. John takes the Essene path out of the desert to the people. How should a community that has "the path" share it?
-7. Does John have his theology right? Does the Messiah bring judgment, and in what sense does Jesus later "correct his rabbi"? Hold the question open and see what changes your answer.
+1. John the Baptist never announces that he is Elijah; he simply shows up wearing Elijah's camel hair and leather belt. What habits, symbols, or places act as our "costumes" today, and what message do they send about who we are?
+2. Marty says there is a place for Elijah's fire and passion, yet "that's not what changes the human heart." Where have you seen zeal help, and where has it failed to truly transform anyone?
+3. The Essenes washed in a mikvah every time they wrote God's name, which at first glance can feel "pharisaical." What is the difference between a spiritual ritual that expresses genuine devotion and one that becomes mere routine?
+4. John refuses to accept "We have Abraham as our father" as a credential. What spiritual inheritances—like family background, church affiliation, or tradition—are we tempted to lean on instead of producing fruit in keeping with repentance?
+5. In Luke's account, John gives specific, practical instructions to the tax collectors, the soldiers, and anyone with two cloaks. What specific practice would he ask of you in your job or daily life?
+6. Unlike the Essenes who waited in the desert, John takes the path out to the people. How should a community devoted to Scripture carry that message into the world around it?
+7. John expects the coming Messiah to bring judgment with an ax and a winnowing fork, yet Jesus later steps "outside of John's ideas." How do you wrestle with the tension between John's expectation of judgment and Jesus's ministry of salvation?
 
 ## Sources
 

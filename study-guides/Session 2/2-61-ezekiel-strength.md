@@ -1,5 +1,8 @@
 # BEMA 61 — Ezekiel: Strength — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 61:** [bemadiscipleship.com/61](https://www.bemadiscipleship.com/61)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 61 · "Ezekiel — Strength"
 **Hosts:** Marty Solomon & Brent Billings
@@ -228,11 +231,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. The exiles assumed God was *located* in the temple — so its destruction felt like the end of God. Where do we quietly tie God's presence to a building, an institution, or a season of life, and what would it mean to discover that his glory "has wheels"?
-2. Ezekiel's one word is *strength* for people who can no longer prevent the disaster, only endure it. Where are you past the point of "warning" and "woe," needing instead the strength to overcome circumstances you can't undo?
-3. Marty insists apocalyptic literature "uses images and symbols to convey hope to their present day," not to predict the future. How does reading Ezekiel (or Revelation) this way change what you look for in it?
-4. The glory of the LORD moved *toward* Babylon — into exile *with* the people. Where in your own exile might God already be present, in the very place you assumed he had abandoned?
-5. "The very thing that makes us a stiff-necked people... is the very thing that's going to get us through." What stubborn trait in you — one that has gotten you into trouble — might God be repurposing for endurance and faithfulness?
+1. The exiles assumed God was *located* in the temple, so its destruction felt like the end of God. Where do we quietly tie God's presence to a building, an institution, or a season of life, and what would it mean to discover that his glory "has wheels"?
+2. Ezekiel's central message is *strength*—a word for people who can no longer prevent a disaster, only endure it. Where are you past the point of warning and woe, needing instead the strength to overcome circumstances you cannot undo?
+3. Marty insists that apocalyptic literature *"uses images and symbols to convey hope to their present day,"* rather than serving as a crystal ball to predict the distant future. How does reading Ezekiel or Revelation this way change what you look for in those books?
+4. The glory of the LORD moved *toward* Babylon—into exile *with* the people. Where in your own exile might God already be present in the very place you assumed he had abandoned?
+5. Marty notes that *"the very thing that makes us a stiff-necked people in the desert is the very thing that's going to get us through these tough times as well."* What stubborn trait in you—one that has gotten you into trouble—might God be repurposing for endurance and faithfulness?
 
 ---
 

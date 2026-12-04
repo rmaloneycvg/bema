@@ -1,5 +1,8 @@
 # Silent Years - Pharisees
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 80:** [bemadiscipleship.com/80](https://www.bemadiscipleship.com/80)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Megan Gambino (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 80 · Session 3 · Source transcript: [3-80-silent-years-pharisees.md](../Transcripts/3-80-silent-years-pharisees.md)
 
 Speakers: Marty Solomon, Brent Billings, Megan Gambino (guest) · Header passage: [Matthew 11:20-24](https://www.biblegateway.com/passage/?search=Matthew%2011%3A20-24&version=NIV)
@@ -123,13 +126,13 @@ Considered and not listed: no clear tie-in to "A kingdom of priests" beyond a lo
 ## Discussion Questions
 
 1. The Pharisees had the Text, community, and obedience. Which of those do you most admire, and which would be hardest for you to keep?
-2. Marty says Jesus critiques the Pharisees for not repenting, not for not believing. What is the difference in your own life between agreeing with the message and being changed by it?
-3. If you believed that obedience would bring God's rescue, how would you see the people you considered "the reason" it had not come? Where does that thinking show up today?
-4. Jesus chose to work with the Pharisees for three years. What does that say about how God handles people who are very good at the wrong things?
-5. Marty says "we are cultural Herodians and religious Pharisees." Where do you see the "bad of both" in your church or your habits?
-6. Tyre and Sodom are the judges in Matthew 11. What does it mean that arrogance and a lack of hospitality are the two standards?
+2. Marty says Jesus critiques the Pharisees for failing to repent, not for failing to believe. What is the difference in your own life between agreeing with God's message and being changed by it?
+3. If you believed that perfect obedience would bring God's rescue from Rome, how would you view the people you considered "the reason" rescue had not come? Where does that thinking show up today?
+4. Jesus chose to spend three years working closely with the Pharisees because they had almost everything God's people needed except compassion. What does that patience say about how God handles devoted people who are still missing the main thing?
+5. Marty says, "we are cultural Herodians and religious Pharisees." Where do you see the worst of both worlds—worldly comfort alongside self-righteousness—in your church or your own habits?
+6. In Matthew 11, Jesus warns that pagan cities like Tyre, Sidon, and Sodom will rise in judgment against the Pharisaic towns of Galilee. What does it mean to you that arrogance and a lack of hospitality are the two failings Jesus highlights?
 7. Who are the "lost sheep of Israel" in Matthew 10? Does it change anything if Jesus meant the Pharisees specifically?
-8. Marty confesses, "I lack compassion for the people God cares about." What would a first practical step look like for you?
+8. Marty confesses, "I have everything else, but I lack compassion for the people God cares about." Where do you recognize that same lack in yourself, and what would a first practical step toward compassion look like for you?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # Telling a Story
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 192:** [bemadiscipleship.com/192](https://www.bemadiscipleship.com/192)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 192 · Session 5 · Source transcript: [5-192-telling-a-story.md](../Transcripts/5-192-telling-a-story.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [2 Peter 3:11-13](https://www.biblegateway.com/passage/?search=2%20Peter%203%3A11-13&version=NIV) (the only scripture read). This is the Session 5 opener, a short disclaimer and stage-setting episode, not a book study.
@@ -107,12 +110,12 @@ Registry read for context only; entries below are the genuine associations.
 
 ## Discussion Questions
 
-1. Marty says "there is simply no such thing as an unbiased rendering of history." Where have you received church history as if it were neutral? What changes when the teller names a bias?
-2. Message, mode and milieu: which of the three is weakest in your own life right now, and what would strengthen it?
+1. Marty says, "There is simply no such thing as an unbiased rendering of history." Where have you received church history as if it were neutral? What changes when the teller names a bias?
+2. Of the three elements—message (the story), mode (whole-self learning), and milieu (a supportive environment)—which is weakest in your own life right now, and what would strengthen it?
 3. If the early Christians were not wrong that Christ was near, what does that say about our part in the timing? How do you feel about the idea that "our obedience somehow speeds up its coming"?
-4. Marty fears Christians "lose their mind" in a favorite pocket of history. Which era do you reach for, and what does it let you skip in the Text?
-5. Marty's own question: "What happened?" Before the next episode, what is your guess for how the early church "lost the plot"?
-6. How does placing the BEMA at the center of the synagogue change how we should use history, tradition and doctrine?
+4. Marty fears that Christians "lose their mind" when they retreat into a favorite pocket of history. Which era do you reach for, and what does it let you skip in the Text?
+5. Marty asks, "What happened?" Before the next episode, what is your guess for how the early church "lost the plot"?
+6. How does placing the BEMA at the center of the synagogue change how we should use history, tradition, and doctrine?
 
 ## Sources
 

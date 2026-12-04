@@ -1,5 +1,8 @@
 # Silent Years - Association
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 81:** [bemadiscipleship.com/81](https://www.bemadiscipleship.com/81)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 81 · Session 3 · Source transcript: [3-81-silent-years-association.md](../Transcripts/3-81-silent-years-association.md)
 
 Speakers: Marty Solomon, Brent Billings · Header passages: [Galatians 4:4](https://www.biblegateway.com/passage/?search=Galatians%204%3A4&version=NIV), [Hebrews 13:17](https://www.biblegateway.com/passage/?search=Hebrews%2013%3A17&version=NIV)
@@ -116,14 +119,14 @@ Registry: [through-lines.md](../Through%20Lines.md).
 
 ## Discussion Questions
 
-1. Marty asks which group you resonate with, then asks how you associate with *each*. Which two groups surprised you when you honestly answered both?
-2. Marty's hunch is that Galatians 4:4's "perfect timing" came from the cultural conversation around Hellenism. What does that suggest about why God sends his story into *this* culture's questions now?
-3. Where in your life do you use the Gospel or the Kingdom "for your own personal gain" (the Sadducee warning), even in small ways?
-4. Marty says our Herodian struggles are also our gift: "we're perfectly placed." Where are you placed in a consumer or entertainment culture so that you could speak God's story in its own language?
-5. Marty answers "scripture versus entertainment" after pausing. What would an honest answer look like for you, and what space do you actually create for God?
+1. Marty shifts from asking which single group you identify with to asking how you associate with all five: the Sadducees, Herodians, Essenes, Zealots, and Pharisees. Which two groups surprised you when you looked honestly at your own life?
+2. Marty's hunch is that the "perfect timing" of Galatians 4:4 came from the cultural conversation around Hellenism. What does that suggest about why God sends his story into the questions of our own culture today?
+3. Echoing the warning of the Sadducees, where in your life might you be tempted to use the Gospel or God's Kingdom "for your own personal gain," even in small ways?
+4. Marty says our Herodian struggles are also our gift because "we're perfectly placed" to redeem culture. Where are you placed in a consumer or entertainment culture so that you can speak God's story in its own language?
+5. When Brent asks whether he spends more time in Scripture or in entertainment, Marty has to pause before answering. What would an honest comparison look like in your own week, and what space do you actually create for God?
 6. The Essene danger is isolation. In which corner of your life do you retreat from the conversation, and who would you need to stay connected to?
-7. Zeal "has to be tempered with my commitment to look like God." Where have you reached for "the wrong tool" because it was efficient?
-8. Brent says Zealots stop seeing potential in people. Who have you written off as a "foregone conclusion"? What would it take to see their potential?
+7. Marty says that zeal "has to be tempered with my commitment to look like God," rather than grabbing imperial weapons because they seem more efficient. Where have you reached for the wrong tool to accomplish a good goal just because it felt faster or easier?
+8. Brent says Zealots stop seeing potential in people. Who have you written off as a "foregone conclusion," and what would it take to see their potential again?
 9. If "the whole reason we have the standard is to redeem people," how does that change how you hold your convictions about who is in and who is out?
 10. Marty claims American evangelicals are "spiritually Pharisees, culturally Herodians." Do you agree? What would it look like to be the opposite: culturally engaged and compassionate?
 

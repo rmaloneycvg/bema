@@ -1,5 +1,8 @@
 # Song of Sexuality
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 46:** [bemadiscipleship.com/46](https://www.bemadiscipleship.com/46)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 46 · Session 2
 Source transcript: [2-46-song-of-sexuality.md](../Transcripts/2-46-song-of-sexuality.md)
 Book: Song of Songs 1:1-2 (read); 1 Corinthians 7:8-9; 1 Timothy 4:1-5 (brought in from the New Testament). The transcript prints the NET; Brent reads aloud from the NIV.
@@ -140,13 +143,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says the wisdom of Song of Songs "is not the act of sex... It's everything that lies behind that... the place of intimacy." Where in your own relationships (not only romantic) has intimacy taught you something you couldn't have learned any other way?
-2. Marty names two failure modes: the immature "la-la-la, I don't want to talk about it" dodge, and a flat "it's only about sex" reduction. Which one have you tended toward, and what would holding *both* the erotic poetry and the allegory ask of you?
-3. The three Hebrew loves — *rayah* (feeling), *ahava* (commitment), *dowd* (erotic) — are "designed to work together." Looking at a relationship you care about (or a cultural pattern you've watched), which love is over-weighted and which is thin?
-4. "The wedding isn't rooted in rayah... the wedding is about ahava." If you've been to or planned a wedding, where did the celebration's center of gravity actually sit — and does it matter?
-5. Marty calls the church's silence "an untouched oasis of misunderstanding" that leaves people to assemble scraps from media and peers. What would it look like, in your community, to disciple *the "why" of the struggle* rather than only repeat "don't"?
+1. Marty says that in Song of Songs, "the act of sex is not the wisdom. It's everything that lies behind that... And that is the place of intimacy." Where in your own relationships—not only romantic ones—has intimacy taught you something you couldn't have learned any other way?
+2. Marty names two failure modes: the immature "la-la-la, don't talk about it" dodge, and a flat "it's only about sex" reduction. Which one have you tended toward, and what would holding *both* the erotic poetry and the allegory ask of you?
+3. The three Hebrew loves—*rayah* (feeling), *ahava* (commitment), and *dowd* (erotic love)—are "designed to work together." Looking at a relationship you care about, or a cultural pattern you've watched, which love is overemphasized and which is neglected?
+4. Marty says, "We don't need less *rayah*," or infatuation, at a wedding, "we just need to make sure that the wedding isn't rooted in *rayah*" rather than *ahava*, or committed love. If you've attended or planned a wedding, where did the celebration's center of gravity actually sit, and does it matter?
+5. Marty calls the church's silence "an untouched oasis of misunderstanding" that leaves people to assemble scraps from media and peers. What would it look like, in your community, to disciple people through the "why" of their struggle rather than only repeating "don't"?
 6. 1 Corinthians 7 and 1 Timothy 4 affirm *both* singleness and marriage, and call forbidding either "teachings of demons." How does hearing Song of Songs' wisdom as "not just for the married" change the way you'd teach or receive this book?
-7. In Session 1 the question was whether the partner would say *yes* to the covenant romance; here, in the age of the failing partner, the rabbis still hear Song of Songs as the allegory of God's intimacy with his people. What does it mean to you that God frames the relationship as a *marriage He won't abandon* rather than a contract?
+7. In Session 1, the question was whether the partner would say *yes* to the covenant romance; here, in the age of the failing partner, the rabbis still hear Song of Songs as the allegory of God's intimacy with his people. What does it mean to you that God frames the relationship as a *marriage He won't abandon* rather than a contract?
 
 ## Sources
 

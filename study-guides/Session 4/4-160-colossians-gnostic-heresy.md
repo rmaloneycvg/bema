@@ -1,5 +1,8 @@
 # Colossians - Gnostic Heresy
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 160:** [bemadiscipleship.com/160](https://www.bemadiscipleship.com/160)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 160 · Session 4 · Source transcript: [4-160-colossians-gnostic-heresy.md](../Transcripts/4-160-colossians-gnostic-heresy.md)
 
 Passages: [Colossians 1:9-20](https://www.biblegateway.com/passage/?search=Colossians%201%3A9-20&version=NIV); [Colossians 2:1-23](https://www.biblegateway.com/passage/?search=Colossians%202%3A1-23&version=NIV). Speakers: Marty Solomon, Brent Billings.
@@ -117,14 +120,14 @@ flowchart LR
 
 ## Discussion Questions
 
-1. Where do you picture "heaven"? How much of that picture comes from the Bible, and how much from Plato's "somewhere else, in some other place"?
-2. Marty says knowledge and wisdom are given "so that they could engage in every good work in this world." What would it look like to treat your learning that way?
+1. When you think about "heaven," what and where do you picture? How much of that picture comes from the Bible, and how much from the Platonic idea that perfection exists "somewhere else in some other place"?
+2. In Colossians 1:9-10, Marty notes that Paul prays for believers to have knowledge and wisdom "so that they could engage in every good work in this world." What would it look like to treat your own learning and study that way?
 3. Paul says the treasure of wisdom is hidden in Christ and open to everyone. Where do our churches or study groups create "enlightened" insiders?
-4. Libertine and ascetic Gnosticism both start from "the body doesn't matter." Where do you see a modern version of each?
-5. Marty reads Colossians 2:16 as "keep Sabbath and festivals, and ignore the judging." Does that change how you read the passage? What would it cost to practice them?
-6. Marty says, "The idea that we are spirits trapped in prisons of flesh... is not the mission that God called us to." Where have you heard that idea in songs or sermons?
+4. Both libertine Gnosticism (indulging the body because it does not matter) and ascetic Gnosticism (harshly denying the body to seem spiritual) begin from the same dualism that treats the physical world as inferior. Where do you see modern versions of each approach?
+5. Marty reads Colossians 2:16-17 as encouraging believers to keep the Sabbath and festivals without letting their Gnostic neighbors judge them for it, rather than telling them to abandon those practices. Does that change how you read the passage, and what would it cost to practice Sabbath or festivals today?
+6. Marty warns against the Platonic idea that we are "spirits trapped in prisons of flesh" waiting to escape the earth. Where have you heard that idea show up in worship songs, sermons, or Christian conversation?
 7. How does defending the goodness of creation in Colossians connect to Genesis 1 and to Romans 8?
-8. How does this episode advance the Session 4 stage of the story, the new-covenant community living it?
+8. How does Colossians advance the Session 4 story of the new-covenant community learning to live out the gospel in everyday life?
 
 ## Sources
 

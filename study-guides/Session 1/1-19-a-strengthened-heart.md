@@ -1,5 +1,8 @@
 # A Strengthened Heart
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 19:** [bemadiscipleship.com/19](https://www.bemadiscipleship.com/19)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 19 · Session 1
 Source transcript: [1-19-a-strengthened-heart.md](../Transcripts/1-19-a-strengthened-heart.md)
 Book: Exodus (Exodus 5–13 — the Passover and its ten plagues, God's contest with Pharaoh, the hardening of Pharaoh's heart, and the call of Israel to be God's firstborn)
@@ -148,12 +151,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. The episode's whole method is to pile up *questions* before reaching for answers — the move that makes "the Western mind freak out." Where in your own Bible reading do you rush to resolve the strangeness of a text, and what might change if you let the problems sit and "mess up the story" first?
-2. Marty says God takes ten plagues because He is pursuing *Pharaoh's* heart, not just rescuing Israel — "I would love, Pharaoh, to have you come on my team." Who is the "Pharaoh" in your life you've written off as merely an obstacle? What would it mean to believe God is relentlessly pursuing even them?
-3. The two hardenings — *kavod* (I can't see it) and *chazak* (I see it and power through anyway) — name two very different hard hearts. Which describes a stubbornness you recognize in yourself right now: a blindness you can't yet see past, or a resolve you've chosen against something you *do* see?
-4. To be the *bechor* is to carry a "double portion of responsibility" — to *be* the message, not just deliver it. If God is inviting you (and your community) to be His firstborn to the people around you, what values of the Father would others actually read off your life this week?
-5. The rabbis read the Exodus as a *birth* — a people leaving through a bloody door, the Red Sea as a birth canal opened by the *ruach*. Where do you sense God trying to birth something new in you that requires leaving an "Egypt" behind in haste? What makes the doorway feel bloody or costly?
-6. God refuses to be known any longer only as the God of restraint (*El Shaddai*) and insists on the active, redeeming name YHWH. Have you mostly known God for "what He doesn't do" (limits, prohibitions, restraint) or "what He does do" (rescue, redemption, pursuit)? How would leaning into the latter reshape your picture of Him?
+1. This episode piles up questions before reaching for answers, a practice Marty says makes the Western mind want to "freak out." Where in your own Bible reading do you rush to resolve a strange passage, and what might change if you first let the problems sit and "mess up the story"?
+2. Marty says God takes ten plagues because he is pursuing Pharaoh's heart, not just rescuing Israel—as Marty imagines God saying, "I would love, Pharaoh, to have you come on my team." Who in your life have you written off as merely an obstacle, and what would it mean to believe God is relentlessly pursuing even them?
+3. Hebrew uses two different words for a hardened heart: *kavod*, a heavy blindness where you cannot see what is right in front of you, and *chazak*, a stubborn resolve where you see clearly and choose to power through anyway. Which kind of stubbornness do you recognize in yourself right now—a blindness you cannot yet see past, or a resolve you have chosen against something you already see?
+4. To be God's firstborn (*bechor*) means carrying a double portion of responsibility—not just delivering God's message, but being the message to the world. If God is inviting you and your community to live as his firstborn among the people around you, what values of the Father would others actually see in your life this week?
+5. The rabbis read the Exodus as a birth, with Israel leaving through a bloody door and passing through the Red Sea as a birth canal opened by God's wind or spirit (*ruach*). Where do you sense God trying to birth something new in you that requires leaving an old "Egypt" behind in haste, and what makes that doorway feel costly?
+6. In Exodus 6, God moves beyond being known only by restraint (*El Shaddai*) and reveals his active, redeeming name, YHWH—known, as Marty puts it, "not for what He doesn't do, but for what He does." Have you mostly related to God through limits and restraint, or through active rescue and pursuit, and how would leaning into God's redeeming work reshape your picture of him?
 
 ## Sources
 

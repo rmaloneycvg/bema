@@ -1,5 +1,8 @@
 # A Donkey Herder to Lead Us
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 38:** [bemadiscipleship.com/38](https://www.bemadiscipleship.com/38)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 38 · Session 2
 Source transcript: [2-38-a-donkey-herder-to-lead-us.md](../Transcripts/2-38-a-donkey-herder-to-lead-us.md)
 Book: Deuteronomy 17:14-15; 1 Samuel 8 (and the move into 1 Samuel 9–16) — Israel's demand for a king and the giving of Saul, then David
@@ -94,12 +97,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty argues the sin wasn't the king but wanting one "like all the other nations." Where do you most feel the pull to be "like everyone else" rather than distinct — and what mission might that sameness be costing?
-2. God says, "it is not you they have rejected, but me." When you've wanted a reliable human "king" (a leader, a system, a security) to "fight your battles," what were you actually asking to replace?
-3. God's record was "undefeated," yet that wasn't enough for Israel. Why is a proven, trustworthy God so often *not* enough for us — what does the demand for a visible king reveal about trust?
+1. Marty argues the sin wasn't having a king, but wanting one "like all the other nations." Where do you most feel the pull to be "like everyone else" rather than distinct, and what mission might that sameness be costing?
+2. God tells Samuel, "It is not you they have rejected, but it is me that they have rejected as their king." When you've wanted a reliable human "king"—a leader, a system, or a form of security—to "fight your battles," what were you actually asking to replace?
+3. God's record was "undefeated," yet that wasn't enough for Israel. Why is a proven, trustworthy God so often *not* enough for us, and what does the demand for a visible king reveal about trust?
 4. God gives them Saul (the king they wanted) *and* anoints David (the king He wanted) without abandoning the partnership. Where have you seen God keep working inside a bad choice rather than quitting on you?
-5. "God's metrics are not our metrics... the Lord looks at the heart." Whom in your world have you written off by the "head and shoulders taller" standard — and what might God be seeing instead?
-6. Marty says God chooses the last because they "remember their story." How does remembering where you came from guard you against the ego the wrong kind of king represents (vs. David's *kiddush Hashem*)?
+5. Marty observes that God's metrics are not our metrics: while people look at outward appearance, "the Lord looks at the heart." Whom in your world have you written off by the "head and shoulders taller" standard, and what might God be seeing in them instead?
+6. Marty says God chooses the last because they "remember their story." How does remembering where you came from guard you against the ego of the wrong kind of king, and instead help you practice *kiddush Hashem*—caring about God's reputation rather than your own?
 
 ## Sources
 

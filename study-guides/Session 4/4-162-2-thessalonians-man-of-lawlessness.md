@@ -1,5 +1,8 @@
 # 2 Thessalonians - Man of Lawlessness
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 162:** [bemadiscipleship.com/162](https://www.bemadiscipleship.com/162)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 162 · Session 4 · Source transcript: [4-162-2-thessalonians-man-of-lawlessness.md](../Transcripts/4-162-2-thessalonians-man-of-lawlessness.md)
 
 Passages: [2 Thessalonians 2:1-4](https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A1-4&version=NIV); [2 Thessalonians 3:1-5](https://www.biblegateway.com/passage/?search=2%20Thessalonians%203%3A1-5&version=NIV); [1 Thessalonians 2:1-2](https://www.biblegateway.com/passage/?search=1%20Thessalonians%202%3A1-2&version=NIV)
@@ -100,12 +103,12 @@ Registry read for context only. Each motif is tagged and linked to where it is w
 
 ## Discussion Questions
 
-1. Marty reads "man of lawlessness" as a type of person rather than a single future figure. What changes in how we read the passage if it describes a posture we can fall into?
-2. Why does it matter that the first hearers would most naturally have thought of Caesar? What are today's equivalents?
-3. The Thessalonians feared the Day of the Lord had already come. When have you feared that the story had gone wrong, and what did "they know how the story ends" mean to you?
-4. Marty says we can ask hard questions about authorship and still receive the letter as scripture. How does your community handle questions like that?
-5. Paul's response is to pray, stand firm, and avoid idleness. What would that look like in a world that sets itself up as the center?
-6. How do the overlapping ages (old dying, new growing) help you read the present?
+1. Marty reads the "man of lawlessness" in 2 Thessalonians 2 as a kind of person and culture rather than a single future individual. What changes in how we read the passage if it describes a self-exalting posture that we ourselves can fall into?
+2. Why does it matter that first-century believers would have immediately recognized Caesar in Paul's description? What are the equivalents in our own world today?
+3. The Thessalonians feared that the Day of the Lord had already come and gone while Rome was still winning. When have you feared that God's story had gone wrong, and how does knowing how the story ends steady you?
+4. Marty says we can ask hard questions about authorship and still receive the letter as Scripture. How does your community handle questions like that?
+5. Paul's response is to pray, stand firm, and avoid idleness. What would that look like in a world that sets itself up at the center?
+6. How does the picture of two overlapping ages—the broken present age slowly dying out while the age to come is already breaking in—help you make sense of the world right now?
 
 ## Sources
 

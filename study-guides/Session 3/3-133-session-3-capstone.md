@@ -1,5 +1,8 @@
 # Session 3 Capstone
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 133:** [bemadiscipleship.com/133](https://www.bemadiscipleship.com/133)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 133 · Session 3
 Source transcript: [3-133-session-3-capstone.md](../Transcripts/3-133-session-3-capstone.md)
 Book: Review — Genesis through the Gospels (a capstone/review episode; no single passage is worked)
@@ -196,12 +199,12 @@ Each entry records the one-line point the hosts draw as they rehearse the arc. (
 
 ## Discussion Questions
 
-1. The capstone insists Genesis 1–11 — "the story is good" — is *"the root of the Gospel itself."* How does starting the Jesus story at "creation is good" (rather than at human sin) change the way you tell or hear the good news?
-2. Marty frames Session 3 as the king/Messiah embodying a story built in Session 1 (partnership) and strained in Session 2 (the unfaithful partner God won't abandon). Where in the four Gospels do you most clearly see Jesus *re-living* the earlier arc — the rescue, the wedding, the kingdom of priests, the crossroads?
-3. The Bible is framed as a Tale of Two Kingdoms, Empire vs. Shalom. Where do you see "Empire" (fear, coercion, the upraised fist) and "Shalom" (invitation, leading by voice) competing in your own life and community today?
-4. Marty clarifies that rabbinic "come, follow me" discipleship is *one missing thing*, not a replacement for evangelism, assimilation, or spiritual formation. Who in your life might be one of "the select few" — and what would it cost you to actually say "follow me"?
+1. This capstone insists that the message of Genesis 1–11—"the story is good"—is *"the root of the Gospel itself."* How does starting the story of Jesus with the goodness of creation, rather than with human sin, change the way you tell or hear the good news?
+2. Marty frames Session 3 as the King and Messiah embodying the story built in Session 1 (partnership) and strained in Session 2 (an unfaithful partner whom God refuses to abandon). Where in the four Gospels do you most clearly see Jesus *re-living* that earlier story—the rescue from Empire, the marriage covenant, the kingdom of priests, or Israel's placement at the crossroads of the earth?
+3. The Bible is framed as a Tale of Two Kingdoms: Empire versus Shalom. Where do you see "Empire" (fear, coercion, the upraised fist) and "Shalom" (invitation, leading by voice) competing in your own life and community today?
+4. Marty clarifies that intensive, rabbinic "come, follow me" discipleship is one missing piece—not a replacement for evangelism, church assimilation, or spiritual formation. Who in your life might be one of "the select few" ready for that deeper invitation, and what would it cost you to say, "Come follow me"?
 5. Brent connects the lengthening capstones to the Eastern view that *"truth is unfolding."* How does holding truth as *unfolding* (rather than fully settled) change how you read Scripture and how you hold your current convictions?
-6. The hosts settle John's shifting theme — shephelah / blended family / grafted — with "They all work." When is it faithful to hold several word-pictures for the same reality instead of pinning down one definition?
+6. The hosts embrace several shifting labels for the Gospel of John—the *Shephelah* (borderlands), "blended family," and "grafted"—concluding, "They all work." When is it faithful to hold several word-pictures for the same reality instead of pinning down a single definition?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # Session 3 Intro
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 73:** [bemadiscipleship.com/73](https://www.bemadiscipleship.com/73)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Jim Feicht (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 73 · Session 3
 Source transcript: [3-73-session-3-intro.md](../Transcripts/3-73-session-3-intro.md)
 Book: Review — Torah and the rest of Tanakh (Sessions 1–2), opening Session 3 (the silent years and the Gospels)
@@ -161,13 +164,13 @@ Verse links use NIV. This is a review episode: the hosts summarize books and do 
 
 ## Discussion Questions
 
-1. Marty says Session 1 is the foundation without which "you can't really get the fullness of this session." What from Torah do you expect to matter most as you read the Gospels?
+1. Marty says Session 1 is the foundation for everything that follows, warning that "you can't really get the fullness of this session without Session 1." What from Torah do you expect to matter most as you read the Gospels?
 2. Marty calls Torah "a missional call to partnership." What does that phrase change about how you read the laws of Leviticus?
-3. "It's not all failure. It's also success." Where do you see both failure and faithfulness in your own walk, the way Judges and Ruth sit side by side?
-4. Of the four tools for surviving the cycle (worship, wisdom, purpose, relationships), which do you lean on most? Which do you neglect?
-5. The remnant learns "this new world will demand a new approach." When has a change in your circumstances forced you to find a new way to be faithful?
+3. Speaking of Judges and Ruth, Marty reminds us, "It's not all failure. It's also success." Where do you see both failure and faithfulness in your own walk, the way Judges and Ruth sit side by side?
+4. Of the four wisdom tools for surviving the redemption cycle—worship, conventional wisdom, purpose, and relationships—which do you lean on most, and which do you tend to neglect?
+5. The returning remnant learns that "this new world will demand a new approach." When has a change in your circumstances forced you to find a new way to be faithful?
 6. Why might it matter to study the history of the silent years before reading about Jesus?
-7. Jim prays that we would "be still and to know and to experience God in your silent times." What would it look like for you to make room for that this week?
+7. Jim prays for the community "to be still and to know and to experience God in your silent times." What would it look like for you to make room for that stillness this week?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # Our Harps in the Trees
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 44:** [bemadiscipleship.com/44](https://www.bemadiscipleship.com/44)  
+> **Original Content By:** Brent Billings (co-host) and Reed Dent (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 44 · Session 2
 Source transcript: [2-44-our-harps-in-the-trees.md](../Transcripts/2-44-our-harps-in-the-trees.md)
 Book: Psalms (overview) — Psalm 104; 19; 136; 13; 22; 88; 137; 30; 40 (plus 1–2, 8, 51, 82, 119, 139, and the Songs of Ascent 120–134, all named in passing).
@@ -147,13 +150,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Brueggemann's three movements are Orientation, Disorientation, and New Orientation. Which one best describes your season right now — and can you name a specific psalm that gives it words?
-2. Bring a favorite psalm to the group. Where does it land in Brueggemann's framework? Does any part of it make you uncomfortable enough that you'd be tempted to "skip those verses" the way the Psalm 139 concert did?
-3. Psalm 88 ends in the dark with no resolution, and the hosts say "we don't have to rush to resolve these." How hard is it for you (or your community) to let a lament stay unresolved? What do we lose when we always demand a tidy ending?
+1. Brueggemann's three movements are Orientation, Disorientation, and New Orientation. Which one best describes your season right now, and can you name a specific psalm that gives it words?
+2. Bring a favorite psalm to the group. Where does it land in Brueggemann's framework? Does any part of it make you uncomfortable enough that you'd be tempted to skip over the hard verses the way the Psalm 139 concert did?
+3. Psalm 88 ends in the dark with no resolution, and the hosts say, "We don't have to rush to resolve these." How hard is it for you, or your community, to let a lament stay unresolved? What do we lose when we always demand a tidy ending?
 4. Reed says the imprecatory psalms let you voice rage *to God in a psalm* "so that you then don't actually go out and do that in the real world." Is that a satisfying way to handle Psalm 137's violence? Where do you take your own anger?
-5. Reed argues the Psalms both "put words to where I'm already at" and "give me a vocabulary for language that I don't speak as well." Are you more naturally a lamenter or a rejoicer — and which psalms might stretch you into the register you avoid?
-6. In Session 1 the question was whether the human partner would say *yes*; in Session 2 the partner is faltering toward exile. What does it mean to you that the honest cry "How long, Lord?" — and even God's apparent *absence* — are treated here as part of the partnership rather than its end?
-7. Reed's thesis is that "to bring anything honestly to God is an act of praise." Does that expand or unsettle your definition of worship? In what ways do your gatherings "honor this diverse experience" — or squeeze everything "through one tiny pinhole of... it's all good or it's all bad"?
+5. Reed argues the Psalms both "put words to where I'm already at" and "give me a vocabulary for language that I don't speak as well." Are you more naturally a lamenter or a rejoicer, and which psalms might stretch you into the register you avoid?
+6. In Session 1, the question was whether the human partner would say *yes*; in Session 2, the partner is faltering toward exile. What does it mean to you that the honest cry "How long, Lord?"—and even God's apparent *absence*—are treated here as part of the partnership rather than its end?
+7. Reed's thesis is that "to bring anything honestly to God is an act of praise." Does that expand or unsettle your definition of worship? In what ways do your gatherings make room for both the easy and the hard seasons of real relationship with God, rather than settling for "cheap sentimentality"?
 
 ## Sources
 

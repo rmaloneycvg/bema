@@ -1,5 +1,8 @@
 # Not to Burden You
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 140:** [bemadiscipleship.com/140](https://www.bemadiscipleship.com/140)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 140 · Session 4 · Source: [4-140-not-to-burden-you.md](../Transcripts/4-140-not-to-burden-you.md)
 
 Book(s): Acts 15; Amos 9:11-12; Genesis 15:6; Genesis 17:9-14; Matthew 16:19. Speakers: Marty Solomon, Brent Billings.
@@ -141,13 +144,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. The council sides with Hillel's faith over Shammai's obedience, and then goes further. How does this show that what God wants has not changed since Abraham?
-2. Marty says the works of the law were "a mission of being Jewish," not a requirement for justification. What does that change about how you read Paul's arguments against "works of the law"?
-3. Why might James hold Gentiles to the Noahic covenant rather than to Sinai? What does that say about the difference between ethical law and identity markers?
-4. What does "It seemed good to the Holy Spirit and to us" imply about how God works with a community? Where have you seen a community reach a decision in the gray areas?
-5. Marty says that in the gray areas God "would hold them to their decision." What is the difference between disagreeing with a community and leaving it? What helps us stay?
-6. Paul and Barnabas split right after a model of unity. What does this say about the limits of any process, and about reconciliation?
-7. Marty links Acts 15 to a changing "norm" in his own culture. Where do you feel the comfort of a norm slipping, and what does the council suggest about responding?
+1. The Jerusalem Council sides with Rabbi Hillel's view of justification by faith over Rabbi Shammai's demand for Torah obedience, and then goes even further. How does this decision show that what God wants has not changed since Abraham?
+2. Marty says the works of the law were "a mission of being Jewish," not a requirement for justification. How does that change the way you read Paul's arguments against "works of the law"?
+3. Why might James hold Gentiles to the Noahic covenant rather than to the Sinai covenant? What does that say about the difference between universal ethical law and Jewish identity markers?
+4. What does the phrase in Acts 15:28, "It seemed good to the Holy Spirit and to us," imply about how God works with a community? Where have you seen a community reach a faithful decision in the gray areas?
+5. Marty says that in the gray areas God "would hold them to their decision." What is the difference between disagreeing with a community and leaving it, and what helps us stay?
+6. Paul and Barnabas split over John Mark right after the Jerusalem Council models healthy unity. What does their sharp disagreement say about the limits of any community process, and about the need for later reconciliation?
+7. Marty links Acts 15 to a changing "norm" in his own culture. Where do you feel the comfort of a norm slipping, and what does the council suggest about how to respond?
 
 ## Sources
 

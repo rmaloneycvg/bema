@@ -1,5 +1,8 @@
 # Session 2 — Tanakh: the Partnership in History
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Session 2 guests · *The BEMA Podcast* / Impact Campus Ministries
+
 Episodes 2-33 … 2-72. This README summarizes the overarching themes of the session and lists the recurring through-lines that appear in its study guides. The full cross-session registry (every motif, with every episode across Sessions 1–5) is in the [study-guides readme](../readme.md).
 
 ## Overarching themes

@@ -1,5 +1,8 @@
 # Romans - God's Mission, Paul's Mission
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 155:** [bemadiscipleship.com/155](https://www.bemadiscipleship.com/155)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 155 · Session 4 · Source: [4-155-romans-gods-mission-pauls-mission.md](../Transcripts/4-155-romans-gods-mission-pauls-mission.md)
 
 Passages: [Romans 14:1-23](https://www.biblegateway.com/passage/?search=Romans%2014%3A1-23&version=NIV); [Romans 15:1-33](https://www.biblegateway.com/passage/?search=Romans%2015%3A1-33&version=NIV); [Romans 16:1-27](https://www.biblegateway.com/passage/?search=Romans%2016%3A1-27&version=NIV). Speakers: Marty Solomon, Brent Billings. This episode finishes the verse-by-verse walk through Romans and closes with the chiasm/inclusio of the whole letter.
@@ -179,15 +182,15 @@ Marty: "The whole point of this whole thing is because there's no condemnation, 
 
 ## Discussion Questions
 
-1. Marty says the English "weak" and "strong" mislead. What does it change if the difference is narrow vs. wide, not immature vs. mature? Which camp do you tend to be in?
-2. Name a disputable matter in your own community. How would each camp treat the other if both acted "to the Lord"?
-3. Marty says the stumbling block "cuts both ways." What does it look like for the free to avoid being one, and for the abstainer to avoid being one?
-4. Marty says "Woe to us if we become the condemner." How does Romans 8:1 shape how we speak about people who disagree with us?
-5. Marty links trusting the story to worrying less about ourselves and more about others, as Abram did with Lot. Where does that show up in how you handle conflict?
-6. Paul quotes four parts of the Tanakh to show the Gentiles were always part of God's plan. How does that affect how you read "the mission of the church" as new or old?
+1. Marty notes that the English translations "weak" and "strong" faith can mislead us. What changes if the difference in Romans 14 is between a narrower and a wider view of freedom, rather than between immature and mature believers? Which camp do you tend to fall into?
+2. Name a disputable matter in your own community today. How would both sides—those who abstain and those who feel free—treat one another if both recognized that the other is acting "to the Lord"?
+3. Marty says that a "stumbling block" in Romans 14 cuts both ways and has to do with how we treat one another, not the disputed issue itself. What does it look like for someone who feels free to avoid becoming a stumbling block, and for someone who abstains to avoid becoming one too?
+4. Marty warns, "Woe to us if we become the condemner." How does the promise of "no condemnation" in Romans 8:1 shape the way we speak about Christians who disagree with us?
+5. Marty links trusting the story to worrying less about ourselves and more about others, just as Abram did with Lot. Where does that kind of trust show up in how you handle conflict?
+6. In Romans 15, Paul quotes four parts of the Hebrew Scriptures (the Tanakh) to show that Gentiles were always part of God's plan. How does that change whether you view the mission of the church as something brand new or as the continuation of an ancient story?
 7. Paul says both Jews and Gentiles are "competent to instruct one another." What can your group learn from people on the other side of a line you usually draw?
-8. Marty reads Romans 16 as showing Paul working alongside women, and admits other passages remain unresolved. How do you hold the two together without ignoring either?
-9. Romans is bracketed by "the obedience of faith" with "no condemnation" at the center. How does that change what you think obedience is?
+8. Marty points out that Romans 16 shows Paul working alongside women as deacons, fellow workers, and even an apostle, while acknowledging that other New Testament passages about women remain unresolved in this study. How can a church honor both Paul's practice in Romans 16 and the harder texts without ignoring either?
+9. Romans is bracketed by the phrase "the obedience of faith," with "no condemnation" (Romans 8:1) at the center of the letter. How does that structure change what you think obedience is?
 
 ## Sources
 

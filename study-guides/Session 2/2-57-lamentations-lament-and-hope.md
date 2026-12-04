@@ -1,5 +1,8 @@
 # BEMA 57 — Lamentations: Lament and Hope — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 57:** [bemadiscipleship.com/57](https://www.bemadiscipleship.com/57)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 2 (The Prophets) · Book: Lamentations**
 Hosts: Marty Solomon and Brent Billings
 
@@ -165,11 +168,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty insists "there is space for the lament." Where in your own life or community has grief been rushed, silenced, or required to "put a smile on your face first"? What would it look like to let the ruins speak?
-2. The hope of Lamentations sits structurally *in the middle* of the darkness, not at the end. How does hope embedded in the middle of grief differ from hope that only arrives after grief is over? Why might the author have built it that way?
-3. The woman rages "at Adonai." What is the difference between raging *at* God and raging *away from* God? What makes lament reverent rather than irreverent in this book?
-4. Marty is careful to say not all grief is the result of sin, even though this author connects *this* devastation to covenant unfaithfulness. How do you hold self-examination ("let us examine our ways") without sliding into "all my suffering is my fault"?
-5. Relative to Session 1's partnership, Lamentations is the partnership in ruins. How does the center's claim — "no one is cast off by the Lord forever" — reframe what the exile means for the one story?
+1. Marty insists that *"there is space for the lament."* Where in your own life or community has grief been rushed, silenced, or pressured to *"put a smile on your face first"*? What would it look like to let the ruins speak instead?
+2. The hope of Lamentations sits structurally *in the middle* of the darkness, not at the end. How does hope embedded in the middle of grief differ from hope that only arrives after grief is over, and why might the author have built the book that way?
+3. In Lamentations, the personified city of Jerusalem rages *"at Adonai"* (the LORD). What is the difference between raging *at* God and raging *away from* God, and what makes lament reverent rather than irreverent in this book?
+4. Marty is careful to clarify that not all grief is the result of sin, even though the author of Lamentations connects *this* devastation to covenant unfaithfulness. How do you practice honest self-examination—*"let us examine our ways"*—without sliding into the belief that all suffering is your fault?
+5. Against the backdrop of Israel's covenant partnership, Lamentations gives voice to a partnership in ruins. How does the claim at the center of the book—that *"no one is cast off by the Lord forever"*—reframe what the exile means in God's ongoing story?
 
 ---
 

@@ -1,5 +1,8 @@
 # BEMA 112: Explanations That Don't Explain — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 112:** [bemadiscipleship.com/112](https://www.bemadiscipleship.com/112)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Episode 112**
 **Hosts:** Marty Solomon & Brent Billings
 **Primary texts:** Matthew 13:24–30, 36–43 · with Genesis 3:15, Judges 12:5–6
@@ -158,11 +161,11 @@ For the Session 3 arc — the king/Messiah embodying Israel's story — this epi
 
 ## Discussion Questions
 
-1. Marty insists Jesus's "explanation" doesn't actually explain — it compounds the parable with more remez and drash. Where in your own Bible reading have you demanded a clean "point" from a text that was designed to make you keep digging? What changes if you let it stay open?
-2. The p'shat teaching is *discern but do not uproot*. Brent sharpens this: identification is not judgment. In practice, how do you tell the difference between discerning fruit and appointing yourself the field's weed-puller?
-3. Three-part eschatology means the Messiah plants seed now and harvests later, so weeds and wheat grow together in the meantime. How does that reshape what you expect God to be doing about evil right now — and how is this a different kind of King than the "crashing" Messiah the disciples wanted?
-4. Marty contrasts Western fist-shaking with the Eastern practice of *dancing* at a passage you can't understand. Name one text you've been frustrated by. What would it look like to dance with it instead?
-5. The episode ends by handing the opening question back: *Which soil are you?* Be honest — path, rocky, thorny, or good soil in this season — and what would "grabbing a shovel to build deeper roots" concretely require of you?
+1. Marty insists Jesus's "explanation" in Matthew 13:36–43 doesn't actually explain; instead, it compounds the parable with more scriptural hints (*remez*) and deeper story-truths (*drash*). Where in your own Bible reading have you demanded a clean "point" from a text that was designed to make you keep digging, and what changes if you let it stay open?
+2. The surface-level (*p'shat*) teaching of the parable of the weeds is to discern without uprooting, and Brent sharpens this by noting that identification is not judgment. In practice, how do you tell the difference between discerning fruit and appointing yourself the field's weed-puller?
+3. Three-part Jewish eschatology teaches that the Messiah sows seed now and harvests later, allowing weeds and wheat to grow together in the meantime. How does that reshape what you expect God to be doing about evil right now, and how does it show a different kind of King than the sudden, conquering Messiah the disciples wanted?
+4. Marty contrasts Western fist-shaking with the Eastern practice of *dancing* at a passage you can't understand. Name one biblical passage you have been frustrated by, and describe what it would look like to dance with it instead.
+5. The episode ends by handing back the opening question: "Which soil are you?" In this season of your life, are you more like the hardened path, the rocky soil, the thorny ground, or the good soil, and what would it take for you to build deeper roots right now?
 
 ---
 

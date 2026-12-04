@@ -1,5 +1,8 @@
 # 1 Thessalonians - Parousia
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 161:** [bemadiscipleship.com/161](https://www.bemadiscipleship.com/161)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 161 · Session 4 · Source transcript: [4-161-1-thessalonians-parousia.md](../Transcripts/4-161-1-thessalonians-parousia.md)
 
 Passages: [1 Thessalonians 4:16-18](https://www.biblegateway.com/passage/?search=1%20Thessalonians%204%3A16-18&version=NIV)
@@ -97,12 +100,12 @@ Registry read for context only. Each motif is tagged and linked to where it is w
 
 ## Discussion Questions
 
-1. Marty says "second coming" is accurate but hides the Roman scene. What else in the New Testament might shift if we asked what ordinary first-century hearers would have pictured?
-2. In what ways do we use "Jesus is coming back" as a reason to disengage today, as the Thessalonians did?
-3. If Jesus is "coming down" and we are going out to meet him, what does that change about how we pray "on earth as it is in heaven"?
-4. What deposit has God left with your community, and what would you want to show him if he arrived next week?
-5. Ray's village chose to use a gift for something that outlasted the giver. What would that look like for a church or a small group?
-6. Marty says Paul used the language of Caesar's parousia for Jesus. What do you hear in that choice about who the real King is?
+1. Marty notes that translating *parousia* as "second coming" is accurate, yet it hides the first-century Roman scene behind the word. What else in the New Testament might shift if we asked what ordinary first-century hearers would have pictured?
+2. In what ways do we use "Jesus is coming back" as a reason to disengage today, just as the Thessalonians did?
+3. If Jesus is "coming down" and the church goes out to meet him, what does that change about how you pray, "Your will be done on earth as it is in heaven"?
+4. In the Roman *parousia*, the emperor left a deposit for a city to rebuild with before his return. What deposit has God left with your community, and what would you want to show him if he returned next week?
+5. In Ray Vander Laan's story, a Turkish village used a $3,000 gift to transform its school into the best district in the country. What would it look like for your church or small group to invest what God has given you in something that outlasts you?
+6. Marty says Paul used the language of Caesar's *parousia* for Jesus. What do you hear in that choice about who the real King is?
 
 ## Sources
 

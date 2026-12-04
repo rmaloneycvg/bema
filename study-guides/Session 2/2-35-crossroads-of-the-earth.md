@@ -1,5 +1,8 @@
 # Crossroads of the Earth
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 35:** [bemadiscipleship.com/35](https://www.bemadiscipleship.com/35)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 35 · Session 2
 Source transcript: [2-35-crossroads-of-the-earth.md](../Transcripts/2-35-crossroads-of-the-earth.md)
 Book: Joshua → bridging into Judges (read passage: Matthew 5:14-16)
@@ -115,12 +118,12 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Discussion Questions
 
-1. God deliberately placed his people at the crossroads rather than in a safe corner. Where in your own life have you built a "holy huddle" — a Christian space meant to keep certain people *out* — and what would it look like to move into the shephelah instead?
-2. Marty insists the "blessing" of the promised land is external — "blessed to bless others," and tied to *dependence* rather than comfort. How does hearing "milk and honey" as dependence-on-God rather than abundance change what you think God's blessing on your life is *for*?
-3. The city gate was both a wall of defense *and* the place where surplus was given to the needy outsider — the reason Jesus calls his people "a city on a hill." In practice, how can a community be both secure and radically open to the people outside it?
-4. Dan abandoned the hard mission next to the Philistines for beautiful, comfortable land — and it cost them everything. What is the specific thing "only you are designed to do" that you've been tempted to trade for something more comfortable?
-5. Brent admits he first read the city-gate system as oppression and resentment before seeing it as hope. Where might a cultural assumption be making you read a part of Scripture (or your own situation) more cynically than it deserves?
-6. The hosts refuse to collapse the tension between the "dark" conquest episode and this hopeful missional one — they insist on "holding both." Where in your faith are you tempted to resolve a hard tension too quickly, and what might it mean to sit in it instead?
+1. God deliberately placed his people at the crossroads rather than in a safe corner. Where in your own life have you built a "holy huddle"—a Christian space meant to keep certain people *out*—and what would it look like to move into the *shephelah*, the uncomfortable in-between space where different worlds interact, instead?
+2. Marty insists the "blessing" of the promised land is external—"blessed to bless others"—and tied to *dependence* rather than comfort. How does hearing "milk and honey" as dependence on God rather than abundance change what you think God's blessing on your life is *for*?
+3. The city gate was both a place of defense *and* the center where surplus was given to the needy outsider—the reason Jesus calls his people "a city on a hill." In practice, how can a community be both secure and radically open to the people outside it?
+4. The tribe of Dan abandoned the hard mission next to the Philistines for beautiful, comfortable land, and it cost them everything. What is the specific thing "only you are designed to do" that you've been tempted to trade for something more comfortable?
+5. Brent admits he first read the city-gate system as oppression and resentment before seeing it as a symbol of hope. Where might a cultural assumption be making you read a part of Scripture, or your own situation, more cynically than it deserves?
+6. The hosts refuse to collapse the tension between the "dark" conquest episode and this hopeful missional one—insisting instead on holding both sides together. Where in your faith are you tempted to resolve a hard tension too quickly, and what might it mean to sit in it instead?
 
 ## Sources
 

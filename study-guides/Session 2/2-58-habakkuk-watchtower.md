@@ -1,5 +1,8 @@
 # BEMA 58 — Habakkuk: Watchtower — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 58:** [bemadiscipleship.com/58](https://www.bemadiscipleship.com/58)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 58 · "Habakkuk — Watchtower"
 **Hosts:** Marty Solomon & Brent Billings
@@ -212,11 +215,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Habakkuk assumes a clean line between "the righteous" (us) and "the wicked" (Babylon) — and God's answer dissolves it. Where might we be drawing a confident line between ourselves and the "empire" we accuse, only to find the same indictment lands on us?
-2. God does not rebuke Habakkuk's chutzpah; he engages the complaint and invites the watchtower wait. What would it look like to bring your own honest, heel-digging protest to God as an act of faithfulness rather than a failure of it?
-3. "The righteous will live by his faithfulness" (2:4) describes trust in the gap between the complaint and the "appointed time." Where are you currently waiting on a watchtower for an answer that satisfies — and what does faithfulness look like in the meantime?
-4. Marty says "God keeps the future from us in order to enable us to walk into it." Do you experience the hiddenness of the future as mercy or as abandonment — and how does Habakkuk's trembling-yet-trusting posture speak to that?
-5. Habakkuk sings "yet I will rejoice in the LORD" while staring at the certain loss of everything — "no grapes on the vines... no cattle in the stalls." What is the difference between this and prosperity-gospel optimism, and what song gets *you* through hard times?
+1. Habakkuk assumes a clean line between "the righteous" (Israel) and "the wicked" (Babylon), and God's answer dissolves that line. Where might we be drawing a confident line between ourselves and the "empire" we accuse, only to find that the same indictment lands on us?
+2. God does not rebuke Habakkuk's *chutzpah* (bold, gutsy nerve); instead, he engages the complaint and invites him to wait on the watchtower for a fuller answer. What would it look like to bring your own honest, heel-digging protest to God as an act of faithfulness rather than a failure of it?
+3. Habakkuk 2:4 declares that *"the righteous person will live by his faithfulness,"* describing trust in the gap between the complaint and the appointed time. Where are you currently waiting on a watchtower for an answer that satisfies you, and what does faithfulness look like in the meantime?
+4. Marty says, *"sometimes God keeps the future from us in order to enable us to walk into it."* Do you experience the hiddenness of the future as mercy or as abandonment, and how does Habakkuk's posture of trembling yet trusting speak to that?
+5. Habakkuk sings, *"yet I will rejoice in the Lord,"* while staring at the certain loss of everything—no figs, grapes, olives, sheep, or cattle. What is the difference between this kind of joy and prosperity gospel optimism, and what song gets *you* through hard times?
 
 ---
 

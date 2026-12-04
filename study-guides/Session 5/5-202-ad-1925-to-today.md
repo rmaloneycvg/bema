@@ -1,5 +1,8 @@
 # AD 1925 to Today
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 202:** [bemadiscipleship.com/202](https://www.bemadiscipleship.com/202)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 202 · Session 5 · Source transcript: [5-202-ad-1925-to-today.md](../Transcripts/5-202-ad-1925-to-today.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: N/A (church-history episode covering fundamentalism, evangelicalism, the Jewish-Christian scholarly reconvergence, and the present; no scripture is read).
@@ -109,12 +112,12 @@ No scripture is read or cited this episode. There is no passage to link. The onl
 ## Discussion Questions
 
 1. Which of the two 20th-century camps (fundamentalist or liberal) did you inherit, and what did it give you that you would not want to lose?
-2. Marty says BEMA is "a bringing back of these two worlds." What does your own life look like when love for Jesus and the Bible meets critical questions?
-3. Why did Christendom not ask about the Bible's Jewish context for 1800 years? What is the cost of putting doctrinal purity first?
+2. Marty says BEMA is "a bringing back of these two worlds"—love for Jesus and the Bible alongside critical scholarship. What does your own life look like when devotion meets critical questions?
+3. Why did Christendom not ask about the Bible's Jewish context for 1,800 years? What is the cost of putting doctrinal purity first?
 4. Jacob Neusner was not a believer. How should we receive truth that comes from outside the faith?
 5. If new discoveries take 20 to 30 years to reach the congregation, what might your church be about to learn?
-6. Marty says the culture wars are neither the promised land nor Armageddon. How would you tell the difference between a stage and an ending?
-7. What would it mean for your generation to be "perfectly placed"? What does the story's constancy (God does not change what he wants) suggest about how to act?
+6. Marty says the culture wars are neither the promised land nor Armageddon. How would you tell the difference between a passing stage and a final ending?
+7. What would it mean for your generation to be "perfectly placed"? What does the constancy of the story—that God does not change what he wants—suggest about how to act?
 
 ## Sources
 

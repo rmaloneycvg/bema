@@ -1,5 +1,8 @@
 # BEMA 111 — A Farmer and a Woman — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 111:** [bemadiscipleship.com/111](https://www.bemadiscipleship.com/111)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Episode 111**
 **Speakers:** Marty Solomon, Brent Billings
 **Primary texts:** Matthew 13:31–35; Ezekiel 17:22–24; Genesis 18; Genesis 19; Leviticus (unleavened sacrifices); 1 Corinthians (Paul on leaven)
@@ -213,11 +216,11 @@ Motifs this episode shares with the larger BEMA arc, each captured from the epis
 
 ## Discussion Questions
 
-1. Jesus calls the Kingdom a toxic weed and a lump of leaven — images his hearers associated with contamination and sin. What does it do to your picture of the Kingdom to call it *counterintuitive* and *unstoppable* rather than powerful and obvious? Where do you expect God to show up like an anvil instead of a seed? *(Marty: "The Kingdom of Heaven is unstoppable. You cannot stop mustard seed, once you get started.")*
-2. The remez pulls both parables back to Israel's call to bless the nations (Ezekiel) and to welcome the stranger (Sarah). If the Kingdom "bends toward blessing the mamzer," who are the outsiders your community is least inclined to welcome — and what would a small, mustard-seed act of hospitality toward them look like?
-3. Marty says the rabbis taught that "God will always miraculously bless your radical efforts at hospitality." Have you ever practiced hospitality that felt impractical or extravagant? What happened — and what keeps you from it?
-4. Both parables turn out to teach the same thing. Why do you think Jesus doubled the image (a farmer *and* a woman, a seed *and* yeast)? What does the pairing — one agricultural, one domestic; one a man, one a woman — communicate that a single parable could not?
-5. Jesus teaches in parables, Marty argues, because understanding the Kingdom would force hearers to change how they treat the Roman, the foreigner, and their own wealth. What is one way understanding this Kingdom would cost *you* a change you've been avoiding? *(Marty: "They'd have to change the way that they hoard all their goods in their wealth.")*
+1. Jesus calls the Kingdom a toxic weed and a lump of leaven, images his hearers associated with contamination and sin. What does it do to your picture of the Kingdom to call it *counterintuitive* and *unstoppable* rather than powerful and obvious, and where do you expect God to show up like an anvil instead of a seed?
+2. The hidden scriptural hints (*remez*) in both parables point back to Ezekiel's call to bless the nations and Sarah's welcome of strangers in Genesis 18. If the Kingdom is bent toward blessing the outsider (*mamzer*), who are the outsiders your community is least inclined to welcome, and what would a small, mustard-seed act of hospitality toward them look like?
+3. Marty says the rabbis taught that "God will always miraculously bless your radical efforts at hospitality." Have you ever practiced hospitality that felt impractical or extravagant? What happened, and what keeps you from practicing that kind of hospitality more often?
+4. Both parables turn out to teach the same thing. Why do you think Jesus doubled the image by pairing a farmer and a seed with a woman and yeast? What does that pairing—one agricultural and one domestic, one a man and one a woman—communicate that a single parable could not?
+5. Marty argues that Jesus teaches in parables because truly understanding the Kingdom would force hearers to change how they treat outsiders and how they hoard their wealth. What is one change this Kingdom asks of you that you have been avoiding?
 
 ---
 

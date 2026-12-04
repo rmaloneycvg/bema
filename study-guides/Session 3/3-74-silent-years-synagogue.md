@@ -1,5 +1,8 @@
 # Silent Years - Synagogue
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 74:** [bemadiscipleship.com/74](https://www.bemadiscipleship.com/74)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Jim Feicht (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 74 · Session 3
 Source transcript: [3-74-silent-years-synagogue.md](../Transcripts/3-74-silent-years-synagogue.md)
 Speakers: Marty Solomon · Brent Billings · Jim Feicht (guest)
@@ -161,14 +164,14 @@ None clearly present; omitted. (The seven elements are a list, not a mirrored st
 
 ## Discussion Questions
 
-1. Marty says the exile "did work." What did it fix, and what did it leave unfixed? Where do we see our own version of "missing some things"?
-2. If our worship spaces mirror a "Greek stage setting," what would it take to gather *around* the Text? What is one small step (a 2x4 bema) your group could take?
-3. "It's a good sermon" assumes a performer. How do we change what we say so that everyone participates in worship?
-4. Who are your "chief seats" people? How does your community honor the gray-haired, and what would it cost us to do it?
+1. Marty says the exile "did work" because the people returned devoted to the Text, yet he notes "they missed some things." What did the exile fix, what did it leave unfixed, and where do we see our own version of "missing some things" today?
+2. If our worship spaces mirror a Greek theater stage rather than a central platform, what would it take for us to gather around the Text? What is one small step, like the Moscow group's simple two-by-four bema, that your group could take?
+3. Marty points out that saying "It's a good sermon" treats the preacher as a performer and the congregation as an audience. How can we change the way we talk about worship so that everyone participates together?
+4. In the synagogue, the "chief seats" were reserved for the gray-haired elders. Who are the elders in your community, how do you honor them, and what would it cost to give them places of honor?
 5. The Torah closet was the one lavish thing in a plain building. What does your community spend its time, money, and focus on?
-6. If you could only keep part of the Text in memory, what would you want and why? What would change in how you know it?
-7. If you were told, like the 99%, "go home and pray your children can do what you could not," how would that shape your view of calling and honor? How does the nets scene read differently now?
-8. Marty urges us to "check ourselves" before dismissing the Pharisees as legalistic. Where have you done that, and what might it cost you?
+6. If you could only keep part of the Text in memory, which part would you want to memorize, and why? How would committing it to memory change the way you know it?
+7. Most students in the ancient Jewish education system were sent home to learn a family trade rather than study under a rabbi. How does knowing that change the way you view calling and honor, and how does the scene where the fishermen drop their nets to follow Jesus read differently now?
+8. Marty urges us to "really check ourselves" before dismissing Pharisaic Judaism as legalistic. Where have you caught yourself looking down on the Pharisees, and what would it cost you to take their devotion to the Text seriously?
 
 ## Sources
 

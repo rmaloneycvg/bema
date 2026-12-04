@@ -1,5 +1,8 @@
 # Gospel Narrative
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 83:** [bemadiscipleship.com/83](https://www.bemadiscipleship.com/83)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 83 · Session 3 · Source transcript: [3-83-gospel-narrative.md](../Transcripts/3-83-gospel-narrative.md)
 
 Speakers: Marty Solomon, Brent Billings · Header texts: [Matthew 3:2](https://www.biblegateway.com/passage/?search=Matthew%203%3A2&version=NIV), [Mark 1:15](https://www.biblegateway.com/passage/?search=Mark%201%3A15&version=NIV), [Luke 9-10](https://www.biblegateway.com/passage/?search=Luke%209-10&version=NIV), the apostles' preaching in Acts (unspecified reference), and one extra-biblical text, the Priene Calendar Inscription (c. 9 BC).
@@ -156,14 +159,14 @@ Registry read immediately before analysis; motifs below are tagged against it.
 
 ## Discussion Questions
 
-1. Marty says every Gospel title is "a subversive statement." If you picked up Matthew in the first century knowing Caesar's "gospel of peace," what would the first line tell you? What is the equivalent "gospel" competing for our attention today?
-2. The hosts say the gospel is "bigger" than the cross without making the cross smaller. Where has your own sense of "the gospel" left out Jesus's three years of teaching and healing, and what changes if that is included?
-3. Marty reads the tense as "here," not "near." How does a Kingdom that has arrived change what the Twelve and the seventy-two are asked to do with "their hands"?
-4. Why does Marty say "the story hasn't changed"? Trace one theme from Session 1's Empire versus Shalom to what you expect in the Gospels.
-5. Have you been taught to resolve differences between the Gospels (angels, blind men, demoniacs) by combining them? What do you lose by combining them, and what might you gain by asking each author "why this way?"
+1. Marty says every Gospel title is "a subversive statement." If you picked up a Gospel in the first century knowing Caesar's "gospel of peace," how would the very word "gospel" sound to you, and what competing "gospel" vies for our allegiance today?
+2. The hosts say the gospel is "bigger" than the cross without making the cross smaller. Where has your own sense of "the gospel" left out Jesus's three years of teaching and healing, and what changes when those three years are included?
+3. Marty reads the announcement not as a future promise that the Kingdom is "near," but as a present reality that it is "here." How does a Kingdom that has already arrived change what Jesus sends the Twelve and the seventy-two out to do with their hands?
+4. Why does Marty say "the story hasn't changed"? Trace one theme from Session 1's Empire versus Shalom to what you expect to see in the Gospels.
+5. Have you been taught to resolve differences between the Gospels—such as the number of angels at the tomb, blind men, or demoniacs—by combining them into one timeline? What do we lose when we harmonize the accounts, and what might we gain by asking why each author told the story his own way?
 6. Marty answers the objection that Gospel writers with agendas must be biased by saying that objection assumes the Gospels are objective journalism. Where else do we hold the Bible to a standard of neutral reporting the authors never claimed?
-7. Marty describes one framing of the gospel as driven by "a need to preserve... modern evangelical orthodoxy." How do we hear a different framing fairly when it touches something we hold dear?
-8. Brent asks why Matthew says "Kingdom of Heaven." Before the next episode, what is your guess, and what in Matthew 3:2 might support it?
+7. Marty describes one modern view of the gospel as "driven by a need to preserve what I'm going to call modern evangelical orthodoxy." How can we listen fairly to a different framing of the gospel when it challenges beliefs we hold dear?
+8. Brent asks why Matthew says "Kingdom of Heaven" instead of "Kingdom of God." Before the next episode, what is your guess, and what in Matthew 3:2 might support it?
 
 ## Sources
 

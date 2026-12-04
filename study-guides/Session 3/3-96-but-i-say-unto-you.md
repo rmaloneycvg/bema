@@ -1,5 +1,8 @@
 # But I Say Unto You
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 96:** [bemadiscipleship.com/96](https://www.bemadiscipleship.com/96)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 96 · Session 3
 Source transcript: [3-96-but-i-say-unto-you.md](../Transcripts/3-96-but-i-say-unto-you.md)
 Book: Matthew (Matthew 5:21-48); Leviticus (19:2) · Hosts: Marty Solomon, Brent Billings
@@ -132,10 +135,10 @@ Registry read before analysis: [through-lines.md](../Through%20Lines.md). Record
 ## Discussion Questions
 
 1. Marty says Jesus did not raise the bar. What changes in how you read the commands if "do not murder" was always about reconciliation?
-2. Which of the five examples (anger, lust, divorce, oaths, retaliation) is hardest to read as "about people," and why?
+2. Which of the five examples (anger, lust, divorce, oaths, retaliation) is hardest to read as being about how we treat people, and why?
 3. Where have you used the divorce passage, or seen it used, as a rule rather than as a call to treat people well?
-4. What would a "third option" (cheek, coat, mile) look like in a workplace or family conflict, with someone who is not likely to repent?
-5. Marty says loving only friends makes you "no different than anybody else." Who is your enemy in the sense of this passage, and what would "put God on display" look like toward them?
+4. What would Jesus's "third option"—such as turning the cheek, giving the coat, or walking the second mile—look like in a workplace or family conflict with someone who is not likely to repent?
+5. Marty says that if you do not love your enemies, there is nothing about you that sets you apart. Who is an enemy in your life in the sense of Matthew 5:43-48, and what would putting God on display look like toward that person?
 6. How does reading "be holy" instead of "be perfect" change the weight of Matthew 5:48 for you?
 7. How does this episode tie Session 1's "kingdom of priests" to the Gospels, and what would you say Jesus is adding, if anything?
 

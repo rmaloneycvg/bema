@@ -1,5 +1,8 @@
 # John - Grafted
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 87:** [bemadiscipleship.com/87](https://www.bemadiscipleship.com/87)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 87 · Session 3
 Source transcript: [3-87-john-grafted.md](../Transcripts/3-87-john-grafted.md)
 Book: John · Header passages: [1 John 1:1-4](https://www.biblegateway.com/passage/?search=1%20John%201%3A1-4&version=NIV), [John 1:1-5](https://www.biblegateway.com/passage/?search=John%201%3A1-5&version=NIV), and the seven "I Am" statements · Hosts: Marty Solomon, Brent Billings
@@ -200,14 +203,14 @@ Checked against the current registry (`through-lines.md`).
 
 ## Discussion Questions
 
-1. Marty says John is not "filling in the gaps" and that his audience drives the Gospel. What changes in how you read John if you assume he is answering a particular community?
-2. Brent calls John the book we hand to new believers. The hosts say its depth is easy to miss. What has John's simplicity cost or protected in how you were taught to read it?
-3. John's Prologue lets a Greek and a Jew hear "agreement" until the word "He." Where in your own tradition do familiar words hide a surprise?
-4. Marty hears "I am the bread of life" as Jesus standing in front of Demeter. What are the "gods of provision, light, and safety" in your own culture, and how would John's statements land there?
-5. Marty reads John 14:6 as "this is the way you see God." What do you gain or lose compared with the "only way to heaven" reading? How would you weigh the hosts' hedging ("that may or may not be")?
-6. The true vine does not obviously map to Torah, and Marty says so. How comfortable is your group with an open "dance with it" item in a teaching you like?
-7. John writes the Gospel for a grafted family. Who are the "grafted-in" people your community is still learning to include?
-8. Brent says the writers earned "a Ph.D. in Jesus" and another in their city. What would it cost you to learn your own city's context as well as your Text?
+1. Marty rejects the idea that John wrote simply to "fill in the gaps" left by the other Gospels, arguing instead that John's audience drives everything. What changes in how you read John if you assume he is speaking to a specific community?
+2. Brent calls John the book we hand to new believers, yet the hosts say its depth is easy to miss. What has John's simplicity protected or hidden in how you were taught to read it?
+3. In John's Prologue, both a Greek philosopher and a Jewish reader can nod along until the word "He" reveals that the Word is a person. Where in your own faith tradition do familiar words hide a surprising claim?
+4. Marty hears "I am the bread of life" as Jesus confronting Demeter, the Greek goddess of harvest and provision. What are the modern equivalents of the gods of provision, light, and safety in our culture, and how would John's "I Am" statements confront them?
+5. Marty reads John 14:6 not as an exclusive ticket to heaven, but as Jesus saying, "this is the way you see God." What do you gain or lose with that reading, and how do you respond to Marty's admission that the usual reading "may or may not be" true, just not what Jesus is saying here?
+6. Marty admits he has not found a clear Torah connection for the "true vine" statement, even though the other six "I Am" statements map directly to Torah. How comfortable is your group leaving a loose end unresolved inside a teaching pattern you otherwise find compelling?
+7. John writes his Gospel for a grafted family of Jews and Gentiles together. Who are the grafted-in people your community is still learning to include?
+8. Brent says the Gospel writers earned "a Ph.D. in Jesus" and another in their city. What would it cost you to learn your own city's context as well as you know your Text?
 
 ## Sources
 

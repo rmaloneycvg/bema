@@ -1,5 +1,8 @@
 # The Text: When, Where, Who, and Why
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 82:** [bemadiscipleship.com/82](https://www.bemadiscipleship.com/82)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 82 · Session 3
 Source transcript: [3-82-the-text-when-where-who-and-why.md](../Transcripts/3-82-the-text-when-where-who-and-why.md)
 Book: Daniel (and the authorship of the Text) · Hosts: Marty Solomon, Brent Billings
@@ -144,13 +147,13 @@ flowchart TD
 
 ## Discussion Questions
 
-1. Marty says *"inspiration means it came from God,"* not that every detail is literally accurate. How does your tradition define inspiration, and does this definition feel threatening or freeing?
+1. Marty says, "Inspiration means it came from God," rather than meaning every historical detail is literally accurate. How does your tradition define inspiration, and does Marty's definition feel threatening or freeing to you?
 2. Why might a people in exile be the ones to write their stories down? What does that say about how God keeps the partnership alive after failure?
-3. If Daniel was written in the mid-2nd century BC to people under Hellenism, what changes about reading its beasts and statue? What changes about the "Son of Man" in Daniel 7?
-4. Marty argues that a Torah chiasm built by several hands is evidence of God's fingerprints. Is that persuasive? What would count as strong or weak evidence for you?
+3. If Daniel was written in the mid-second century BC to people living under Hellenism, what changes about reading its beasts and statue? What changes about the "Son of Man" in Daniel 7?
+4. Marty argues that a Torah chiasm built by several human hands across time is evidence of "God's fingerprints." Do you find that persuasive, and what makes a piece of evidence for Scripture's inspiration strong or weak to you?
 5. The hosts say hiding these questions costs more faith than raising them. What have you or your community done with hard questions about the Bible's origins?
 6. How does reading Daniel 9 first as a judgment on corrupt priests deepen or complicate reading it as a prophecy about Jesus?
-7. Marty hedges repeatedly ("I don't know if it's right"). What does it look like to hold a view with open hands while still trusting the story?
+7. Marty frequently qualifies his historical claims by saying, "I don't know if it's right." What does it look like to hold biblical scholarship with open hands while still trusting the story?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # BEMA 115: 5 Loaves, 2 Fish, and 1 Big Lesson — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 115:** [bemadiscipleship.com/115](https://www.bemadiscipleship.com/115)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Christopher Gambino (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Episode 115**
 **Hosts:** Marty Solomon & Brent Billings · **Guest:** Dr. Christopher Gambino
 **Primary texts:** Matthew 13:53–58; Luke 4:14–30; Matthew 14:1–21; John 6:5–6
@@ -295,15 +298,15 @@ Motifs that run through BEMA's one-story arc, each captured from *this* episode 
 
 ## Discussion Questions
 
-1. Nazareth adored Jesus until he said the "year of the Lord's favor" was for the outsider — the widow of Zarephath, Naaman the Syrian. Where are you tempted to want the blessing kept "hometown," and what would it cost you to see it go to the people you'd least expect?
+1. Nazareth adored Jesus until he said the "year of the Lord's favor" was for the outsider, such as the widow of Zarephath and Naaman the Syrian. Where are you tempted to want God's blessing kept within your own "hometown" circle, and what would it cost you to see it go to the people you least expect?
 
-2. Marty suggests Jesus may have *chosen* an Isaiah reading that matched no assigned lectionary. If Jesus deliberately selected and declared "Today this scripture is fulfilled in your hearing," how does that change the way you read what Jesus does with Scripture?
+2. Marty suggests Jesus may have *chosen* an Isaiah reading that matched no assigned synagogue lectionary. If Jesus deliberately selected that passage and declared, "Today this scripture is fulfilled in your hearing," how does that change the way you read what Jesus does with Scripture?
 
-3. The hosts read the feeding not as a flashy miracle but as a rabbi's lesson aimed at his disciples: trust the Messiah to interpret the Law and there is "more than enough to go around." Where in your life are you behaving as if there isn't enough — and what would trusting his reading of the story look like?
+3. The hosts read the feeding of the 5,000 not simply as a miracle of mercy, but as a rabbi's lesson aimed at his disciples: when you trust the Messiah to interpret the Law, there is "more than enough to go around." Where in your life are you behaving as if there isn't enough, and what would trusting his reading of the story look like?
 
-4. Ray's line — "all the demons on that hillside believe Jesus did a miracle" — insists belief is worthless unless it changes how you live. What would actually be different in your week if you lived as though God's provision and teaching were enough?
+4. Marty quotes his teacher Ray as saying, "All the demons that were on that hillside believe that Jesus did a miracle that day," insisting that belief is worthless unless it changes how you live. What would actually be different in your week if you lived as though God's provision and teaching were enough?
 
-5. Jesus, hearing of John's death, withdraws to grieve. What does it do to your picture of Jesus (and of your own permission to grieve) to see him "create space for some mourning"?
+5. Upon hearing of John the Baptist's death, Jesus withdraws to grieve. How does seeing him "create space for some grieving and some mourning" shape both your picture of Jesus and your own permission to grieve?
 
 ---
 

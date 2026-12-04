@@ -1,5 +1,8 @@
 # You Are Here
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 203:** [bemadiscipleship.com/203](https://www.bemadiscipleship.com/203)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 203 · Session 5 — Source: [5-203-you-are-here.md](../Transcripts/5-203-you-are-here.md)
 Speakers: Marty Solomon, Brent Billings. Passages named: Isaiah 55:11, Ephesians 6:17.
 
@@ -125,13 +128,13 @@ None clearly present. The hosts' structure is a pillar list repeated twice (loss
 
 ## Discussion Questions
 
-1. Which pillar (Text, Community, Discipleship, Wrestling) is weakest in your life or group, and what is one realistic goal for it this month?
+1. Which of the four pillars—Text, Community, Discipleship, or Wrestling—is weakest in your life or group, and what is one realistic goal for it this month?
 2. What is the difference between having a Bible and having the Bible in you? What would memorizing "one paragraph every week" look like for us?
 3. Marty defines community as "radical fellowship with people you don't agree with." Who would that be for us, and what would it cost?
 4. Where does your group discourage questions "that push the boundaries or color outside the lines"?
-5. Which lyric from "Time in Babylon" is closest to your own life, and where do you see Empire vs. Shalom in it?
-6. Marty says postmodern openness to complexity is "not our enemy" but "an incredible opportunity." Do you agree? Where does it become a risk?
-7. Which of the four pillars can you trace back to Session 1 (Torah)? How does that change your reading of them as "recipe," not trend?
+5. Which lyric from "Time in Babylon" is closest to your own life, and where do you see Empire versus Shalom in it?
+6. Marty says postmodern openness to complexity is "not our enemy" but "an incredible opportunity." Do you agree, and where does that openness become a risk?
+7. Which of the four pillars can you trace back to Session 1 (Torah)? How does that change your view of them as a lasting recipe rather than a passing trend?
 
 ## Sources
 

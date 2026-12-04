@@ -1,5 +1,8 @@
 # Romans - Righteousness from God
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 150:** [bemadiscipleship.com/150](https://www.bemadiscipleship.com/150)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 150 · Session 4 · Source: [4-150-romans-righteousness-from-god.md](../Transcripts/4-150-romans-righteousness-from-god.md)
 
 Book(s): [Romans 3:21-31](https://www.biblegateway.com/passage/?search=Romans%203%3A21-31&version=NIV); [Romans 4:1-25](https://www.biblegateway.com/passage/?search=Romans%204%3A1-25&version=NIV); [Romans 5:1-5](https://www.biblegateway.com/passage/?search=Romans%205%3A1-5&version=NIV)
@@ -109,14 +112,14 @@ Book(s): [Romans 3:21-31](https://www.biblegateway.com/passage/?search=Romans%20
 
 ## Discussion Questions
 
-1. Romans 3:23 is usually quoted alone. How does the feeling of the verse change when you read "all are justified freely by his grace" in the same breath?
-2. What measuring stick do you use most often on yourself or others, and how does "righteousness from God, apart from the law" speak to it?
-3. Marty says faith is trust and trust is "the story of Genesis 1." What changes if "believing" means trusting that God values his creation?
-4. Abraham was credited before circumcision. Which of our own "signs" (rituals, labels, habits) might we mistake for the source of acceptance?
-5. How can the law be "upheld" while justification comes apart from it?
-6. Marty calls the weight we carry a "self-imposed curse." Where have you felt that, and what would a cleansed conscience change?
-7. Suffering "teaches" perseverance, character, and hope. Where have you seen that sequence, and where has it failed?
-8. What would it look like to read a familiar Romans verse "forward" through Sessions 1-3 instead of backward through a later system?
+1. Romans 3:23—about everyone having sinned—is usually quoted alone, cut off at a comma. How does the weight of the verse change when you read the rest of the sentence, "all are justified freely by his grace," in the same breath?
+2. What measuring stick do you use most often on yourself or others, and how does Paul's announcement of a righteousness from God, apart from the law, speak to it?
+3. Marty says that in the Jewish mind faith means trust, specifically trusting "the story of Genesis 1." What changes if believing means trusting that God values his creation?
+4. Abraham was declared righteous before he received circumcision. Which of our own spiritual signs—such as rituals, labels, or habits—might we mistake for the source of God's acceptance?
+5. In Romans 3:31, Paul insists that faith does not nullify the law, but rather we "uphold the law." How can the law be upheld while justification comes apart from keeping it?
+6. Marty calls the burden of a guilty conscience a "self-imposed curse." Where have you felt that weight, and what would a cleansed conscience change?
+7. In Romans 5, Paul traces a sequence where suffering teaches perseverance, character, and hope. Where have you seen that sequence bear fruit, and when has suffering felt harder to make sense of?
+8. What would it look like to read a familiar Romans verse forward through Sessions 1 through 3 instead of backward through a later theological system?
 
 ## Sources
 

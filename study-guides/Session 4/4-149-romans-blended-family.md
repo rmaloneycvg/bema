@@ -1,5 +1,8 @@
 # Romans - Blended Family
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 149:** [bemadiscipleship.com/149](https://www.bemadiscipleship.com/149)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 149 · Session 4 · Source: [4-149-romans-blended-family.md](../Transcripts/4-149-romans-blended-family.md)
 
 Book(s): [Romans 1:1-32](https://www.biblegateway.com/passage/?search=Romans%201%3A1-32&version=NIV); [Romans 2:1-29](https://www.biblegateway.com/passage/?search=Romans%202%3A1-29&version=NIV); [Romans 3:1-20](https://www.biblegateway.com/passage/?search=Romans%203%3A1-20&version=NIV). Speakers: Marty Solomon, Brent Billings.
@@ -124,14 +127,14 @@ Book(s): [Romans 1:1-32](https://www.biblegateway.com/passage/?search=Romans%201
 
 ## Discussion Questions
 
-1. Marty says Romans is "a letter addressing a diverse body of people," not a salvation treatise. How would reading Romans 1-3 as a letter to a divided church change how you have heard it taught?
-2. Name a "measuring stick" you or your community use to feel better than others (Hellenism's "man is the measure," the mature Gentile's "better way," or Torah). Where does it fail?
-3. Which of the three groups (new Gentile believers, mature Gentile believers, Jewish believers) do you most identify with, and what would Paul say to you?
-4. The Jewish "advantage" is being "entrusted with the very words of God" (Rom 3:2). How does that role differ from superiority, and what does it ask of the Gentile church?
-5. Marty reads Romans 2:13 as Paul arguing "by your own logic." Does that reading resolve the tension with Galatians for you? What remains unresolved?
-6. Marty sets Romans 1:26-27 in the world of Roman pederasty and declines to settle the modern debate. How should a group handle a passage when a teacher declines to give a verdict? What would honest study look like?
-7. Romans 3:10-18 is a chain of Psalms and prophets that Gentiles may not recognize. What do we lose when we read the letters without a sense of the Jewish Scriptures underneath?
-8. "Nobody gets to look down on anybody here." Where does your church or family need to hear that? How does a righteousness "from faith" help?
+1. Marty says Romans is "a letter addressing a diverse body of people," not a salvation treatise. How would reading Romans 1 through 3 as a letter to a divided church change how you have heard it taught?
+2. Paul confronts three measuring sticks in Romans 1 through 3: Hellenism's "man is the measure of all things," the mature Gentile's "better way," and the Jewish believer's reliance on Torah. What measuring stick do you or your community use to feel better than others, and where does it fail?
+3. Of the three groups Paul addresses in Rome—new Gentile believers, mature Gentile believers, and Jewish believers—which do you most identify with, and what would Paul say to you?
+4. In Romans 3:2, Paul says the Jewish advantage is being "entrusted with the very words of God." How does that stewardship differ from spiritual superiority, and what posture does it ask of the Gentile church?
+5. In Romans 2:13, Paul says those who obey the law will be declared righteous, which Marty reads as Paul arguing "by your own logic" rather than contradicting Galatians. Does that reading resolve the tension with Galatians for you, or what questions remain?
+6. Marty sets Romans 1:26-27 in the world of Roman pederasty and declines to settle the modern debate. How should a group handle a passage when a teacher declines to give a verdict, and what would honest study look like?
+7. Romans 3:10-18 is a chain of Psalms and prophets that Gentile readers may not recognize. What do we lose when we read Paul's letters without a sense of the Jewish Scriptures underneath?
+8. Marty sums up Paul's message to the divided Roman church: "Nobody gets to look down on anybody here." Where does your church or family need to hear that, and how does receiving a righteousness "from faith" help?
 
 ## Sources
 

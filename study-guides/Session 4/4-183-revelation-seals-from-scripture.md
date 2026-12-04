@@ -1,5 +1,8 @@
 # Revelation - Seals from Scripture
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 183:** [bemadiscipleship.com/183](https://www.bemadiscipleship.com/183)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 183 · Session 4 · Source transcript: [4-183-revelation-seals-from-scripture.md](../Transcripts/4-183-revelation-seals-from-scripture.md)
 
 Speakers: Marty Solomon, Brent. Book: [Revelation 6-7](https://www.biblegateway.com/passage/?search=Revelation%206-7&version=NIV). (The transcript has no header block; title, number and session come from the filename.)
@@ -110,10 +113,10 @@ Speakers: Marty Solomon, Brent. Book: [Revelation 6-7](https://www.biblegateway.
 
 1. How would hearing the four horses as news about Rome, not the future, change how you read Revelation 6?
 2. Marty says we "mistake the loss of privilege for persecution." Where might that be true of us, and what would self-sacrifice look like instead?
-3. What does "Piety, war, victory, peace" promise, and how does the Lamb's way answer it?
-4. Why would a promise that "no one is missing" matter to a persecuted church?
-5. What would it take for you to catch the *remezim* in a passage like Revelation 7?
-6. How do the martyrs' cry ("How long?") and the wiping of tears fit together as one story of God's character?
+3. What does the Roman slogan "Piety, war, victory, peace" promise, and how does the way of the Lamb answer it?
+4. Why would the 144,000 vision—a promise that "no one is missing" from God's people—matter so much to a persecuted church?
+5. What would it take for you to start catching the Old Testament hints (*remezim*) in a passage like Revelation 7?
+6. How do the martyrs' cry ("How long?") and the wiping away of tears fit together as one story of God's character?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # A Love Story
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 37:** [bemadiscipleship.com/37](https://www.bemadiscipleship.com/37)  
+> **Original Content By:** Brent Billings (co-host) and Elle Grover Fricks (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 37 · Session 2
 Source transcript: [2-37-a-love-story.md](../Transcripts/2-37-a-love-story.md)
 Book: Ruth 1–4 (the whole scroll). Guest Elle Grover Fricks reads from her own translation (transliterating/translating every Hebrew name); the NET is given in the transcript for reference.
@@ -139,12 +142,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Elle's four tools for flourishing in trauma are: cling to something good, ignore the other voices, seek a beacon of strength in a context you know, and pursue a changed destiny with chutzpah. Which of the four is hardest for you right now, and why?
-2. The names announce a gap between what the family is *supposed* to be ("House of Bread," "my God is king," "fruitful") and what they're living (famine, death, weakness). Where is that gap most honest in your own life or community — and does naming it help?
+1. Elle's four tools for flourishing in trauma are to cling to something good, ignore the discouraging voices, seek a beacon of strength in a context you know, and pursue a changed destiny with chutzpah. Which of the four is hardest for you right now, and why?
+2. The names announce a gap between what the family is *supposed* to be ("House of Bread," "my God is king," "fruitful") and what they're living (famine, death, weakness). Where do you experience that gap most honestly in your own life or community, and does naming it help?
 3. Na'ami says, "God has done evil to me," and later confesses, "Blessed be Adonai who has not abandoned his compassion." How do you hold space for someone whose trauma has them speaking from the first place without rushing them to the second?
-4. Ruth is "noticed but unnamed" by the whole city — "the experience of the outsider." Where have you seen (or been) the person everyone is aware of but no one will actually name and welcome? What would Boaz-style welcome have looked like?
-5. Elle reads the threshing floor as a risky, "color-outside-the-lines" proposition that God still redeems — and explicitly allows the other reading. How does it change (or not change) the story for you if God works His redemption "in the messiness, in the gray"?
-6. In Session 1 the question was whether the human partner would say *yes*; in Session 2 the partner has largely failed. What does it mean to you that God's faithfulness surfaces here through a *Moabite outsider* "along the margins" rather than through the center of the nation?
+4. Ruth is "noticed but unnamed" by the whole city—"the experience of the outsider." Where have you seen, or been, the person everyone is aware of but no one will actually name and welcome? What would a Boaz-style welcome have looked like?
+5. Elle reads the threshing-floor scene as a risky, "color-outside-the-lines" proposition that God still redeems, while explicitly leaving room for the more traditional, chaste reading. How does it change—or not change—the story for you to imagine God working his redemption "in the messiness" and "in the gray"?
+6. In Session 1, the question was whether the human partner would say *yes*; in Session 2, the partner has largely failed. What does it mean to you that God's faithfulness surfaces here through a *Moabite outsider* "along the margins" rather than through the center of the nation?
 7. Boaz is "a man of blessing" whose reflex, even when startled awake, is to bless and protect. Whose reputation could you guard this week the way Boaz guarded Ruth's?
 
 ## Sources

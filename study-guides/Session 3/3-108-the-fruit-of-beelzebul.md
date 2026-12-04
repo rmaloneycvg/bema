@@ -1,5 +1,8 @@
 # The Fruit of Beelzebul
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 108:** [bemadiscipleship.com/108](https://www.bemadiscipleship.com/108)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 108 · Session 3
 Source transcript: [3-108-the-fruit-of-beelzebul.md](../Transcripts/3-108-the-fruit-of-beelzebul.md)
 Book: Matthew ([Matthew 12:22-50](https://www.biblegateway.com/passage/?search=Matthew%2012%3A22-50&version=NIV))
@@ -112,12 +115,12 @@ Hosts: Marty Solomon, Brent Billings
 ## Discussion Questions
 
 1. Jesus says a tree is known by its fruit. What fruit would you point to in a ministry or person you trust, and what does the Pharisees' mistake teach about judging fruit fairly?
-2. How does Marty's reading of "blasphemy against the Spirit" as a path (the anti-story) rather than a single act change how you hear the warning?
+2. How does Marty's reading of "blasphemy against the Spirit" as a path—the anti-story of standing against God's visible work—rather than a single act change how you hear the warning?
 3. Where might we, like the Pharisees, be asking for a sign when the Kingdom is already visible in people outside our labels?
-4. "What you look for, you will find." What do you tend to look for in your community and in your own life?
-5. The house is swept but empty. What would it look like in your life to fill the house with good rather than only expelling the bad?
-6. How do you honor a parent and still follow a calling they do not understand? What does Marty mean by "double-pointed truth"?
-7. Matthew 12:30 and its apparent opposite ("not against us is for us"). How would you reconcile or hold the two?
+4. Marty quotes the saying, "What you look for, you will find." What do you tend to look for in your community and in your own life?
+5. In Jesus's image of the unclean spirit in Matthew 12:43-45, the house is swept clean but left empty. What would it look like in your life to fill the house with good rather than focusing only on expelling the bad?
+6. How do you honor your parents and still follow a calling they do not understand—holding both family loyalty and God's household together as a "double-pointed truth"?
+7. In Matthew 12:30, Jesus says, "Whoever is not with me is against me," yet elsewhere he says, "If you're not against me you're for me." How would you reconcile or hold both statements together?
 
 ## Sources
 

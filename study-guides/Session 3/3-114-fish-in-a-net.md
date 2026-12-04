@@ -1,5 +1,8 @@
 # BEMA 114: Fish in a Net — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 114:** [bemadiscipleship.com/114](https://www.bemadiscipleship.com/114)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Corey Knadler (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session 3 (The Gospels) · Episode 114**
 **Hosts:** Marty Solomon & Brent Billings · **Guest:** Corey Knadler (@FishGibblets)
 **Primary texts:** Matthew 13:47–52; Ezekiel 47:6–12; Song of Solomon 7:9–13
@@ -244,15 +247,15 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. The parable deliberately withholds what makes a fish "good" or "bad," and Marty calls it a "trick question" — "We're not supposed to know." How does being released from the job of sorting change the way you relate to people you'd be tempted to judge as "bad fish"?
+1. The parable deliberately withholds what makes a fish "good" or "bad," and Marty calls it a "trick question," saying, "We're not supposed to know." How does being released from the job of sorting change the way you relate to people you might be tempted to judge as "bad fish"?
 
-2. Marty argues the parables consistently show the *wicked* removed and the righteous *remaining*, pushing back on "Left Behind" theology. How does an "arriving kingdom" rather than an "escape from earth" reframe what you think the end of the age is for?
+2. Marty argues that the parables consistently show the *wicked* removed and the righteous *remaining*, pushing back on "Left Behind" theology. How does picturing an arriving kingdom rather than an escape from earth reframe what you think the end of the age is for?
 
-3. The Abraham/Haran midrash contrasts persevering faithfulness with hedging your bets to be "on the winning side." Where are you tempted to wait and see who wins before committing — and what would Abraham's posture cost you?
+3. The rabbinic story (*midrash*) of Abraham and Haran in Nimrod's furnace contrasts persevering faithfulness with hedging your bets to stay "on the winning side." Where are you tempted to wait and see who wins before committing, and what would Abraham's posture cost you?
 
-4. Jesus blesses "every teacher of the law who has become a disciple," one who brings out treasures "new and old." What "old" treasure do you most need to keep, and what "new" thing is hardest for you to be willing to un-know and relearn?
+4. Jesus describes "every teacher of the law who has become a disciple" as someone who brings out "new treasures as well as old." What "old" treasure do you most need to keep, and what "new" truth is hardest for you to un-know and relearn?
 
-5. If the "fish" are the nations and the mission is to *bless* them (Abraham's call) rather than evaluate them, what would it look like this week for you to "be about the business of blessing the fish"?
+5. If the "fish" represent the Gentile nations and our mission is Abraham's call to *bless* them rather than evaluate them, what would it look like this week for you to "be about the business of blessing the fish"?
 
 ---
 

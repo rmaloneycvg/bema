@@ -1,5 +1,8 @@
 # Which Soil?
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 109:** [bemadiscipleship.com/109](https://www.bemadiscipleship.com/109)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 109 · Session 3
 Source transcript: [3-109-which-soil.md](../Transcripts/3-109-which-soil.md)
 Book: Matthew (13:1-23; with Hosea 10:12, Isaiah 5:24, Isaiah 6:9-10, Jeremiah 4:3-4) · Hosts: Marty Solomon, Brent Billings
@@ -110,11 +113,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 ## Discussion Questions
 
 1. Marty says this is the Parable of the Soils, not the Sower. How does it change the way you hear it if you are not the one sowing?
-2. Which learner are you most often: sponge, funnel, strainer, or sieve? What does the strainer's "bad eye" keep?
+2. In the rabbinic template of the four learners—sponge, funnel, strainer, and sieve—which learner are you most often, and how might a "bad eye" cause someone to act like a strainer who keeps only the bad?
 3. Which of the four soils do you most fear being right now, and what in your life is the path, the rocks, or the thorns?
 4. Jesus teaches in parables so that people who do not want to change cannot easily follow. Where do you notice yourself avoiding a teaching that would require change?
-5. Hosea, Isaiah, and Jeremiah each give a remedy for a different soil. What would it look like for your community to practice one of them this month?
-6. The thorns are connected to the Story A empire idolatry. Where do the "worries of this world" and wealth press on your group?
+5. Hosea 10, Isaiah 5, and Jeremiah 4 each point to a remedy for a hardened path, shallow rocks, or choking thorns—practicing righteousness, sinking deep roots in the Text, and turning from idolatry. What would it look like for your community to practice one of those remedies this month?
+6. Jesus connects the thorns to "the worries of this world and deceitfulness of wealth," which Marty links to the idolatry of empire. Where do those pressures squeeze your group right now?
 7. Why might a Western measure of "good teaching" fail to see what Jesus is doing?
 
 ## Sources

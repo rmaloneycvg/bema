@@ -1,5 +1,8 @@
 # 1 Corinthians - Broken Body
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 156:** [bemadiscipleship.com/156](https://www.bemadiscipleship.com/156)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 156 · Session 4 · Source transcript: [4-156-1-corinthians-broken-body.md](../Transcripts/4-156-1-corinthians-broken-body.md)
 
 Passages: [1 Corinthians 1:10-13](https://www.biblegateway.com/passage/?search=1%20Corinthians%201%3A10-13&version=NIV); [3:5-9](https://www.biblegateway.com/passage/?search=1%20Corinthians%203%3A5-9&version=NIV); [3:16-17](https://www.biblegateway.com/passage/?search=1%20Corinthians%203%3A16-17&version=NIV); [4:14-21](https://www.biblegateway.com/passage/?search=1%20Corinthians%204%3A14-21&version=NIV); [5:1-5](https://www.biblegateway.com/passage/?search=1%20Corinthians%205%3A1-5&version=NIV); [6:1-9](https://www.biblegateway.com/passage/?search=1%20Corinthians%206%3A1-9&version=NIV); [6:12-20](https://www.biblegateway.com/passage/?search=1%20Corinthians%206%3A12-20&version=NIV); [8:1-9](https://www.biblegateway.com/passage/?search=1%20Corinthians%208%3A1-9&version=NIV); [10:14-24](https://www.biblegateway.com/passage/?search=1%20Corinthians%2010%3A14-24&version=NIV); [11:17-26](https://www.biblegateway.com/passage/?search=1%20Corinthians%2011%3A17-26&version=NIV). This is a thematic survey, not verse-by-verse; Marty says he is "not going to go in order."
@@ -143,14 +146,14 @@ The outer chapters pair on gifts, unity, and order; chapter 13 on love is the hi
 
 ## Discussion Questions
 
-1. In what ways does your community "define itself by what makes it unique, and not what holds it together"? What would change if the same grace that justifies us were the main marker?
-2. Why does it matter that the temple of 1 Cor 3:16 is plural "y'all"? How does reading it as corporate change how you treat a fellow believer you disagree with?
-3. Marty says disputes among believers and in courts reveal "disunity... ruining their body, their reputation, and the mission of God." Where have you seen this, and what does "Why not rather be wronged?" ask of us?
-4. What is the difference between asking "Is it permissible?" and "Is it beneficial?" Apply it to a current decision in your community.
-5. If Paul can say "I, not the Lord," how do we hold the text as inspired and still read it as a conversation to bind and loose?
-6. Paul says in 1 Cor 8 that an idol is nothing, and in chapter 10 that sacrifices are offered to demons. How do you hold both together, and how does the weak-and-strong lens help?
-7. How does the Lord's Supper in your tradition guard against becoming a "guild feast," a meal for the in-group? Who is left hungry?
-8. How does this episode advance the Session 4 stage of the story, the new-covenant community living it, beyond what Romans said about the blended family?
+1. Marty says the Corinthians "want to define themselves by what makes them unique, and not what holds them together." In what ways does your community do the same, and what would change if shared grace were its main marker instead?
+2. Why does it matter that the "you" in 1 Corinthians 3:16—calling believers God's temple—is plural ("y'all") rather than singular? How does reading the church together as one temple change how you treat a fellow believer you disagree with?
+3. Marty warns that lawsuits and disputes among believers cause disunity that is "ruining their body, their reputation, and the mission of God." Where have you seen that kind of damage, and what does Paul's question, "Why not rather be wronged?" ask of us?
+4. What is the difference between asking "Is it permissible?" and "Is it beneficial?" Apply that distinction to a current decision in your community.
+5. In 1 Corinthians 7, Paul distinguishes Jesus's direct command from his own advice ("I, not the Lord"). How can we honor the whole text as inspired Scripture while still treating it as an inspired conversation that a community must wrestle with, interpret, and apply—what the rabbis called binding and loosing—in its own setting?
+6. In 1 Corinthians 8, Paul says that an idol is nothing at all, yet in chapter 10 he warns that pagan sacrifices are offered to demons and forbids sharing in the table of demons. How do you hold both truths together, and how does caring for those with a "weak" or sensitive conscience help guide your choices?
+7. How does the Lord's Supper in your tradition guard against becoming like a Corinthian "guild feast"—a status meal for the in-group where others are humiliated or left hungry?
+8. How does 1 Corinthians advance the Session 4 story—the new-covenant community learning to live out the gospel together—beyond what Romans taught about the blended family?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # A Mission Realized
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 12:** [bemadiscipleship.com/12](https://www.bemadiscipleship.com/12)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 12 · Session 1
 Source transcript: [1-12-a-mission-realized.md](../Transcripts/1-12-a-mission-realized.md)
 Book: Genesis (center texts Genesis 24:1–27; Genesis 26:1–31; with Genesis 25 and Hebrews 11 referenced)
@@ -86,12 +89,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Eliezer's test screened not for traits but for *shared spiritual DNA* — radical hospitality to a stranger. If someone watched your household for its defining mark, what would they conclude it is "about"?
-2. Marty finds it *comforting* that Isaac repeats his father's sins ("baked into our own spiritual DNA"). What inherited pattern do you see in your own story — and does naming it as shared with the patriarchs change how you carry it?
-3. Isaac yields well after well (Esek, Sitnah) before reaching Rehoboth, blessing the very people who wronged him. Where is God inviting you to lay down a "right" for the sake of mission — and how do you tell that apart from simply being a doormat?
-4. Marty warns Western Christians who "feel very threatened by the culture wars" and "like to fight for our rights." Where do you feel that threat most, and what would Isaac's opposite tact look like in that specific arena?
-5. "Isaac is the generation that *kept* the mission and the promise." Who handed the story to you — and who, concretely, are you handing it to next?
-6. Hebrews 11 says faith is perfected "only together with us," across generations. Who in the generation after you could you encourage, disciple, or cheer on this month?
+1. Eliezer's prayer for Isaac's wife screened not for surface traits, but for shared spiritual DNA—radical hospitality to a stranger. If someone watched your household for its defining mark, what would they conclude your life together is about?
+2. Marty finds it comforting that Isaac repeats his father's sins, noting that *"it's baked into our own spiritual DNA."* What inherited pattern do you see in your own story, and does recognizing that the patriarchs struggled in the same way change how you carry it?
+3. Isaac yields well after well (Esek, Sitnah) before reaching Rehoboth, blessing the very people who wronged him. Where is God inviting you to lay down one of your rights for the sake of God's mission, and how do you tell that apart from simply being a doormat?
+4. Marty challenges Western Christians who *"feel very threatened by the culture wars"* and *"like to fight for our rights."* Where do you feel that sense of threat most strongly, and what would Isaac's posture of generous, mission-minded restraint look like in that arena?
+5. Marty observes that *"Isaac was the generation that kept the mission and the promise."* Who handed the story of faith to you, and who, concretely, are you handing it on to next?
+6. Hebrews 11 says faith is perfected *"only together with us,"* across generations. Who in the generation after you could you encourage, disciple, or cheer on this month?
 
 ## Sources
 

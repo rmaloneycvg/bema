@@ -1,5 +1,8 @@
 # A Tale of Two Kingdoms
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 18:** [bemadiscipleship.com/18](https://www.bemadiscipleship.com/18)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Chris Marshall (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 18 · Session 1
 Source transcript: [1-18-a-tale-of-two-kingdoms.md](../Transcripts/1-18-a-tale-of-two-kingdoms.md)
 Book: Exodus / Genesis (context episode — Genesis 47 and Exodus 19; a walkthrough of three Ray Vander Laan "That the World May Know," Vol. 8 — *God Heard Their Cry* — video lessons)
@@ -127,12 +130,12 @@ Each entry: surface problem, classification tag, cited quote, normalized verse c
 
 ## Discussion Questions
 
-1. Marty says we each "get to choose which narrative we buy into" *every day* — empire or shalom. Where in your ordinary week do you feel the pull of empire's "order built on fear," and what would a small, concrete act of shalom look like in that exact spot?
-2. The hard reframe of this episode is that Israel's deepest problem wasn't being *in* Egypt but having Egypt *in them*. What is a "narrative of empire" you've internalized so thoroughly that getting out of the situation wouldn't actually free you — and how might God go about getting it "out of you"?
-3. Ray's test: shalom brings the outsider in and puts things in their proper place; the wrong story makes "the poor, the refugee, the alien, the orphan, the widow, the elderly" expendable. Looking honestly at the culture you live in (and your own habits), which story do the evidence point to — and where specifically?
-4. Marty draws the line hard: you can't build a "Godly empire"; shalom and empire run on fundamentally different principles. Where are you most tempted to believe you can have both — God's heart *and* empire's security, comfort, or control — and what does Jesus' "you cannot serve both God and Mammon" expose about that?
-5. God looks for a *partner who hears the cry* — someone with his heart even before they have his methods (Moses had the heart but reached for murder). Where do you sense God's heart stirring in you toward some injustice, and what "40 years in the desert" of method-reshaping might he be inviting you into before you act?
-6. The Passover goat was Amun-Ra's own animal — painting its blood on the doorpost was a public, costly declaration of allegiance. What would be *your* equivalent: a visible, risky act that tells the watching "Egyptians" around you which kingdom you've actually chosen?
+1. Marty says that every day "you and I get to choose which narrative we buy into," whether the kingdom of empire or the kingdom of shalom. Where in your ordinary week do you feel the pull of an order built on fear, and what would a small, concrete act of shalom look like in that exact spot?
+2. The hard reframe of this episode is that Israel's deepest problem was not being in Egypt, but having Egypt inside them. What part of empire's narrative have you internalized so thoroughly that simply changing your circumstances would not free you from it, and how might God go about getting Egypt out of you?
+3. Marty and Brent offer a test for these two stories: shalom brings the outsider in and puts everything in its proper place, while empire treats the poor, the refugee, the alien, the orphan, the widow, and the elderly as expendable. Looking honestly at your culture and your own daily habits, which story does the evidence point to, and where do you see that most clearly?
+4. Marty insists that you cannot build a "Godly empire," because empire and shalom are built on fundamentally different principles. Where are you most tempted to believe you can have both God's heart and empire's security, comfort, or control, and what does Jesus's teaching that you cannot serve both God and Mammon expose about that temptation?
+5. God looks for a partner who hears the cry—someone who shares his heart even before learning his methods, just as Moses saw injustice before spending forty years in the desert unlearning violence. Where do you sense God's heart stirring in you toward an injustice, and how might he be inviting you to let him reshape your methods before you act?
+6. The Passover goat was the symbol of Egypt's chief god, Amun-Ra, so painting its blood on the doorpost was a public, costly declaration of allegiance. What would be your equivalent today—a visible, risky act that tells the people watching around you which kingdom you have actually chosen?
 
 ## Sources
 

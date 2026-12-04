@@ -1,5 +1,8 @@
 # A God Who Hears the Cry
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 17:** [bemadiscipleship.com/17](https://www.bemadiscipleship.com/17)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 17 · Session 1
 Source transcript: [1-17-a-god-who-hears-the-cry.md](../Transcripts/1-17-a-god-who-hears-the-cry.md)
 Book: Exodus (Exodus 4:21–26; 6:1–12; with references to Exodus 2, 3, 5; and Genesis 18–19)
@@ -135,12 +138,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty insists "God isn't interested in your qualifications. He's interested in your availability." Where have you disqualified yourself from something because you felt unqualified — and what would "being available" look like instead?
-2. Moses' real block was refusing to see himself as part of the covenant family (his son was uncircumcised). Is there a story or community you believe in but hold yourself *outside* of? What keeps you from embracing your place in it?
-3. The hosts argue Sodom/Gomorrah and the Exodus are about God *hearing the cry*, not primarily punishing sin. How does reframing these as stories of restorative love — rather than wrath — change the way you read the "angry God of the Old Testament"?
-4. *Mishpat* (restorative) vs *diyn* (retributive): in a conflict you're facing, which one is actually driving you? Marty admits that on his "worst days" anger "drives the car." How do you tell the difference in yourself?
-5. The whole episode is a *hagah* exercise — chewing on a weird text until it opens up. Pick one strange passage you usually skip. What question would you have to sit with "like a lion over its prey" instead of explaining away?
-6. God is portrayed as the one who *hears the cry*. Whose *tsa'aqah* is near you — "a couple cubicles down," in your church, in your city — that you've learned to tune out? What would it mean to hear it the way this God does?
+1. Marty says, "God isn't interested in your qualifications. He's interested in your availability." Where have you disqualified yourself from something because you felt unqualified, and what would being available look like instead?
+2. Moses's real obstacle was refusing to see himself as part of the covenant family, shown by his uncircumcised son. Is there a story or community you believe in yet hold yourself outside of, and what keeps you from embracing your place in it?
+3. The hosts argue that Sodom and Gomorrah and the Exodus are about God hearing the cry of the oppressed, not primarily about punishing sin. How does reframing these as stories of restorative love rather than wrath change the way you read Old Testament passages that seem full of anger?
+4. Marty contrasts restorative justice (*mishpat*), which aims to put the world back together, with retributive justice (*diyn*), which focuses on punishment, and he admits that on "worst days" anger "drives the car." In a conflict you are facing right now, which kind of justice is actually driving you, and how do you tell the difference in yourself?
+5. This whole episode is an exercise in *hagah*—sitting over a strange text and meditating on it until it opens up. Pick one strange biblical passage you usually skip, and name a question from it that you need to sit with "like a lion over its prey" instead of explaining it away.
+6. God is portrayed in this episode as a God who hears the cry of distress (*tsa'aqah*). Whose cry is near you—in your workplace, your church, or your city—that you have learned to tune out, and what would it mean to hear it the way God does?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # Revelation - Lukewarm Laodicea
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 181:** [bemadiscipleship.com/181](https://www.bemadiscipleship.com/181)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 181 · Session 4 · Source transcript: [4-181-revelation-lukewarm-laodicea.md](../Transcripts/4-181-revelation-lukewarm-laodicea.md)
 
 Speakers: Marty Solomon, Brent Billings. Book: [Revelation 3:14-22](https://www.biblegateway.com/passage/?search=Revelation%203%3A14-22&version=NIV). (The transcript has no header block; title, number and session come from the filename and the session folder.)
@@ -116,13 +119,13 @@ None claimed. The hosts do not describe a mirrored structure in this letter.
 ## Discussion Questions
 
 1. Marty says "lukewarm" means useless, not undecided. What would it look like for you or your group to be "hot" (healing) or "cold" (refreshing) rather than a mix that helps no one?
-2. Laodicea's coins said "We did it ourselves." Where do you or your community say "I don't need a thing"? What would it take to hear Jesus say "you do not realize that you are wretched"?
-3. The three remedies (gold, white clothes, salve) each answer a Laodicean pride. What is the equivalent of the mint, the black wool and the eye salve in our world?
+2. Laodicea's coins said, "We did it ourselves." Where do you or your community say, "I don't need a thing"? What would it take to hear Jesus say, "You do not realize that you are wretched"?
+3. The three remedies (gold, white clothes, salve) each answer a specific source of Laodicean pride. What is the equivalent of the mint, the black wool, and the eye salve in our world?
 4. Soldiers demanded a meal; Jesus knocks and offers one without demands. How does that change what it means to "open the door"?
 5. Hosea 12 and Leviticus 18 and 20 sit behind the letter. How does knowing the Text first change the way you hear a phrase like "I am about to spit you out of my mouth"?
 6. Marty says Laodicea became "a pretty big church" after its rebuke. How does that change how you read correction, in the seven letters and in your own life?
-7. Why might John have written "neither cold nor hot" and then "neither hot nor cold"? What do you notice that the hosts left open?
-8. Against the one story: how does a God who disciplines "those whom I love" connect Proverbs 3, the prophets and this last letter into one steady desire for a faithful, useful partner?
+7. Why might John have written "neither cold nor hot" and then "neither hot nor cold"? What do you notice in that reversal that the hosts left open to explore?
+8. In the overarching story of Scripture, how does a God who disciplines "those whom I love" connect Proverbs 3, the prophets, and this letter to Laodicea into one steady desire for a faithful, useful partner?
 
 ## Sources
 

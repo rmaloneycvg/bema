@@ -1,5 +1,8 @@
 # Session 3 — The Silent Years and the Gospels: the King Embodies the Story
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Session 3 guests · *The BEMA Podcast* / Impact Campus Ministries
+
 Episodes 3-73 … 3-133. This README summarizes the overarching themes of the session and lists the recurring through-lines that appear in its study guides. The full cross-session registry (every motif, with every episode across Sessions 1–5) is in the [study-guides readme](../readme.md).
 
 ## Overarching themes

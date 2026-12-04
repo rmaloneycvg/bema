@@ -1,5 +1,8 @@
 # Session 2 Intro
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 33:** [bemadiscipleship.com/33](https://www.bemadiscipleship.com/33)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 33 · Session 2
 Source transcript: [2-33-session-2-intro.md](../Transcripts/2-33-session-2-intro.md)
 Book: Review — Torah (Genesis–Deuteronomy), opening Session 2 (Joshua through the rest of the Hebrew scriptures)
@@ -165,10 +168,10 @@ Verse links use NIV. This is a review episode: the hosts summarize whole books a
 
 ## Discussion Questions
 
-1. Marty wants students to tell the story of the Bible in five minutes and in thirty seconds. Try both for Torah. What did you leave out of the short one, and why?
+1. Marty wants students to tell the story of the Bible in five minutes and in thirty seconds. Try both for Torah. What did you leave out of the thirty-second version, and why?
 2. Why do you think God's story needs a "preface" (Genesis 1–11) before the family of God appears? What assumptions about the world does it challenge for you?
-3. Marty says "You can't celebrate if there's people that are excluded." Where does your own celebrating (as a group, a church, a family) include or leave people out?
-4. Deuteronomy ties remembering to seeing the alien, the orphan and the widow. What part of your own story helps you notice people on the margins?
+3. Marty says, "You can't celebrate if there's people that are excluded." Where does your own celebrating—as a group, a church, or a family—include people or leave them out?
+4. Deuteronomy ties remembering to seeing the alien, the orphan, and the widow. What part of your own story helps you notice people on the margins?
 5. Is "partnership" a good one-word summary of Torah? What word would you choose, and what does it emphasize?
 6. The hosts mark Josh Bossé's death by sitting Shiva together. What does your community do with grief? What might it learn from a shared, set time of mourning?
 7. If your group is starting Session 2 together, what do you want to keep and what do you want to change from how you did Session 1?

@@ -1,5 +1,8 @@
 # Buried in a Genealogy
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 8:** [bemadiscipleship.com/8](https://www.bemadiscipleship.com/8)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Elle Grover Fricks (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 8 · Session 1
 Source transcript: [1-8-buried-in-a-genealogy.md](../Transcripts/1-8-buried-in-a-genealogy.md)
 Book: Genesis (center texts Genesis 11:27–32; Genesis 20:12)
@@ -113,11 +116,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. The rabbis ask *why* God chose Avram; a Calvinist reading says simply "sovereign will." Which answer have you lived with — and what changes if the reason really is "buried in a genealogy" waiting to be discovered?
-2. Avram marries the barren woman and so surrenders his own *beit av* — name, legacy, future. Where in your own life does "trusting the story" ask you to lay down a legacy or self-interest for another person's dignity?
-3. Elle says Avram "sees the value of this woman aside from what she can produce." Where does your culture still measure people by what they produce, and how might you see someone's worth apart from it this week?
-4. Midrash resolves the text's problems by *leading you to discover* rather than *telling you*. When has a truth you discovered yourself changed you more than one you were simply told? Why do you think that is?
-5. Avram is the first character set in deliberate contrast to the preface's failures ("not work out of fear and insecurity"). Where do fear and insecurity drive your decisions — and what would the trusting alternative look like?
+1. The rabbis ask *why* God chose Avram, whereas a Calvinist reading often answers simply with God's sovereign will. Which view have you lived with, and what changes for you if the reason is actually buried in the Genesis 11 genealogy waiting to be discovered?
+2. Avram marries a barren woman and thereby surrenders his own *beit av*—his father's household, his name, and his future legacy. Where in your own life might trusting the story ask you to lay down personal legacy or self-interest for another person's dignity?
+3. Elle imagines Avram choosing Sarai because he sees her value *"aside from what she can produce."* Where does our culture still measure people by what they produce, and how might you honor someone's worth apart from their productivity this week?
+4. Midrash resolves the text's problems by leading you to discover the meaning rather than simply telling you. When has a truth you discovered for yourself changed you more than one you were simply told, and why do you think that is?
+5. Avram is the first character in Genesis set in deliberate contrast to the failures of Genesis 1–11, acting as someone *"willing to trust the story and not work out of fear and insecurity."* Where do fear and insecurity drive your own decisions, and what would the trusting alternative look like?
 6. The hosts treat a "boring" genealogy as God-breathed treasure. What part of Scripture have you skimmed as filler that might reward a second, slower look?
 
 ## Sources

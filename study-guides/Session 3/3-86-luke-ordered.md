@@ -1,5 +1,8 @@
 # Luke - Ordered
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 86:** [bemadiscipleship.com/86](https://www.bemadiscipleship.com/86)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 86 · Session 3
 Source transcript: [3-86-luke-ordered.md](../Transcripts/3-86-luke-ordered.md)
 Book: Luke (Luke 1:1-4) · Hosts: Marty Solomon, Brent Billings
@@ -153,13 +156,13 @@ Registry read immediately before analysis. Capture every explicit one, allow imp
 
 ## Discussion Questions
 
-1. Marty says the Greek of Luke 1:3 means "ordered" or "sequenced," not simply "orderly." What changes in how you read Luke if the order is liturgical (tied to the Torah cycle) and not chronological?
-2. Marty argues from silence that Luke was a proselyte: "Nobody's talking about Luke." How strong is that argument? What would change if Luke were a Gentile God-fearer or a fully Gentile author?
-3. Theophilus could be a person, a Herodian, a proselyte, or "anyone who calls themselves a friend of God." How does it change your reading to see yourself as the intended recipient?
-4. If Jesus's teaching in a given week was speaking to that week's parashah, how would you read a Gospel passage alongside its Torah portion? Try a passage from Luke and look up its portion.
-5. Marty loves Goulder's theory and also calls his whole-New-Testament claim "a stretch." How do you hold a favored scholarly theory without making it a requirement for faith?
-6. Brent's picture is a community hearing the Torah on Saturday and talking about it all week. What practices in your community connect the weekly teaching to the larger story?
-7. How does presenting Jesus as the "second Moses" connect the Gospel back to the Torah you studied in Session 1?
+1. Marty says the Greek of Luke 1:3 means "ordered" or "sequenced," not simply "orderly." What changes in how you read Luke if its structure is liturgical—tied to the weekly Torah cycle—rather than chronological?
+2. Marty argues from silence that Luke was a Jewish proselyte, a Gentile convert to Judaism, noting that "Nobody's talking about Luke" as a Gentile controversy before the Jerusalem Council. How strong do you find that argument, and what would change in your reading if Luke were instead a fully Gentile author?
+3. Theophilus could be an individual, a Herodian, a proselyte, or a symbol for anyone who calls themselves a friend of God. How does it change your reading to see yourself as the intended recipient of Luke's Gospel?
+4. If Jesus's teaching in a given week was speaking directly to that week's parashah, or Torah portion, how would you read a Gospel passage alongside its companion text? Try picking a passage from Luke and looking up its portion.
+5. Marty is enthusiastic about M. D. Goulder's synagogue-calendar theory for Luke, yet he calls Goulder's broader claim about the whole New Testament "a stretch." How do you hold a compelling scholarly theory loosely without making it a requirement for faith?
+6. Brent pictures a community hearing the Torah on Saturday and talking about it all week. What practices in your community connect the weekly teaching to the larger biblical story?
+7. How does presenting Jesus as the second Moses connect Luke's Gospel back to the Torah you studied in Session 1?
 
 ## Sources
 

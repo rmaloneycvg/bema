@@ -1,5 +1,8 @@
 # Silent Years - Herodians
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 77:** [bemadiscipleship.com/77](https://www.bemadiscipleship.com/77)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 77 · Session 3
 Source transcript: [3-77-silent-years-herodians.md](../Transcripts/3-77-silent-years-herodians.md)
 Book: Historical context (the Silent Years / the Herodians), with Isaiah 5:8 and 5:22 as the header passages
@@ -117,15 +120,15 @@ Only categories the episode actually engages:
 
 ## Discussion Questions
 
-1. Marty says *"we are Herodian."* Where do you sit on the spectrum (proud, moderate, reluctant), and what would your own "Nile House" look like?
-2. The hosts argue the contents of Hellenism are neutral and the worldview is the problem. What is the story your wealth, entertainment, or technology tells you? Where does it conflict with the story God tells?
-3. The Nile House has modest geometric mosaics in public rooms and mythological images in private ones. What do your public and private "rooms" look like, and are they the same?
-4. Brent notes that the Egyptian gods are "the ones that actually were defeated." What does it mean to enjoy a story whose gods your own story says were defeated?
-5. Marty says Herodians are *"perfectly placed for God's mission."* What in your own vocation or culture gives you access to people who would never enter a church? How do you stay on the right side of "falling into it"?
-6. Who built your house, grew your food, or made your phone? How does Brent's question ("Are they slaves or are they just workers?") apply today?
-7. Isaiah 5 says accumulating houses and fields leaves "you... the only landowners remaining within the land." How does that sentence read next to the claim that wealth isn't sin?
-8. Marty speculates that Jesus may have grown up with Herodian exposure (a stone quarry owned by Herod, theater language). How would that change how you picture Jesus's upbringing, and what should we not conclude from speculation?
-9. Marty says *"the way of God constantly challenges"* power, privilege, influence, and comfort. Which of the four is hardest for you to hold loosely?
+1. Marty says, "We need to realize that we are Herodian." Where do you sit on that spectrum, from proudly embracing modern culture to reluctantly going along with it, and what would the equivalent of the Nile House look like in your own home?
+2. The hosts argue that the contents of Hellenism are neutral and that the worldview is the problem. What is the story your wealth, entertainment, or technology tells you, and where does it conflict with the story God tells?
+3. The Nile House in Zippori has modest geometric mosaics in public rooms and mythological images in private ones. What do your public and private "rooms" look like, and are they consistent?
+4. Looking at the Nile mosaic on a Jewish dining room floor, Brent notes that "these are the gods that actually were defeated." What does it mean to be entertained by stories whose gods our own faith says were defeated?
+5. Marty says Herodians are "perfectly placed for God's mission." What in your own vocation or daily life gives you access to people who would never enter a church, and how do you stay grounded without letting that culture consume you?
+6. Reflecting on the twenty-two and a half million mosaic pieces in the Zippori mansion, Brent asks who actually laid them down, whether slaves or paid workers. When you think about who built your house, grew your food, or made your phone, how does that question apply today?
+7. Isaiah 5:8 warns against adding "house to house and field to field" until neighbors are crowded out. How do you read that warning alongside Marty's claim that "wealth is not sin," and that the issue is "the story that wealth tells you"?
+8. Marty speculates that Jesus may have grown up around Herodian culture, working as a stone builder near Zippori and picking up Greek theater terms like "hypocrite." How would that change the way you picture Jesus's upbringing, and what guardrails keep us from building too much on historical speculation?
+9. Marty says, "the way of God constantly challenges" our desire for power, privilege, influence, and comfort. Which of those four is hardest for you to hold loosely?
 
 ## Sources
 

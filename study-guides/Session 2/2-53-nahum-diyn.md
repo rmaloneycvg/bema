@@ -1,5 +1,8 @@
 # Nahum — Diyn (The Other Side of the Mishpat Coin)
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 53:** [bemadiscipleship.com/53](https://www.bemadiscipleship.com/53)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 53 · Session 2
 Source transcript: [2-53-nahum-diyn.md](../Transcripts/2-53-nahum-diyn.md)
 Book: Nahum (with Exodus 34:6-7 as the controlling cross-reference)
@@ -127,13 +130,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says we must *"hold Jonah in one hand and Nahum in the other."* Which hand do you naturally grip tighter — the patient God or the God who finally acts — and what does that reveal about your picture of God?
-2. The 1000:3 ratio insists God's justice is *"not 1000:0."* Where in your life or world do you most need the hope that God will not let entrenched evil run forever — and where do you most need his patience instead?
-3. Marty warns against reading the Bible *"from our place on top of the power pyramid."* Name a passage you've heard used against someone. How would it read differently from the vantage of the oppressed it was written to?
-4. God says "I am against you" to the *oppressor*, not the *person*. Where have you confused being against someone's harmful behavior with being against them — in either direction?
-5. The prophet speaks with "ferocity" because, as Heschel says, *"God has feelings."* Does a God with strong feelings about injustice comfort or unsettle you? Why?
-6. Marty describes becoming *"the anti-story, the anti-shalom to my shalom."* Where might you (or your community) be on the wrong side of the mishpat coin, inviting discipline rather than restoration?
-7. In the Session 2 arc, the covenant partner has been unfaithful and fallen — yet God refuses to quit, disciplining the oppressor *so that* he can *"put the world back together."* Where do you need to trust God's *"wisdom and his timing"* with an injustice he has not yet addressed?
+1. Marty says we must *"hold Jonah in one hand and Nahum in the other."* Which side of God do you naturally hold onto more tightly—the patient God or the God who finally acts—and what does that reveal about your picture of God?
+2. Exodus 34 describes a 1,000-to-3 ratio of loyal love to retributive judgment, insisting that God's justice is *"not 1000:0."* Where in your life or world do you most need the hope that God will not let entrenched evil run forever, and where do you most need his patience instead?
+3. Marty warns against reading the Bible *"from our place on top of the power pyramid."* Name a passage you have heard used against someone. How would it read differently from the perspective of the oppressed people to whom it was written?
+4. In Nahum, God says, "I am against you," to the *oppressor*, not to the *person*. Where have you confused opposing someone's harmful behavior with opposing the person—or hesitated to confront injustice out of a fear of being against someone?
+5. The prophet speaks with ferocity because, as scholar Abraham Joshua Heschel writes about prophetic pathos, *"God has feelings."* Does a God with strong feelings about injustice comfort or unsettle you? Why?
+6. Marty describes turning against God's purposes as becoming *"the anti-story"* and *"the anti-shalom"* to God's *shalom* (peace and wholeness). Where might you or your community be standing on the disciplinary side of God's restorative justice (*mishpat*) rather than cooperating with his grace?
+7. Across the prophets, Israel has been unfaithful and fallen, yet God refuses to quit on his covenant partner—disciplining the oppressor *so that* he can *"put the world back together."* Where do you need to trust God's *"wisdom and his timing"* with an injustice he has not yet addressed?
 
 ## Sources
 

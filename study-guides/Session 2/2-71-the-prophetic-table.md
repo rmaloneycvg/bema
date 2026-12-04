@@ -1,5 +1,8 @@
 # The Prophetic Table
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 71:** [bemadiscipleship.com/71](https://www.bemadiscipleship.com/71)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 71 · Session 2
 Source transcript: [2-71-the-prophetic-table.md](../Transcripts/2-71-the-prophetic-table.md)
 Book: N/A — a synthesis/wrap episode on the prophets; no single passage is worked. Drawn from Walter Brueggemann, *Out of Babylon*.
@@ -145,12 +148,12 @@ flowchart TB
 
 ## Discussion Questions
 
-1. The prophets gave *different* faithful answers to the same crisis — stand and suffer, settle in, or repent and restore. In a hard season of your own, which prophetic voice are you most drawn to, and which do you most resist? Why?
-2. Marty contrasts "God said it, that settles it" with "God said it, and now we all got to wrestle with it." Where in your life have you treated Scripture as a case to close rather than a dialogue to enter — and what might change if you came "with open hands"?
-3. Brueggemann argues American believers live under a Persian-style order, not Babylonian exile, so the right posture is "accommodation and resistance." Where do you currently *accommodate* your culture, and where do you *resist* it — and are those lines in the right places?
-4. Esther and Daniel "honor the king with a shrewd subversion." What would "shrewd as serpents and innocent as doves" look like concretely in your workplace, community, or civic life this month?
-5. Marty insists no single voice is universally right — context decides. Think of believers in a very different context than yours (persecution, affluence, decline). Which prophetic voice might *they* rightly embrace, and what does that teach you about humility in reading the Bible?
-6. The whole episode funnels back to one word: **partner**. If "what does the mission of God demand in our context?" is the governing question, what is one concrete answer that question presses on you right now?
+1. The prophets gave *different* faithful answers to the same crisis—stand and suffer, settle in, or repent and restore. In a hard season of your own, which prophetic voice are you most drawn to, and which do you most resist? Why?
+2. Marty contrasts *"God said it, that settles that"* with *"God said it, and now we all got to wrestle with it."* Where in your life have you treated Scripture as a case to close rather than a dialogue to enter, and what might change if you came to the text with open hands?
+3. Scholar Walter Brueggemann argues that American believers live under a Persian-style order rather than Babylonian exile, so the right posture is *"accommodation and resistance."* Where do you currently *accommodate* your culture, and where do you *resist* it—and are those lines in the right places?
+4. Esther and Daniel *"honor the king, but with a shrewd subversion that subverts the ways of empire."* What would being as *"shrewd as serpents and innocent as doves"* look like concretely in your workplace, community, or civic life this month?
+5. Marty insists that no single prophetic voice is universally right—context decides. Think of believers living in a very different context from yours, such as persecution, affluence, or cultural decline. Which prophetic voice might *they* rightly embrace, and what does that teach you about humility in reading the Bible?
+6. Marty closes with the Torah's one-word summary—**partner**—and asks, *"What does the mission of God demand in our context?"* What is one concrete answer that question presses on you right now?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # Mark: Roman Gospel
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 85:** [bemadiscipleship.com/85](https://www.bemadiscipleship.com/85)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 85 · Session 3
 Source transcript: [3-85-mark-roman-gospel.md](../Transcripts/3-85-mark-roman-gospel.md)
 Book: Mark (Mark 15:16-33; Mark 16:8) · Hosts: Marty Solomon, Brent Billings
@@ -163,14 +166,14 @@ flowchart TD
 
 ## Discussion Questions
 
-1. Mark makes a crucifixion look like a coronation. What in your own picture of "power" has to change for that to read as triumph?
-2. Marty says "we are very Roman as Americans." Where do you notice the urge for the quick answer and the entertaining Gospel in your own reading and church life?
-3. The wine appears in different places across the Gospels. What is lost when we harmonize first? What might each author be saying to his audience?
-4. Mark's earliest ending leaves the women afraid and silent. What would it cost *you* to say "Jesus is Lord, not Caesar"? What is today's Pax Americana?
-5. Mark's Gospel hits the four pillars (teacher, healer, entertainer, champion) and then the cross. Which of those pillars are you most drawn to, and what does the cross do to it?
-6. A Roman centurion is the first in Mark to confess Jesus as Son of God. Who are the "centurions" in our world that we would not expect to see first?
+1. Mark makes a crucifixion look like a Roman coronation. What in your own picture of power has to change for that to read as triumph?
+2. Marty says, "we are very Roman as Americans." Where do you notice the urge for quick answers and an entertaining presentation of the Gospel in your own reading and church life?
+3. The offer of wine or vinegar at the crucifixion appears at different moments across the Gospels. What is lost when we try to harmonize those details first instead of asking what each author is saying to his audience?
+4. Mark's earliest manuscripts end with the women fleeing the tomb trembling and afraid. What would it cost you to confess Jesus as Lord over Caesar in your own world, and what does Pax Americana—the "peace of America"—look like today?
+5. Mark's Gospel highlights Jesus through the four pillars of Hellenism—teacher, healer, miracle-working entertainer, and champion—and then leads straight to the cross. Which of those four draws you in most, and how does the cross challenge or reshape that attraction?
+6. A Roman centurion is the first in Mark to confess Jesus as Son of God. Who are the "centurions" in our world whom we would least expect to see confess him first?
 7. How does Mark's Roman audience compare to Matthew's Jewish one? How would you tell the same story to each in a way they could hear?
-8. Marty says the Kingdom of Shalom doesn't come like the kingdoms we know. Which of the five groups (Herodian, Sadducee, Essene, Zealot, Pharisee) would find Mark's ending hardest, and why?
+8. Marty says the Kingdom of Shalom does not come like the kingdoms we know. Which of the five Jewish groups—Herodian, Sadducee, Essene, Zealot, or Pharisee—would find Mark's ending hardest to accept, and why?
 
 ## Sources
 

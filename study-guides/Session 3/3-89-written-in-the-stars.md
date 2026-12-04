@@ -1,5 +1,8 @@
 # Written in the Stars
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 89:** [bemadiscipleship.com/89](https://www.bemadiscipleship.com/89)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 89 · Session 3
 Source transcript: [3-89-written-in-the-stars.md](../Transcripts/3-89-written-in-the-stars.md)
 Book: Matthew (Matthew 1:18-25; Matthew 2:1-11; Numbers 24:15-19) · Hosts: Marty Solomon, Brent Billings
@@ -158,13 +161,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says "we rob it of its messiness." What details of the Christmas story do your family or church tradition smooth over, and what changes if you let the shame and tension stand?
-2. Joseph "has to divorce" Mary yet does so quietly. What does his choice show about how he reads Torah, and how should compassion and rule-keeping fit together in your own community?
-3. Isaiah 7:14 was about another child in another crisis, yet Matthew says it is "fulfilled." What changes when you read fulfilment as a recurring pattern instead of a one-time prediction?
+1. Marty says of the Christmas story, "We rob it of its messiness." What details of the story do your family or church traditions smooth over, and what changes if you let the shame and tension stand?
+2. Because betrothal was legally binding, Joseph plans to divorce Mary, yet he decides to do so quietly. What does his choice show about how he reads Torah, and how should compassion and faithfulness to Scripture fit together in your own community?
+3. Isaiah 7:14 was originally about another child in another crisis, yet Matthew says it is "fulfilled." What changes when you read fulfillment as a recurring pattern instead of a one-time prediction?
 4. The Magi were pagan astrologers who "know their Text." Where might God be at work "outside of the box that we feel comfortable with" today, and how do you respond?
-5. Marty says God sends Jesus when the world is looking for a new age and a divine story ("the real deal"). What longings in our culture does the Gospel answer, and how do we say so without simply copying the rival story?
-6. Which reading of "the house" (two years later, in the birth narrative, or in the zodiac) do you find strongest, and why does Marty leave it open?
-7. Marty says "when you wrestle with the Bible, God shows up." How does "Text to context" differ from simply importing cultural background into the Bible?
+5. Marty says God sends Jesus just as the world is looking for a new age, offering "the real deal" that answers those longings. What longings in our culture does the Gospel answer today, and how can we speak to them without simply copying the culture's rival story?
+6. Marty offers three ways to read Matthew's mention of the Magi coming to "the house"—either two years later, during the birth narrative itself, or as a zodiac "house" in the sky. Which reading do you find most compelling, and why does Marty leave the question open?
+7. Marty says, "When you wrestle with the Bible, God shows up." How does the hosts' "Text to context" approach differ from simply importing outside cultural background into Scripture?
 
 ## Sources
 

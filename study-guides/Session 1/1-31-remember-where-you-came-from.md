@@ -1,5 +1,8 @@
 # Remember Where You Came From
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 31:** [bemadiscipleship.com/31](https://www.bemadiscipleship.com/31)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Reed Dent (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 31 · Session 1
 Source transcript: [1-31-remember-where-you-came-from.md](../Transcripts/1-31-remember-where-you-came-from.md)
 Book: Deuteronomy — the closing teaching of Moses; "a second giving of the law," read as a call to remember Israel's story.
@@ -147,12 +150,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says the reason behind the command is always the remembered story: "Remember that you were slaves in Egypt. That is why I command you to do this." What part of *your* story — where you've been rescued, humbled, or carried — is God asking you to keep remembering so that it shapes how you live now?
-2. The episode's logic is circular: "When I remember who I was I see who they are now... when I see them... they remind me of who I was." Who are the "foreigners, orphans, and widows" in your actual life — and are they inside your community or pushed to its margins?
-3. Reed and Marty both say this emphasis was "de-emphasized to say the least" in their upbringing, which stressed "how to get to heaven." Where might you have inherited a faith that holds personal salvation and care-for-the-vulnerable *apart*, when "the Bible wants to hold all of these things together"?
-4. Reed reframes success: not "just getting to the Promised Land... this patch of earth," but "walking with God in such a way as there is this kind of intimate love even in his passing." By that measure, how would you rate a life you currently consider "successful" or "unsuccessful"?
-5. The Song of Moses is honest that "you're going to fail" — and *also* shows "how you can make your way back." Where in your own failure right now might the honest path forward be a return rather than a cover-up?
-6. Reed urges making remembering an *active* spiritual discipline — "it's not just going to happen on its own." What would it look like this week to "remove yourself from the noise" and deliberately practice remembering (journaling, telling a story, "remember that time when...?")?
+1. Marty says the reason behind God's command in Deuteronomy is always the remembered story: "Remember that you were slaves in Egypt. That is why I command you to do this." What part of your own story—where you have been rescued, humbled, or carried—is God asking you to keep remembering so that it shapes how you live now?
+2. Marty describes a cycle in Deuteronomy: "When I remember, I see them. And when I see them, I remember." Who are the foreigners, orphans, and widows in your actual life, and are they brought inside your community or pushed to its margins?
+3. Marty and Reed note that they were raised by faithful people who emphasized "how to get to heaven" while leaving care for the vulnerable largely untaught, even though "the Bible wants to hold all of these things together." Where might you have inherited a faith that separates personal salvation from caring for those on the margins?
+4. Reed reframes Moses's story around a different definition of success: not merely reaching the Promised Land, but walking with God in intimate love right to the end. By that measure, how might you re-evaluate a season or a life that looks successful or unsuccessful by the world's standards?
+5. The Song of Moses is honest that "you're going to fail," while also "showing you how you can make your way back." Where in your own failure right now might the honest path forward be a return to God rather than a cover-up?
+6. Reed urges us to make remembering an active spiritual discipline, setting ourselves to step away from the noise and recall what God has done. What would it look like this week to deliberately practice remembering, whether through journaling, solitude, or telling stories with your community?
 
 ## Sources
 

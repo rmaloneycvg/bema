@@ -1,5 +1,8 @@
 # The Hardest Story in the Bible (for me)
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 34:** [bemadiscipleship.com/34](https://www.bemadiscipleship.com/34)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Elle Grover Fricks (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 34 · Session 2
 Source transcript: [2-34-the-hardest-story-in-the-bible-for-me.md](../Transcripts/2-34-the-hardest-story-in-the-bible-for-me.md)
 Book: Joshua (Joshua 1:1-18; Joshua 4:1-3; Joshua 11:16-23) — the conquest narrative wrestled with directly
@@ -172,13 +175,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty keeps the conquest in view rather than yanking it, insisting the brutal stories are "outliers" ("a thousand to three") rather than the lens. Which hard biblical story most tempts *you* to rebuild your whole picture of God around it — and what would it look like to wrestle it without either explaining it away or sleeping easily?
-2. Elle says genre is "a gift, not a... this isn't really true" dodge. How does knowing the conquest-narrative genre change what you notice about Joshua being introduced as the man who *lingers in the tent* rather than a muscular warrior? What does that reveal about the kind of "hero" God actually prizes?
-3. The episode urges "take a little journey" with a concordance when you hit a loaded English word like "destroy" (*cherem* = consecrate/devote; "exterminate" = make desolate). Pick a verse that has always troubled you and name one assumption in it worth investigating before you leap to theology.
+1. Marty keeps the conquest in view rather than skipping over it, insisting that the brutal stories are "outliers" ("a thousand to three") rather than the lens for reading the whole Bible. Which hard biblical story most tempts *you* to rebuild your whole picture of God around it, and what would it look like to wrestle with it without either explaining it away or sleeping easily over it?
+2. Elle describes genre not as an escape hatch to dismiss the text, but as a gift that lets us hold ancient Near Eastern conquest epics up alongside Joshua. How does knowing that genre change what you notice about Joshua being introduced as the man who *lingers in the tent* rather than as a muscular warrior? What does that reveal about the kind of hero God actually prizes?
+3. The episode urges us to "take a little journey" with a concordance when we hit a loaded English word like "destroy"—noting that the Hebrew word *cherem* means to consecrate or devote rather than destroy violently, and "exterminate" over-reads a word meaning to make desolate. Pick a verse that has always troubled you, and name one assumption in it worth investigating before you leap to theology.
 4. Marty wants us to notice the gap between *what God says* and *what Joshua says God says*. Where in your own life or faith community have you seen God's name attached to an agenda that may not actually be God's? How do you discern the difference?
-5. Standing stones (*matsevot*) require a living witness — "the stone doesn't do anything if there's nobody there to tell the story." What are the standing stones in your life, and who are you telling the story to? If you don't have any, what could you start keeping?
-6. The rabbis hear *chazak ve'ematz* passed God → Joshua → people → Joshua, and Marty says this kind of unity "can empower miracles... redeeming the world and restoring Shalom to the chaos." Who speaks "be strong and courageous" over you — and over whom could you speak it this week? What might *ematz* as "quick feet" ask of you concretely?
-7. Marty refuses to take a side between "how can God not do something?" and "how could God do this?" Does holding that tension unresolved feel faithful or evasive to you — and why? What does God's patience with "very brutal Empires" (Jonah ahead) add to the question?
+5. Standing stones (*matsevot*) require a living witness—"the stone doesn't do anything if there's nobody there to tell the story." What are the standing stones in your life, and who are you telling the story to? If you don't have any, what could you start keeping?
+6. In Joshua 1, the rabbis notice the command *chazak ve'ematz* ("be strong and courageous") passed in every direction—from God to Joshua, from Joshua to the people, and from the people back to Joshua—and Marty says this kind of unity "can empower miracles... redeeming the world and restoring Shalom to the chaos." Who speaks "be strong and courageous" over you, and over whom could you speak it this week? What might *ematz*, which means "quick feet," ask of you concretely?
+7. Marty refuses to take a side between asking, "How can God not do something?" and "How could God do this?" Does holding that tension unresolved feel faithful or evasive to you, and why? What does God's patience with "very brutal Empires," as we will see later in the book of Jonah, add to the question?
 
 ## Sources
 

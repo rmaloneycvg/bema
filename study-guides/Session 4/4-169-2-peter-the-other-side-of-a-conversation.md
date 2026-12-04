@@ -1,5 +1,8 @@
 # 2 Peter - The Other Side of a Conversation
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 169:** [bemadiscipleship.com/169](https://www.bemadiscipleship.com/169)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 169 · Session 4 · Source transcript: [4-169-2-peter-the-other-side-of-a-conversation.md](../Transcripts/4-169-2-peter-the-other-side-of-a-conversation.md)
 
 Speakers: Marty Solomon, Brent Billings. Passages: [2 Peter 1:1-4](https://www.biblegateway.com/passage/?search=2%20Peter%201%3A1-4&version=NIV); [2 Peter 2:1-22](https://www.biblegateway.com/passage/?search=2%20Peter%202%3A1-22&version=NIV).
@@ -120,15 +123,15 @@ Registry context only: [through-lines.md](../Through%20Lines.md).
 
 ## Discussion Questions
 
-1. Marty says 2 Peter is "the other side of the conversation" from 1 Peter. Which temptation do you feel more strongly right now: persecution-driven withdrawal, or comfort-driven assimilation?
-2. Marty reads "false teachers" as a practice problem, not a doctrine problem. What changes in how we spot a "false teacher" if we read it that way?
-3. The three refusals are idolatry, power and wealth, and sexual immorality. Which modern equivalents of the guild feast bundle these together?
-4. Why might Peter reach for Midrash stories (angels, Noah, Sodom, Balaam) when writing to Gentiles? What do we assume our audiences already know?
-5. Brent reads Sodom's sin as neglecting aliens, orphans, and widows, while Jude adds sexual immorality. How does holding both change how we read Sodom?
-6. Marty says the NT affirms Midrash on Balaam. How do we weigh tradition that the text itself does not state?
-7. "A dog returns to its own vomit." What makes going back after escape harder to name than never leaving?
-8. Marty asks: "Which chapter of history will we be today?" How would you answer for your own community?
-9. How does this episode advance the Session 4 stage of the story, the new-covenant community living it?
+1. First Peter urged believers to endure under persecution, while Marty calls 2 Peter "the other side of the conversation"—a warning not to blend into the surrounding culture. Which temptation do you feel more strongly right now: withdrawal out of fear, or quiet assimilation out of comfort?
+2. Marty reads Peter's warning about false teachers as an issue of wrong practice rather than wrong doctrine. What changes in how we recognize false teaching if we look at the lifestyle it produces?
+3. Marty notes that the false teachers in 2 Peter indulged in three things: cultural idolatry, the pursuit of power and wealth, and sexual immorality—all bundled together in Roman guild feasts. What modern settings or social spaces bundle those same temptations together today?
+4. Why might Peter reach for Jewish Midrash traditions—stories expanding on fallen angels, Noah, Sodom, and Balaam—when writing to a Gentile audience? What shared stories or background do we sometimes assume people in our own circles already know?
+5. Brent points to Ezekiel's description of Sodom's sin as neglecting the alien, orphan, and widow, while Jude highlights sexual immorality. How does holding both of those together change the way we understand Sodom?
+6. Marty notes that the New Testament affirms Jewish Midrash traditions about Balaam that are not stated directly in the Book of Numbers. How should we weigh extra-biblical tradition when it sheds light on a passage without being spelled out in the text itself?
+7. Quoting Proverbs 26:11, Peter compares returning to old ways of life after escaping them to a dog returning to its own vomit (2 Peter 2:22). Why is sliding back into old patterns often harder to recognize and name than never having left them in the first place?
+8. Marty asks, "Which chapter of history will we be today?" How would you answer that question for your own community?
+9. How does 2 Peter advance the Session 4 story of the new-covenant community learning to live faithfully at the crossroads of culture?
 
 ## Sources
 

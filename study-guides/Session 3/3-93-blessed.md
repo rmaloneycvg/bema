@@ -1,5 +1,8 @@
 # Blessed
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 93:** [bemadiscipleship.com/93](https://www.bemadiscipleship.com/93)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 93 · Session 3
 Source transcript: [3-93-blessed.md](../Transcripts/3-93-blessed.md)
 Book: Matthew (Matthew 4:12-25; Matthew 5:1-10; Isaiah 9:1-7) · Hosts: Marty Solomon, Brent Billings
@@ -158,14 +161,14 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty reads "withdrew" as a bold move toward Herod. When have you read a story as a retreat that was really an advance?
+1. Marty reads Jesus's "withdrawal" to Galilee in Matthew 4:12 as a bold move toward Herod. When have you read a story as a retreat that was really an advance?
 2. Matthew quotes only a few lines of Isaiah 9 and expects the audience to know the rest. Which passage do you know so well that a few words call the whole thing to mind?
 3. Which group in the crowd of Matthew 4:24-25 would make *you* most uncomfortable, and what would Jesus say to you on the hill?
-4. Why do we want the Beatitudes to be a to-do list? What changes if "blessed" means "God's favor is already on you"?
+4. Why do we want the Beatitudes to be a to-do list? What changes if "blessed" means God's favor is already on you?
 5. In the chiasm, hunger and thirst for righteousness sits beside mercy. How does your community define righteousness, and where does mercy fit?
-6. Marty says the first half of the Beatitudes is what we feel in brokenness and the second half is what we feel when we engage it. Where have you lived each half?
+6. Marty says the first half of the Beatitudes is what we experience in brokenness and the second half is what we experience when we engage it. Where have you lived each half?
 7. Matthew was a tax collector, a person the crowds would have written off. How does the author's story change how you read "blessed"?
-8. Marty leaves "Why Syria?" open. What do you do with a detail you cannot explain?
+8. Marty leaves open the question of why Syria is listed separately in Matthew 4:24. What do you do with a detail in Scripture that you cannot explain?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # Hosea - Garden
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 49:** [bemadiscipleship.com/49](https://www.bemadiscipleship.com/49)  
+> **Original Content By:** Brent Billings (co-host) and Elle Grover Fricks (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 49 · Session 2
 Source transcript: [2-49-hosea-garden.md](../Transcripts/2-49-hosea-garden.md)
 Book: Hosea (passages read: 1:1-5; 2:14-23; 6:1-4; 10:12; 11:1-4; 14:1-9 — the transcript prints the NET; Brent reads aloud from the RSV). Narrated at length: 2 Kings 9 (Jehu). Brought in: Isaiah (swords into plowshares).
@@ -140,13 +143,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Elle reframes the whole scroll around its name: *Hosea* means **rescue** (*yasha*). If you cross out "Hosea" and write "rescue," the book asks *what are the people being rescued from?* Her answer is a faith that makes violence feel "kosher." Where do you see that same baptizing-of-force in your own circles or culture?
-2. The hosts insist the "unfaithful woman" reading, taught in isolation, becomes "a recipe for violence against women." How does reading the *whole* scroll (Jehu, the garden, the betrothal) change what you thought Hosea was about?
-3. God asks for **both** A1 (acknowledge your guilt) **and** A2 (seek my face). Which one comes easily to you, and which one do you tend to skip — and what would it look like to do the harder one?
+1. Elle reframes the whole scroll around its name: *Hosea* means **rescue** (*yasha*). If you cross out "Hosea" and write "rescue," the book asks *what are the people being rescued from?* Her answer is a faith that makes violence feel "kosher." Where do you see that same baptizing of force in your own circles or culture?
+2. The hosts insist the "unfaithful woman" reading, taught in isolation, becomes "a recipe for violence against women." How does reading the *whole* scroll—Jehu's rampage, the garden, and the betrothal—change what you thought Hosea was about?
+3. Elle points out that in Hosea 5–6, God asks for two things together: acknowledging your guilt and seeking God's face. Which of those two comes more easily to you, which do you tend to skip, and what would it look like to practice the harder one?
 4. Elle says the dark chapters are God "draining the abscess," and that you can't just invite the spring rains onto an overgrown garden. Is there "fallow ground" in your life you've been inviting God to grow things in without first doing the weeding?
-5. Elle argues the God of the Bible is "a person [who] reacts personally" — not a benevolent force floating in outer space. How does your working picture of God's *emotions* shape the "onus of responsibility" you feel in the relationship?
-6. God refuses the *Ba'al* (master/slave) frame and insists on "my husband." Where have you dragged a "keep your head down and do what you're told" posture into your relationship with God, and what would trading it for intimacy require?
-7. In Session 1 the question was whether the partner would say *yes* at Sinai. Here, in the age of betrayal, God alludes the unfaithful partner "back into the wilderness... to the days of her youth." What does it mean to you that God's response to unfaithfulness is to *court the partner again* rather than walk away?
+5. Elle argues that "God is a person and he reacts personally to the things that we do," rather than a benevolent force floating in outer space. How does your working picture of God's *emotions* shape the "onus of responsibility" you feel in your relationship with God?
+6. God refuses the *Ba'al*—or master-and-slave—frame and insists on being called "my husband." Where have you dragged a keep-your-head-down, master-and-slave posture into your relationship with God, and what would trading it for intimacy require?
+7. In Session 1, the question was whether the partner would say *yes* at Sinai. Here, in the age of betrayal, God allures the unfaithful partner "back into the wilderness" and back to "the days of her youth." What does it mean to you that God's response to unfaithfulness is to *court the partner again* rather than walk away?
 
 ## Sources
 

@@ -1,5 +1,8 @@
 # BEMA 55: 2 Isaiah — Woe — Study Guide
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 55:** [bemadiscipleship.com/55](https://www.bemadiscipleship.com/55)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 **Session:** 2 (The Prophets)
 **Episode:** 55
 **Hosts:** Brent Billings & Marty Solomon
@@ -154,11 +157,11 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty insists we read the prophets as "prophetic tweets" — compiled bits and pieces, not a continuous essay. How does that change the way you handle the jarring shifts from woe to praise and back? Where have you felt "whiplash" reading Scripture that this principle might explain?
-2. The woes, by Marty's reading, are driven by *how people treat one another* ("nobody cares about others"), not simply by worshiping the wrong god. How does that reframe what "sin" and "judgment" mean in the prophets — and what it means to be God's partner in "putting the world back together"?
-3. The hosts show that "Lucifer" is a Latin translation of "Morning Star" and that Isaiah 14 is explicitly about the king of Babylon. What's at stake — practically and theologically — in reading a passage "appropriately in context" rather than importing a familiar backstory onto it?
-4. Even in the darkest prophet, "this is not void of hope" (Isaiah 25, 32, 35). In Session 2's arc of Israel's unfaithfulness, why do you think God keeps interrupting the woes with promises of a feast for all peoples and a king who reigns in righteousness? What does that reveal about God's refusal to quit on the partnership?
-5. Marty keeps the single-vs-multiple-Isaiah question *open* ("I could be wrong... it's always fun to study the scriptures and be honest about the things that we're looking at"). What is gained by holding an interpretive question open rather than forcing a verdict?
+1. Marty insists that we read the prophets as *"prophetic tweets"*—compiled bits and pieces rather than a continuous essay. How does that change the way you handle the jarring shifts from woe to praise and back? Where have you felt *"whiplash"* while reading Scripture that this principle might explain?
+2. In Marty's reading, the woes are driven by *how people treat one another* (*"nobody cares about other people"*), not simply by worshiping the wrong god. How does that reframe what sin and judgment mean in the prophets, and what it means to be God's partner in helping *"put the world back together"*?
+3. The hosts show that "Lucifer" is simply the Latin translation of "Morning Star" and that Isaiah 14 is explicitly addressed to the king of Babylon. What is at stake—practically and theologically—in reading a passage *"appropriately in context"* rather than importing a familiar backstory onto it?
+4. Brent notes that even in this distressing prophet, *"this is not void of hope,"* pointing to Isaiah 25, 32, and 35. Against the backdrop of Israel's persistent unfaithfulness, why do you think God keeps interrupting the woes with promises of a feast for all peoples and a king who reigns in righteousness? What does that reveal about God's refusal to quit on the partnership?
+5. Marty leaves open the question of whether Isaiah reflects a single author or multiple voices, noting that he *"could be wrong"* and that *"it's always fun to study the scriptures and be honest about the things that we're looking at."* What is gained by holding an interpretive question open rather than forcing a verdict?
 
 ---
 

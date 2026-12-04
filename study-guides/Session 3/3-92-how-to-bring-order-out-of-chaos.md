@@ -1,5 +1,8 @@
 # How to Bring Order Out of Chaos
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 92:** [bemadiscipleship.com/92](https://www.bemadiscipleship.com/92)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 92 · Session 3 · Source: [3-92-how-to-bring-order-out-of-chaos.md](../Transcripts/3-92-how-to-bring-order-out-of-chaos.md)
 
 Book: Matthew (3:13-17; 4:1-11), with Genesis 1:1-3. Speakers: Marty Solomon, Brent Billings.
@@ -138,12 +141,12 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. Marty says every past water story "ends in tragedy." Which of the four earlier stories was the hardest for you to see as a test, and why?
-2. What does it mean that the Spirit led Jesus into the desert? How does that change how we read hard seasons?
-3. Marty asks: "Would you have the Text in you?" What would knowing the path look like in your own life? What would walking it look like?
-4. Satan quotes Scripture in the temptation. How do we guard against using the Bible against its own meaning?
-5. How does the hosts' caution against replacement theology change the way you read "Jesus succeeded where Israel failed"?
-6. Brent says, "We continue to struggle." How should that shape how we talk about the win in this story?
+1. Marty traces a six-step water template across Creation, the Flood, the Red Sea, and the Jordan crossing, noting that "the testing always ends in tragedy." Which of those four earlier stories was the hardest for you to view as a test, and why?
+2. What does it mean that the Spirit drove Jesus into the desert to be tested? How does that change the way we read hard seasons in our own lives?
+3. Marty asks, "What would happen to you if the Spirit drove you into the desert this week to be tested? Would you have the Text in you?" What does knowing the path look like in your life right now, and what does walking that path look like under pressure?
+4. Satan quotes Scripture during the temptation. How do we guard against using the Bible against its own meaning?
+5. Marty warns against replacement theology, insisting that Jesus is taking on Israel's role rather than proving that Israel failed where Jesus succeeded. How does that caution change the way you read the temptation narrative?
+6. Even after Jesus's victory in the wilderness, Brent closes by noting, "We continue to struggle." How should that honesty shape the way we talk about Jesus's triumph over temptation in our own lives?
 7. Where do you see Session 1's partnership theme advancing in this episode?
 
 ## Sources

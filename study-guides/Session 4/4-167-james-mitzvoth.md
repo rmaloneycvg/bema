@@ -1,5 +1,8 @@
 # James - Mitzvoth
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 167:** [bemadiscipleship.com/167](https://www.bemadiscipleship.com/167)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 167 · Session 4 · Source transcript: [4-167-james-mitzvoth.md](../Transcripts/4-167-james-mitzvoth.md)
 
 Passages: [James 1:1](https://www.biblegateway.com/passage/?search=James%201%3A1&version=NIV) · [James 2:14-26](https://www.biblegateway.com/passage/?search=James%202%3A14-26&version=NIV) · [James 3:3-6](https://www.biblegateway.com/passage/?search=James%203%3A3-6&version=NIV) · [James 3:17-18](https://www.biblegateway.com/passage/?search=James%203%3A17-18&version=NIV)
@@ -115,11 +118,11 @@ The hosts claim James is chiastic but do not lay out a structure, and Marty says
 
 ## Discussion Questions
 
-1. If James writes to Jews about *mitzvoth* and Paul to Gentiles about *Miqsat Ma'ase haTorah*, what changes when you read "faith without works is dead" as a covenant-loyalty statement rather than a salvation formula?
-2. Marty says "context is always everything." Where have you read a New Testament letter as if it were written to you, in your culture, instead of to its first audience?
-3. Marty's reading of the chiasm center is that careless talk about newcomers "undermines the work of God." How does speech, rather than action, shape who feels welcome in your community?
-4. James and Paul used the same Genesis verse for different ends. What does that say about how Scripture can be used faithfully by leaders who emphasize different things?
-5. Brent says the covenant with the Jews "hasn't changed. They're adding to it." How does that shape how you think about God's constancy across the whole story?
+1. If James is writing to Jewish believers about faithful obedience (*mitzvoth*) while Paul is writing to Gentiles about Jewish boundary markers (*Miqsat Ma'ase haTorah*, or "works of the law"), how does that change your reading of "faith without works is dead"? What shifts when you hear it as a call to covenant loyalty rather than a formula for earning salvation?
+2. Marty reminds us that in reading James and Paul, "context matters." Where have you read a New Testament letter as if it were written directly to your modern culture instead of to its original audience?
+3. Marty suggests that the center of James's structure—his warning about the tongue in chapter 3—cautions Jewish believers that careless talk about Gentile newcomers is "undermining the work of God." How does the way your community talks about newcomers or outsiders shape who feels welcome?
+4. James and Paul both cite the Genesis 15:6 statement that Abraham believed God, yet they use it for different ends—Paul on timing before circumcision, and James on faith completed by action. What does that show about how Scripture can be used faithfully by leaders who address different situations?
+5. Brent says of Jewish believers, "The covenant with the Jews hasn't changed. They're adding to it." How does that shape the way you think about God's faithfulness across the whole biblical story?
 6. Where do your own words about faith fall short of being "incarnated in our actions"?
 
 ## Sources

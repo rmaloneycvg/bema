@@ -1,5 +1,8 @@
 # The Gates of Hell
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 119:** [bemadiscipleship.com/119](https://www.bemadiscipleship.com/119)  
+> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 119 · Session 3 (The Gospels)
 **Source transcript:** [3-119-the-gates-of-hell.md](../Transcripts/3-119-the-gates-of-hell.md)
 **Hosts:** Marty Solomon & Brent Billings
@@ -262,11 +265,11 @@ Every scripture the hosts actually discuss, with the one-line point drawn from i
 
 ## Discussion Questions
 
-1. Jesus plants the church's defining promise at the "Gates of Hell" — the most pagan place around. Where are the "Caesarea Philippis" in your own context, and what would it look like to bring shalom *into* them rather than retreating to the "safe little corners"?
-2. Marty contrasts an **offensive** faith with the **defensive**, "play it safe" faith he was handed. Which have you been formed by, and where is the line between courageous engagement and recklessness?
-3. Peter's best day and worst day were the same day. How do we hold the reality that a moment of real revelation (sod) can be immediately followed by presuming to "rebuke the rabbi"? What does becoming "more Shimon" (the one who listens) look like for you?
-4. If "deny yourself, take up your cross" was shouted *to the pagan crowd* at Pandemonium, how does that change the way you hear it — as an invitation to outsiders rather than a private word to insiders?
-5. The hosts hold three readings of "the rock" (Peter, the confession, the literal cliff) without collapsing them into one. Where else might you be forcing a single "right answer" onto a text that is doing more than one thing at once?
+1. Jesus plants the church's defining promise at the "Gates of Hell"—the most pagan place in the region. What are the "Caesarea Philippi" places in your own context, and what would it look like to bring shalom *into* them rather than retreating to "safe little corners"?
+2. Marty contrasts an **offensive** faith with a **defensive** faith that tries to "play it safe." Which kind of faith has shaped you, and where is the line between courageous engagement and recklessness?
+3. Peter's best day and worst day were the same day. How do we make sense of the fact that a moment of God-given revelation (*sod*) can be immediately followed by a disciple presuming to rebuke his rabbi? What would becoming "more Shimon"—the one who listens—look like for you?
+4. If "deny yourself and take up your cross" was shouted *to the pagan crowd* gathered at the festival of Pandemonium, how does hearing it as an invitation to outsiders—rather than a private word to insiders—change what it means?
+5. The hosts hold three readings of "the rock" (Peter, the confession, and the literal cliff) without collapsing them into one. Where else might you be forcing a single "right answer" onto a text that is doing more than one thing at once?
 
 ---
 

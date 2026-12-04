@@ -1,5 +1,8 @@
 # Grappling with God, Part 2
 
+> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 14:** [bemadiscipleship.com/14](https://www.bemadiscipleship.com/14)  
+> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Reed Dent (guest) · *The BEMA Podcast* / Impact Campus Ministries
+
 BEMA 14 · Session 1
 Source transcript: [1-14-grappling-with-god-part-2.md](../Transcripts/1-14-grappling-with-god-part-2.md)
 Book: Genesis (Genesis 32–35; close readings of 32:22–32; 33:1–17; 34:25–29; 35:1–20)
@@ -112,13 +115,13 @@ Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed
 
 ## Discussion Questions
 
-1. The wrestling only starts once "Jacob was left alone" — no family to hide behind, no deal to cut. Where in your life do you most avoid being left alone with God, and what might that avoidance be protecting?
-2. Reed says God "didn't pass through fire and death to bandy crooked words" — he comes to wrestle, not argue. Where have you been trying to *out-talk* God (or your own identity) instead of grappling honestly?
-3. "It's a lifetime of wrestling that we're called to." Reed contrasts that with wanting to preach "the exact same sermon with the exact same beliefs" for 25 years. Which pulls at you more — the comfort of certainty or the call to keep wrestling?
-4. Jacob gets a new name but still hedges with Esau and fails at Shechem. How do you make peace with real transformation that is partial and slow rather than a "flip of the switch"?
-5. Marty: "God loves your chutzpah... but unchecked chutzpah can have deep consequences." Name a place your own fire/nerve is a gift — and a place it needs to be "submitted to God" before it costs you.
-6. The hosts leave the night-wrestler unidentified, "both wept" unresolved, and the hip paradox open. Which unresolved knot in this story are you most tempted to force shut — and can you sit with it as part of the wrestle?
-7. Marty wonders whether "Jacob ruined Jacob," collapsing from bold leader into timid old man. What's the difference between chutzpah that's been *mastered* and chutzpah that's simply been *broken*?
+1. The wrestling only starts once *"Jacob was left alone"*—with no family to hide behind and no deal to cut. Where in your life do you most avoid being left alone with God, and what might that avoidance be protecting?
+2. Applying Gandalf's words to God—*"I didn't pass through fire and death to bandy crooked words with a witless worm"*—Reed says God comes to wrestle with Jacob rather than argue. Where have you been trying to out-talk God, or dodge the truth about yourself, instead of grappling honestly?
+3. Reed says, *"It's a lifetime of wrestling that we're called to,"* contrasting that posture with a student who wanted to preach *"the exact same sermon with the exact same beliefs and confidence"* 25 years later. Which pulls at you more—the comfort of certainty or the call to keep wrestling?
+4. Jacob gets a new name, yet still hedges with Esau and fails at Shechem. How do you make peace with real spiritual transformation that is partial and slow rather than like flipping a light switch?
+5. Marty reminds listeners that God loves their *chutzpah*—their bold fire—but warns, *"Just make sure you submit it to God because sometimes it can cause us all great pain. Unchecked chutzpah can have deep consequences."* Where in your life is your own fire or nerve a gift, and where does it need to be submitted to God before it hurts you or others?
+6. The hosts leave several mysteries open in Jacob's story: who the night-wrestler actually was, whether both brothers wept or only Esau, and why the wounded man kept prevailing over his opponent. Which unresolved knot in this story are you most tempted to force shut, and what would it look like to sit with it as part of the wrestle?
+7. Marty wonders whether *"Jacob ruined Jacob,"* collapsing from a bold leader into a timid old man. What is the difference between *chutzpah* that has been mastered and *chutzpah* that has simply been broken?
 
 ## Sources
 
