@@ -1,156 +1,503 @@
 # A Tale of Two Kingdoms
 
-> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 18:** [bemadiscipleship.com/18](https://www.bemadiscipleship.com/18)  
-> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Chris Marshall (guest) · *The BEMA Podcast* / Impact Campus Ministries
+## Episode Overview
 
-BEMA 18 · Session 1
-Source transcript: [1-18-a-tale-of-two-kingdoms.md](../Transcripts/1-18-a-tale-of-two-kingdoms.md)
-Book: Exodus / Genesis (context episode — Genesis 47 and Exodus 19; a walkthrough of three Ray Vander Laan "That the World May Know," Vol. 8 — *God Heard Their Cry* — video lessons)
-Co-host: Brent Billings · Host: Marty Solomon · Guest: Chris Marshall (talmid)
+In this foundational hinge episode between Genesis and Exodus, [Marty Solomon](https://www.bemadiscipleship.com/hosts), [Brent Billings](https://www.bemadiscipleship.com/hosts), and guest [Josh Bossé](https://www.bemadiscipleship.com/hosts) step back to read Egypt not merely as a historical place, but as Scripture's primary metaphor for the clash between the kingdom of <abbr title="BEMA's term for human systems of order built on fear, coercion, self-preservation, and treating vulnerable people as expendable.">**empire**</abbr> and the kingdom of <abbr title="Hebrew for wholeness, peace, and flourishing order where everything and everyone is restored to its proper place.">**shalom**</abbr>. Walking through three lessons from [Ray Vander Laan](https://www.thattheworldmayknow.com/)'s 🎬 [*That the World May Know*, Volume 8: *"God Heard Their Cry"*](https://www.thattheworldmayknow.com/), the hosts contrast Genesis 1 with Egyptian creation mythology, trace how Goshen's abundance seduced Israel into Pharaoh's fear-driven story, and frame the plagues and Passover as God's campaign to get *"Egypt out of his people"* so they can <abbr title="Hebrew verb meaning 'to know' experientially and relationally through direct encounter rather than abstract information.">**yada**</abbr> him and choose which kingdom to trust.
 
-> **Session 1 overarching arc: partnership.** This is the hinge episode where the *narrative of God* begins. Having finished Genesis (preface + the family-of-God introduction), the hosts pause to set a macro frame before Exodus: the whole story — "from Exodus all the way through Revelation, and into church history, and all the way to today" (Marty) — is **a tale of two kingdoms**: a kingdom of **shalom** (order spoken by a God intimately connected to creation, built on *trust*) versus a kingdom of **empire** (order maintained by Pharaoh in the cartouche, built on *fear*). Egypt is the first metaphor for empire. The partnership arc surfaces precisely here: once God's people have been seduced by empire, God's problem shifts from "how do I get my people out of Egypt?" to "how do I get Egypt out of my people?" — and God answers it by looking for a **partner** who "hears the cry," then by inviting the whole people to *choose* which narrative they will trust (the Passover goat). Every day, "you and I get to choose which narrative we buy into" (Marty).
+---
 
-## Key Lessons
+## 1. Framing the Hinge: From Genesis to God's Narrative of Deliverance (Genesis 1–50; Exodus 1–14)
 
-- **There are two competing creation narratives, and they produce two opposite worlds.** Biblical order is spoken by a God both inside and outside creation; Egyptian order is *maintained* by Pharaoh or the vault collapses. Marty: *"There's a narrative built on fear and there's a narrative built on trust. These are these two competing narratives."* This is the frame the entire remaining story runs on.
-- **Egypt is a metaphor, not merely a place — "empire" that recurs in every era.** Marty: *"Egypt will become our first metaphor for this idea of empire... The Exodus story is so true, no matter which era you look at."* Pharaoh is deliberately unnamed because he represents the *system*. Brent: *"The story of pharaoh in the exodus is the story of the entire Egyptian system. It's not about the individual, it doesn't matter."*
-- **Israel didn't start out making bricks in misery — they started out with the best farmland on earth, and bought into empire anyway.** The land of Goshen was luscious, waist-deep barley; the real tragedy is that they "gave into the Egyptian narrative" (Marty, citing Joshua/Ezekiel's "put away the gods you worshiped in Egypt"). Empire looked like a comfortable middle-class life — until it turned and crushed them.
-- **God's new problem is internal: "how do I get Egypt out of my people?"** Marty: *"it's not going to be 'how do I get my people out of Egypt?' God has this new question... how do I get Egypt out of my people?"* God's method is sobering: *"If you really want empire, I will give you empire until that empire turns around and crushes you."* Empire only ever leads one direction.
-- **God works by seeking a partner who "hears the cry" — heart first, methods later.** Marty: *"God needs a partner... somebody who's going to help Him... he finds somebody who has His heart. He may not have His methods quite yet."* Moses has the heart (he sees injustice) but not the method (murder); he can be shaped — forty desert years to learn new methods.
-- **The call is not just to carry the message but to *be* the message — a whole kingdom of priests.** Marty: *"He's not just looking for Moses to go give the message, He's looking for Moses to go be the message... a kingdom of people that can show the world what God is like."* Brent ties Exodus 19 to this: God moves from Pharaoh as the sole mediator to *all* his people representing him.
-- **The plagues are a war of narratives — God against the gods of empire — ending in a forced, trusting choice.** Marty: God "is going to war against the Egyptian gods... another way we could say this is God is going to war against the narrative of empire." The tenth plague demands buy-in: slaughter a goat (symbol of Amun-Ra) and paint the blood on the doorpost — a public declaration of which story you trust.
-- **You cannot hold both kingdoms at once.** Marty: *"Empire and shalom are built on fundamentally different principles, and Jesus will tell us we can't serve both... both God and Mammon."* The "Godly empire" compromise is an illusion; the choice is real and daily.
+### Conversation Starters
 
-## East/West Lens
+1. [Marty Solomon](https://www.bemadiscipleship.com/hosts) describes `Genesis 1–11` as the <abbr title="Marty Solomon's term for Genesis 1–11: the high-level backstory inviting humanity to trust creation's goodness and partner with God.">**Preface**</abbr>, `Genesis 12–50` as the <abbr title="Marty Solomon's term for Genesis 12–50: the family-of-God setup before the main deliverance plot begins in Exodus.">**Introduction**</abbr>, and Exodus as the true opening of *"God's narrative"* running all the way through Jesus and Revelation. How does treating Exodus rather than Genesis 1 as the launch of the central plot reshape what a reader expects from the rest of Scripture?
+2. [Marty](https://www.bemadiscipleship.com/hosts) insists on examining Egypt *"not just as a work of history"* or academic geography, *"but also... as a metaphor"* for a recurring spiritual system. What risks or insights arise when readers treat an ancient historical nation simultaneously as a concrete setting and as an enduring metaphor across biblical eras?
 
-- **Order as *relationship/presence* (Hebraic) vs. order *maintained by a strongman* (Egyptian/empire).** The biblical God speaks order and remains "intimately connected, both inside and outside this world" (Marty); the Egyptian system places Pharaoh in the cartouche doing the work "or else the world would come crashing down." Two cosmologies, two postures of the heart: trust vs. fear.
-- **Knowing as experiential, not cerebral (*yada*).** The plagues aim that Israel, the Egyptians, *and* Pharaoh will *yada* — "experience" — that he is the LORD. Chris: *"To know experientially... to know its deepest most known truths."* Marty: *"It's not just a cerebral knowing... but it's an experiential knowing."* An Eastern category of knowledge-by-encounter.
-- **God named by concrete action-in-relationship, not abstraction — "a God who hears the cry."** Chris notes Israel "never cried out specifically to Adonai. They just cried out and God still heard them." Marty: *"This is not a God that's waiting for you to get the formula right or the incantation correct or the magical spell worked out."* Hebraic covenant faithfulness over Western ritual-mechanics.
-- **Metaphor and word-picture carry the theology (Egypt, the cartouche, the stick).** The hosts read Egypt "not just in its academic history, not just in its physicality, but... as a metaphor" (Marty). The shepherd's-crook/stick is a concrete, visual sign of coercive power — meaning rides on the image, not a propositional definition.
-- **Communal/missional identity over individualized salvation (a *kingdom* of priests).** Salvation is corporate vocation: the whole people become God's representatives (Exodus 19), not a collection of privately-rescued individuals. Brent: God moves from the few who "can go" into the sanctuary to "I want my entire people to represent me."
-- **Reading the Text in its own ancient world (archaeology, Egyptian mythology, the Ibiru).** The lens leans on Ray Vander Laan's visuals, Egyptian creation myth (Ra/Amun-Ra, the barge on the watery chaos), the Ibiru work records, and metallurgy — truth excavated in its own setting rather than flattened into a modern frame.
-- **Avoiding presentism while still letting the text indict the present.** Marty is emphatic the lesson is not partisan ("I taught this exact same lesson in the last administration") — the ancient narrative is read on its own terms, *then* allowed to interrogate "which story we've bought into" today.
+### Core Insights & Context
 
-## Recurring Through-lines
+- **Genesis recap—from creation trust to a dysfunctional family:** Reviewing the journey so far, [Marty](https://www.bemadiscipleship.com/hosts) summarizes the <abbr title="Marty Solomon's term for Genesis 1–11: the high-level backstory inviting humanity to trust creation's goodness and partner with God.">**Preface**</abbr> (`Genesis 1–11`) as God declaring creation <abbr title="Hebrew for 'good,' used repeatedly across Genesis 1 to describe God's ordered creation.">**tov**</abbr> and <abbr title="Hebrew for 'very good,' pronouncing the completed creation order in Genesis 1:31.">**tov meod**</abbr>, freeing humanity to trust the story and partner in caring for the world. The <abbr title="Marty Solomon's term for Genesis 12–50: the family-of-God setup before the main deliverance plot begins in Exodus.">**Introduction**</abbr> (`Genesis 12–50`) follows a flawed, *"dysfunctional family"* that nevertheless models hospitality, love, self-sacrifice, and forgiveness.
+- **Connecting Episode 17's pause on wrath:** Recalling [Episode 17](./1-17-a-god-who-hears-the-cry.md), [Marty](https://www.bemadiscipleship.com/hosts) and [Josh Bossé](https://www.bemadiscipleship.com/hosts) note that three troubling judgment stories—Noah's flood, Sodom and Gomorrah, and the Exodus firstborn—appear less like *"stories of terror"* and more like *"love at work,"* showing a God committed to the oppressed and exercising corrective discipline.
+- **Visualizing the setting through Ray Vander Laan:** [Brent Billings](https://www.bemadiscipleship.com/hosts) and [Marty](https://www.bemadiscipleship.com/hosts) explain that this episode departs from their usual text-only format by walking through the first three video lessons of [Ray Vander Laan](https://www.thattheworldmayknow.com/)'s 🎬 [*That the World May Know*, Volume 8: *"God Heard Their Cry"*](https://www.thattheworldmayknow.com/), noting that digital streaming makes the visual material more accessible for discussion groups.
+- **East/West Lens — History carrying metaphor:** Rather than separating historical fact from theological symbol, [Marty](https://www.bemadiscipleship.com/hosts) frames Egypt as both a physical empire in the ancient Near East and a lens through which the rest of Scripture critiques human systems built on fear.
 
-- **Partnership (Session 1 arc) — God seeks a human partner who "hears the cry."** The arc's clearest statement in Exodus's opening: Marty corrects his own phrasing from "a leader" to *"God needs a partner."* God starts with Moses (heart before method) in order to make a whole people who can "be the message." The episode frames the entire covenant project as God refusing to act alone.
-- **Trust the story vs. the narrative of fear (empire vs. shalom).** The anchor motif of the episode and the named spine of all the teaching to come: *"we find ourselves in a tale of two kingdoms. There's a kingdom of shalom and there's a kingdom of empire and every day you and I get to choose which narrative we buy into"* (Marty). Directly extends the Genesis "trust the story" through-line into the national narrative.
-- **Shalom — order, the outsider brought in, everything in its proper place.** Marty's test for which narrative you've bought into: *"there should be the outsider being brought in, there should be everything being put back in its proper place, that would be shalom"* — vs. empire's expendable "poor, the refugee, the alien, the orphan, the widow, the elderly."
-- **"When life is cheap, you have the wrong story."** The cost-of-empire motif: Brent (quoting Ray) — *"if you see a culture where life is cheap, and sacrifice of others is acceptable to sustain your own obsession with pleasure... you have the wrong story."* Dramatized by the slaves dying "like flies" at the 600–800° furnaces.
-- **God hears the cry (covenant memory).** Explicit callback-thread: this is "the same God we encountered in Genesis... a God who would remember the covenant, the rainbow, Noah. The God who had walked the blood path" (Marty). Points directly back to 1-4 (bow in the clouds) and 1-10 (the blood path), and forward to 1-17's title.
-- **Choosing the narrative / costly buy-in (the Passover goat).** The arc's recurring demand that trust become a public, risky act: painting Amun-Ra's blood on the doorpost is "God saying, 'I want you to trust the story. It's time for you to step out, it's time for you to tell me where you stand.'"
-- **Be the message, not just bring it (kingdom of priests).** Vocation-as-witness: a motif that will run forward through Sinai and beyond — "a kingdom of Moseses" who "show the world what God is like."
+### Illustrations, Quotes & Callbacks
 
-## Episode Flow (coverage backbone)
+- **Quote on the inflection point:** [Josh](https://www.bemadiscipleship.com/hosts) urges listeners to *"really open your ears for this one, because if you miss this idea, a lot of the journey ahead, you'll be missing out on it, because this is... a foundational idea for BEMA."*
+- **Callbacks to Session 1:** Connects the Genesis preface and patriarchs ([Episodes 1–16](./1-01-trust-the-story.md)) and the wrath-and-mercy pause ([Episode 17](./1-17-a-god-who-hears-the-cry.md)) directly into the Exodus arc ahead.
 
-A sequential walkthrough of every teaching beat, in order. Used to verify full coverage.
+---
 
-1. **Welcome & "talmid" defined.** Brent introduces guest Chris Marshall; Marty defines *talmidim* = "disciples," *talmid* singular — "Talmid Chris."
-2. **Review of Genesis & last week.** Marty recaps the preface (Genesis 1–11, "trust the story"), the family-of-God introduction (Avram, Isaac, Jacob, Joseph; Judah's cycle-breaking confession), and the pause episode on the "God of wrath" / insecurity before entering Exodus.
-3. **Framing the macro move: Egypt as metaphor.** The plan to "take a macro look at the story" and read Egypt as the first metaphor for *empire* vs. *shalom*; the DVD methodology explained (Ray Vander Laan, *That the World May Know* Vol. 8, *God Heard Their Cry*, lessons 1–3; copyright-honored, not played).
-4. **Video 1 — "How Big Is Our God?": two creation narratives.** Egyptian creation myth: Ra hovering/accidentally creating over a murky swamp (Chris), paralleling — and contrasting — God hovering over the chaotic waters but creating *intentionally*. The cartouche: the god pictured *within* the space you also occupy (Brent).
-5. **Pharaoh as priest-king who maintains the vault.** Pharaoh is the chief priest, the human link to the gods, who "does the work" to keep the cartouche/vault of order against the watery chaos above and below. Fear-order vs. trust-order named.
-6. **Pharaoh deliberately unnamed = the system.** Chris: the Bible doesn't say *which* Pharaoh; "each pharaoh is represented by the character of Pharaoh." Brent: it's "the story of the entire Egyptian system."
-7. **Video 1's closing question — "Have we bought into the wrong story?"** Marty's extended non-partisan disclaimer (taught identically under Obama and Trump); the diagnostic: shalom brings the outsider in and puts things in their proper place; the wrong story makes the poor/refugee/alien/orphan/widow/elderly expendable. Brent quotes Ray: "if... life is cheap... you have the wrong story." The two kingdoms are named **empire** and **shalom** — the spine "from Exodus all the way through Revelation."
-8. **Video 2 — "Israel in Bondage: God Heard Their Cry": the land of Goshen.** The lush, waist-deep barley; Ray's two-step from green harvest into "absolutely barren desert." *National Geographic* topsoil study — Goshen/Nile Delta ~100 feet of topsoil (vs. ~6 feet in the U.S. Great Plains/Northwest). Israel's nomadism made the flood-cycle workable; Genesis 47 cited.
-9. **Chris's "one foot in barley, one foot in desert" image.** A priest of the Nile asking "which God brings you order?" — a near-unanswerable empire narrative when you can *see* the straight line between harvest and wasteland.
-10. **Israel bought into the narrative.** Joshua/Ezekiel: "put away the gods you worshiped in Egypt"; they "gave in to the Egyptian narrative." The comfortable middle-class life (Ibiru work records: 10-day week with a weekend, three-room apartments, provided food/water) — empire as seduction.
-11. **The cost of empire: metallurgy and expendable lives.** Egypt's leading iron/metal technology (bellows → hotter fire → stronger metal; the Iron/Bronze Age framing — "metal was the oil of their day"). Tools for the Israelite farmers, built at furnaces of 600–800° where "slaves would just drop like flies."
-12. **The turn: a Pharaoh who "knew not Joseph," and the stick.** Empire turns on its beneficiaries. Pharaoh pictured over and over holding the shepherd's-crook/stick — held *over* people (Brent), a temple scene (Karnak?) of captives held by the hair under the stick of coercion.
-13. **God goes looking for a partner.** Marty's correction: not just "a leader" — "God needs a partner." Moses has God's heart (sees injustice) but not the method (murder); he can be shaped (40 desert years). Ray: "be people that hear the cry."
-14. **Chris's comfort note & Marty on the God of Genesis.** Israel "never cried out specifically to Adonai... God still heard them." Marty: the same covenant-remembering God (rainbow/Noah, the blood path) — "when the cry goes up, He hears it"; good news to the crying, warning to the cry-causer.
-15. **Brent's Exodus 19 move — from Pharaoh-mediator to a kingdom of priests.** "I have made you like God to pharaoh" → "I will make you a kingdom of priests." Marty: the missional point — go *be* the message, "a kingdom of Moseses."
-16. **Video 3 — "Finger of God: The Plagues": a competition of the gods.** Ray frames the plagues as the gods of Egypt (in Pharaoh) vs. the creator God. The sticks-to-snakes sign; the Text says Moses's *stick* (not snake) swallowed the magicians' sticks — "make no mistake... this is about sticks" (the crook of empire vs. the shepherd's staff of God).
-17. **The plagues attack the hierarchy of deities + *yada*.** God knocks out Egyptian gods "like bowling pins" from the bottom; the goal that Israel, the Egyptians, *and* Pharaoh will all *yada* (experientially know) that he is the LORD → therefore God wars against *empire itself*.
-18. **Plague 10 and the forced choice (Passover goat).** Israel has only watched so far; now God demands buy-in — slaughter a goat/lamb (Amun-Ra's animal) and paint the blood on the doorpost: a public declaration against Egypt's chief god. "They get an opportunity to choose which narrative."
-19. **Closing: you cannot serve both kingdoms.** Empire and shalom run on fundamentally different principles; no "Godly empire" compromise ("God and Mammon"). Marty's provocation to compare two inauguration speeches and ask: cartouche-and-strongman, or the way of Jesus? What does our security/comfort/leisure cost?
-20. **Sign-off.** Socials; the "Chris-tofu" running gag.
+## 2. Two Creation Narratives: Spoken Order versus Pharaoh's Cartouche (Genesis 1:1–2:3)
 
-**Coverage verification:** Both read passages (Genesis 47:5-6; Exodus 19:5-6) are carried into the sections below, as are the three RVL videos' teaching beats. Every Hebrew/idiom term named in the transcript (*talmid/talmidim*, *tohu va'vohu*, *yada*, *mammon*) appears under Terminology, along with the episode's key metaphors (cartouche, Goshen, the stick/shepherd's-crook, Amun-Ra/Ra). Every named reference (Ray Vander Laan / *That the World May Know* Vol. 8; *National Geographic*; Egyptian creation mythology; the Ibiru records; Rabbi David Fohrman, flagged for upcoming episodes) appears under References. Stated tensions (the creation-myth parallels; unnamed Pharaoh; Goshen's riches vs. the "slavery" image; "God gives you empire until it crushes you"; stick-vs-snake; the goat of Amun-Ra; "can't we have a Godly empire?") appear under Narrative Tensions. **No single chiasm is taught in this episode** — the structural device is the sustained *empire vs. shalom* juxtaposition (and the paired sticks) — so the Chiasms section is omitted; the juxtaposition is captured under Narrative Tensions, Terminology, and the Episode Flow.
+### Conversation Starters
 
-## Narrative Tensions
+1. Comparing `Genesis 1` with Egyptian creation mythology, [Josh Bossé](https://www.bemadiscipleship.com/hosts) highlights a striking flip: in Egypt, Pharaoh alone bears the divine image while ordinary humans are an accidental byproduct—*"little bugs scurrying around trying not to get stepped on by Ra"*—whereas Genesis 1 declares all humanity made in God's image. Why would an ancient audience hearing those shared watery-chaos motifs recognize Genesis 1 as a radical political and theological polemic?
+   - **Why This Debate Matters:**
+     - If readers miss the Egyptian creation backdrop, Genesis 1 can sound like an abstract science debate rather than a bold counter-story about human dignity and divine care.
+     - Recognizing the parallel shows how Scripture uses familiar ancient imagery (*hovering over dark waters*) to dismantle a worldview built on fear, hierarchy, and self-preservation.
+2. [Brent Billings](https://www.bemadiscipleship.com/hosts) relays [Ray Vander Laan](https://www.thattheworldmayknow.com/)'s diagnostic test: *"If you see a culture where life is cheap and sacrifice of others is acceptable to sustain your own obsession with pleasure and entertainment and wealth, you have the wrong story."* How does that diagnostic test sharpen the distinction between <abbr title="BEMA's term for human systems of order built on fear, coercion, self-preservation, and treating vulnerable people as expendable.">**empire**</abbr> and <abbr title="Hebrew for wholeness, peace, and flourishing order where everything and everyone is restored to its proper place.">**shalom**</abbr> as competing creation cosmologies rather than merely rival political preferences?
 
-Each entry: surface problem, classification tag, cited quote, normalized verse citation + link, and resolution or open flag.
+### Core Insights & Context
 
-| Surface problem | Tag | Cited quote (speaker) | Verse citation + link | Resolution / status |
-|---|---|---|---|---|
-| Why does the Egyptian creation story look so much like Genesis 1 (hovering over the waters)? | `unstated-cultural-assumption` | Chris: *"Ra sitting or almost hovering over a murky swamp and him causing, accidentally, the whole world to come into being. Sounds a lot like God hovering over the chaotic waters... but God intentionally makes the world."* | [Genesis 1:1-2](https://www.biblegateway.com/passage/?search=Genesis%201%3A1-2&version=NIV) | **Resolved (lens):** Genesis deliberately echoes the familiar Egyptian form to tell a story with "totally different implications" (Marty) — intentional, good creation by a God both inside and outside it, vs. accidental order maintained by a strongman. |
-| Which Pharaoh was it? Doesn't the Bible care? | `logic-gap` | Chris: *"he's not important in the sense of you don't need to know which one it is. It's just Pharaoh... Each pharaoh is represented by the character of Pharaoh."* | [Exodus 1:8](https://www.biblegateway.com/passage/?search=Exodus%201%3A8&version=NIV) | **Resolved (literary):** Pharaoh is deliberately generic because he represents the *system* of empire; "it's not about the individual, it doesn't matter" (Brent). The narrative stays true "no matter which era you look at." |
-| If Israel went to Egypt and got the richest farmland on earth, why do we picture only brick-making misery? | `unstated-cultural-assumption` | Marty: *"the Israelites didn't go down to Egypt and get handed a miserable life making bricks... they were handed the richest farmland on the planet. They had it really, really good."* | [Genesis 47:5-6](https://www.biblegateway.com/passage/?search=Genesis%2047%3A5-6&version=NIV) | **Resolved (archaeology/text):** Goshen's ~100-foot topsoil + Israel's nomadism made it ideal; the real tragedy is that comfort seduced them into empire's narrative (Joshua/Ezekiel: "put away the gods you worshiped in Egypt"). |
-| Is standing "one foot in barley, one foot in the desert" even a losing argument for God's people? | `logic-gap` | Chris: *"a priest of the god of the Nile... 'Which God brings you order?' ... it'd be a tough narrative at that point to counter."* | [Exodus 8:19](https://www.biblegateway.com/passage/?search=Exodus%208%3A19&version=NIV) | **Open — dance with it:** The visible green-vs-barren line makes empire's "order" persuasive. Marty turns it on the listener: Americans would likely say God is "over here in the lush barley fields," not the desert — the uncomfortable self-indictment is left standing. |
-| How is "I'll give you empire until it crushes you" a *godly* response? | `theodicy / logic-gap` | Marty: *"If you really want empire, I will give you empire until that empire turns around and crushes you. Because that's how the cycle always works."* | [Exodus 1:11-14](https://www.biblegateway.com/passage/?search=Exodus%201%3A11-14&version=NIV) | **Resolved (lens):** Not vindictiveness but the intrinsic logic of empire — those who "lived off the back of empire... became the very people that sat at the bottom of the empire." God's aim is to get "Egypt out of my people." |
-| Did God hear Israel even though they never cried out to him by name? | `logic-gap` | Chris: *"the Israelites never cried out specifically to Adonai. They just cried out and God still heard them."* | [Exodus 2:23-25](https://www.biblegateway.com/passage/?search=Exodus%202%3A23-25&version=NIV) | **Resolved (lens):** This is the Genesis covenant-God who "remembers" — "not a God that's waiting for you to get the formula right or the incantation correct" (Marty). The cry itself is heard. |
-| Why does the Text say Moses's *stick* (not his snake) swallowed the magicians'? | `translation-disagreement` | Chris: *"Moses's staff swallows or eats up the other staffs."* Marty: *"it doesn't say Moses's snake ate the other snakes, it says Moses's stick... this is about sticks."* | [Exodus 7:10-12](https://www.biblegateway.com/passage/?search=Exodus%207%3A10-12&version=NIV) | **Resolved (literary, per Ray):** The narrator points past the mechanics to the symbol — the shepherd's-crook of empire (Pharaoh's absolute power) swallowed by the true shepherd's staff of God. "Make no mistake... this is about sticks." |
-| Why would God command painting *goat/lamb* blood on the doorpost — isn't that just a protective rite? | `unstated-cultural-assumption` | Marty: *"take a goat... slaughter it and wipe its blood all over your doorpost... telling all the Egyptians how you feel about their chief god."* | [Exodus 12:21-23](https://www.biblegateway.com/passage/?search=Exodus%2012%3A21-23&version=NIV) | **Resolved (lens):** The goat/ram is Amun-Ra's animal, so the blood is a *public declaration* against Egypt's chief god — "it's time for you to tell me where you stand." A costly act of trust, not mere protection. |
-| Can't we just build a *godly* empire — have both? | `arc question` | Marty: *"Empire and shalom are built on fundamentally different principles, and Jesus will tell us we can't serve both... both God and Mammon. You can't have both."* | [Exodus 19:5-6](https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV) | **Open / arc-flagged:** Named as the core daily choice of the whole BEMA arc ("a tale of two kingdoms... every day you and I get to choose"). The "Godly empire" is rejected as incoherent; resolution is lived, not merely argued. |
+- **Shared imagery, opposite implications:** Summarizing RVL's first lesson (*"How Big Is Our God?"*), [Marty](https://www.bemadiscipleship.com/hosts) and [Josh](https://www.bemadiscipleship.com/hosts) observe astonishing parallels between `Genesis 1:1–2` ([Genesis 1](#genesis-1)) and Egyptian myth: a deity over a murky, dark swamp, light emerging, and waters separating. Yet while Genesis portrays God intentionally speaking <abbr title="Hebrew for wholeness, peace, and flourishing order where everything and everyone is restored to its proper place.">**shalom**</abbr> out of <abbr title="Hebrew phrase meaning 'formless and void' or chaos in Genesis 1:2, out of which God speaks good order.">**tohu va'vohu**</abbr>, the Egyptian account presents <abbr title="The Egyptian sun god (later paired with Amun as Amun-Ra), depicted in myth hovering over a primeval swamp and sailing around the ordered world.">**Ra**</abbr> creating divine children in the heavens while humans arise accidentally from Ra's tears.
+- **Pharaoh inside the cartouche:** [Marty](https://www.bemadiscipleship.com/hosts) explains that in Egyptian hieroglyphs, Pharaoh's name always appears inside an oval-rectangular <abbr title="An oval or rectangular royal frame in Egyptian hieroglyphs enclosing Pharaoh's name, representing the ordered vault of earth held open against surrounding chaotic waters.">**cartouche**</abbr> representing the ordered vault of earth, surrounded above and below by chaotic waters along which the sun god sails in a barge. Acting as human representative of the divine (which [Brent](https://www.bemadiscipleship.com/hosts) compares loosely to a Greek demigod figure), Pharaoh's job is to hold that vault open so chaos does not flood the world.
+- **Order for the gods' sake vs. order for creation's sake:** [Josh](https://www.bemadiscipleship.com/hosts) notes that when a pyramid-mound rises from the primeval swamp, the resulting order is *"not good for you"*—it exists solely to keep the gods and Pharaoh satisfied. By contrast, God's narrative establishes order as a gift for humanity (`Genesis 1:26–31`), crowning it with Sabbath rest rather than anxious labor.
+- **East/West Lens — Trust versus fear:** [Marty](https://www.bemadiscipleship.com/hosts) names the foundational contrast as *"a tale of two kingdoms"*: a kingdom of <abbr title="BEMA's term for human systems of order built on fear, coercion, self-preservation, and treating vulnerable people as expendable.">**empire**</abbr> built on fear and self-preservation (*"if we don't hold up the system, the sky falls"*), and a kingdom of <abbr title="Hebrew for wholeness, peace, and flourishing order where everything and everyone is restored to its proper place.">**shalom**</abbr> built on trust (*"this is my world, and I am inviting you to help put it back together"*).
 
-## Terminology
+### Scripture & Narrative Tensions
 
-- **talmid / talmidim** (תלמיד / תלמידים) — "disciple(s)," singular/plural; a learner who follows a rabbi. Chris is introduced as a *talmid*. Marty: *"Talmidim means disciples, plural. Talmid, singular. Chris is a talmid."*
-- **tohu va'vohu** (תהו ובהו) — "chaos / formless void"; the pre-creation state out of which God "spoke order... and He called this order good." Marty: *"out of what we call tohu va-vohu in the Hebrew. Out of chaos God spoke order."* The biblical order-from-chaos contrasted with the Egyptian narrative.
-- **yada** (ידע) — "to know" experientially and intimately, not merely cerebrally; the aim of the plagues is that Israel, the Egyptians, and Pharaoh will all *yada* that he is the LORD. Chris: *"To know experientially... to know its deepest most known truths."* Marty: *"it's not just a cerebral knowing... but it's an experiential knowing."*
-- **mammon** — "wealth" personified as a (later) rival god; Jesus' "you cannot serve both God and mammon" is read as "you cannot serve both empire and shalom." Marty: *"both God and Mammon — mammon being a much later god in the story. You can't have both."*
-- **cartouche / "the vault"** — the Egyptian image of ordered space in which the god is pictured, bounded above and below by watery chaos; Pharaoh does the work to keep it in order. Brent: *"in that cartouche imagery their god is actually within the space that you are also in."* Marty: Pharaoh "sits in this vault of order and maintains that order because of the work that he does."
-- **Goshen / the Nile Delta** — the lush, waist-deep-barley farmland where Israel settled (Genesis 47); "the best topsoil on the face of planet Earth" (~100 feet). Marty: *"the place where the Israelites were asked to settle was the best farmland on planet Earth."*
-- **the stick / shepherd's-crook (of Pharaoh)** — the recurring hieroglyphic symbol of Pharaoh's coercive power, held *over* people; set against the true shepherd's staff of God. Chris: *"He's holding a shepherd's crook."* Brent: *"He's usually holding it over people."* Marty: "the threatening stick of power, the threatening stick of empire."
-- **Ra / Amun-Ra** — the Egyptian creator/chief god; Ra "hovering over a murky swamp" in the creation myth; Amun-Ra's animal is the ram/lamb/goat, which is why the Passover animal is a direct affront. Marty: *"The chief god of the Egyptian system symbolized by a ram or a lamb or a goat."*
-- **Ibiru** (he-be-roo) — a people-group named in Egyptian records (possibly cognate to "Hebrew") who did seasonal labor for Pharaoh under comfortable middle-class conditions. Marty: *"We found lots of Egyptian records that talk about the Ibiru... 'Boy, that sounds like an awful lot like "Hebrew."'"*
-- **empire vs. shalom** — the two named "kingdoms": empire = order maintained by Pharaoh, built on fear, with expendable people; shalom = order spoken by God, built on trust, the outsider brought in and everything in its proper place. Marty: *"There's a kingdom of shalom and there's a kingdom of empire."*
+- **Creation-myth parallels (`unstated-cultural-assumption`):** `Genesis 1:1, 2, 3, 26, 27, 31` ([Genesis 1](#genesis-1)). Both Genesis and Egyptian mythology begin with darkness, watery chaos, and light. **Resolved (lens):** [Josh](https://www.bemadiscipleship.com/hosts) and [Marty](https://www.bemadiscipleship.com/hosts) read the overlap as deliberate counter-storytelling: Genesis adopts the ancient near-eastern vocabulary to proclaim intentional goodness, universal image-bearing, and divine relationship instead of cosmic accident.
 
-## Illustrations & Stories
+### Key Terms & Word Studies
 
-- **The cartouche with the god pictured *inside* the space (Brent).** Unlike gods who are "out there," the Egyptian god is depicted within the ordered vault "that you are also in" — a visual for an order that must be actively maintained from the inside. *"in that cartouche imagery their god is actually within the space that you are also in."*
-- **Ray's two steps from barley into barren desert (Marty).** The signature visual: he introduces the video standing in waist-deep green harvest, then "takes two steps and... you go from this amazing green background... into absolutely barren desert" — later a straight line where "on the left... waist-deep barley. On the right, there's not a green leaf at all."
-- **"One foot in barley, one foot in the desert" (Chris).** The living metaphor of a Nile priest standing astride the line asking "which God brings you order?" — turned on the modern believer: we'd assume God is "over here in the lush wonderful barley fields," not the desert.
-- **The *National Geographic* topsoil cutaways (Marty).** The U.S. Great Plains / volcanic Northwest ranked #2 and #3 at ~6 feet of topsoil; Goshen/Nile Delta so deep (~100 feet) "they couldn't even do the cutaway... It was too deep."
-- **The furnaces where slaves "drop like flies" (Marty).** Egypt's metallurgical furnaces burning "somewhere between... 600–800 degrees," worked by Israelite laborers — the concrete cost of empire where "life is cheap and people are expendable."
-- **Pharaoh holding captives by the hair under the stick (Marty).** A temple scene (possibly Karnak) with Pharaoh gripping "all these people groups and the nations by the hair," the "threatening stick of power" in hand — empire's coercion rendered in stone, "every time you turn the corner."
-- **Metal as "the oil of their day" (Marty).** History classified by metal (bronze age, iron age) because "metal ruled the world"; Egypt's bellows-driven hotter fires gave it the leading technology — the economic engine of its empire.
-- **Compare two inauguration speeches (Marty, closing provocation).** A homework image: pull up the last two U.S. inauguration speeches ("an equal opportunity offender") and ask whether you're hearing "a cartouche with a man in the middle saying, 'Don't you worry, we'll keep the vault in order'" — or the way of Jesus.
+- <abbr title="Hebrew phrase meaning 'formless and void' or chaos in Genesis 1:2, out of which God speaks good order.">**tohu va'vohu**</abbr> (תהו ובהו): The formless, empty chaos of `Genesis 1:2` out of which God speaks <abbr title="Hebrew for 'good,' used repeatedly across Genesis 1 to describe God's ordered creation.">**tov**</abbr> order—order that later begins to devolve back toward chaos across `Genesis 1–11`.
+- <abbr title="An oval or rectangular royal frame in Egyptian hieroglyphs enclosing Pharaoh's name, representing the ordered vault of earth held open against surrounding chaotic waters.">**cartouche**</abbr>: The hieroglyphic oval framing Pharaoh's name, symbolizing the fragile vault of order Pharaoh must maintain against the waters above and below.
+- <abbr title="Hebrew for wholeness, peace, and flourishing order where everything and everyone is restored to its proper place.">**shalom**</abbr> (שלום): Wholeness, harmony, and life-giving order spoken by God and sustained through trust, contrasted with <abbr title="BEMA's term for human systems of order built on fear, coercion, self-preservation, and treating vulnerable people as expendable.">**empire**</abbr>, which sustains order through fear and coercion.
 
-## References
+### Topic-Specific Diagram
 
-- **Ray Vander Laan — *That the World May Know*, Vol. 8: *God Heard Their Cry*** (Focus on the Family), lessons 1–3: "How Big Is Our God?", "Israel in Bondage: God Heard Their Cry," and "Finger of God: The Plagues." The episode walks through these three video lessons (not played, out of respect for copyright). Marty: *"My teacher... Ray Vander Laan did a series... volume eight... called God Heard Their Cry."*
-- ***National Geographic*** — the study ranking global topsoil depth; Goshen/Nile Delta as the deepest/most fertile on earth. Marty: *"National Geographic did a study... these cutaways of the top 10 farmland areas on the globe."*
-- **Egyptian creation mythology (Ra / Amun-Ra; the cartouche; the barge on the watery chaos).** The contrast partner to Genesis 1 throughout Video 1. Chris: *"Ra sitting or almost hovering over a murky swamp."*
-- **Egyptian records of the Ibiru / tomb-and-infrastructure labor (10-day week, three-room apartments).** The archaeological basis for the "comfortable middle-class" picture of life under Pharaoh. Marty: *"We found lots of records about what this life was like."*
-- **Rabbi David Fohrman** — flagged as the source for the upcoming plagues/Exodus episodes. Marty: *"we're going to spend a lot of time in the plagues and the Exodus story and Fohrman's material coming up here in the next couple podcasts."*
-- **Deuteronomy / Joshua / Ezekiel — "put away the gods you worshiped in Egypt."** The biblical witness that Israel adopted Egypt's gods. Marty: *"Put away the gods that you worshiped in Egypt. Ezekiel says that they worshiped the gods in Egypt."* [Joshua 24:14 (NIV)](https://www.biblegateway.com/passage/?search=Joshua%2024%3A14&version=NIV) · [Ezekiel 20:7-8 (NIV)](https://www.biblegateway.com/passage/?search=Ezekiel%2020%3A7-8&version=NIV)
+```mermaid
+flowchart TB
+    subgraph EGYPT["Kingdom of Empire (Egyptian Narrative)"]
+        E1["Accidental creation from Ra's tears"]
+        E2["Pharaoh alone bears god's image in the cartouche"]
+        E3["Order maintained by fear and self-preservation"]
+        E4["Life is cheap to sustain the top"]
+        E1 --> E2 --> E3 --> E4
+    end
 
-## Callbacks & Cross-References
+    subgraph SHALOM["Kingdom of Shalom (Biblical Narrative)"]
+        S1["Intentional spoken order: tov meod"]
+        S2["All humanity bears God's image and enters Sabbath"]
+        S3["Order sustained by trust and partnership"]
+        S4["God is for creation and hears the vulnerable"]
+        S1 --> S2 --> S3 --> S4
+    end
+```
 
-- **Genesis 1 — order spoken out of *tohu va'vohu*.** The biblical creation narrative is the explicit contrast partner to the Egyptian myth. Marty: *"out of chaos God spoke order... He called this order good. It's Genesis 1, it's where the story starts."* (Callback to the preface, 1-7.) [Genesis 1 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV)
-- **Genesis 1–11 "trust the story" + the family-of-God introduction.** Marty's opening review: the preface's plea to trust God's love/value/acceptance, and the family (Avram → Isaac → Jacob → Joseph; Judah stopping "the cycle of deception"). (Callbacks to 1-7 through 1-16.)
-- **The God who *remembers* — Noah/the rainbow and the blood path.** The God who hears the cry is "the same God we encountered in Genesis... who would remember the covenant, the rainbow, Noah. The God who had walked the blood path" (Marty). (Callbacks to 1-4, *His Bow in the Clouds*, and 1-10, *Walking the Blood Path*.)
-- **Genesis 47 — Israel settled in Goshen's best farmland.** Brent: *"That was the reference from Genesis 47 they mentioned in the video."* [Genesis 47:5-6 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2047%3A5-6&version=NIV)
-- **Exodus 19 — "a kingdom of priests."** Brent's move from Pharaoh-as-sole-mediator to the whole people representing God. [Exodus 19:5-6 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV)
-- **Forward pointer — the plagues / Exodus 1–14 and Fohrman's material.** Marty: *"Get all refreshed on your Exodus story, Exodus 1 through 13, 14-ish. That's where we'll be for a little while."* (Points ahead to the next episodes, including 1-19.)
-- **Jesus on God and Mammon.** The two-kingdoms frame explicitly extended to the Gospels: "Jesus will tell us we can't serve both... both God and Mammon." [Matthew 6:24 (NIV)](https://www.biblegateway.com/passage/?search=Matthew%206%3A24&version=NIV)
-- **"A tale of two kingdoms" as the spine of the whole arc.** Marty names the phrase that "is going to run through my entire teaching from Exodus all the way through Revelation, and into church history, and all the way to today." (Forward pointer across the entire series.)
+### Illustrations, Quotes & Callbacks
 
-## Discussion Questions
+- **Quote on cheap life:** [Brent](https://www.bemadiscipleship.com/hosts) cites [Ray Vander Laan](https://www.thattheworldmayknow.com/)'s warning from Lesson 1: *"If you see a culture where life is cheap and sacrifice of others is acceptable to sustain your own obsession with pleasure and entertainment and wealth, you have the wrong story."*
+- **Callback to [Episode 1](./1-01-trust-the-story.md):** Revisits *tohu va'vohu*, *tov meod*, universal image-bearing, and Sabbath as the baseline of *"trust the story."*
 
-1. Marty says that every day "you and I get to choose which narrative we buy into," whether the kingdom of empire or the kingdom of shalom. Where in your ordinary week do you feel the pull of an order built on fear, and what would a small, concrete act of shalom look like in that exact spot?
-2. The hard reframe of this episode is that Israel's deepest problem was not being in Egypt, but having Egypt inside them. What part of empire's narrative have you internalized so thoroughly that simply changing your circumstances would not free you from it, and how might God go about getting Egypt out of you?
-3. Marty and Brent offer a test for these two stories: shalom brings the outsider in and puts everything in its proper place, while empire treats the poor, the refugee, the alien, the orphan, the widow, and the elderly as expendable. Looking honestly at your culture and your own daily habits, which story does the evidence point to, and where do you see that most clearly?
-4. Marty insists that you cannot build a "Godly empire," because empire and shalom are built on fundamentally different principles. Where are you most tempted to believe you can have both God's heart and empire's security, comfort, or control, and what does Jesus's teaching that you cannot serve both God and Mammon expose about that temptation?
-5. God looks for a partner who hears the cry—someone who shares his heart even before learning his methods, just as Moses saw injustice before spending forty years in the desert unlearning violence. Where do you sense God's heart stirring in you toward an injustice, and how might he be inviting you to let him reshape your methods before you act?
-6. The Passover goat was the symbol of Egypt's chief god, Amun-Ra, so painting its blood on the doorpost was a public, costly declaration of allegiance. What would be your equivalent today—a visible, risky act that tells the people watching around you which kingdom you have actually chosen?
+---
 
-## Sources
+## 3. Nimrod, Mitzrayim, and the Two Faces of Empire (Genesis 10:6–12; 11:1–9)
 
-- Transcript: [1-18-a-tale-of-two-kingdoms.md](../Transcripts/1-18-a-tale-of-two-kingdoms.md)
-- [Genesis 47:5-6 (Israel settled in Goshen, NIV)](https://www.biblegateway.com/passage/?search=Genesis%2047%3A5-6&version=NIV)
-- [Exodus 19:5-6 (a kingdom of priests, NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV)
-- [Genesis 1 (order spoken out of chaos, NIV)](https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV)
-- [Genesis 1:1-2 (hovering over the waters — creation-myth parallel, NIV)](https://www.biblegateway.com/passage/?search=Genesis%201%3A1-2&version=NIV)
-- [Exodus 1:8 (a pharaoh who knew not Joseph, NIV)](https://www.biblegateway.com/passage/?search=Exodus%201%3A8&version=NIV)
-- [Exodus 1:11-14 (bondage and brutal labor, NIV)](https://www.biblegateway.com/passage/?search=Exodus%201%3A11-14&version=NIV)
-- [Exodus 2:23-25 (they cried out and God heard, NIV)](https://www.biblegateway.com/passage/?search=Exodus%202%3A23-25&version=NIV)
-- [Exodus 7:10-12 (the staff/snake sign — "it's about sticks", NIV)](https://www.biblegateway.com/passage/?search=Exodus%207%3A10-12&version=NIV)
-- [Exodus 8:19 ("the finger of God" — the plagues, NIV)](https://www.biblegateway.com/passage/?search=Exodus%208%3A19&version=NIV)
-- [Exodus 12:21-23 (the Passover goat and the blood on the doorpost, NIV)](https://www.biblegateway.com/passage/?search=Exodus%2012%3A21-23&version=NIV)
-- [Joshua 24:14 ("put away the gods... in Egypt", NIV)](https://www.biblegateway.com/passage/?search=Joshua%2024%3A14&version=NIV)
-- [Ezekiel 20:7-8 (Israel worshiped the gods of Egypt, NIV)](https://www.biblegateway.com/passage/?search=Ezekiel%2020%3A7-8&version=NIV)
-- [Matthew 6:24 (God and Mammon — can't serve both, NIV)](https://www.biblegateway.com/passage/?search=Matthew%206%3A24&version=NIV)
-- Referenced resources named in the episode (not web-fetched): Ray Vander Laan — *That the World May Know*, Vol. 8, *God Heard Their Cry*, lessons 1–3 (Focus on the Family); *National Geographic* topsoil study; Egyptian creation mythology (Ra / Amun-Ra; the cartouche); Egyptian records of the Ibiru; Rabbi David Fohrman (flagged for the upcoming plagues/Exodus episodes).
+### Conversation Starters
+
+1. Tracing the genealogy of `Genesis 10`, [Josh Bossé](https://www.bemadiscipleship.com/hosts) connects Nimrod's expanding empire at Babel directly to <abbr title="The Hebrew name for Egypt, listed alongside Cush (Nimrod's father) among the sons of Ham in Genesis 10:6.">**Mitzrayim**</abbr> (Egypt), contrasting Nimrod's *"empire without any mask"* (open violence and subjugation) with Egypt's initially comfortable, masked seduction. Why does a masked empire often prove harder to recognize and resist than overt tyranny?
+2. [Josh](https://www.bemadiscipleship.com/hosts) compares God *"coming down to see"* what humans are building at Babel (`Genesis 11:5`) with adult Moses going out *"to see"* the suffering of his Hebrew relatives (`Exodus 2:11`). What does that recurring verb reveal about how biblical narrative defines responsible discernment?
+
+### Core Insights & Context
+
+- **Nimrod and Mitzrayim in the Table of Nations:** Examining `Genesis 10:6–12` ([Genesis 10](#genesis-10)), [Josh](https://www.bemadiscipleship.com/hosts) observes that Ham's lineage places <abbr title="The Hebrew name for Egypt, listed alongside Cush (Nimrod's father) among the sons of Ham in Genesis 10:6.">**Mitzrayim**</abbr> (Egypt) right beside Cush and Cush's son Nimrod, the archetypal warrior-king whose empire begins in Babel (`10:10`). While Nimrod displays organized evil openly through conquest, Egypt reintroduces empire in a gentler, more deceptive guise.
+- **Not anti-technology, anti-empire:** [Josh](https://www.bemadiscipleship.com/hosts) clarifies that God does not oppose irrigation, the Nile, cities, towers, or pyramids in themselves; rather, God confronts what empire does to the human heart when power and comfort eclipse shalom.
+- **East/West Lens — Symbolic nations without flattening history:** Addressing how Scripture speaks sharply about rival nations, [Josh](https://www.bemadiscipleship.com/hosts) notes that Egypt functions across the Bible both as a real ancient nation and as a prolonged symbol of organized human rebellion—meaning the target is the system of empire rather than an ethnic people group.
+
+### Scripture & Narrative Tensions
+
+- **Unmasked vs. masked empire (`unstated-cultural-assumption`):** `Genesis 10:6, 8, 9, 10` ([Genesis 10](#genesis-10)) and `Genesis 11:4, 5, 8, 9` ([Genesis 11](#genesis-11)). Reading Nimrod's Babel alongside Egypt's later role explains why the biblical story treats Egypt as Babel's subtler twin—seducing God's people through comfort before turning to coercion.
+
+### Key Terms & Word Studies
+
+- <abbr title="The Hebrew name for Egypt, listed alongside Cush (Nimrod's father) among the sons of Ham in Genesis 10:6.">**Mitzrayim**</abbr> (מצרים): The Hebrew name for Egypt, appearing in Ham's genealogy (`Genesis 10:6`) alongside Cush (father of Nimrod).
+
+### Illustrations, Quotes & Callbacks
+
+- **Callback to [Episode 6](./1-06-a-tale-of-a-tower.md):** Connects Nimrod, Babel's city-building, and God's *"come down to see"* (`Genesis 11:5`) directly to Egypt's rise and Moses's awakening (`Exodus 2:11`).
+
+---
+
+## 4. Goshen, Abundance, and Seduction into Empire (Genesis 47:4–7, 19–26; Joshua 24:14; Ezekiel 20:7–8)
+
+### Conversation Starters
+
+1. Popular memory pictures Israel arriving in Egypt only to suffer in brick-making misery, yet `Genesis 47:5–6` places them in the lush, fertile Nile Delta of <abbr title="The fertile Nile Delta region assigned to Jacob's family in Genesis 47, prized for deep topsoil and seasonal floodplains suited to nomadic herders.">**Goshen**</abbr>, and [Ray Vander Laan](https://www.thattheworldmayknow.com/) notes inscriptions of the <abbr title="A people-group named in ancient Egyptian work records (sometimes linked linguistically by scholars to 'Hebrew') who performed seasonal labor for middle-class wages and provisions.">**Ebiru**</abbr> living comfortable lives with wages, housing, and weekends off. How does viewing Egypt first as a place of generous abundance—not immediate slavery—alter the central conflict of Exodus?
+2. [Josh Bossé](https://www.bemadiscipleship.com/hosts) points out that inside the very chapter where Joseph secures Goshen for his family (`Genesis 47:13–26`), Joseph also administers a 20 percent tax that leads the Egyptians to sell their land and themselves into slavery to Pharaoh. Does `Genesis 47` present Joseph as a faithful steward saving lives or as an insider unwittingly absorbed into empire's machinery?
+   - **Why This Debate Matters:**
+     - Reading Joseph solely as an untarnished hero obscures `Genesis 47`'s uncomfortable details about state consolidation and mass servitude.
+     - Watching how easily a faithful believer working near imperial power can benefit from a system that enslaves others sets up why Israel later failed to notice empire's grip until it turned on them.
+
+### Core Insights & Context
+
+- **Goshen's unmatched fertility:** Opening RVL Lesson 2 (*"Israel in Bondage: God Heard Their Cry"*), [Marty](https://www.bemadiscipleship.com/hosts) recalls his earlier discussion of Abraham's famine refuge ([Episode 9](./1-09-letting-go.md)) and a 📖 [*National Geographic*](https://www.nationalgeographic.com/) article noting that the Nile Delta in <abbr title="The fertile Nile Delta region assigned to Jacob's family in Genesis 47, prized for deep topsoil and seasonal floodplains suited to nomadic herders.">**Goshen**</abbr> holds roughly a hundred feet of farmable topsoil. [Josh](https://www.bemadiscipleship.com/hosts) adds that because Goshen lay in the Nile floodplain, nomadic Israelites could easily pack their tents during flood season and move right back onto rich soil afterward.
+- **Comfortable seasonal labor under Pharaoh:** [Marty](https://www.bemadiscipleship.com/hosts) notes Egyptian inscriptions describing the <abbr title="A people-group named in ancient Egyptian work records (sometimes linked linguistically by scholars to 'Hebrew') who performed seasonal labor for middle-class wages and provisions.">**Ebiru**</abbr> (a name scholars debate as a possible cognate for *"Hebrew"*), who worked on tombs and infrastructure during flood season in exchange for a middle-class wage, weekends off, housing, water, and provided food.
+- **Israel bought into Egypt's gods:** Citing [Joshua 24:14 (NIV)](https://www.biblegateway.com/passage/?search=Joshua%2024%3A14&version=NIV) (*"Throw away the gods your ancestors worshiped... in Egypt"*) and [Ezekiel 20:7–8 (NIV)](https://www.biblegateway.com/passage/?search=Ezekiel%2020%3A7-8&version=NIV), [Marty](https://www.bemadiscipleship.com/hosts) and [Brent](https://www.bemadiscipleship.com/hosts) emphasize that Israel did not stay spiritually immune—they absorbed the Egyptian narrative and struggled to leave its comfort behind.
+- **East/West Lens — Prosperity as competing liturgy:** Standing astride the stark boundary between green crops and barren desert, ancient observers naturally equated lush abundance with divine favor and the desert with chaos—making trust in a wilderness God appear counterintuitive.
+
+### Scripture & Narrative Tensions
+
+- **Sweet deal in Goshen vs. Egypt's enslavement (`logic-gap`):** `Genesis 47:5, 6, 20, 21, 24, 25, 26` ([Genesis 47](#genesis-47)). **Open — dance with it:** [Josh](https://www.bemadiscipleship.com/hosts) highlights the jarring proximity of Israel receiving Egypt's *"best region"* (`47:6`) while Joseph's grain policy leaves native Egyptians declaring, *"we will be Pharaoh's slaves"* (`47:25`)—illustrating how subtle and gradual absorption into empire can be.
+- **Barley field vs. desert narrative (`unstated-cultural-assumption`):** Cited via RVL and former student Chris Marshall alongside `Joshua 24:14` and `Ezekiel 20:7–8`. **Open — dance with it:** [Marty](https://www.bemadiscipleship.com/hosts) notes that most modern listeners, standing between lush barley and wasteland, would instinctively assume God resides in the fertile field rather than the desert.
+
+### Key Terms & Word Studies
+
+- <abbr title="The fertile Nile Delta region assigned to Jacob's family in Genesis 47, prized for deep topsoil and seasonal floodplains suited to nomadic herders.">**Goshen**</abbr>: The prime Nile Delta pastureland granted to Jacob's family in `Genesis 47:5–6`, offering extraordinary fertility during Israel's early generations in Egypt.
+- <abbr title="A people-group named in ancient Egyptian work records (sometimes linked linguistically by scholars to 'Hebrew') who performed seasonal labor for middle-class wages and provisions.">**Ebiru**</abbr>: A group recorded in Egyptian work inscriptions whose seasonal building arrangements offered comfortable wages, rest days, and rations; scholars debate whether the name connects to *"Hebrew."*
+
+### Illustrations, Quotes & Callbacks
+
+- **Illustration — Two steps from green crops into barren desert:** [Marty](https://www.bemadiscipleship.com/hosts) describes RVL standing before lush, waist-high green farmland and walking past the camera as it pans across a straight border into lifeless desert—*"not a blade of grass, not a bush, not a tree."*
+- **Quote via Chris Marshall (*"One foot in barley, one foot in the desert"*):** Recalling the original 2017 recording of this episode with student Chris Marshall, [Marty](https://www.bemadiscipleship.com/hosts) quotes Chris picturing someone standing with one foot in waist-high barley and one foot in the desert asking, *"Which God?"*—showing how persuasive Egypt's narrative of *"order"* looked.
+- **Callbacks:** Connects back to Abram in Egypt ([Episode 9](./1-09-letting-go.md)) and Joseph's Egyptian rise ([Episode 16](./1-16-out-of-the-pit.md)).
+
+---
+
+## 5. Expendable Lives, Pharaoh's Stick, and Getting Egypt Out of Israel (Exodus 1:8–14, 22)
+
+### Conversation Starters
+
+1. [Marty Solomon](https://www.bemadiscipleship.com/hosts) traces how Israelite farmers in Goshen flourished using metal tools forged at the cost of expendable slaves pumping Egypt's smelting bellows, before a new Pharaoh who *"did not know about Joseph"* (`Exodus 1:8`) turned that same system against Israel. How does that historical irony reframe God's question—not *"How does God get his people out of Egypt?"* but *"How does God get Egypt out of his people?"*?
+2. Across Egyptian temple facades, Pharaoh is carved holding a <abbr title="A shepherd's crook or royal rod depicted across Egyptian art and temple facades, held by Pharaoh over captives to signify coercive imperial power.">**stick**</abbr> (shepherd's crook) over conquered captives. Why does Scripture treat coercion—rather than merely hard labor—as the defining mark of Pharaoh's rule?
+
+### Core Insights & Context
+
+- **The turn of the empire:** Once a new king rises who forgets Joseph (`Exodus 1:8`), fear of Israel's numbers drives Egypt to impose ruthless forced labor (`1:11–14`) and infanticide (`1:22`, throwing newborn Hebrew boys into the Nile) ([Exodus 1](#exodus-1)).
+- **Metallurgy and the hidden cost of empire:** Drawing on his field teaching at <abbr title="An arid valley in southern Israel famous for ancient copper mines and smelting furnaces (often nicknamed 'Solomon's mines'), used by Marty Solomon to illustrate ancient metallurgy.">**Timna**</abbr> (*"Solomon's mines"*) in southern Israel, [Marty](https://www.bemadiscipleship.com/hosts) explains why historical ages are named after bronze and iron: whoever mastered hotter smelting fires—using giant bellows to inject oxygen—forged stronger weapons and sharper farming tools. Because slaves jumping on the bellows died quickly, Egypt's technological supremacy rested on treating human life as expendable, even while Israelite farmers initially enjoyed its tools.
+- **God's real dilemma—Egypt inside Israel:** [Marty](https://www.bemadiscipleship.com/hosts) notes that getting Israel physically out of Egypt is the easy part; getting the internalized narrative of Egypt out of Israel's hearts requires flipping the script so those who once benefited from empire experience life at the bottom of the stick.
+- **Pharaoh's symbol of coercion:** In Egyptian iconography, Pharaoh appears holding a <abbr title="A shepherd's crook or royal rod depicted across Egyptian art and temple facades, held by Pharaoh over captives to signify coercive imperial power.">**stick**</abbr> crisscrossed at his chest or raised over bound slaves, embodying power maintained through force.
+
+### Scripture & Narrative Tensions
+
+- **Why God allows Israel to feel empire's weight (`theodicy` & `logic-gap`):** `Exodus 1:8, 11, 12, 13, 14, 22` ([Exodus 1](#exodus-1)). **Resolved (lens):** Rather than arbitrary cruelty, [Marty](https://www.bemadiscipleship.com/hosts) and [Josh](https://www.bemadiscipleship.com/hosts) frame Israel's descent from beneficiary to victim as the inevitable cycle of empire—exposing its true character so the people finally desire deliverance.
+
+### Illustrations, Quotes & Callbacks
+
+- **Illustration — Timna's smelting furnaces and the bellows:** [Marty](https://www.bemadiscipleship.com/hosts) explains how adding oxygen with bellows produced stronger swords that could shatter an opponent's blade—yet required expendable workers jumping on the bellows, illustrating *"where life is cheap."*
+- **Illustration — Pharaoh's stick on temple facades:** [Marty](https://www.bemadiscipleship.com/hosts) describes Egyptian temple reliefs showing Pharaoh gripping captives and raising his stick over them as a permanent stone portrait of imperial coercion.
+
+---
+
+## 6. Seeking a Partner Who Hears the Cry (Exodus 2:11–15, 23–25; 7:1)
+
+### Conversation Starters
+
+1. In `Exodus 2:11–12`, adult Moses goes out to see his brothers' suffering and kills an Egyptian taskmaster, using the exact same Hebrew verb (<abbr title="Hebrew verb meaning 'to strike' or 'hit,' used in Exodus 2:11–12 for both the Egyptian beating a Hebrew slave and Moses striking the Egyptian dead.">**nakah**</abbr>, *"to strike"*) as the oppressor he confronts. Why does [Marty](https://www.bemadiscipleship.com/hosts) argue that Moses already possessed God's *heart* for justice even though his *methods* still reflected Egypt?
+   - **Why This Debate Matters:**
+     - Condemning Moses outright misses that his willingness to leave royal privilege and *"see"* his oppressed brothers reflects God's own posture at Babel (`Genesis 11:5`).
+     - Excusing his violence misses why God spends forty years in Midian reshaping Moses's methods before sending him back—because empire's tools cannot build shalom.
+2. [Marty](https://www.bemadiscipleship.com/hosts) recalls Chris Marshall's observation on `Exodus 2:23–25` that the enslaved Israelites *"don't even cry out to God... They don't even call him by name,"* yet God hears and remembers his covenant. What does God's response to an unnamed cry reveal about covenant faithfulness compared to transactional religion?
+
+### Core Insights & Context
+
+- **Sharing God's heart before learning God's methods:** Reading `Exodus 2:11–15` ([Exodus 2](#exodus-2)), [Josh](https://www.bemadiscipleship.com/hosts) points out that Moses first chooses to *"go out"* and look closely at his relatives' bondage—mirroring God going down to inspect Babel (`Genesis 11:5`). When he sees an Egyptian beating a Hebrew, Moses instinctively intervenes, though he answers lethal force with lethal force (<abbr title="Hebrew verb meaning 'to strike' or 'hit,' used in Exodus 2:11–12 for both the Egyptian beating a Hebrew slave and Moses striking the Egyptian dead.">**nakah**</abbr>) and must spend forty years in the desert unlearning empire's ways.
+- **Being the message, not merely delivering it:** Quoting [Ray Vander Laan](https://www.thattheworldmayknow.com/), [Marty](https://www.bemadiscipleship.com/hosts) emphasizes that God seeks a partner who will not only *"give the message"* of truth, but *"be the message"*—embodying God's heart before Pharaoh (`Exodus 7:1`, *"I have made you like God to Pharaoh"*).
+- **God hears the unnamed cry:** Retelling Chris Marshall's insight from the 2017 recording, [Marty](https://www.bemadiscipleship.com/hosts) notes that in `Exodus 2:23–25`, the people simply groan under oppression without invoking God's name—yet God hears. As [Marty](https://www.bemadiscipleship.com/hosts) puts it, that truth is good news for anyone crying under oppression, and a sobering warning for anyone causing the cry.
+
+### Scripture & Narrative Tensions
+
+- **Moses's violent intervention (`logic-gap`):** `Exodus 2:11, 12` ([Exodus 2](#exodus-2)). **Resolved (lens):** Using the shared verb *nakah*, [Josh](https://www.bemadiscipleship.com/hosts) and [Marty](https://www.bemadiscipleship.com/hosts) separate Moses's God-like empathy (stepping into suffering) from his Egyptian-formed method (retaliatory murder), explaining the necessity of Midian.
+- **God answering an unnamed cry (`unstated-cultural-assumption`):** `Exodus 2:23, 24, 25` ([Exodus 2](#exodus-2)). **Resolved (lens):** Unlike ancient magical formulas that require speaking a deity's exact name, Israel's God responds to suffering itself because of his covenant memory (connecting directly to [Episode 17](./1-17-a-god-who-hears-the-cry.md)).
+
+### Key Terms & Word Studies
+
+- <abbr title="Hebrew verb meaning 'to strike' or 'hit,' used in Exodus 2:11–12 for both the Egyptian beating a Hebrew slave and Moses striking the Egyptian dead.">**nakah**</abbr> (נכה): *"To strike / hit,"* used identically in `Exodus 2:11–12` for the Egyptian beating a Hebrew and Moses striking the Egyptian dead—highlighting the tension between Moses's righteous impulse and his violent method.
+
+### Illustrations, Quotes & Callbacks
+
+- **Quote on *being* the message:** [Marty](https://www.bemadiscipleship.com/hosts) highlights RVL's summary of Moses's calling: *"God's partnering with Moses and he's not looking for somebody who will just go give a message. He's looking for somebody who's going to be the message."*
+- **Callbacks:** Links Moses's desert preparation and God hearing the cry directly to [Episode 17](./1-17-a-god-who-hears-the-cry.md).
+
+---
+
+## 7. A Contest of Sticks, Plagues, and Experiential Knowing (*Yada*) (Exodus 7:1–12, 17; 12:12)
+
+### Conversation Starters
+
+1. When Aaron/Moses and Pharaoh's magicians throw down their staffs and turn them into snakes (`Exodus 7:10–12`), [Marty](https://www.bemadiscipleship.com/hosts) emphasizes that the text says the staff—not the snake—swallowed the other staffs, while [Brent](https://www.bemadiscipleship.com/hosts) observes that *"Pharaoh never throws his own stick down."* What does that visual detail communicate about the nature of power in the two kingdoms?
+2. [Josh Bossé](https://www.bemadiscipleship.com/hosts) argues that God does not send the plagues out of hatred for Egyptian citizens—noting that some Egyptians repent and leave with Israel, and that God *"would have been fine with Pharaoh repenting and going with them too."* How does reading the plagues as a campaign for Israel, Egypt, and Pharaoh to <abbr title="Hebrew verb meaning 'to know' experientially and relationally through direct encounter rather than abstract information.">**yada**</abbr> (experientially know) God—rather than a grudge against individuals—reframe the violence of the plagues?
+
+### Core Insights & Context
+
+- **A war of sticks, not snakes:** Walking through RVL Lesson 3 (*"Finger of God: The Plagues"*), [Marty](https://www.bemadiscipleship.com/hosts) notes that Moses carries a shepherd's staff just as Pharaoh carries an imperial crook. When `Exodus 7:12` ([Exodus 7](#exodus-7)) states that Aaron's staff swallowed the magicians' staffs, the narrator signals that the contest is about competing powers and narratives. [Brent](https://www.bemadiscipleship.com/hosts) adds that Moses relinquishes his staff at God's command, whereas Pharaoh relies on subordinates and refuses to surrender his own stick—underscoring that *"God's only letting you borrow the stick."*
+- **Dismantling the Egyptian pantheon:** [Marty](https://www.bemadiscipleship.com/hosts) pictures the ten plagues as knocking down the Egyptian deities carved across temple walls *"like bowling pins"* arranged in a pyramid, building from the ground upward until `Exodus 12:12` ([Exodus 12](#exodus-12)) declares judgment *"on all the gods of Egypt."*
+- **East/West Lens — *Yada* over Western efficiency:** [Josh](https://www.bemadiscipleship.com/hosts) asks why God did not simply snap his fingers to rescue Israel instantly. Pointing to the Hebrew word <abbr title="Hebrew verb meaning 'to know' experientially and relationally through direct encounter rather than abstract information.">**yada**</abbr>—used for intimate marital knowledge and testing hearts in the desert—[Josh](https://www.bemadiscipleship.com/hosts) and [Marty](https://www.bemadiscipleship.com/hosts) explain that God rejects empire's obsession with efficiency so that the Hebrews (`Exodus 6:7`), the Egyptians (`7:5`), and Pharaoh (`7:17`) alike may *experientially know* who YHWH is.
+- **Warring against empire, welcoming repentant people:** [Josh](https://www.bemadiscipleship.com/hosts) highlights that God's target is the system of <abbr title="BEMA's term for human systems of order built on fear, coercion, self-preservation, and treating vulnerable people as expendable.">**empire**</abbr> itself, leaving the door open for Egyptians (and even Pharaoh) to abandon empire and join God's people.
+
+### Scripture & Narrative Tensions
+
+- **Staffs swallowing staffs instead of snakes (`translation-disagreement` / literary emphasis):** `Exodus 7:10, 11, 12` ([Exodus 7](#exodus-7)). **Resolved (literary):** Although the staffs become snakes (`7:10`), the text returns to *"staff swallowed their staffs"* (`7:12`) to keep focus on authority—Pharaoh's coercive stick versus God's entrusted staff.
+- **Why ten roundabout plagues instead of instant rescue? (`theodicy` & `logic-gap`):** `Exodus 7:1, 5, 17` ([Exodus 7](#exodus-7)) and `Exodus 12:12` ([Exodus 12](#exodus-12)). **Resolved (lens):** God acts so all three groups—Israel, Egypt, and Pharaoh—will *yada* (experientially encounter) that YHWH alone is Lord over creation's order, dismantling the gods of empire step by step.
+
+### Key Terms & Word Studies
+
+- <abbr title="Hebrew verb meaning 'to know' experientially and relationally through direct encounter rather than abstract information.">**yada**</abbr> (ידע): To know intimately and through lived experience rather than abstract data transfer; the stated purpose of the plagues (`Exodus 7:5, 17`).
+
+### Illustrations, Quotes & Callbacks
+
+- **Illustration — Bowling pins in a pyramid:** [Marty](https://www.bemadiscipleship.com/hosts) visualizes the plagues knocking out Egypt's temple-wall deities one by one from the base of the pyramid upward.
+- **Quote on Pharaoh's unthrown stick:** [Brent](https://www.bemadiscipleship.com/hosts) observes, *"Pharaoh has his magicians throw their sticks down. Pharaoh never throws his own stick down,"* and [Marty](https://www.bemadiscipleship.com/hosts) responds, *"God's only letting you borrow the stick."*
+- **Forward pointer:** Sets up [Episode 19: A Strengthened Heart](./1-19-a-strengthened-heart.md) for a deeper dive into the ten plagues and Pharaoh's heart.
+
+---
+
+## 8. The Passover Goat and Choosing Which Kingdom to Trust (Exodus 12:3–7, 12–13, 21–24)
+
+### Conversation Starters
+
+1. Up to the tenth plague, Israel passively watched God dismantle Egypt's gods; at Passover (`Exodus 12:3–7, 21–23`), God commands them to tie up a lamb or goat—the sacred animal of <abbr title="Chief Egyptian deity (often depicted as a ram, lamb, or goat) sitting at the pinnacle of Egypt's pantheon, directly confronted in the Passover ritual.">**Amun-Ra**</abbr>, Egypt's chief god—for five days, slaughter it, and smear its blood on their doorframes. How does reading that command as a public political and spiritual declaration against Amun-Ra reshape the meaning of Passover faith?
+   - **Why This Debate Matters:**
+     - Treating the doorpost blood solely as a private protective ritual overlooks the sheer public risk of killing Egypt's supreme religious symbol in plain sight.
+     - Seeing Passover as an active, costly vote of allegiance reveals why trust in God's story requires stepping out from under empire's safety net before entering the desert.
+2. Closing the conversation, [Josh Bossé](https://www.bemadiscipleship.com/hosts) warns listeners that *"by the end of this podcast, we will not have a solid answer"* for how to get empire out of our hearts—calling it a lifelong *yada* process in community. Why does a narrative framework like *"empire versus shalom"* resist quick individual formulas and demand communal wrestling?
+
+### Core Insights & Context
+
+- **Confronting Amun-Ra at the top of the pyramid:** Explaining RVL's closing lesson on `Exodus 12:3–7, 21–23` ([Exodus 12](#exodus-12)), [Marty](https://www.bemadiscipleship.com/hosts) notes that the goat or ram symbolized <abbr title="Chief Egyptian deity (often depicted as a ram, lamb, or goat) sitting at the pinnacle of Egypt's pantheon, directly confronted in the Passover ritual.">**Amun-Ra**</abbr>, the chief deity at the top of Egypt's pantheon. Keeping the animal tied to the house for several days before slaughtering it and painting its blood across the doorpost turned every Israelite doorway into an unmistakable act of faith declaring where their allegiance stood.
+- **From passive observers to trusting partners:** Just as God gradually asked more of Abraham in Genesis, God moves Israel beyond merely crying out without knowing his name (`Exodus 2:23–25`) to making an active choice (`12:21–23`)—finally ready to walk away from Egypt's illusion of security into the wilderness.
+- **Two incompatible foundations:** [Marty](https://www.bemadiscipleship.com/hosts) concludes that we cannot hold onto both kingdoms simultaneously, because <abbr title="BEMA's term for human systems of order built on fear, coercion, self-preservation, and treating vulnerable people as expendable.">**empire**</abbr> runs on fear and self-preservation while <abbr title="Hebrew for wholeness, peace, and flourishing order where everything and everyone is restored to its proper place.">**shalom**</abbr> runs on trust and laying down one's own agenda for the sake of others.
+- **Learning *yada* in community:** [Brent](https://www.bemadiscipleship.com/hosts) and [Josh](https://www.bemadiscipleship.com/hosts) urge listeners not to let the conversation pass passively, recommending [BEMA Discussion Groups](https://www.bemadiscipleship.com/groups) and family conversation as the desert classroom where communities learn to recognize and unlearn empire together.
+
+### Scripture & Narrative Tensions
+
+- **Why smear goat/lamb blood publicly on the doorframe? (`unstated-cultural-assumption`):** `Exodus 12:3, 5, 6, 7, 12, 13, 21, 22, 23` ([Exodus 12](#exodus-12)). **Resolved (lens):** Because the Passover animal (`Exodus 12:5`, *"from the sheep or the goats"*) represented Egypt's supreme god Amun-Ra, the blood mark functioned both as covenant protection and as a bold, irreversible break with Egypt's narrative.
+
+### Key Terms & Word Studies
+
+- <abbr title="Chief Egyptian deity (often depicted as a ram, lamb, or goat) sitting at the pinnacle of Egypt's pantheon, directly confronted in the Passover ritual.">**Amun-Ra**</abbr>: Egypt's chief deity symbolized by a ram, lamb, or goat—targeted symbolically in `Exodus 12` when Israel slaughters the animal and paints its blood on their doorposts.
+
+### Illustrations, Quotes & Callbacks
+
+- **Quote on impossible compromise:** [Marty](https://www.bemadiscipleship.com/hosts) summarizes the episode's challenge: *"We can't have both in our world today, any more than they could have had in Egypt. There are two narratives. There are two kingdoms... These two empires today in our own world are built on fundamentally different foundations."*
+- **Callbacks:** Links the lifelong community process of getting Egypt out of our hearts ahead to [Episode 24: Creating a Space](./1-24-creating-a-space.md), where [Josh](https://www.bemadiscipleship.com/hosts) revisits this Empire-versus-Shalom conversation.
+- **Companion prayer:** Listener Mike Scott (Dumfries, Virginia) closes [Episode 18](https://www.bemadiscipleship.com/18) with the Companion prayer asking God for courage to hear the cries of the oppressed, resist self-protective fear, and choose *"Your promise over Egypt. Trust over fear. Shalom over empire."*
+
+---
+
+## Scripture Chapters
+
+### Genesis 1
+
+Referenced in Topic 2.
+
+<details>
+<summary>Genesis 1:1-31 (NIV)</summary>
+
+1 <mark>In the beginning God created the heavens and the earth.</mark> 2 <mark>Now the earth was formless and empty, darkness was over the surface of the deep, and the Spirit of God was hovering over the waters.</mark> 3 <mark>And God said, “Let there be light,” and there was light.</mark> 4 God saw that the light was good, and he separated the light from the darkness. ... 25 God made the wild animals according to their kinds, the livestock according to their kinds, and all the creatures that move along the ground according to their kinds. And God saw that it was good. 26 <mark>Then God said, “Let us make mankind in our image, in our likeness, so that they may rule over the fish in the sea and the birds in the sky, over the livestock and all the wild animals, and over all the creatures that move on the ground.”</mark> 27 <mark>So God created mankind in his own image, in the image of God he created them; male and female he created them.</mark> 28 God blessed them and said to them, “Be fruitful and increase in number; fill the earth and subdue it. Rule over the fish in the sea and the birds in the sky and over every living creature that moves on the ground.” 29 Then God said, “I give you every seed-bearing plant on the face of the whole earth and every tree that has fruit with seed in it. They will be yours for food. 30 And to all the beasts of the earth and all the birds in the sky and all the creatures that move along the ground—everything that has the breath of life in it—I give every green plant for food.” And it was so. 31 <mark>God saw all that he had made, and it was very good. And there was evening, and there was morning—the sixth day.</mark>
+
+</details>
+
+<details>
+<summary>Genesis 1:1-31 (NET)</summary>
+
+1 <mark>In the beginning God created the heavens and the earth.</mark> 2 <mark>Now the earth was without shape and empty, and darkness was over the surface of the watery deep, but the Spirit of God was moving over the surface of the water.</mark> 3 <mark>God said, “Let there be light.” And there was light!</mark> 4 God saw that the light was good, so God separated the light from the darkness. ... 25 God made the wild animals according to their kinds, the cattle according to their kinds, and all the creatures that creep along the ground according to their kinds. God saw that it was good. 26 <mark>Then God said, “Let us make humankind in our image, after our likeness, so they may rule over the fish of the sea and the birds of the air, over the cattle, and over all the earth, and over all the creatures that move on the earth.”</mark> 27 <mark>God created humankind in his own image, in the image of God he created them, male and female he created them.</mark> 28 God blessed them and said to them, “Be fruitful and multiply! Fill the earth and subdue it! Rule over the fish of the sea and the birds of the air and every creature that moves on the ground.” 29 Then God said, “I now give you every seed-bearing plant on the face of the entire earth and every tree that has fruit with seed in it. They will be yours for food. 30 And to all the animals of the earth, and to every bird of the air, and to all the creatures that move on the ground – everything that has the breath of life in it – I give every green plant for food.” It was so. 31 <mark>God saw all that he had made – and it was very good! There was evening, and there was morning, the sixth day.</mark>
+
+</details>
+
+<details>
+<summary>Genesis 1:1-31 (MSG)</summary>
+
+1-2 <mark>First this: God created the Heavens and Earth—all you see, all you don't see. Earth was a soup of nothingness, a bottomless emptiness, an inky blackness. God's Spirit brooded like a bird above the watery abyss.</mark> 3-5 <mark>God spoke: “Light!” And light appeared. God saw that light was good and separated light from dark. God named the light Day, he named the dark Night. It was evening, it was morning—Day One.</mark> ... 24-25 God spoke: “Earth, generate life! Every sort and kind: cattle and reptiles and wild animals—all kinds.” And there it was: wild animals of every kind, Cattle of all kinds, every sort of reptile and bug. God saw that it was good. 26-28 <mark>God spoke: “Let us make human beings in our image, make them reflecting our nature. So they can be responsible for the fish in the sea, the birds in the air, the cattle, And, yes, Earth itself, and every animal that moves on the face of Earth.” God created human beings; he created them godlike, Reflecting God's nature. He created them male and female. God blessed them: “Prosper! Reproduce! Fill Earth! Take charge! Be responsible for fish in the sea and birds in the air, for every living thing that moves on the face of Earth.”</mark> 29-30 Then God said, “I've given you every sort of seed-bearing plant on Earth And every kind of fruit-bearing tree, given them to you for food. To all animals and all birds, everything that moves and breathes, I give whatever grows out of the ground for food.” And there it was. 31 <mark>God looked over everything he had made; it was so good, so very good! It was evening, it was morning—Day Six.</mark>
+
+</details>
+
+### Genesis 10
+
+Referenced in Topic 3.
+
+<details>
+<summary>Genesis 10:5-12 (NIV)</summary>
+
+5 (From these the maritime peoples spread out into their territories by their clans within their nations, each with its own language.) 6 <mark>The sons of Ham: Cush, Egypt, Put and Canaan.</mark> 7 The sons of Cush: Seba, Havilah, Sabtah, Raamah and Sabteca. The sons of Raamah: Sheba and Dedan. 8 <mark>Cush was the father of Nimrod, who became a mighty warrior on the earth.</mark> 9 <mark>He was a mighty hunter before the Lord; that is why it is said, “Like Nimrod, a mighty hunter before the Lord.”</mark> 10 <mark>The first centers of his kingdom were Babylon, Uruk, Akkad and Calneh, in Shinar.</mark> 11 From that land he went to Assyria, where he built Nineveh, Rehoboth Ir, Calah
+
+</details>
+
+<details>
+<summary>Genesis 10:5-12 (NET)</summary>
+
+5 From these the coastlands of the nations were separated into their lands, every one according to its language, according to their families, by their nations. 6 <mark>The sons of Ham were Cush, Mizraim, Put, and Canaan.</mark> 7 The sons of Cush were Seba, Havilah, Sabtah, Raamah, and Sabteca. The sons of Raamah were Sheba and Dedan. 8 <mark>Cush was the father of Nimrod; he began to be a valiant warrior on the earth.</mark> 9 <mark>He was a mighty hunter before the LORD. (That is why it is said, “Like Nimrod, a mighty hunter before the LORD.”)</mark> 10 <mark>The primary regions of his kingdom were Babel, Erech, Akkad, and Calneh in the land of Shinar.</mark> 11 From that land he went to Assyria, where he built Nineveh, Rehoboth Ir, Calah
+
+</details>
+
+<details>
+<summary>Genesis 10:4-12 (MSG)</summary>
+
+4-5 The sons of Javan: Elishah, Tarshish, Kittim, Rodanim. The seafaring peoples developed from these, each in its own place by family, each with its own language. 6 <mark>The sons of Ham: Cush, Egypt, Put, Canaan.</mark> 7 The sons of Cush: Seba, Havilah, Sabtah, Raamah, Sabteca. The sons of Raamah: Sheba, Dedan. 8-12 <mark>Cush also had Nimrod. He was the first great warrior on Earth. He was a great hunter before God. There was a saying, “Like Nimrod, a great hunter before God.” His kingdom got its start with Babel; then Erech, Akkad, and Calneh in the country of Shinar.</mark> From there he went up to Asshur and built Nineveh, Rehoboth Ir, Calah, and Resen between Nineveh and the great city Calah.
+
+</details>
+
+### Genesis 11
+
+Referenced in Topics 3 and 6.
+
+<details>
+<summary>Genesis 11:3-9 (NIV)</summary>
+
+3 They said to each other, “Come, let’s make bricks and bake them thoroughly.” They used brick instead of stone, and tar for mortar. 4 <mark>Then they said, “Come, let us build ourselves a city, with a tower that reaches to the heavens, so that we may make a name for ourselves; otherwise we will be scattered over the face of the whole earth.”</mark> 5 <mark>But the Lord came down to see the city and the tower the people were building.</mark> 6 The Lord said, “If as one people speaking the same language they have begun to do this, then nothing they plan to do will be impossible for them. 7 Come, let us go down and confuse their language so they will not understand each other.” 8 <mark>So the Lord scattered them from there over all the earth, and they stopped building the city.</mark> 9 <mark>That is why it was called Babel—because there the Lord confused the language of the whole world. From there the Lord scattered them over the face of the whole earth.</mark>
+
+</details>
+
+<details>
+<summary>Genesis 11:3-9 (NET)</summary>
+
+3 Then they said to one another, “Come, let’s make bricks and bake them thoroughly.” (They had brick instead of stone and tar instead of mortar.) 4 <mark>Then they said, “Come, let’s build ourselves a city and a tower with its top in the heavens so that we may make a name for ourselves. Otherwise we will be scattered across the face of the entire earth.”</mark> 5 <mark>But the LORD came down to see the city and the tower that the people had started building.</mark> 6 And the LORD said, “If as one people all sharing a common language they have begun to do this, then nothing they plan to do will be beyond them. 7 Come, let’s go down and confuse their language so they won’t be able to understand each other.” 8 <mark>So the LORD scattered them from there across the face of the entire earth, and they stopped building the city.</mark> 9 <mark>That is why its name was called Babel – because there the LORD confused the language of the entire world, and from there the LORD scattered them across the face of the entire earth.</mark>
+
+</details>
+
+<details>
+<summary>Genesis 11:3-9 (MSG)</summary>
+
+3 They said to one another, “Come, let's make bricks and fire them well.” They used brick for stone and tar for mortar. 4 <mark>Then they said, “Come, let's build ourselves a city and a tower that reaches Heaven. Let's make ourselves famous so we won't be scattered here and there across the Earth.”</mark> 5 <mark>God came down to look over the city and the tower those people had built.</mark> 6-9 <mark>God took one look and said, “One people, one language; why, this is only a first step. No telling what they'll come up with next—they'll stop at nothing! Come, we'll go down and garble their speech so they won't understand each other.” Then God scattered them from there all over the world. And they had to quit building the city. That's how it came to be called Babel, because there God turned their language into “babble.” From there God scattered them all over the world.</mark>
+
+</details>
+
+### Genesis 47
+
+Referenced in Topic 4.
+
+<details>
+<summary>Genesis 47:4-26 (NIV)</summary>
+
+4 They also said to him, “We have come to live here for a while, because the famine is severe in Canaan and your servants’ flocks have no pasture. So now, please let your servants settle in Goshen.” 5 <mark>Pharaoh said to Joseph, “Your father and your brothers have come to you,</mark> 6 <mark>and the land of Egypt is before you; settle your father and your brothers in the best part of the land. Let them live in Goshen. And if you know of any among them with special ability, put them in charge of my own livestock.”</mark> ... 19 “Why should we perish before your eyes—we and our land as well? Buy us and our land in exchange for food, and we with our land will be in bondage to Pharaoh. Give us seed so that we may live and not die, that the land not become desolate.” 20 <mark>So Joseph bought all the land in Egypt for Pharaoh. The Egyptians, one and all, sold their fields, because the famine was too severe for them. The land became Pharaoh’s.</mark> 21 <mark>and Joseph reduced the people to servitude, from one end of Egypt to the other.</mark> 22 However, he did not buy the land of the priests, because they received a regular allotment from Pharaoh and had food enough from the allotment Pharaoh gave them. That is why they did not sell their land. 23 Joseph said to the people, “Now that I have bought you and your land today for Pharaoh, here is seed for you so you can plant the ground. 24 <mark>But when the crop comes in, give a fifth of it to Pharaoh. The other four-fifths you may keep as seed for the fields and as food for yourselves and your households and your children.”</mark> 25 <mark>“You have saved our lives,” they said. “May we find favor in the eyes of our lord; we will be in bondage to Pharaoh.”</mark> 26 <mark>So Joseph established it as a law concerning land in Egypt—still in force today—that a fifth of the produce belongs to Pharaoh. It was only the land of the priests that did not become Pharaoh’s.</mark>
+
+</details>
+
+<details>
+<summary>Genesis 47:4-26 (NET)</summary>
+
+4 Then they said to Pharaoh, “We have come to live as temporary residents in the land. There is no pasture for your servants’ flocks because the famine is severe in the land of Canaan. So now, please let your servants live in the land of Goshen.” 5 <mark>Pharaoh said to Joseph, “Your father and your brothers have come to you.</mark> 6 <mark>The land of Egypt is before you; settle your father and your brothers in the best region of the land. They may live in the land of Goshen. If you know of any highly capable men among them, put them in charge of my livestock.”</mark> ... 19 “Why should we die right before your eyes, both we and our land? Buy us and our land for food, and we and our land will be slaves to Pharaoh. Give us seed so that we may live and not die, and that the land may not become desolate.” 20 <mark>So Joseph bought all the land of Egypt for Pharaoh. Each of the Egyptians sold his field because the famine was severe on them. The land became Pharaoh’s.</mark> 21 <mark>Joseph made all the people slaves from one end of Egypt’s border to the other end of it.</mark> 22 But he did not purchase the land of the priests because the priests had an allotment from Pharaoh and they ate from their allotment that Pharaoh gave them. That is why they did not sell their land. 23 Joseph said to the people, “Since I have bought you and your land today for Pharaoh, here is seed for you. Cultivate the land. 24 <mark>When you gather in the crop, give one-fifth of it to Pharaoh, and the rest will be yours for seed for the fields and for you to eat, including those in your households and your little children.”</mark> 25 <mark>They replied, “You have saved our lives! You are showing us favor, and we will be Pharaoh’s slaves.”</mark> 26 <mark>So Joseph made it a statute, which is in effect to this day throughout the land of Egypt: One-fifth belongs to Pharaoh. Only the land of the priests did not become Pharaoh’s.</mark>
+
+</details>
+
+<details>
+<summary>Genesis 47:4-26 (MSG)</summary>
+
+4 “Your servants are shepherds, the same as our fathers were. We have come to this country to find a new place to live. There is no pasture for our flocks in Canaan. The famine has been very bad there. Please, would you let your servants settle in the region of Goshen?” 5-6 <mark>Pharaoh looked at Joseph. “So, your father and brothers have arrived—a reunion! Egypt welcomes them. Settle your father and brothers on the choicest land—yes, give them Goshen. And if you know any among them that are especially good at their work, put them in charge of my own livestock.”</mark> ... 19 “What use are our bodies and our land if we stand here and starve to death right in front of you? Trade us food for our bodies and our land. We’ll be slaves to Pharaoh and give up our land—all we ask is seed for survival, just enough to live on and keep the farms alive.” 20-21 <mark>So Joseph bought up all the farms in Egypt for Pharaoh. Every Egyptian sold his land—the famine was that bad. That’s how Pharaoh ended up owning all the land and the people ended up slaves; Joseph reduced the people to slavery from one end of Egypt to the other.</mark> 22 The only land he didn’t buy was that belonging to the priests; they received a fixed salary from Pharaoh and lived off of that, so they didn’t need to sell. 23-25 <mark>Joseph told the people, “Listen to me: Today I’ve bought you and your land for Pharaoh. Here is seed for you. Plant the fields. When the crops come in, give a fifth to Pharaoh. Four parts are yours to keep for seed for your fields and food for yourselves, your households, and your little ones.” They said, “You’ve saved our lives! Master, we’re grateful and glad to be slaves to Pharaoh.”</mark> 26 <mark>Joseph decreed a land law in Egypt that is still in effect, A Fifth Goes to Pharaoh. Only the priests’ lands were not owned by Pharaoh.</mark>
+
+</details>
+
+### Exodus 1
+
+Referenced in Topic 5.
+
+<details>
+<summary>Exodus 1:7-22 (NIV)</summary>
+
+7 but the Israelites were exceedingly fruitful; they multiplied greatly, increased in numbers and became so numerous that the land was filled with them. 8 <mark>Then a new king, to whom Joseph meant nothing, came to power in Egypt.</mark> 9 “Look,” he said to his people, “the Israelites have become far too numerous for us. 10 Come, we must deal shrewdly with them or they will become even more numerous and, if war breaks out, will join our enemies, fight against us and leave the country.” 11 <mark>So they put slave masters over them to oppress them with forced labor, and they built Pithom and Rameses as store cities for Pharaoh.</mark> 12 <mark>But the more they were oppressed, the more they multiplied and spread; so the Egyptians came to dread the Israelites</mark> 13 <mark>and worked them ruthlessly.</mark> 14 <mark>They made their lives bitter with harsh labor in brick and mortar and with all kinds of work in the fields; in all their harsh labor the Egyptians worked them ruthlessly.</mark> ... 20-21 So God was kind to the midwives and the people increased and became even more numerous. And because the midwives feared God, he gave them families of their own. 22 <mark>Then Pharaoh gave this order to all his people: “Every Hebrew boy that is born you must throw into the Nile, but let every girl live.”</mark>
+
+</details>
+
+<details>
+<summary>Exodus 1:7-22 (NET)</summary>
+
+7 The Israelites, however, were fruitful, increased greatly, multiplied, and became extremely strong, so that the land was filled with them. 8 <mark>Then a new king, who did not know about Joseph, came to power over Egypt.</mark> 9 He said to his people, “Look at the Israelite people, more numerous and stronger than we are! 10 Come, let’s deal wisely with them. Otherwise they will continue to multiply, and if a war breaks out, they will ally themselves with our enemies and fight against us and leave the country.” 11 <mark>So they put foremen over the Israelites to oppress them with hard labor. As a result they built Pithom and Rameses as store cities for Pharaoh.</mark> 12 <mark>But the more the Egyptians oppressed them, the more they multiplied and spread, and the Egyptians became alarmed because of the Israelites.</mark> 13 <mark>They worked the Israelites ruthlessly.</mark> 14 <mark>They made their lives bitter by hard service with mortar and bricks and by all kinds of service in the fields. Every kind of service the Israelites were required to give was rigorous.</mark> ... 20-21 So God was good to the midwives, and the people multiplied and became very strong. And because the midwives feared God, he made households for them. 22 <mark>Then Pharaoh commanded all his people, “All sons that are born you must throw into the river, but all daughters you may let live.”</mark>
+
+</details>
+
+<details>
+<summary>Exodus 1:7-22 (MSG)</summary>
+
+7 But the children of Israel kept on reproducing. They were very prolific—a population explosion in their own right—and the land was filled with them. 8 <mark>A new king came to power in Egypt who didn’t know Joseph.</mark> 9 He spoke to his people with alarm, “There are way too many of these Israelites for us to handle. 10 We’ve got to do something: Let’s devise a plan to contain them, lest if there’s a war they should join our enemies, or just walk off and leave us.” 11 <mark>So they organized them into work-gangs and put them to hard labor under gang-foremen. They built the storage cities Pithom and Rameses for Pharaoh.</mark> 12 <mark>But the harder the Egyptians worked them the more children the Israelites had—children everywhere! The Egyptians got so they couldn’t stand the Israelites</mark> 13 <mark>and treated them worse than ever, crushing them with slave labor.</mark> 14 <mark>They made them miserable with hard labor—making bricks and mortar and back-breaking work in the fields. They piled on the work, crushing them under the cruel workload.</mark> ... 20-21 God was pleased with the midwives. The people continued to increase in number—a very strong people. And because the midwives honored God, God gave them families of their own. 22 <mark>So Pharaoh issued a general order to all his people: “Every boy that is born, drown him in the Nile. But let the girls live.”</mark>
+
+</details>
+
+### Exodus 2
+
+Referenced in Topics 3, 6, and 8.
+
+<details>
+<summary>Exodus 2:11-25 (NIV)</summary>
+
+11 <mark>One day, after Moses had grown up, he went out to where his own people were and watched them at their hard labor. He saw an Egyptian beating a Hebrew, one of his own people.</mark> 12 <mark>Looking this way and that and seeing no one, he killed the Egyptian and hid him in the sand.</mark> 13 The next day he went out and saw two Hebrews fighting. He asked the one in the wrong, “Why are you hitting your fellow Hebrew?” 14 The man said, “Who made you ruler and judge over us? Are you thinking of killing me as you killed the Egyptian?” Then Moses was afraid and thought, “What I did must have become known.” 15 When Pharaoh heard of this, he tried to kill Moses, but Moses fled from Pharaoh and went to live in Midian, where he sat down by a well. ... 22 Zipporah gave birth to a son, and Moses named him Gershom, saying, “I have become a foreigner in a foreign land.” 23 <mark>During that long period, the king of Egypt died. The Israelites groaned in their slavery and cried out, and their cry for help because of their slavery went up to God.</mark> 24 <mark>God heard their groaning and he remembered his covenant with Abraham, with Isaac and with Jacob.</mark> 25 <mark>So God looked on the Israelites and was concerned about them.</mark>
+
+</details>
+
+<details>
+<summary>Exodus 2:11-25 (NET)</summary>
+
+11 <mark>In those days, when Moses had grown up, he went out to his people and observed their hard labor, and he saw an Egyptian man attacking a Hebrew man, one of his own people.</mark> 12 <mark>He looked this way and that, and when he saw that there was no one around, he struck the Egyptian down and hid his body in the sand.</mark> 13 When he went out the next day, there were two Hebrew men fighting. So he said to the one who was in the wrong, “Why are you beating your companion?” 14 The man said, “Who made you a ruler and a judge over us? Are you planning to kill me like you killed the Egyptian?” Then Moses was afraid and thought, “The matter has certainly become known.” 15 When Pharaoh heard about this event, he sought to kill Moses. So Moses fled from Pharaoh and settled in the land of Midian, and he settled by a certain well. ... 22 When she bore a son, Moses named him Gershom, for he said, “I have become a resident foreigner in a foreign land.” 23 <mark>During that long period of time the king of Egypt died, and the Israelites groaned because of the slave labor. They cried out, and their desperate cry because of their slave labor went up to God.</mark> 24 <mark>God heard their groaning, God remembered his covenant with Abraham, with Isaac, and with Jacob,</mark> 25 <mark>God saw the Israelites, and God understood.</mark>
+
+</details>
+
+<details>
+<summary>Exodus 2:11-25 (MSG)</summary>
+
+11-12 <mark>Time passed. Moses grew up. One day he went and saw his brothers, saw all that hard labor. Then he saw an Egyptian hit a Hebrew—one of his relatives! He looked this way and then that; when he realized there was no one in sight, he killed the Egyptian and buried him in the sand.</mark> 13 The next day he went out there again. Two Hebrew men were fighting. He spoke to the man who started it: “Why are you hitting your neighbor?” 14 The man shot back: “Who do you think you are, telling us what to do? Are you going to kill me the way you killed that Egyptian?” Then Moses panicked: “Word’s gotten out—people know about this.” 15 Pharaoh heard about it and tried to kill Moses, but Moses got away to the land of Midian. He sat down by a well. ... 22 She had a son, and Moses named him Gershom (Sojourner), saying, “I’m a sojourner in a foreign country.” 23 <mark>Many years later the king of Egypt died. The Israelites groaned under their slavery and cried out. Their cries for relief from their hard labor ascended to God:</mark> 24 <mark>God listened to their groanings. God remembered his covenant with Abraham, with Isaac, and with Jacob.</mark> 25 <mark>God saw what was going on with Israel. God understood.</mark>
+
+</details>
+
+### Exodus 7
+
+Referenced in Topics 6 and 7.
+
+<details>
+<summary>Exodus 7:1-18 (NIV)</summary>
+
+1 <mark>Then the Lord said to Moses, “See, I have made you like God to Pharaoh, and your brother Aaron will be your prophet.</mark> 2 You are to say everything I command you, and your brother Aaron is to tell Pharaoh to let the Israelites go out of his country. 3 But I will harden Pharaoh’s heart, and though I multiply my signs and wonders in Egypt, 4 he will not listen to you. Then I will lay my hand on Egypt and with mighty acts of judgment I will bring out my divisions, my people the Israelites. 5 <mark>And the Egyptians will know that I am the Lord when I stretch out my hand against Egypt and bring the Israelites out of it.”</mark> ... 9 “When Pharaoh says to you, ‘Perform a miracle,’ then say to Aaron, ‘Take your staff and throw it down before Pharaoh,’ and it will become a snake.” 10 <mark>So Moses and Aaron went to Pharaoh and did just as the Lord commanded. Aaron threw his staff down in front of Pharaoh and his officials, and it became a snake.</mark> 11 <mark>Pharaoh then summoned wise men and sorcerers, and the Egyptian magicians also did the same things by their secret arts:</mark> 12 <mark>Each one threw down his staff and it became a snake. But Aaron’s staff swallowed up their staffs.</mark> 13 Yet Pharaoh’s heart became hard and he would not listen to them, just as the Lord had said. ... 16 Then say to him, “The Lord, the God of the Hebrews, has sent me to say to you: Let my people go, so that they may worship me in the wilderness. But until now you have not listened. 17 <mark>This is what the Lord says: By this you will know that I am the Lord: With the staff that is in my hand I will strike the water of the Nile, and it will be changed into blood.</mark> 18 The fish in the Nile will die, and the river will stink; the Egyptians will not be able to drink its water.”’”
+
+</details>
+
+<details>
+<summary>Exodus 7:1-18 (NET)</summary>
+
+1 <mark>So the LORD said to Moses, “See, I have made you like God to Pharaoh, and your brother Aaron will be your prophet.</mark> 2 You are to speak everything I command you, and your brother Aaron is to tell Pharaoh that he must release the Israelites from his land. 3 But I will harden Pharaoh’s heart, and although I will multiply my signs and my wonders in the land of Egypt, 4 Pharaoh will not listen to you. I will reach into Egypt and bring out my regiments, my people the Israelites, from the land of Egypt with great acts of judgment. 5 <mark>Then the Egyptians will know that I am the LORD when I extend my hand over Egypt and bring the Israelites out from among them.”</mark> ... 9 “When Pharaoh says to you, ‘Prove yourselves by working a miracle,’ then you must say to Aaron, ‘Take your staff and throw it down before Pharaoh,’ and it will become a snake.” 10 <mark>When Moses and Aaron went to Pharaoh, they did so, just as the LORD had commanded them—Aaron threw down his staff before Pharaoh and his servants and it became a snake.</mark> 11 <mark>Then Pharaoh also summoned wise men and sorcerers, and the Egyptian magicians did the same thing by their secret arts:</mark> 12 <mark>Each man threw down his staff, and the staffs became snakes. But Aaron’s staff swallowed up their staffs.</mark> 13 Yet Pharaoh’s heart became hard, and he did not listen to them, just as the LORD had predicted. ... 16 Tell him, ‘The LORD, the God of the Hebrews, has sent me to you to say, “Release my people, that they may serve me in the wilderness!” But until now you have not listened. 17 <mark>This is what the LORD says: “By this you will know that I am the LORD: I am going to strike the water of the Nile with the staff that is in my hand, and it will be turned into blood.</mark> 18 The fish in the Nile will die, the Nile will stink, and the Egyptians will be unable to drink water from the Nile.”’”
+
+</details>
+
+<details>
+<summary>Exodus 7:1-18 (MSG)</summary>
+
+1-5 <mark>God told Moses, “Look at me. I’ll make you as a god to Pharaoh and your brother Aaron will be your prophet. You are to speak everything I command you, and your brother Aaron will tell it to Pharaoh. Then he will release the Israelites from his land. At the same time I am going to put Pharaoh’s back up and follow it up by filling Egypt with signs and wonders. Pharaoh is not going to listen to you, but I will have my way against Egypt and bring out my soldiers, my people the Israelites, from Egypt by mighty acts of judgment. The Egyptians will realize that I am God when I step in and take the Israelites out of their country.”</mark> ... 9-13 <mark>God said to Moses and Aaron, “When Pharaoh speaks to you and says, ‘Prove yourselves. Perform a miracle,’ then tell Aaron, ‘Take your staff and throw it down in front of Pharaoh: It will turn into a snake.’” Moses and Aaron went to Pharaoh and did what God commanded. Aaron threw his staff down in front of Pharaoh and his servants, and it turned into a snake. Pharaoh called in his wise men and sorcerers. The magicians of Egypt did the same thing by their incantations: each man threw down his staff and they all turned into snakes. But then Aaron’s staff swallowed their staffs. Yet Pharaoh was as stubborn as ever—he wouldn’t listen to them, just as God had said.</mark> ... 14-18 God said to Moses: “Pharaoh is a stubborn man. He refuses to release the people. First thing in the morning, go and meet Pharaoh as he goes down to the river. At the shore of the Nile take the staff that turned into a snake and say to him, ‘God, the God of the Hebrews, sent me to you with this message, “Release my people so that they can worship me in the wilderness.” So far you haven’t listened. <mark>This is how you’ll know that I am God. I am going to take this staff that I’m holding and strike this Nile River water: The water will turn to blood; the fish in the Nile will die; the Nile will stink; and the Egyptians won’t be able to drink the Nile water.’” </mark>
+
+</details>
+
+### Exodus 12
+
+Referenced in Topics 7 and 8.
+
+<details>
+<summary>Exodus 12:3-24 (NIV)</summary>
+
+3 <mark>Tell the whole community of Israel that on the tenth day of this month each man is to take a lamb for his family, one for each household.</mark> 4 If any household is too small for a whole lamb, they must share one with their nearest neighbor, having taken into account the number of people there are. You are to determine the amount of lamb needed in accordance with what each person will eat. 5 <mark>The animals you choose must be year-old males without defect, and you may take them from the sheep or the goats.</mark> 6 <mark>Take care of it until the fourteenth day of the month, when all the members of the community of Israel must slaughter it at twilight.</mark> 7 <mark>Then they are to take some of the blood and put it on the sides and tops of the doorframes of the houses where they eat the lambs.</mark> ... 11 This is how you are to eat it: with your cloak tucked into your belt, your sandals on your feet and your staff in your hand. Eat it in haste; it is the Lord’s Passover. 12 <mark>“On that same night I will pass through Egypt and strike down every firstborn of both people and animals, and I will bring judgment on all the gods of Egypt. I am the Lord.</mark> 13 <mark>The blood will be a sign for you on the houses where you are, and when I see the blood, I will pass over you. No destructive plague will touch you when I strike Egypt.</mark> ... 21 <mark>Then Moses summoned all the elders of Israel and said to them, “Go at once and select the animals for your families and slaughter the Passover lamb.</mark> 22 <mark>Take a bunch of hyssop, dip it into the blood in the basin and put some of the blood on the top and on both sides of the doorframe. None of you shall go out of the door of your house until morning.</mark> 23 <mark>When the Lord goes through the land to strike down Egyptians, he will see the blood on the top and sides of the doorframe and will pass over that doorway, and he will not permit the destroyer to enter your houses and strike you down.”</mark> 24 “Obey these instructions as a lasting ordinance for you and your descendants.”
+
+</details>
+
+<details>
+<summary>Exodus 12:3-24 (NET)</summary>
+
+3 <mark>Tell the whole community of Israel, ‘On the tenth day of this month they each must take a lamb for themselves according to their families – a lamb for each household.</mark> 4 If any household is too small for a lamb, the man and his next-door neighbor are to take a lamb according to the number of people – you will make your count for the lamb according to how much each one can eat. 5 <mark>Your lamb must be perfect, a male, one year old; you may take it from the sheep or from the goats.</mark> 6 <mark>You must care for it until the fourteenth day of this month, and then the whole community of Israel will kill it around sundown.</mark> 7 <mark>They will take some of the blood and put it on the two side posts and top of the doorframe of the houses where they will eat it.</mark> ... 11 This is how you are to eat it – dressed to travel, your sandals on your feet, and your staff in your hand. You are to eat it in haste. It is the LORD’s Passover. 12 <mark>‘I will pass through the land of Egypt in the same night, and I will attack all the firstborn in the land of Egypt, both of humans and of animals, and on all the gods of Egypt I will execute judgment. I am the LORD.</mark> 13 <mark>The blood will be a sign for you on the houses where you are, so that when I see the blood I will pass over you, and this plague will not fall on you to destroy you when I attack the land of Egypt.</mark> ... 21 <mark>Then Moses summoned all the elders of Israel and said to them, “Go, select – and take – for yourselves lambs according to your families, and slaughter the Passover lamb.</mark> 22 <mark>Take a branch of hyssop, dip it in the blood that is in the basin, and apply to the top of the doorframe and the two side posts some of the blood that is in the basin. Not one of you is to go out the door of his house until morning.</mark> 23 <mark>For the LORD will pass through to smite the Egyptians; and when he sees the blood on the top and on the two side posts, the LORD will pass over the doorway and will not permit the destroyer to enter your houses to smite you.”</mark> 24 You must observe this event as an ordinance for you and for your children forever.
+
+</details>
+
+<details>
+<summary>Exodus 12:1-24 (MSG)</summary>
+
+1-2 God said to Moses and Aaron while still in Egypt, “This month is to be the first month of the year for you. 3-4 <mark>Address the whole community of Israel; tell them that on the tenth of this month each man is to take a lamb for his family, one lamb to a house. If the family is too small for a lamb, then share it with a close neighbor, depending on the number of persons involved. Be mindful of how much each person will eat.</mark> 5 <mark>Your lamb must be a healthy male, one year old; you can select it from either the sheep or the goats.</mark> 6 <mark>Keep it penned until the fourteenth day of this month and then slaughter it—the entire community of Israel will do this—at dusk.</mark> 7 <mark>Then take some of the blood and smear it on the two doorposts and the lintel of the houses in which you will eat it.</mark> ... 11 And here is how you are to eat it: Be fully dressed with your sandals on and your stick in your hand. Eat in a hurry; it’s the Passover to God. 12-13 <mark>I will go through the land of Egypt on this night and strike down every firstborn in the land of Egypt, whether human or animal, and bring judgment on all the gods of Egypt. I am God. The blood will serve as a sign on the houses where you live. When I see the blood I will pass over you—no disaster will touch you when I strike the land of Egypt.</mark> ... 21-23 <mark>Moses assembled all the elders of Israel. He said, “Select a lamb for your families and slaughter the Passover lamb. Take a bunch of hyssop and dip it in the bowl of blood and smear it on the lintel and on the two doorposts. No one is to leave the house until morning. God will pass through to strike Egypt down. When he sees the blood on the lintel and the two doorposts, God will pass over the doorway; he won’t let the destroyer enter your house to strike you down with ruin.</mark> 24 Keep this word. It’s the law for you and your children, forever.
+
+</details>
+
+---
+
+## Midrash
+
+No Sefaria midrash passages were included in the source guide for this macro framing episode; see [Episode 17](./1-17-a-god-who-hears-the-cry.md) and [Episode 19](./1-19-a-strengthened-heart.md) for rabbinic midrash on the surrounding Exodus narrative.
+
+---
+
+## Resources & Sources
+
+- **Transcript:** [1-18-a-tale-of-two-kingdoms.md](../Transcripts/1-18-a-tale-of-two-kingdoms.md)
+- **Referenced Authors, Scholars & Works:**
+  - [Ray Vander Laan](https://www.thattheworldmayknow.com/) — 🎬 [*That the World May Know*, Volume 8: *"God Heard Their Cry"*](https://www.thattheworldmayknow.com/) (Focus on the Family), Lessons 1–3 (*"How Big Is Our God?"*, *"Israel in Bondage: God Heard Their Cry"*, and *"Finger of God: The Plagues"*)
+  - 📖 [*National Geographic*](https://www.nationalgeographic.com/) — feature study ranking the Nile Delta as holding the deepest fertile topsoil on earth (~100 feet)
+  - Ancient Egyptian creation mythology (Ra / Amun-Ra, the primeval swamp, the solar barge, and Pharaoh's cartouche) and Egyptian *Ebiru* labor inscriptions
+- **Secondary Cross-References:** [Genesis 12:10–20 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2012%3A10-20&version=NIV) (Abram going to Egypt during famine) · [Exodus 6:7 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%206%3A7&version=NIV) (*"then you will know [yada] that I am the LORD your God"*) · [Exodus 8:19 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%208%3A19&version=NIV) (*"the finger of God"*) · [Exodus 19:5–6 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV) (listed in the transcript header passage block: Israel called to be a *"kingdom of priests"*) · [Joshua 24:14 (NIV)](https://www.biblegateway.com/passage/?search=Joshua%2024%3A14&version=NIV) (*"Throw away the gods your ancestors worshiped... in Egypt"*) · [Ezekiel 20:7–8 (NIV)](https://www.biblegateway.com/passage/?search=Ezekiel%2020%3A7-8&version=NIV) (Israel refusing to cast away Egypt's idols)
+
+### Related BEMA Study Materials
+
+- 🎧 [BEMA Episode 18: A Tale of Two Kingdoms](https://www.bemadiscipleship.com/18) (episode page, show notes, and Episode 18 Companion)
+- 📚 [Episode 1: Trust the Story](./1-01-trust-the-story.md) · [Episode 6: A Tale of a Tower](./1-06-a-tale-of-a-tower.md) · [Episode 9: Letting Go](./1-09-letting-go.md) · [Episode 16: Out of the Pit](./1-16-out-of-the-pit.md) · [Episode 24: Creating a Space](./1-24-creating-a-space.md)
+- 📚 [Previous Episode Study Guide: 1-17 A God Who Hears the Cry](./1-17-a-god-who-hears-the-cry.md)
+- 📚 [Next Episode Study Guide: 1-19 A Strengthened Heart](./1-19-a-strengthened-heart.md)
+- 🗺️ [BEMA Discussion Groups & Map](https://www.bemadiscipleship.com/groups)
+
+---
+
+## Credits & Speakers
+
+- **Podcast:** [The BEMA Podcast](https://www.bemadiscipleship.com) · [Episodes Archive](https://www.bemadiscipleship.com/episodes) · BEMA 18 · Session 1
+- **Host:** [Marty Solomon](https://www.bemadiscipleship.com/hosts)
+- **Co-host:** [Brent Billings](https://www.bemadiscipleship.com/hosts)
+- **Guest:** [Josh Bossé](https://www.bemadiscipleship.com/hosts) (with 2017 recording reflections from Chris Marshall recalled by Marty)
+- **Companion Prayer:** Mike Scott (Dumfries, Virginia — [Episode 18](https://www.bemadiscipleship.com/18) Companion)

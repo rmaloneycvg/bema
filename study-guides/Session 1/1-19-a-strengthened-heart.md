@@ -1,182 +1,465 @@
 # A Strengthened Heart
 
-> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 19:** [bemadiscipleship.com/19](https://www.bemadiscipleship.com/19)  
-> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+## Episode Overview
 
-BEMA 19 · Session 1
-Source transcript: [1-19-a-strengthened-heart.md](../Transcripts/1-19-a-strengthened-heart.md)
-Book: Exodus (Exodus 5–13 — the Passover and its ten plagues, God's contest with Pharaoh, the hardening of Pharaoh's heart, and the call of Israel to be God's firstborn)
-Co-host: Brent Billings · Host: Marty Solomon
-Primary source leaned on throughout: Rabbi David Fohrman, *The Exodus You Almost Passed Over*
+In this episode, [Marty Solomon](https://www.bemadiscipleship.com/hosts) and [Brent Billings](https://www.bemadiscipleship.com/hosts) walk through [Rabbi David Fohrman](https://www.alephbeta.org/)'s teaching on the Exodus plagues and Passover, reading the story not as God arbitrarily trading blows with Egypt, but as a double pursuit of two hearts at once. Tracing a deliberate wall of textual questions across Exodus 5–14—from Moses's two speeches and the shift from <abbr title="A Hebrew name for God rabbinically interpreted via Genesis Rabbah 5:8 as Mi She'amar Leolamo Dai—'the one who said to his world, enough.'">**El Shaddai**</abbr> to <abbr title="Hebrew four-letter covenant name of God (Yod-Heh-Vav-Heh), emphasizing timelessness ('I am that I am') and rendered 'the LORD' in English Bibles.">**YHWH**</abbr>, to the two Hebrew hardening verbs <abbr title="Hebrew root meaning 'heavy,' 'weighty,' or 'stubborn' (Strong's H3513); in the plague narrative, a heart dulled so it cannot see or perceive truth.">**kavod**</abbr> and <abbr title="Hebrew root meaning 'strong,' 'firm,' or 'resolved' (Strong's H2388); in the plague narrative, a heart strengthened to see clearly and power through.">**chazak**</abbr>—the hosts propose that God drags out ten plagues because he wants even Pharaoh to surrender, while forming Israel into his <abbr title="Hebrew for 'firstborn,' carrying not only a double portion of inheritance but a double portion of responsibility to carry on the father's legacy and spread his values.">**bechor**</abbr> (*"firstborn"*) partner through a bloody doorway and a Red Sea birth canal.
 
-> **Session 1 overarching arc: partnership.** This episode reads the Passover not as "God wheeling and dealing plagues" but as a double pursuit — of two hearts at once. Through Rabbi Fohrman's "list of questions" method, the hosts expose a pile of oddities (why "Passover"? why the firstborn? why *ten* plagues? why a "three-day" request? who hardens whose heart?) and resolve them around one claim: God is not only rescuing His people, He is also pursuing Pharaoh's heart — "He also wants to rescue Pharaoh." The two Hebrew hardening-words (*kavod* = made heavy/blind; *chazak* = strengthened/resolved) turn the Calvinist/Arminian stalemate into a love story about a God who takes ten plagues because He wants *everyone* — even the enemy — to say yes. And the firstborn thread lands squarely on the arc: God is making a whole nation His **bechor**, His firstborn partner, "born again" through a bloody door and a Red-Sea birth canal to carry His values to the world.
+---
 
-## Key Lessons
+## 1. Fohrman's Wall of Questions: Engaging Textual Problems First (Exodus 5–13)
 
-- **The strangeness of the story is the doorway in — ask the questions before you reach for answers.** Marty models Fohrman's method and BEMA's own: *"let's engage the problems we can find in the text first. Let's just mess up the story by noticing all the problems."* The naming of the holiday, the firstborn obsession, the ten plagues, the "three-day" ask, and the who-hardens-whose-heart puzzle are all deliberately piled up unanswered.
-- **Pharaoh is fixated on *precision*, not *power* — and that exposes his worldview.** Pharaoh is unbothered that frogs come or livestock die; what rattles him is timing and control. Marty: *"Pharaoh seems to be very unconcerned with power... What seems to have his complete attention is this idea of precision."* A polytheist expects the gods to throw power around; precision — a God in personal relationship with creation — is foreign to him.
-- **Monotheism means God is intimately *on the board*, not a distant observer.** Via Fohrman's Monopoly image, YHWH is like Parker Brothers to a game piece — timeless, "outside your understanding" — yet, because there is no other god, "intimately present on the board with you." Marty: *"this God is intimately present on the board with you... in the game because there is no other God."* That is why precision terrifies Pharaoh.
-- **There are two hardenings, not one — and English hides it.** *kavod* ("heavy, weighty, stubborn") is when Pharaoh *cannot see*; *chazak* ("strong, resolve") is when he *does see and powers through*. Marty: *"there's two different words... Does that seem significant?"* The whole Calvinism-vs-Arminianism debate, Marty says, missed that distinction entirely.
-- **God hardens Pharaoh's heart because He is pursuing Pharaoh, not torturing him.** The reason for ten plagues is that God refuses to let Pharaoh fold until Pharaoh has truly *grappled*: *"God's not just trying to get His people rescued. He's also trying to get Pharaoh rescued... I would love, Pharaoh, to have you come on my team."* When Pharaoh finally *sees* (at the hail) and *chazak*s his *own* heart to say no, God honors the decision and moves on.
-- **Israel is being made God's *bechor* — the firstborn partner who carries the Father's values to the world.** Marty: *"God is asking His people to be the bechor... I don't need you to have a message to give to the world. I need you to go be the message."* The firstborn's mark is a double portion of *responsibility*, not just inheritance.
-- **The Exodus is a birth — Israel is "born again" through a bloody door and a Red-Sea birth canal.** Marty relays the rabbinic birth-image: a people leaving in haste "through a bloody door," the Red Sea as birth canal opened by the *ruach*. *"Water and spirit is Exodus language"* — the very language Jesus will use with Nicodemus.
-- **This is who God is: relentless love even for the enemy, run out "to shalom's end."** Marty's closing: God is *"really pursuing, really chasing down... I want all of you to say yes to my love... If you're not going to, well, we're going to pursue justice here and we're going to run this out to shalom's end."*
+### Conversation Starters
 
-## East/West Lens
+1. [Marty Solomon](https://www.bemadiscipleship.com/hosts) notes that [Rabbi David Fohrman](https://www.alephbeta.org/)'s lectures intentionally pile up *"10 to 20 questions"* before offering a single answer, warning that *"the Western mind is like, if you don't start answering these questions, I am going to freak out."* How does letting unresolved problems *"mess up the story"* first change what a reader notices in a familiar narrative like the Exodus plagues?
+   - **Why This Debate Matters:**
+     - Rushing to harmonize awkward details early often flattens the narrator's intentional clues into predictable moral summaries.
+     - Holding a cluster of unanswered questions together allows readers to recognize how seemingly unrelated puzzles—like a holiday name, a donkey law, and Pharaoh's timing—actually share one narrative thread.
+2. Looking at the initial puzzle list [Marty](https://www.bemadiscipleship.com/hosts) introduces—why name the holiday *"Passover"* rather than *"Freedom Day"*, why interrupt the rescue with firstborn laws, why take ten plagues, and why ask for only three days—which surface oddity most challenges common assumptions about what the Exodus story is primarily about?
 
-- **Start with the problems in the text (Eastern wrestle) rather than rushing to systematic answers (Western resolution).** Marty names the method explicitly: *"let's engage the problems we can find in the text first... let's just mess up the story by noticing all the problems."* Fohrman's "10 to 20 questions" that make "the Western mind... freak out" are the point, not a flaw.
-- **Names are loaded word-pictures, not flat labels.** *El Shaddai* is read by the sages as *Mi She'amar Leolamo Dai* ("the one who said to his world, enough"); *YHWH* evokes timelessness ("I am that I am"); *Elohim* carries a plural feel ("the gods"). Marty: *"Shaddai really means nothing... the rabbinical conversation played on this."*
-- **God is known by concrete presence-in-relationship, not abstract attribute.** The Monopoly image insists God is *in the game* with His creation; monotheism means "the God is in relationship with His creation and nothing else" — precision flows from personal presence, not detached power.
-- **Hebrew words carry the theology (two hardenings).** Reading *kavod* vs *chazak* dissolves a centuries-old Western either/or (free will vs determinism) by showing the Text is tracking two distinct interior states — blindness and resolve.
-- **The firstborn is defined communally and vocationally (double *responsibility*).** Against the Western "double portion of inheritance," the bechor's weight is to "carry on the legacy; to follow in the footsteps of their dad; to spread dad's values to the rest of the kids" — a calling for a whole nation, not a privilege for an individual.
-- **"Born again" is read first in its Jewish, Exodus key.** Marty: the phrase is "rabbinically centuries ago" about "being born a second time, this time as God's bechor" — recovering an Eastern meaning Western Christianity often assumes it owns.
-- **Justice is relational and runs toward shalom, not mere retribution.** God's "justice" against Pharaoh is framed as the far edge of a refused love — "run this out to shalom's end" — not arbitrary wrath.
+### Core Insights & Context
 
-## Recurring Through-lines
+- **An evolving conversation and source origin:** [Brent Billings](https://www.bemadiscipleship.com/hosts) opens the episode by framing its focus on *"the Passover and its plagues, God's interaction with Pharaoh, and the call of God's rescued people."* [Marty](https://www.bemadiscipleship.com/hosts) notes that the original first-round version of this episode ran a lean 30 minutes without review, whereas his later telling expands the conversation. He traces his encounter with the teaching back to [Rabbi David Fohrman](https://www.alephbeta.org/)'s pre-Aleph Beta lectures at the Hoffberger Institute, which originally circulated on YouTube as 22 scattered, un-ordered short videos (*"a treasure hunt just to get through the whole series"*) before disappearing and becoming Fohrman's book 📖 [*The Exodus You Almost Passed Over*](https://www.alephbeta.org/shop/books/the-exodus-you-almost-passed-over). [Marty](https://www.bemadiscipleship.com/hosts) stresses that he aims to summarize rather than plagiarize Fohrman's work and urges listeners to read the book for themselves.
+- **East/West Lens — Start with the problems, not systematic answers:** [Marty](https://www.bemadiscipleship.com/hosts) connects Fohrman's wall-of-questions method directly to BEMA's own hermeneutic: *"let's engage the problems we can find in the text first. Let's just mess up the story by noticing all the problems that are existent in the story."* Rather than resolving difficulties immediately, Fohrman builds question upon question and then slowly works backward, tying them together one by one.
+- **The seven opening puzzles:** Before reading Exodus 5, [Marty](https://www.bemadiscipleship.com/hosts) lays out the cluster of questions that drive the episode:
+  1. Why name the holiday *"Passover"* after one of ten plagues instead of *"Freedom Day"* or *"Independence Day"*?
+  2. Why is the firstborn so obsessively central—from the tenth plague (`Exodus 11–12`), to interrupting the cliffhanger rescue in `Exodus 13` with firstborn consecration laws, to placing the broken-neck firstborn donkey law inside the <abbr title="Black leather boxes and straps worn on the arm and forehead in Jewish prayer (based on Deuteronomy 6:8), containing parchment scrolls with Torah commands.">**tefillin**</abbr>, to calling Israel God's firstborn when older nations already exist?
+  3. Why take *ten* plagues to rescue Israel when one would suffice—a pace that *"feels almost sick"* if rescue were the only goal?
+  4. Why does Moses ask Pharaoh only for a *"three-day journey"*—what [Brent](https://www.bemadiscipleship.com/hosts) jokes is *"a long weekend"*—instead of full liberation?
+  5. Who actually hardens Pharaoh's heart, God or Pharaoh—a puzzle behind centuries of Calvinist-versus-Arminian debate?
+  6. Why is Pharaoh *"playing weird with time"* (asking for frogs to leave *"tomorrow"* and checking Israelite livestock rather than mourning his own), fixated on *precision* rather than *power*?
+  7. Why does God suddenly care deeply about his own name in Exodus 6 after accepting human-given names throughout Genesis?
 
-- **Partnership (Session 1 arc) — God recruits a *national* partner, His bechor.** The episode is explicitly the moment God moves from an individual partner to a people: *"He found a partner in Abraham, but now He's found a partner in an entire... nation of people... Israel becomes the bechor of God."* The partnership is vocational: be the message to the world.
-- **The God who knows when to say "enough" (*El Shaddai* / [Episode 2](./1-02-knowing-when-to-say-enough.md) callback).** The patriarchs' name for God — the God of restraint who "said to his world, enough" — is now contrasted with the active, redeeming YHWH. Marty ties it straight back to the series' beginning: "The God who knows when to say enough, we said in [Episode 2](./1-02-knowing-when-to-say-enough.md)."
-- **bechor — chosen/firstborn as calling, double responsibility.** The firstborn motif carried through the patriarch arc returns as the organizing key of the whole Passover: the plague of the firstborn, the firstborn donkey in the tefillin, Israel as God's firstborn.
-- **God's pursuit of the outsider / the enemy's heart.** God chasing Pharaoh belongs with the series' repeated insistence that God loves those outside His people — "this is how much God loves even our enemies."
-- **Being born again / water and spirit (forward pointer to the Gospel of John).** The Red-Sea-as-birth-canal and "water and spirit" explicitly reach ahead to Jesus and Nicodemus in Session 6.
-- **Noticing the "awkward" detail as the key (nakedness → firstborn).** The method callback to Genesis: the oddly insistent theme (there, nakedness; here, the firstborn) is the thread to pull.
+### Illustrations, Quotes & Callbacks
 
-## Episode Flow (coverage backbone)
+- **Illustration — Songs named after their first line:** Responding to the oddity of naming Israel's liberation festival *"Passover,"* [Brent](https://www.bemadiscipleship.com/hosts) compares it to old hymns named after their opening line, observing *"that doesn't really tell you a whole lot about what the song is about in most cases."* [Marty](https://www.bemadiscipleship.com/hosts) applauds the parallel and notes that *"Passover"* points beyond the plague itself to *"the larger idea that that plague facilitates."*
+- **Callback to [Episode 2](./1-02-knowing-when-to-say-enough.md):** [Marty](https://www.bemadiscipleship.com/hosts) compares the weirdly insistent presence of the firstborn motif across Exodus 11–13 to the awkwardly insistent theme of nakedness in Genesis 2–3, where paying attention to the text's strangest recurring detail unlocked the narrative.
 
-A sequential walkthrough of every teaching beat in the episode, in order. Used to verify full coverage.
+---
 
-1. **Framing.** Brent sets the topic: "the Passover and its plagues, God's interaction with Pharaoh, and the call of God's rescued people." Marty notes this is an "evolving conversation" and that the first-round version was a lean 30 minutes.
-2. **The source: Fohrman's *The Exodus You Almost Passed Over*.** Marty recounts hunting Fohrman's scattered YouTube videos (pre-Aleph Beta, "22 parts," out of order), their disappearance, and their becoming the book he can't recommend enough. He will summarize, not plagiarize, and sends listeners to the book.
-3. **Fohrman's method: a wall of questions.** Marty describes the signature "10 to 20 questions" opening that makes the Western mind "freak out," then the slow reverse-tying of them.
-4. **Question 1 — Why "Passover"?** Of ten plagues, why name the holiday after the final one and not "Freedom Day" / "Independence Day"? Brent's hymn-title parallel (songs named after their first line).
-5. **Question 2 — Why the firstborn?** The 10th plague, Exodus 11–12, then the jarring Exodus 13 interruption about consecrating the firstborn (sons and animals) at the cliffhanger. Callback to [Episode 2](./1-02-knowing-when-to-say-enough.md)'s "awkward" nakedness motif.
-6. **The tefillin and the broken-neck donkey.** Fohrman's observation: of 613 commands, the three in the tefillin boxes are Shema, Ve'ahavta, and — strangely — the law of the firstborn (broken-neck) donkey (Exodus 13). Why *that* obscure law? The firstborn keeps surfacing.
-7. **Israel "is not" God's firstborn.** Fohrman's puzzle: Israel will be *called* God's firstborn though Abraham was chosen and many nations exist. Feels "weird."
-8. **Question 3 — Why ten plagues?** It "feels almost sick" to drag out a rescue; why not one plague?
-9. **Question 4 — The "three-day" request.** Moses asks Pharaoh for a three-day journey, not outright release — "a long weekend." Why?
-10. **Question 5 — Who hardens the heart?** God or Pharaoh? The Calvinist/Arminian centuries-long argument flagged.
-11. **Question 6 — Pharaoh "playing weird with time."** "Tomorrow" for the frogs instead of "now"; indifference to his own dying livestock but concern for whether Israel's survive. Pharaoh cares about *precision*, not *power*.
-12. **The Tale of Two Speeches (Fohrman, ch. 4).** Reading Exodus 5:1–3. Fohrman's thought-experiment: as Moses, how do you respond to Pharaoh's flat "I don't know the LORD"? Two options — retreat, or up the ante. Moses' second speech ("He may strike us with plagues") seems destined to backfire; Pharaoh accuses the people of laziness and piles on work.
-13. **Question 7 — Why does God suddenly care about His name?** Up to now God accepted names people gave Him (Hagar's "God who sees," Abraham's "God who provides") and refused to give His name (to Jacob at the wrestling). Now, in Exodus 6, God insists on His name, and later tells Moses to remember the "names" conversation.
-14. **Reading Exodus 6:2–8.** God: known to the patriarchs as *El Shaddai*, now revealed as YHWH; the "I will" covenant promises (bring out, free, redeem, take as a people, bring to the land).
-15. **El Shaddai unpacked.** Shaddai "means nothing" literally (not quite *shaddah*, "breast"); the sages (Genesis Rabbah 5:8) read it as *Mi She'amar Leolamo Dai* — "the one who said to his world, enough." [Episode 2](./1-02-knowing-when-to-say-enough.md) callback: the God of restraint. Now God wants to be known for what He *does*.
-16. **YHWH and timelessness.** Yod-Heh-Vav-Heh is "confounding"; "Jehovah" is debunked as a manuscript-vowel misnomer; the focus is God's timelessness ("I am that I am").
-17. **The Monopoly image (Fohrman).** God is like Parker Brothers to a game piece — you can see His name on the board but can't comprehend Him from inside it. Monotheism = God intimately *on the board*; this is why precision (not power) unsettles Pharaoh.
-18. **Why Moses has two speeches, explained.** Speech 1 ("let us go love and worship Yahweh") is a foreign concept to Pharaoh; Speech 2 meets Pharaoh on polytheistic terms ("God will be angry and crush us"). Pharaoh refuses.
-19. **The two hardenings — *kavod* and *chazak*.** Two Hebrew words hidden under English "hardened." *kavod* = heavy/blind (can't see); *chazak* = strong/resolve (sees and powers through). Brent offers Blue Letter Bible links for a word study.
-20. **Walking the plagues.** Nile-to-blood: Pharaoh *chazak*-ed (by whom unstated; Marty leans God). Frogs: "tomorrow" — Pharaoh *kavod*-ed/kavods his own heart (can't see). God sometimes *chazak*s a seeing Pharaoh because "he's not where I want him yet."
-21. **The theological turn: God is pursuing *Pharaoh*.** Ten plagues because God wants Pharaoh rescued too — "would love... to have you come on my team." God won't let him fold prematurely.
-22. **The hail — Pharaoh finally sees.** At the hail Pharaoh gets it and, for the first time, *chazak*s his *own* heart to refuse. God then honors the decision: "if that's what we're doing," the rest of the story becomes God speaking to His people.
-23. **Back to the firstborn — the bechor.** Why the firstborn emphasis? God is asking His people to be the *bechor*. Brent asks for a reminder; Marty: double portion of *responsibility* — carry the Father's legacy and values. Israel becomes a *national* partner, a "kingdom of priests," God's firstborn.
-24. **"Be the message."** As with Moses ("be the message to Pharaoh"), Israel is to *be* the message to the world.
-25. **Born again / the bloody door / the birth canal.** Rabbinic "born again" as being born a second time as God's bechor; the (unverifiable, maybe-Akiva) teaching that the lintel/threshold frames a *birth* image; the Red Sea as birth canal opened by the *ruach*. Forward pointer to John / Nicodemus ("water and spirit").
-26. **Honest loose ends.** Marty flags Fohrman's Part 4 (why Moses may have expected Pharaoh to relent) as his favorite — deliberately left for listeners to buy the book.
-27. **Brent's observation on the name-dance.** Brent notices Moses himself may be juggling names (LORD/Adonai vs God/Elohim) to get Pharaoh to understand; Marty agrees Fohrman sees a deliberate "dance."
-28. **Closing reflection.** The heart of God for insiders *and* outsiders; not plague-dealing but relentless pursuit, "run this out to shalom's end."
+## 2. The Tale of Two Speeches and the Name-Dance (Exodus 5:1–9)
 
-**Coverage verification:** The two read passages (Exodus 5:1–3; 6:2–8) and every narrated passage (Exodus 11; 12; 13 firstborn/donkey law; the plague cycle through the hail; the Red Sea) are carried into the sections below. Every named Hebrew/idiom term (*El Shaddai*, *Mi She'amar Leolamo Dai*, *YHWH*, *Elohim*, *kavod*, *chazak*, *bechor*, *Shema*, *Ve'ahavta*, *ruach*) appears under Terminology. Every named reference (Fohrman / *The Exodus You Almost Passed Over* / Aleph Beta / Hoffberger Institute; Genesis Rabbah 5:8; tefillin; Blue Letter Bible; *The Prince of Egypt*; the Monopoly illustration; the forthcoming John/Nicodemus episode in Session 6; the Joseph material in Session 6) appears under References, Illustrations, or Callbacks. The stated tensions (holiday name; firstborn fixation; ten plagues; three-day request; who-hardens; Pharaoh's "precision"; God suddenly caring about His name; the two speeches) appear under Narrative Tensions. **No single chiasm is taught in this episode** — the structuring device is Fohrman's wall-of-questions / two-word (*kavod*/*chazak*) contrast — so the Chiasms section is omitted (the structure is captured in the Episode Flow, Narrative Tensions, and Terminology).
+### Conversation Starters
 
-## Narrative Tensions
+1. In `Exodus 5:1–3`, after Pharaoh flatly rejects Moses's first request with *"I do not know the LORD"* (`5:2`), Moses delivers a second speech asking for a three-day wilderness sacrifice *"or he may strike us with plagues or with the sword"* (`5:3`)—which immediately provokes Pharaoh to remove straw and pile on backbreaking labor (`5:6–9`). Why does [Marty](https://www.bemadiscipleship.com/hosts) highlight [Rabbi David Fohrman](https://www.alephbeta.org/)'s question—*"Why even bother with a second speech that seems destined from the get-go to infuriate the Egyptian king?"*—rather than treating Moses's three-day request as simple diplomacy?
+2. [Brent Billings](https://www.bemadiscipleship.com/hosts) observes that in `Exodus 5:1–5`, Moses and Pharaoh appear to go back and forth between *"the LORD"* (`Adonai` / `YHWH`) and *"God"* (`Elohim`), and [Marty](https://www.bemadiscipleship.com/hosts) agrees that Moses is engaging in a deliberate *"dance"* with divine names. How does noticing that shift in vocabulary clarify what Moses is trying to bridge between Israel's covenant God and Pharaoh's worldview?
 
-Each entry: surface problem, classification tag, cited quote, normalized verse citation + link, and resolution or open flag.
+### Core Insights & Context
 
-| Surface problem | Tag | Cited quote (speaker) | Verse citation + link | Resolution / status |
-|---|---|---|---|---|
-| Why is the holiday named "Passover" after one plague instead of "Freedom Day"? | `logic-gap` | Marty: *"Of all the things that you could name it, why have we named it Passover? Why not Freedom Day?"* | [Exodus 12:11-13](https://www.biblegateway.com/passage/?search=Exodus%2012%3A11-13&version=NIV) | **Open — frames the episode:** the day is named for "the larger idea that that plague facilitates" (firstborn / birth), not the plague itself; left as the question the whole teaching answers indirectly. |
-| Why is the firstborn so insistently present — down to interrupting the rescue with a whole chapter of firstborn law? | `logic-gap` | Marty: *"why did we just interrupt the whole story right at the cliffhanger?"* | [Exodus 13:1-16](https://www.biblegateway.com/passage/?search=Exodus%2013%3A1-16&version=NIV) | **Resolved:** the firstborn thread exists because God is calling Israel to be His *bechor* — the firstborn partner who carries the Father's values to the world. |
-| Why is the obscure broken-neck donkey law one of only three commands in the tefillin? | `unstated-cultural-assumption` | Marty: *"Of all the 613 commands, that's a weird one to put in the black box."* | [Exodus 13:13](https://www.biblegateway.com/passage/?search=Exodus%2013%3A13&version=NIV) | **Resolved (lens):** it belongs to the firstborn/consecration theme — the firstborn keeps surfacing as the story's hidden key. |
-| Why take *ten* plagues to accomplish a rescue — isn't that almost cruel? | `theodicy` | Marty: *"It feels almost sick... Why 10 plagues to do this?"* | [Exodus 7:14-11:10](https://www.biblegateway.com/passage/?search=Exodus%207%3A14-11%3A10&version=NIV) | **Resolved:** because God is also pursuing *Pharaoh* — "He'd probably do it in one plague" if rescue alone were the goal. |
-| Why does Moses ask only for a "three-day journey" instead of full release? | `logic-gap` | Marty: *"'Will you let us go for three days?'... What is going on there?"* | [Exodus 5:3](https://www.biblegateway.com/passage/?search=Exodus%205%3A3&version=NIV) | **Open / dance with it:** part of Moses' two-speech strategy of meeting Pharaoh on his own terms; Fohrman's Part 4 (unread here) is flagged as treating why Moses might expect Pharaoh to relent. |
-| Who actually hardens Pharaoh's heart — God or Pharaoh? | `theodicy` | Marty: *"Who's hardening hearts? Is it God or is it Pharaoh? It's very confusing."* | [Exodus 7:3](https://www.biblegateway.com/passage/?search=Exodus%207%3A3&version=NIV) | **Resolved (Hebrew):** two different words — *kavod* (made blind) vs *chazak* (strengthened resolve); God *chazak*s a Pharaoh who sees but isn't yet "where I want him," then honors Pharaoh's own final *chazak*. |
-| Why is Pharaoh obsessed with timing ("tomorrow" for the frogs) and indifferent to his own dying livestock? | `logic-gap` | Marty: *"Pharaoh seems to be very unconcerned with power... What seems to have his complete attention is this idea of precision."* | [Exodus 8:9-10](https://www.biblegateway.com/passage/?search=Exodus%208%3A9-10&version=NIV) | **Resolved (lens):** a polytheist expects raw power from gods; *precision* implies a God personally present and in control — the monotheistic reality foreign to Pharaoh. |
-| Why does God suddenly start caring about His own name when He never did before? | `logic-gap` | Marty: *"God all of a sudden starts to care about His own name. God has never really cared up to this point."* | [Exodus 6:2-3](https://www.biblegateway.com/passage/?search=Exodus%206%3A2-3&version=NIV) | **Resolved:** God moves from the restraint-name *El Shaddai* ("said to his world, enough") to the active, redeeming, timeless name *YHWH* — "known not for what He doesn't do, but for what He does." |
-| Why does Moses give a second speech that seems "destined from the get go to infuriate" Pharaoh? | `logic-gap` | Marty (quoting Fohrman): *"Why even bother with a second speech that seems destined from the get go to infuriate the Egyptian king?"* | [Exodus 5:1-3](https://www.biblegateway.com/passage/?search=Exodus%205%3A1-3&version=NIV) | **Resolved:** Speech 1 names relational worship of YHWH (foreign to Pharaoh); Speech 2 deliberately meets Pharaoh's polytheistic frame ("God will be angry and crush us"). |
+- **Freezing the action at Pharaoh's refusal:** [Brent](https://www.bemadiscipleship.com/hosts) reads `Exodus 5:1–3`, and [Marty](https://www.bemadiscipleship.com/hosts) walks through [Rabbi David Fohrman](https://www.alephbeta.org/)'s chapter *"The Tale of Two Speeches"* (Chapter 4 of 📖 [*The Exodus You Almost Passed Over*](https://www.alephbeta.org/shop/books/the-exodus-you-almost-passed-over)). Fohrman asks readers to inhabit Moses's shoes right after Pharaoh declares, *"Who is the LORD, that I should obey him and let Israel go? I don't know the LORD and I will not let Israel go"* (`5:2`). On the surface, Moses appears to have only two options: accept defeat and return to God, or *"up the ante"* by threatening Egypt with the Master of the universe.
+- **Why Speech 2 appears to backfire:** Instead of threatening Egypt, Moses warns that God *"may strike us with plagues or with the sword"* if Israel does not take a three-day journey to sacrifice (`5:3`). As Fohrman observes, Pharaoh had just denied knowing YHWH at all, so pleading that Israel's God might hurt his own slaves seems destined to fail—and indeed, Pharaoh accuses the people of laziness and removes their straw while keeping the brick quota (`5:4–9`). (As [Marty](https://www.bemadiscipleship.com/hosts) unpacks in Topic 3, Speech 1 spoke in relational terms foreign to Pharaoh, whereas Speech 2 deliberately stepped into Pharaoh's polytheistic assumptions about angry deities.)
+- **Brent's observation on the name-dance:** Returning to `Exodus 5:1–5` late in the episode, [Brent](https://www.bemadiscipleship.com/hosts) points out how the speakers trade divine titles back and forth: Moses opens with *"the LORD, the God of Israel"* (`5:1`), Pharaoh replies *"Who is the LORD?"* (`5:2`), Moses shifts to *"The God of the Hebrews... the LORD our God"* (`5:3`), and Pharaoh switches to *"the king of Egypt"* / *"Pharaoh"* (`5:4–5`). [Marty](https://www.bemadiscipleship.com/hosts) confirms that Fohrman traces this exact *"dance"* between <abbr title="Hebrew for 'Lord' or 'Master,' spoken aloud in Jewish reading in place of the sacred name YHWH (rendered 'the LORD' in English Bibles).">**Adonai**</abbr> (English *"the LORD"*, representing *Yod-Heh-Vav-Heh*, the intimate covenant name Pharaoh does not recognize) and <abbr title="Hebrew generic word for 'God' or 'gods' (grammatically plural, sometimes ha-Elohim, 'the gods'), the category of deity Pharaoh recognizes.">**Elohim**</abbr> (*"the gods"*, the generic category Pharaoh understands).
 
-## Terminology
+### Scripture & Narrative Tensions
 
-- **El Shaddai** (אֵל שַׁדַּי) — the name by which the patriarchs knew God, usually rendered "God Almighty." *Shaddai* "really means nothing" literally; the sages read it as a contraction of *Mi She'amar Leolamo Dai*, "the one who said to his world, enough." Marty: *"the God that the patriarchs knew... was a God that knew how to practice restraint."*
-- **Mi She'amar Leolamo Dai** — the sages' phrase behind *Shaddai*: "the one who said to his world, enough" (Genesis Rabbah 5:8). The God of restraint from [Episode 2](./1-02-knowing-when-to-say-enough.md).
-- **YHWH** (יהוה, Yod-Heh-Vav-Heh) — the timeless, personal covenant name revealed in Exodus 6, emphasizing God's timelessness ("I am that I am"); rendered LORD in English. Marty: *"Jehovah is a total misnomer... It's not a biblical name at all."*
-- **Adonai** (אֲדֹנָי) — the spoken substitute read in place of YHWH (the "capital LORD" of English Bibles); the intimate name Pharaoh does not recognize. Marty: *"Whenever it says the LORD in your English translation, that's the word Adonai."*
-- **Elohim** (אֱלֹהִים) — the generic word for God/gods, with a plural feel (*ha-Elohim*, "the gods"); the concept of deity Pharaoh *does* recognize, contrasted with the covenant name. Marty: *"Elohim would be the generic word that Pharaoh knows, the gods."*
-- **kavod** (כָּבֵד) — "heavy, weighty, stubborn." When Pharaoh's heart is *kavod*-ed it is made heavy so he *cannot see* what is in front of him. Marty: *"Kavod is when I don't see it... My heart is kavod-ed. It's heavy."*
-- **chazak** (חָזַק) — "to be strong, to strengthen"; a word of resolve. When a heart is *chazak*-ed the person *sees clearly and chooses to power through* (cf. *chazak v'ematz*, "be strong and courageous"). Marty: *"chazak is when I do see it and I choose to power through."*
-- **bechor** (בְּכוֹר) — "firstborn," carrying not merely a double portion of inheritance but a double portion of *responsibility* — to carry on the father's legacy and spread his values. Marty: *"the bechor has this calling to carry on the legacy... God's asking a nation of people to be His bechor."*
-- **Shema** (שְׁמַע) — "Hear, O Israel," the first command placed in the tefillin. Marty: *"Command number one is shema, 'Hear, O Israel.'"*
-- **Ve'ahavta** (וְאָהַבְתָּ) — "Love the LORD your God with all your heart...," the second command in the tefillin. Marty: *"number two is what they call Ve'ahavta."*
-- **ruach** (רוּחַ) — "spirit/wind"; the *ruach* blows over the Red Sea to open the birth canal — "water and spirit is Exodus language." Marty: *"What blows over the Red Sea to open up that birth canal? The spirit, the ruach."*
+- **The three-day request (`logic-gap`):** `Exodus 5:3` ([Exodus 5](#exodus-5)). God commanded Moses to lead Israel out of Egypt, yet Moses asks Pharaoh only for a *"three-day journey"* into the wilderness. **Open — dance with it:** [Marty](https://www.bemadiscipleship.com/hosts) links it to Moses's two-speech strategy of meeting Pharaoh on his own terms, while deliberately leaving Part 4 of Fohrman's book (which examines biblical reasons Moses might have expected Pharaoh to relent) unread so listeners explore the book themselves.
+- **A second speech destined to infuriate Pharaoh (`logic-gap`):** `Exodus 5:1, 2, 3, 4, 5, 8, 9` ([Exodus 5](#exodus-5)). **Resolved:** Speech 2 deliberately translates the request into Pharaoh's polytheistic frame (*"God will be angry and crush us"*), testing whether Pharaoh will respond when addressed in the only religious language he knows.
 
-## Illustrations & Stories
+### Key Terms & Word Studies
 
-- **Fohrman's scattered YouTube "treasure hunt" (Marty).** The pre-Aleph-Beta videos "all mixed up based on your algorithm... a treasure hunt just to get through the whole series," which later became the book — a vivid origin story for the teaching's source.
-- **Fohrman's wall of questions (Marty).** The signature method: *"his teachings always begin with a list of questions... 10 to 20 questions... And the Western mind is like, if you don't start answering these questions, I am going to freak out."* Models the Eastern wrestle.
-- **The hymn/song named after its first line (Brent).** Brent's parallel for the odd "Passover" naming: *"they just name the song based on the first line of the song... that doesn't really tell you a whole lot about what the song is about."*
-- **The tefillin and the broken-neck donkey (Marty, via Fohrman).** Leather straps and black boxes "right on your bicep, really close to your heart" and on the forehead (Deuteronomy's "bind them"), containing — of 613 commands — the Shema, Ve'ahavta, and the obscure firstborn-donkey law. A memorable image for how insistently the firstborn theme recurs.
-- **The Monopoly board / Parker Brothers (Fohrman, retold by Marty).** The game-piece ("the hat or the race car") can see "Parker Brothers" on the board but cannot comprehend a creator who exists outside it — God's timelessness, and the monotheistic claim that He is nonetheless "intimately present on the board with you."
-- **"Be the message, not give the message" (Marty).** As God told Moses, *"I don't need you to go give a message to Pharaoh — I need you to go be the message,"* so Israel is to *be* the message to the world — the vocation of the bechor.
-- **The bloody door and the Red-Sea birth canal (Marty, rabbinic / possibly Akiva).** The lintel-and-threshold read as a *birth* image: a people leaving "in haste, in hurry, through a bloody door," the Red Sea as birth canal — Israel "being born again." (Marty candidly flags he could not source the "Akiva" attribution.)
+- <abbr title="Hebrew for 'Lord' or 'Master,' spoken aloud in Jewish reading in place of the sacred name YHWH (rendered 'the LORD' in English Bibles).">**Adonai**</abbr> (אֲדֹנָי): The spoken Hebrew substitute read aloud wherever the sacred four-letter name appears in the text, rendered as small-caps *"LORD"* in English Bibles—the personal covenant name Pharaoh refuses to acknowledge.
+- <abbr title="Hebrew generic word for 'God' or 'gods' (grammatically plural, sometimes ha-Elohim, 'the gods'), the category of deity Pharaoh recognizes.">**Elohim**</abbr> (אֱלֹהִים) / <abbr title="Hebrew plural form with definite article meaning 'the gods,' highlighting the plural nuance of Elohim.">**ha-Elohim**</abbr>: The generic Hebrew word for God or gods, carrying a grammatical plural feel (*"the gods"*), which Moses uses alongside *Adonai* to communicate with Pharaoh.
 
-## References
+---
 
-- **Rabbi David Fohrman — *The Exodus You Almost Passed Over* (Aleph Beta).** The backbone source for the entire episode: the wall of questions, the two speeches (ch. 4, "The Tale of Two Speeches"), the *Shaddai* discussion (ch. 6), the Monopoly image, and Part 4 (flagged as Marty's favorite, deliberately left unread). Marty: *"That's the source. If you want to do a deeper dive, that's the source."*
-- **Hoffberger Institute / Fohrman's early lectures.** Where Marty first encountered the teaching, "before Rabbi Fohrman had Aleph Beta."
-- **Genesis Rabbah 5:8 (midrash).** Fohrman's cited source for reading *Shaddai* as *Mi She'amar Leolamo Dai* ("the one who said to his world, enough").
-- **Tefillin.** The prayer straps/boxes containing the Shema, the Ve'ahavta, and the firstborn-donkey law; Marty suggests a Wikipedia link in the show notes.
-- **Blue Letter Bible.** Brent offers links for a word study of *kavod* and *chazak* across the plague references. 
-- **Deuteronomy — "bind them to your foreheads / write them on your heart."** The basis for the tefillin practice. [Deuteronomy 6:6-8 (NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%206%3A6-8&version=NIV)
-- **The Gospel of John / Jesus and Nicodemus (forward pointer, Session 6).** Marty flags the coming verse-by-verse John episode where "born again" and "water and spirit" (Exodus language) return. [John 3:1-8 (NIV)](https://www.biblegateway.com/passage/?search=John%203%3A1-8&version=NIV)
-- **The Joseph material in Session 6.** Brent notes Fohrman's book "covers more than just the plagues" and that they return to it in Session 6 for Joseph.
-- **The Prince of Egypt (DreamWorks).** Marty's cultural touchstone for the Exodus imagery: *"My mind automatically has scenes of the Prince of Egypt flashing through my mind."*
+## 3. From El Shaddai to YHWH: Restraint, Timelessness, and God on the Board (Exodus 6:2–8)
 
-## Callbacks & Cross-References
+### Conversation Starters
 
-- **[Episode 2](./1-02-knowing-when-to-say-enough.md) — "Knowing When to Say Enough" (*El Shaddai* as the God of restraint).** The *Mi She'amar Leolamo Dai* reading is tied directly back to the series' second episode. Marty: *"The God who knows when to say enough, we said in [Episode 2](./1-02-knowing-when-to-say-enough.md)."* (Flag for cross-reference; do not re-explain there.)
-- **[Episode 2](./1-02-knowing-when-to-say-enough.md) (again) — the "awkward" nakedness motif as interpretive method.** Marty parallels the oddly insistent firstborn theme to the oddly insistent nakedness theme in the Adam-and-Eve conversation: *"back in like [Episode 2](./1-02-knowing-when-to-say-enough.md), when we talked about Adam and Eve... the one thing we're told about them is that they're naked."*
-- **Hagar — "the God who sees me."** Cited as an example of God formerly accepting the names people gave Him. [Genesis 16:13 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2016%3A13&version=NIV)
-- **Abraham — "the God who provides" (YHWH-Yireh).** Another prior name God accepted without insisting on His own. [Genesis 22:14 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2022%3A14&version=NIV)
-- **Jacob wrestling the man — "Why do you ask my name?"** The precedent where God declined to give His name, now reversed in Exodus 6. [Genesis 32:29 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2032%3A29&version=NIV)
-- **The patriarch-to-nation partnership arc.** God's move from "a partner in Abraham" to "a national partner" — the whole people as bechor — connects this episode to the Abraham/Jacob material of Session 1. (Callback to the patriarch arc.)
-- **"A kingdom of priests" (forward pointer).** Marty previews Israel being called "a kingdom of priests, who can be a bechor" — pointing ahead to Sinai later in Session 1. [Exodus 19:5-6 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV)
-- **Forward pointer — Zipporah and the stop in the desert ("remember the names conversation").** Marty flags the strange roadside episode where God tells Moses to remember their talk about names. [Exodus 4:24-26 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%204%3A24-26&version=NIV)
+1. Throughout Genesis, God accepted names humans gave him—such as Hagar's *"the God who sees me"* (`Genesis 16:13`) and Abraham's *"The LORD Will Provide"* (`Genesis 22:14`)—and refused to give his own name when Jacob wrestled him (`Genesis 32:29`). Why does God suddenly insist in `Exodus 6:2–8` on revealing himself by his covenant name <abbr title="Hebrew four-letter covenant name of God (Yod-Heh-Vav-Heh), emphasizing timelessness ('I am that I am') and rendered 'the LORD' in English Bibles.">**YHWH**</abbr> rather than <abbr title="A Hebrew name for God rabbinically interpreted via Genesis Rabbah 5:8 as Mi She'amar Leolamo Dai—'the one who said to his world, enough.'">**El Shaddai**</abbr>?
+2. Drawing on [Rabbi David Fohrman](https://www.alephbeta.org/)'s Monopoly illustration, [Marty](https://www.bemadiscipleship.com/hosts) contrasts polytheism—where board pieces watch rival gods battle above the board—with monotheism, where the sole Creator is *"intimately present on the board with you."* How does that contrast explain both Pharaoh's bewilderment at Moses's first speech (`Exodus 5:1`) and Pharaoh's fixation on *precision* in the plagues?
+
+### Core Insights & Context
+
+- **The shift from restraint to action:** After [Brent](https://www.bemadiscipleship.com/hosts) reads `Exodus 6:2–8` aloud and notes the NIV footnote identifying *"God Almighty"* as *El Shaddai* without further explanation, [Marty](https://www.bemadiscipleship.com/hosts) unpacks why *Shaddai* has long baffled translators. Literally, *Shaddai* *"really means nothing"*—unlike *shaddah* (*"breast"*), a common ancient fertility title, *Shaddai* does not technically carry that meaning. Citing Fohrman's Chapter 6 and [Genesis Rabbah 5:8](https://www.sefaria.org/Bereshit_Rabbah.5.8), [Marty](https://www.bemadiscipleship.com/hosts) recalls the rabbinic reading from [Episode 2](./1-02-knowing-when-to-say-enough.md): the sages treat *Shaddai* as a contraction of <abbr title="Rabbinic phrase from Genesis Rabbah 5:8 interpreting Shaddai as 'the one who said to his world, enough.'">**Mi She'amar Leolamo Dai**</abbr> (*"the one who said to his world, enough"*). The patriarchs knew a God of restraint—who stopped creating and stopped destroying. Now, in `Exodus 6:6–8`, God introduces himself through what he actively *does* (the *"I will"* promises of deliverance, redemption, covenant, and land): *"now God wants to be known not for what He doesn't do, but for what He does do."*
+- **The timelessness of YHWH and the "Jehovah" misnomer:** God's four-letter name, *Yod-Heh-Vav-Heh* (<abbr title="Hebrew four-letter covenant name of God (Yod-Heh-Vav-Heh), emphasizing timelessness ('I am that I am') and rendered 'the LORD' in English Bibles.">**YHWH**</abbr>, variously vocalized as *Yahveh* or *Yahweh*), cannot be neatly translated and centers on divine timelessness (*"I am that which I will be"* / *"I am that I am"*). [Marty](https://www.bemadiscipleship.com/hosts) points out that *"Jehovah"* is a *"total misnomer"* resulting from later scribes placing the vowels of *Adonai* onto the consonants *YHWH* in manuscript notations.
+- **East/West Lens — Concrete presence on the board:** In Fohrman's framing, monotheism is not merely an abstract claim about mathematical oneness (*"one God instead of many"*); it means God is *"in relationship with His creation and nothing else"*—present right on the game board with humanity. Because Pharaoh only knows grumpy, distant deities above the board, Moses's first speech (*"let us go love and worship Yahweh"*) makes no sense to him, prompting Moses to pivot in Speech 2 to an angry-god warning Pharaoh can recognize.
+
+### Scripture & Narrative Tensions
+
+- **Why God suddenly cares about his name (`logic-gap`):** `Exodus 6:2, 3, 4, 5, 6, 7, 8` ([Exodus 6](#exodus-6)). Unlike his encounters with Hagar (`Genesis 16:13`), Abraham (`Genesis 22:14`), and Jacob (`Genesis 32:29`), God now foregrounds his personal name (and [Marty](https://www.bemadiscipleship.com/hosts) also points to the roadside encounter with Zipporah in `Exodus 4:24–26`, recalling God reminding Moses of their names conversation). **Resolved:** God is transitioning from being known primarily by self-restraint (*El Shaddai*) to revealing his timeless, active redeeming character (*YHWH*) to both Israel and Egypt.
+
+### Key Terms & Word Studies
+
+- <abbr title="A Hebrew name for God rabbinically interpreted via Genesis Rabbah 5:8 as Mi She'amar Leolamo Dai—'the one who said to his world, enough.'">**El Shaddai**</abbr> (אֵל שַׁדַּי): Traditionally translated *"God Almighty,"* understood rabbinically as *"the God who knows when to say enough"*—the God of restraint known to Abraham, Isaac, and Jacob.
+- <abbr title="Rabbinic phrase from Genesis Rabbah 5:8 interpreting Shaddai as 'the one who said to his world, enough.'">**Mi She'amar Leolamo Dai**</abbr>: The rabbinic phrase behind *Shaddai* in [Genesis Rabbah 5:8](https://www.sefaria.org/Bereshit_Rabbah.5.8), meaning *"the one who said to his world, enough."*
+- <abbr title="Hebrew four-letter covenant name of God (Yod-Heh-Vav-Heh), emphasizing timelessness ('I am that I am') and rendered 'the LORD' in English Bibles.">**YHWH**</abbr> (יהוה, *Yod-Heh-Vav-Heh*): God's personal covenant name emphasizing timeless existence and active presence; rendered *"the LORD"* in English translations.
+
+### Illustrations, Quotes & Callbacks
+
+- **Illustration — Monopoly and Parker Brothers:** [Marty](https://www.bemadiscipleship.com/hosts) retells [Rabbi David Fohrman](https://www.alephbeta.org/)'s Monopoly analogy (with [Brent](https://www.bemadiscipleship.com/hosts) noting his own love for the game and his wife's aversion to it): a game piece—like the top hat or [Marty](https://www.bemadiscipleship.com/hosts)'s favorite race car—can read *"Parker Brothers"* printed on the board and see evidence of a maker, yet cannot comprehend what it is like to exist outside the board. In the same way, God is timeless and outside human categories, yet in monotheism he steps onto the board in real relationship with his pieces.
+- **Callback to [Episode 2](./1-02-knowing-when-to-say-enough.md):** Connects *Mi She'amar Leolamo Dai* directly back to the series' second episode, noting that early BEMA episodes offered less citation and that Fohrman's Chapter 6 supplies the primary midrashic source.
+
+---
+
+## 4. Precision, Ten Plagues, and Two Hardenings: Kavod and Chazak (Exodus 7:1–8:15; 9:1–7)
+
+### Conversation Starters
+
+1. Western theology has spent centuries debating whether God or Pharaoh hardened Pharaoh's heart (often framed as Calvinist determinism versus Arminian free will), yet [Marty](https://www.bemadiscipleship.com/hosts) points out that English translations mask two distinct Hebrew verbs: <abbr title="Hebrew root meaning 'heavy,' 'weighty,' or 'stubborn' (Strong's H3513); in the plague narrative, a heart dulled so it cannot see or perceive truth.">**kavod**</abbr> (*"heavy / blind"*) and <abbr title="Hebrew root meaning 'strong,' 'firm,' or 'resolved' (Strong's H2388); in the plague narrative, a heart strengthened to see clearly and power through.">**chazak**</abbr> (*"strong / resolved"*). How does tracking whether Pharaoh *cannot see* versus *sees clearly and powers through* reframe the classic free-will-versus-sovereignty debate?
+   - **Why This Debate Matters:**
+     - Treating every *"hardened"* verse as the identical psychological act forces readers into a stark binary where either God overrides human agency or God merely reacts passively.
+     - Distinguishing blindness (*kavod*) from strengthened resolve (*chazak*) shows how God can fortify a stubborn ruler's nerve so he does not fold out of panic before truly grappling with who YHWH is.
+2. Why does Pharaoh appear unfazed by his own dying livestock (`Exodus 9:4–7`) and ask for the frogs to depart *"tomorrow"* instead of *"yesterday"* (`Exodus 8:8–10`)? How does [Marty](https://www.bemadiscipleship.com/hosts)'s distinction between *power* and *precision* expose what genuinely rattles Pharaoh's polytheistic worldview?
+
+### Core Insights & Context
+
+- **Precision over power:** [Marty](https://www.bemadiscipleship.com/hosts) observes that Pharaoh expects deities to display raw power—frogs swarming, darkness falling, cattle dying—so power alone leaves him unmoved. What arrests Pharaoh's attention is *precision*: when Moses invites him to name the exact hour for the frogs to vanish (`Exodus 8:9–10`), Pharaoh does not say *"immediately"* (or *"Yesterday,"* as [Brent](https://www.bemadiscipleship.com/hosts) quips); he tests Moses with *"Tomorrow."* Similarly, during the livestock plague (`Exodus 9:4–7`), Pharaoh ignores the loss of his own herds and sends investigators to verify whether *Israel's* livestock survived. Precision implies a God intimately present on the board rather than chaotic forces above it.
+- **Two Hebrew hardenings hidden by English:** [Marty](https://www.bemadiscipleship.com/hosts) expresses astonishment that his Bible-college debates over Calvinism and Arminianism never mentioned the two different Hebrew roots behind English *"hardened"*:
+  - <abbr title="Hebrew root meaning 'heavy,' 'weighty,' or 'stubborn' (Strong's H3513); in the plague narrative, a heart dulled so it cannot see or perceive truth.">**kavod**</abbr> (כָּבֵד): Meaning *"glory,"* *"heavy,"* *"weighty,"* or *"stubborn"* (which [Marty](https://www.bemadiscipleship.com/hosts) playfully paraphrases as *"stupid-ed"*). A *kavod*-ed heart is weighed down and dull—Pharaoh literally cannot see what is right in front of him, as seen after the plague of frogs (`Exodus 8:15`).
+  - <abbr title="Hebrew root meaning 'strong,' 'firm,' or 'resolved' (Strong's H2388); in the plague narrative, a heart strengthened to see clearly and power through.">**chazak**</abbr> (חָזַק): Meaning *"to be strong"* or *"to strengthen"*—a word of courage and resolve (the same root in <abbr title="Hebrew phrase meaning 'be strong and courageous' (e.g., Joshua 1:6–9), sharing the same root as chazak.">**chazak v'ematz**</abbr>, *"be strong and courageous"*). When a heart is *chazak*-ed, the person *sees clearly* and chooses to power through. At the Nile turning to blood (`Exodus 7:22`), Pharaoh's heart is *chazak*-ed without naming the actor explicitly (though [Marty](https://www.bemadiscipleship.com/hosts) leans toward reading God as the agent).
+- **Word-study resources:** [Brent](https://www.bemadiscipleship.com/hosts) notes he will include 🔗 [Blue Letter Bible](https://www.blueletterbible.org/lexicon/h2388/kjv/wlc/0-1/) links for both words so listeners can trace every plague reference themselves.
+
+### Scripture & Narrative Tensions
+
+- **Pharaoh's strange concern with timing and Israel's herds (`logic-gap`):** `Exodus 8:8, 9, 10` ([Exodus 8](#exodus-8)) and `Exodus 9:4, 5, 6, 7` ([Exodus 9](#exodus-9)). **Resolved (lens):** In a polytheistic frame, gods wield erratic power, not surgical precision on a human timetable or clean ethnic boundaries; precision reveals a personal monotheistic God at work.
+- **Who hardens Pharaoh's heart (`theodicy`):** `Exodus 7:3, 22` ([Exodus 7](#exodus-7)) and `Exodus 8:15` ([Exodus 8](#exodus-8)). **Resolved (Hebrew):** Tracking *kavod* (blind heaviness) versus *chazak* (strengthened resolve) shows God is not forcing evil into an innocent heart, but keeping a still-unconvinced ruler upright enough to grapple honestly.
+
+### Key Terms & Word Studies
+
+- <abbr title="Hebrew root meaning 'heavy,' 'weighty,' or 'stubborn' (Strong's H3513); in the plague narrative, a heart dulled so it cannot see or perceive truth.">**kavod**</abbr> (כָּבֵד): Heavy, weighty, dull, or stubborn ([Blue Letter Bible: H3513](https://www.blueletterbible.org/lexicon/h3513/kjv/wlc/0-1/)). Used when Pharaoh cannot perceive what God is doing in front of him.
+- <abbr title="Hebrew root meaning 'strong,' 'firm,' or 'resolved' (Strong's H2388); in the plague narrative, a heart strengthened to see clearly and power through.">**chazak**</abbr> (חָזַק): To be strong, firm, or resolved ([Blue Letter Bible: H2388](https://www.blueletterbible.org/lexicon/h2388/kjv/wlc/0-1/)). Used when a person perceives the reality clearly and either powers through on their own or receives divine stiffening to stay in the contest.
+
+---
+
+## 5. Pursuing Pharaoh's Heart Through the Hail (Exodus 9:13–35)
+
+### Conversation Starters
+
+1. [Marty](https://www.bemadiscipleship.com/hosts) argues that God stretches the confrontation to ten plagues—even strengthening (*chazak*-ing) Pharaoh's resolve when Pharaoh tries to cave early—because *"God's not just trying to get His people rescued. He's also trying to get Pharaoh rescued."* What challenges or comforts does this reading bring to passages where God seems to prolong Egypt's suffering (`Exodus 7:3`)?
+   - **Why This Debate Matters:**
+     - If God's sole objective were extracting Israel, ten plagues can read like gratuitous spectacle or cruelty toward Egypt.
+     - If God refuses a shallow, panic-driven concession because he genuinely wants Egypt's king to surrender willingly—until Pharaoh sees clearly at the hail and refuses anyway—then even judgment serves relentless, patient pursuit.
+2. Looking closely at `Exodus 9:27–35`, Pharaoh confesses *"This time I have sinned"* (`9:27`) before reversing course once the hail stops (`9:34–35`). How does [Marty](https://www.bemadiscipleship.com/hosts)'s claim that God honors Pharaoh's deliberate *"no"* at the hail—and then turns his focus toward instructing Israel and Egypt—recast the second half of the plague narrative?
+
+### Core Insights & Context
+
+- **Why ten plagues instead of one:** Resolving Question 3 from the opening list, [Marty](https://www.bemadiscipleship.com/hosts) explains that if liberation alone were God's goal, *"He'd probably do it in one plague. Boom, done."* Instead, God refuses to let Pharaoh surrender prematurely out of mere inconvenience before grappling with the truth of who YHWH is. [Marty](https://www.bemadiscipleship.com/hosts) imagines God's posture toward his adversary: *"Pharaoh, I want to know, are you going to bow the knee? Because I would love, Pharaoh, to have you come on my team. I would love to have you surrender and find salvation and liberation."*
+- **The turning point at the hail (`Exodus 9:27–35`):** [Marty](https://www.bemadiscipleship.com/hosts) recalls that during the plague of hail, Pharaoh finally *"gets it"*—seeing clearly enough to confess sin (`9:27`)—and yet, in [Marty](https://www.bemadiscipleship.com/hosts)'s telling, Pharaoh *chazak*s his own heart for the first time to refuse submission. (In the underlying Hebrew of `Exodus 9:34–35`, Pharaoh first *kavod*s his heart after the storm stops, and verse 35 states his heart *chazak*-ed so he would not release Israel.) Once Pharaoh makes an informed, resolute refusal, God honors that choice: *"Okay, if that's what we're doing, then now the rest of the story is about me talking to my people."*
+- **East/West Lens — Relational justice:** Wrapping up the episode's theological arc, [Marty](https://www.bemadiscipleship.com/hosts) emphasizes that the Exodus reveals God's heart for both insiders and outsiders—not *"wheeling and dealing plagues and judgment,"* but relentlessly chasing down every heart until love is either received or justice must be *"run... out to <abbr title="Hebrew for wholeness, peace, and flourishing order where everything and everyone is restored to its proper place.">**shalom**</abbr>'s end."*
+
+### Scripture & Narrative Tensions
+
+- **Why drag out ten plagues (`theodicy`):** `Exodus 7:3` ([Exodus 7](#exodus-7)) and `Exodus 9:27, 28, 34, 35` ([Exodus 9](#exodus-9)). **Resolved:** God strengthens Pharaoh's resolve through the early plagues so Pharaoh does not quit before confronting YHWH directly, and only moves past pursuing Pharaoh once Pharaoh sees clearly and still chooses defiance.
+
+### Illustrations, Quotes & Callbacks
+
+- **Quote on pursuing the enemy:** [Marty](https://www.bemadiscipleship.com/hosts) sums up the breakthrough: *"This is God's relentless pursuit. This is how much God loves even our enemies... All of that conversation [Calvinism vs. Arminianism] was void of a God really pursuing Pharaoh's heart."*
+
+---
+
+## 6. Passover, the Bloody Door, and Naming the Rescue (Exodus 12:7–23)
+
+### Conversation Starters
+
+1. Of ten devastating plagues, Israel's foundational festival is named *"Passover"* (`Exodus 12:11–13`) rather than *"Freedom Day"* or *"Independence Day."* Why does [Marty](https://www.bemadiscipleship.com/hosts) argue that naming the holiday after the passing over of the firstborn shifts Israel's identity away from mere political liberation?
+2. [Marty](https://www.bemadiscipleship.com/hosts) relays a rabbinic teaching (tentatively attributed to [Rabbi Akiva](https://en.wikipedia.org/wiki/Rabbi_Akiva)) that stretches the Passover doorframe imagery (`Exodus 12:7, 22–23`) *"with a twinkle in his eye"* to depict Israel fleeing Egypt *"in haste, in hurry, through a bloody door."* What does reading the Passover night as a birth scene—rather than solely a death-averting ritual—add to the biblical picture of Israel's origin?
+
+### Core Insights & Context
+
+- **Answering why it is called "Passover":** Returning to Question 1, [Marty](https://www.bemadiscipleship.com/hosts) notes that the holiday is not named for the tenth plague as an isolated event, but for *"the larger idea that that plague facilitates"*—marking Israel out as God's consecrated firstborn people. Even as scenes from 🎬 [*The Prince of Egypt*](https://en.wikipedia.org/wiki/The_Prince_of_Egypt) flash through [Marty](https://www.bemadiscipleship.com/hosts)'s imagination, the text anchors the meal in urgency (`Exodus 12:11`: cloak tucked in, sandals on, eating in haste).
+- **The bloody doorway as a birth image:** In `Exodus 12:7` and `12:22–23`, the Israelites smear the lamb's blood on the top (lintel) and two sides (doorposts) of the doorframe. [Marty](https://www.bemadiscipleship.com/hosts) recalls hearing a rabbinic comment—which he thinks came from [Rabbi Akiva](https://en.wikipedia.org/wiki/Rabbi_Akiva), though neither he nor [Brent](https://www.bemadiscipleship.com/hosts) could locate the source in Fohrman or elsewhere, and [Brent](https://www.bemadiscipleship.com/hosts) invites listeners to write in if they find it—suggesting the lintel imagery evokes the threshold too, picturing a nation emerging through a bloody doorway in the birth pangs of a new identity.
+
+### Scripture & Narrative Tensions
+
+- **Naming the festival "Passover" (`logic-gap`):** `Exodus 12:7, 11, 12, 13, 22, 23` ([Exodus 12](#exodus-12)). **Open — frames the episode:** The name highlights the sparing and claiming of the firstborn rather than generic emancipation, pointing directly into `Exodus 13` and the birth imagery of the Red Sea.
+
+---
+
+## 7. Consecrating the Firstborn: Israel as God's Bechor and the Broken-Neck Donkey (Exodus 13:1–16)
+
+### Conversation Starters
+
+1. Right at the dramatic cliffhanger of Egypt's defeat, `Exodus 13` interrupts the escape narrative with detailed regulations for consecrating firstborn sons and livestock—including redeeming a firstborn donkey with a lamb or breaking its neck (`Exodus 13:13`). Why did Jewish tradition choose that obscure donkey law alongside the <abbr title="Hebrew for 'Hear [O Israel]' (Deuteronomy 6:4), the central Jewish confession and the first command placed in tefillin.">**Shema**</abbr> and <abbr title="Hebrew for 'And you shall love [the LORD your God]' (Deuteronomy 6:5), the second command placed in tefillin.">**Ve'ahavta**</abbr> as one of only three commands inside <abbr title="Black leather boxes and straps worn on the arm and forehead in Jewish prayer (based on Deuteronomy 6:8), containing parchment scrolls with Torah commands.">**tefillin**</abbr>?
+2. [Marty](https://www.bemadiscipleship.com/hosts) and [Brent](https://www.bemadiscipleship.com/hosts) contrast a Western focus on the firstborn's *"double portion of inheritance"* with the biblical <abbr title="Hebrew for 'firstborn,' carrying not only a double portion of inheritance but a double portion of responsibility to carry on the father's legacy and spread his values.">**bechor**</abbr>'s *"double portion of responsibility"*—calling an entire nation, even though other nations already existed, to *"be the message to the rest of the world."* How does redefining Israel's *"chosenness"* as a <abbr title="Hebrew for 'firstborn,' carrying not only a double portion of inheritance but a double portion of responsibility to carry on the father's legacy and spread his values.">**bechor**</abbr> obligation reshape what it means to be a *"kingdom of priests"* (`Exodus 19:5–6`)?
+   - **Why This Debate Matters:**
+     - Reading firstborn status as exclusive privilege turns election into national pride or superiority over other peoples.
+     - Reading *bechor* as double responsibility makes Israel God's national partner tasked with carrying the Father's character and *shalom* to all the other children in the family.
+
+### Core Insights & Context
+
+- **The cliffhanger interruption and the broken-neck donkey:** [Brent](https://www.bemadiscipleship.com/hosts) calls `Exodus 13` *"totally weird, totally out of place,"* interrupting the Exodus climax right between Chapter 12 and the Red Sea. [Marty](https://www.bemadiscipleship.com/hosts) highlights Fohrman's observation about 📖 [tefillin](https://en.wikipedia.org/wiki/Tefillin)—the leather straps and black boxes bound to the arm near the heart and on the forehead in literal obedience to `Deuteronomy 6:6–8` (alongside the prayer shawl, the <abbr title="The traditional Jewish prayer shawl worn alongside tefillin during prayer.">**tallit**</abbr>). Out of 613 Torah commands, observant Jews place three passages inside those boxes: the <abbr title="Hebrew for 'Hear [O Israel]' (Deuteronomy 6:4), the central Jewish confession and the first command placed in tefillin.">**Shema**</abbr> (*"Hear, O Israel"*), the <abbr title="Hebrew for 'And you shall love [the LORD your God]' (Deuteronomy 6:5), the second command placed in tefillin.">**Ve'ahavta**</abbr> (*"Love the LORD your God"*), and the law of the firstborn broken-neck donkey (`Exodus 13:13`). Because a donkey is unclean and cannot be sacrificed, it must be redeemed with a lamb—or have its neck broken in the wilderness. Its surprising prominence underscores that the *firstborn* is the hidden key to the entire Passover narrative.
+- **From individual partner to national firstborn:** Even though Israel is not chronologically the first nation on earth, God adopts the nation as his <abbr title="Hebrew for 'firstborn,' carrying not only a double portion of inheritance but a double portion of responsibility to carry on the father's legacy and spread his values.">**bechor**</abbr>. Answering [Brent](https://www.bemadiscipleship.com/hosts)'s prompt to remind listeners what *bechor* means for a whole nation rather than a single household, [Marty](https://www.bemadiscipleship.com/hosts) connects it to Session 1's overarching partnership arc: God moved from an individual partner in Abraham to a *"national partner"*—later called a *"kingdom of priests"* (`Exodus 19:5–6`)—tasked with carrying the Father's legacy and values to the rest of the world.
+- **"Be the message, not give the message":** Just as God told Moses not merely to deliver words to Pharaoh but to *be* the message, God tells Israel: *"I don't need you to have a message to give to the world. I need you to go be the message to the rest of the world."*
+
+### Scripture & Narrative Tensions
+
+- **Cliffhanger interruption for firstborn laws (`logic-gap`):** `Exodus 13:1, 2, 13, 14, 15, 16` ([Exodus 13](#exodus-13)). **Resolved:** The interruption reveals the goal of the plagues—claiming Israel as God's consecrated *bechor* partner.
+- **The obscure broken-neck donkey in the tefillin (`unstated-cultural-assumption`):** `Exodus 13:13` ([Exodus 13](#exodus-13)) alongside `Deuteronomy 6:6–8`. **Resolved (lens):** Placing this command in the *tefillin* keeps the firstborn calling—and the cost of redemption—bound directly to the heart and mind.
+
+### Key Terms & Word Studies
+
+- <abbr title="Black leather boxes and straps worn on the arm and forehead in Jewish prayer (based on Deuteronomy 6:8), containing parchment scrolls with Torah commands.">**tefillin**</abbr>: Small black leather boxes and straps worn on the arm and forehead during Jewish weekday prayers, containing parchment scrolls of the *Shema*, *Ve'ahavta*, and `Exodus 13`'s firstborn consecration laws.
+- <abbr title="Hebrew for 'Hear [O Israel]' (Deuteronomy 6:4), the central Jewish confession and the first command placed in tefillin.">**Shema**</abbr> (שְׁמַע): *"Hear, O Israel,"* the first command placed inside *tefillin*.
+- <abbr title="Hebrew for 'And you shall love [the LORD your God]' (Deuteronomy 6:5), the second command placed in tefillin.">**Ve'ahavta**</abbr> (וְאָהַבְתָּ): *"And you shall love [the LORD your God with all your heart...],"* the second command placed inside *tefillin*.
+- <abbr title="Hebrew for 'firstborn,' carrying not only a double portion of inheritance but a double portion of responsibility to carry on the father's legacy and spread his values.">**bechor**</abbr> (בְּכוֹר): Firstborn; defined communally by double responsibility to embody and spread the Father's values rather than double privilege alone.
+
+---
+
+## 8. The Red Sea Birth Canal, Water and Spirit, and Being Born Again (Exodus 14:21–22; John 3:1–8)
+
+### Conversation Starters
+
+1. Western Christians often treat *"born again"* as an exclusively New Testament conversion phrase, whereas [Marty](https://www.bemadiscipleship.com/hosts) points out that Jewish tradition used *"born again"* centuries earlier to describe Israel passing through the Red Sea—opened by God's <abbr title="Hebrew for 'breath,' 'wind,' or 'spirit,' describing the strong east wind that parts the Red Sea and linking Exodus to Jesus's words about water and spirit.">**ruach**</abbr> (`Exodus 14:21–22`)—to become God's <abbr title="Hebrew for 'firstborn,' carrying not only a double portion of inheritance but a double portion of responsibility to carry on the father's legacy and spread his values.">**bechor**</abbr>. How does hearing *"born of water and the Spirit"* (`John 3:5`) as Exodus language reshape what Jesus is inviting Nicodemus into?
+
+### Core Insights & Context
+
+- **East/West Lens — Reclaiming "born again" in its Jewish key:** Continuing the birth imagery from the bloody doorway of Passover, [Marty](https://www.bemadiscipleship.com/hosts) notes that the rabbis frequently pictured the Red Sea as a *"birth canal"* parted by God's wind or spirit—the <abbr title="Hebrew for 'breath,' 'wind,' or 'spirit,' describing the strong east wind that parts the Red Sea and linking Exodus to Jesus's words about water and spirit.">**ruach**</abbr> (`Exodus 14:21`). Passing through those waters marks Israel being *"born a second time, this time as God's bechor,"* a partner to God's work in the world.
+- **Forward pointer to Jesus and Nicodemus (Session 6):** [Marty](https://www.bemadiscipleship.com/hosts) previews Session 6's verse-by-verse study of the Gospel of John, noting that when Jesus speaks to Nicodemus about being *"born again"* of *"water and spirit"* (`John 3:1–8`), *"water and spirit is Exodus language."* [Brent](https://www.bemadiscipleship.com/hosts) also notes earlier that Fohrman's book covers the wider Egypt narrative and returns in Session 6 during the Joseph character study.
+- **Closing invitation and Companion prayer:** [Brent](https://www.bemadiscipleship.com/hosts) closes by encouraging listeners to visit [bemadiscipleship.com](https://www.bemadiscipleship.com), join or start a group via [BEMA's discussion map](https://www.bemadiscipleship.com/groups), and share any source for the Akiva bloody-door reference. Listener Caty (Tucson, Arizona) closes [Episode 19](https://www.bemadiscipleship.com/19) with the Companion prayer, addressing the God who sees, provides, knows when to say enough, hears cries, and acts—asking him to strengthen hearts so his people embrace their calling *"to be your message to the world."*
+
+### Key Terms & Word Studies
+
+- <abbr title="Hebrew for 'breath,' 'wind,' or 'spirit,' describing the strong east wind that parts the Red Sea and linking Exodus to Jesus's words about water and spirit.">**ruach**</abbr> (רוּחַ): Wind, breath, or spirit; the *ruach* that blows over the Red Sea (`Exodus 14:21`) to open a birth canal of water and spirit.
+
+### Illustrations, Quotes & Callbacks
+
+- **Forward pointers to Session 6:** Connects the Exodus water-and-spirit motif ahead to 🎧 [John — Water, Spirit, Darkness, Light (Episode 255)](https://www.bemadiscipleship.com/255) and connects Fohrman's Egypt material ahead to 🎧 [Character Study: Joseph, Part 1 (Episode 214)](https://www.bemadiscipleship.com/214) and 🎧 [Part 2 (Episode 215)](https://www.bemadiscipleship.com/215).
+
+---
+
+## Scripture Chapters
+
+### Exodus 5
+
+Referenced in Topics 1 and 2.
+
+<details>
+<summary>Exodus 5:1-9 (NIV)</summary>
+
+1 <mark>Afterward Moses and Aaron went to Pharaoh and said, “This is what the Lord, the God of Israel, says: ‘Let my people go, so that they may hold a festival to me in the wilderness.’”</mark> 2 <mark>Pharaoh said, “Who is the Lord, that I should obey him and let Israel go? I do not know the Lord and I will not let Israel go.”</mark> 3 <mark>Then they said, “The God of the Hebrews has met with us. Now let us take a three-day journey into the wilderness to offer sacrifices to the Lord our God, or he may strike us with plagues or with the sword.”</mark> 4 <mark>But the king of Egypt said, “Moses and Aaron, why are you taking the people away from their labor? Get back to your work!”</mark> 5 <mark>Then Pharaoh said, “Look, the people of the land are now numerous, and you are stopping them from working.”</mark> 6 That same day Pharaoh gave this order to the slave drivers and overseers in charge of the people: 7 “You are no longer to supply the people with straw for making bricks; let them go and gather their own straw. 8 <mark>But require them to make the same number of bricks as before; don't reduce the quota. They are lazy; that is why they are crying out, ‘Let us go and sacrifice to our God.’</mark> 9 <mark>Make the work harder for the people so that they keep working and pay no attention to lies.”</mark>
+
+</details>
+
+<details>
+<summary>Exodus 5:1-9 (NET)</summary>
+
+1 <mark>Afterward Moses and Aaron went to Pharaoh and said, “Thus says the LORD, the God of Israel, ‘Release my people so that they may hold a pilgrim feast to me in the desert.’” </mark> 2 <mark>But Pharaoh said, “Who is the LORD that I should obey him by releasing Israel? I do not know the LORD, and I will not release Israel!”</mark> 3 <mark>And they said, “The God of the Hebrews has met with us. Let us go a three-day journey into the desert so that we may sacrifice to the LORD our God, so that he does not strike us with plague or the sword.”</mark> 4 <mark>The king of Egypt said to them, “Moses and Aaron, why do you pull the people away from their work? Report to your forced labor!”</mark> 5 <mark>And Pharaoh said, “Look, the people of the land are now numerous, and you are giving them rest from their forced labor.”</mark> 6 That very day Pharaoh commanded the slave-drivers of the people and their foremen: 7 “You must no longer provide straw for the people to make bricks as you did before. Let them go and gather straw for themselves. 8 <mark>But you must require of them the exact quota of bricks they were making before; do not reduce it. For they are lazy; because of this they are crying out, ‘Let us go and sacrifice to our God.’</mark> 9 <mark>Weigh down the men with service so that they may work at it and pay no attention to lying words.”</mark>
+
+</details>
+
+<details>
+<summary>Exodus 5:1-9 (MSG)</summary>
+
+1 <mark>After that Moses and Aaron approached Pharaoh. They said, “God, the God of Israel, says, ‘Free my people so that they can hold a festival for me in the wilderness.’”</mark> 2 <mark>Pharaoh said, “And who is God that I should listen to him and send Israel off? I know nothing of this so-called ‘God’ and I'm certainly not going to send Israel off.”</mark> 3 <mark>They said, “The God of the Hebrews has met with us. Let us take a three-day journey into the wilderness so we can worship our God lest he strike us with either disease or death.”</mark> 4-5 <mark>But the king of Egypt said, “Why on earth, Moses and Aaron, would you suggest the people be given a holiday? Back to work!” Pharaoh went on, “Look, I've got all these people freeloading, and now you want to reward them with time off?”</mark> 6-9 Pharaoh took immediate action. He sent down orders to the slave-drivers and their underlings: “Don't provide straw for the people for making bricks as you have been doing. Make them get their own straw. And make them produce the same number of bricks—no reduction in their daily quotas! <mark>They're getting lazy. They're going around saying, ‘Give us time off so we can worship our God.’ Crack down on them. That'll cure them of their whining, their god-fantasies.”</mark>
+
+</details>
+
+### Exodus 6
+
+Referenced in Topic 3.
+
+<details>
+<summary>Exodus 6:1-9 (NIV)</summary>
+
+1 Then the Lord said to Moses, “Now you will see what I will do to Pharaoh: Because of my mighty hand he will let them go; because of my mighty hand he will drive them out of his country.” 2 <mark>God also said to Moses, “I am the Lord.</mark> 3 <mark>I appeared to Abraham, to Isaac and to Jacob as God Almighty, but by my name the Lord I did not make myself fully known to them.</mark> 4 <mark>I also established my covenant with them to give them the land of Canaan, where they resided as foreigners.</mark> 5 <mark>Moreover, I have heard the groaning of the Israelites, whom the Egyptians are enslaving, and I have remembered my covenant.</mark> 6 <mark>“Therefore, say to the Israelites: 'I am the Lord, and I will bring you out from under the yoke of the Egyptians. I will free you from being slaves to them, and I will redeem you with an outstretched arm and with mighty acts of judgment.</mark> 7 <mark>I will take you as my own people, and I will be your God. Then you will know that I am the Lord your God, who brought you out from under the yoke of the Egyptians.</mark> 8 <mark>And I will bring you to the land I swore with uplifted hand to give to Abraham, to Isaac and to Jacob. I will give it to you as a possession. I am the Lord.'”</mark> 9 Moses reported this to the Israelites, but they did not listen to him because of their discouragement and harsh labor.
+
+</details>
+
+<details>
+<summary>Exodus 6:1-9 (NET)</summary>
+
+1 Then the Lord said to Moses, “Now you will see what I will do to Pharaoh, for compelled by my strong hand he will release them, and by my strong hand he will drive them out of his land.” 2 <mark>God spoke to Moses and said to him, “I am the LORD.</mark> 3 <mark>I appeared to Abraham, to Isaac, and to Jacob as God Almighty, but by my name ‘the LORD’ I was not known to them.</mark> 4 <mark>I also established my covenant with them to give them the land of Canaan, where they were living as resident foreigners.</mark> 5 <mark>I have also heard the groaning of the Israelites, whom the Egyptians are enslaving, and I have remembered my covenant.</mark> 6 <mark>Therefore, tell the Israelites, ‘I am the LORD. I will bring you out from your enslavement to the Egyptians, I will rescue you from the hard labor they impose, and I will redeem you with an outstretched arm and with great judgments.</mark> 7 <mark>I will take you to myself for a people, and I will be your God. Then you will know that I am the LORD your God, who brought you out from your enslavement to the Egyptians.</mark> 8 <mark>I will bring you to the land I swore to give to Abraham, to Isaac, and to Jacob – and I will give it to you as a possession. I am the LORD!’”</mark> 9 Moses told this to the Israelites, but they did not listen to him because of their discouragement and hard labor.
+
+</details>
+
+<details>
+<summary>Exodus 6:1-9 (MSG)</summary>
+
+1 God said to Moses, “Now you’ll see what I’ll do to Pharaoh: With a strong hand he’ll send them out free; with a strong hand he’ll drive them out of his land.” 2-5 <mark>God continued speaking to Moses, reassuring him, “I am God. I appeared to Abraham, Isaac, and Jacob as The Strong God, but by my name God (I-Am-Present) I was not known to them. I also established my covenant with them to give them the land of Canaan, the country in which they lived as sojourners. But now I’ve heard the groanings of the Israelites whom the Egyptians continue to enslave and I’ve remembered my covenant. Therefore tell the Israelites:</mark> 6-8 <mark>“I am God. I will bring you out from under the cruel hard labor of Egypt. I will rescue you from slavery. I will redeem you, intervening with great acts of judgment. I’ll take you as my own people and I’ll be God to you. You’ll know that I am God, your God who brings you out from under the cruel hard labor of Egypt. I’ll bring you into the land that I promised to give Abraham, Isaac, and Jacob and give it to you as your own country. I AM God.”</mark> 9 But when Moses delivered this message to the Israelites, they didn’t even hear him—they were that beaten down in spirit by the harsh slave conditions.
+
+</details>
+
+### Exodus 7
+
+Referenced in Topics 4 and 5.
+
+<details>
+<summary>Exodus 7:2-23 (NIV)</summary>
+
+2 You are to say everything I command you, and your brother Aaron is to tell Pharaoh to let the Israelites go out of his country. 3 <mark>But I will harden Pharaoh’s heart, and though I multiply my signs and wonders in Egypt,</mark> 4 he will not listen to you. Then I will lay my hand on Egypt and bring out my divisions, my people the Israelites, out of the land of Egypt by great acts of judgment. ... 20 <mark>Moses and Aaron did just as the Lord had commanded. He raised his staff in the presence of Pharaoh and his officials and struck the water of the Nile, and all the water was changed into blood.</mark> 21 <mark>The fish in the Nile died, and the river smelled so bad that the Egyptians could not drink its water. Blood was everywhere in Egypt.</mark> 22 <mark>But the Egyptian magicians did the same things by their secret arts, and Pharaoh’s heart became hard; he would not listen to Moses and Aaron, just as the Lord had said.</mark> 23 Instead, he turned and went into his palace, and did not take even this to heart.
+
+</details>
+
+<details>
+<summary>Exodus 7:2-23 (NET)</summary>
+
+2 You are to speak everything I command you, and your brother Aaron is to tell Pharaoh that he must release the Israelites from his land. 3 <mark>But I will harden Pharaoh's heart, and although I will multiply my signs and my wonders in the land of Egypt,</mark> 4 Pharaoh will not listen to you. I will reach into Egypt and bring out my regiments, my people the Israelites, from the land of Egypt with great acts of judgment. ... 20 <mark>Moses and Aaron did so, just as the Lord had commanded. He raised the staff and struck the water that was in the Nile right before the eyes of Pharaoh and his servants, and all the water that was in the Nile was turned into blood.</mark> 21 <mark>And the fish that were in the Nile died, and the Nile stank, so that the Egyptians could not drink water from the Nile. And the blood was through all the land of Egypt.</mark> 22 <mark>But the magicians of Egypt did the same thing by their secret arts, and so Pharaoh's heart remained hard, and he did not listen to them, just as the Lord had predicted.</mark> 23 Pharaoh turned and went into his house, and he did not take even this to heart.
+
+</details>
+
+<details>
+<summary>Exodus 7:2-23 (MSG)</summary>
+
+2-3 Tell Aaron your brother everything that I command you, and let him tell the king of Egypt to let the Israelites leave his country. <mark>But I'll make Pharaoh's heart stubborn so that I can multiply my signs and wonders in the land of Egypt.</mark> 4 Pharaoh won't listen to you. I'll lay my heavy hand on Egypt and pull my armies out—my people, the Israelites—out of the land of Egypt in a grand display of judgment. ... 20-21 <mark>Moses and Aaron did exactly as God commanded them. Aaron raised his staff and hit the water in the Nile with Pharaoh and his servants watching. All the water in the Nile turned into blood. The fish in the Nile died; the Nile stank; and the Egyptians couldn't drink the Nile water. The blood was everywhere in Egypt.</mark> 22 <mark>But the magicians of Egypt did the same thing with their incantations. Still Pharaoh remained stubborn. He wouldn't listen to them as God had said.</mark> 23 He spun around and went home, never giving it a second thought.
+
+</details>
+
+### Exodus 8
+
+Referenced in Topic 4.
+
+<details>
+<summary>Exodus 8:8-15 (NIV)</summary>
+
+8 <mark>Pharaoh summoned Moses and Aaron and said, “Pray to the Lord to take the frogs away from me and my people, and I will let your people go to offer sacrifices to the Lord.”</mark> 9 <mark>Moses said to Pharaoh, “I leave to you the honor of setting the time for me to pray for you and your officials and your people that you and your houses may be rid of the frogs, except for those that remain in the Nile.”</mark> 10 <mark>“Tomorrow,” Pharaoh said. Moses replied, “It will be as you say, so that you may know there is no one like the LORD our God.</mark> 11 The frogs will leave you and your houses, your officials and your people; they will remain only in the Nile.” 12 After Moses and Aaron left Pharaoh, Moses cried out to the Lord about the frogs he had brought on Pharaoh. 13 And the Lord did what Moses asked. The frogs died in the houses, in the courtyards and in the fields. 14 They were piled into heaps, and the land reeked of them. 15 <mark>But when Pharaoh saw that there was relief, he hardened his heart and would not listen to Moses and Aaron, just as the Lord had said.</mark>
+
+</details>
+
+<details>
+<summary>Exodus 8:8-15 (NET)</summary>
+
+8 <mark>Then Pharaoh summoned Moses and Aaron and said, “Pray to the Lord that he may take the frogs away from me and my people, and I will release the people that they may sacrifice to the Lord.”</mark> 9 <mark>Moses said to Pharaoh, “You may have the honor over me—when shall I pray for you, your servants, and your people, for the frogs to be removed from you and your houses, so that they will be left only in the Nile?”</mark> 10 <mark>He said, “Tomorrow.” And Moses said, “It will be as you say, so that you may know that there is no one like the Lord our God.</mark> 11 The frogs will depart from you, your houses, your servants, and your people; they will be left only in the Nile.” 12 Then Moses and Aaron went out from Pharaoh, and Moses cried to the Lord because of the frogs that he had brought on Pharaoh. 13 The Lord did as Moses asked—the frogs died in the houses, the villages, and the fields. 14 The Egyptians piled them in countless heaps, and the land stank. 15 <mark>But when Pharaoh saw that there was relief, he hardened his heart and did not listen to them, just as the Lord had predicted.</mark>
+
+</details>
+
+<details>
+<summary>Exodus 8:8-15 (MSG)</summary>
+
+8-11 <mark>Pharaoh called in Moses and Aaron and said, “Pray to God to rid us of these frogs. I’ll release the people so that they can make their sacrifices and worship God.” Moses said to Pharaoh, “Certainly. Set the time. When do you want the frogs out of here, away from your servants and people and out of your houses? You’ll be rid of frogs except for those in the Nile.” “Make it tomorrow.” Moses said, “Tomorrow it is—so you’ll realize that there is no God like our God.</mark> The frogs will be gone. You and your houses and your servants and your people, free of frogs. The only frogs left will be the ones in the Nile.” 12-14 Moses and Aaron left Pharaoh, and Moses prayed to God about the frogs he had brought on Pharaoh. God responded to Moses’ prayer: The frogs died off—houses, courtyards, fields, all free of frogs. They piled the frogs in heaps. The country reeked of dead frogs. 15 <mark>But when Pharaoh saw that he had some breathing room, he got stubborn again and wouldn’t listen to them, just as God had said.</mark>
+
+</details>
+
+### Exodus 9
+
+Referenced in Topics 4 and 5.
+
+<details>
+<summary>Exodus 9:4-35 (NIV)</summary>
+
+4 <mark>But the Lord will make a distinction between the livestock of Israel and that of Egypt, so that no animal belonging to the Israelites will die.’” </mark> 5 <mark>The Lord set a time and said, “Tomorrow the Lord will do this in the land.”</mark> 6 <mark>And the next day the Lord did it: All the livestock of the Egyptians died, but not one animal belonging to the Israelites died.</mark> 7 <mark>Pharaoh investigated and found that not even one of the animals of the Israelites had died. Yet his heart was unyielding and he would not let the people go.</mark> ... 27 <mark>Then Pharaoh summoned Moses and Aaron. “This time I have sinned,” he said to them. “The Lord is in the right, and I and my people are in the wrong.</mark> 28 <mark>Pray to the Lord, for we have had enough thunder and hail. I will let you go; you don't have to stay any longer.”</mark> ... 33 Then Moses left Pharaoh and went out of the city. He spread out his hands toward the Lord; the thunder and hail stopped, and the rain no longer poured down on the land. 34 <mark>When Pharaoh saw that the rain and hail and thunder had stopped, he sinned again: He and his officials hardened their hearts.</mark> 35 <mark>So Pharaoh's heart remained hard and he would not let the Israelites go, just as the Lord had said through Moses.</mark>
+
+</details>
+
+<details>
+<summary>Exodus 9:4-35 (NET)</summary>
+
+4 <mark>But the Lord will distinguish between the livestock of Israel and the livestock of Egypt, and nothing will die of all that the Israelites have.”’”</mark> 5 <mark>The Lord set an appointed time, saying, “Tomorrow the Lord will do this in the land.”</mark> 6 <mark>And the Lord did this on the next day; all the livestock of the Egyptians died, but of the Israelites' livestock not one died.</mark> 7 <mark>Pharaoh sent representatives to investigate, and indeed, not even one of the livestock of Israel had died. But Pharaoh's heart remained hard, and he did not release the people.</mark> ... 27 <mark>So Pharaoh sent and summoned Moses and Aaron, and said to them, “I have sinned this time! The Lord is righteous, and I and my people are wicked.</mark> 28 <mark>Pray to the Lord, for we have had enough of the thunder of God and the hail. I will release you and you will stay no longer.”</mark> ... 33 So Moses went out from Pharaoh, away from the city, and spread out his hands to the Lord; the thunders and the hail ceased, and the rain no longer poured on the ground. 34 <mark>But when Pharaoh saw that the rain, hail, and thunder had ceased, he sinned again, and hardened his heart, he and his servants.</mark> 35 <mark>So Pharaoh's heart was hard, and he did not release the Israelites, just as the Lord had spoken through Moses.</mark>
+
+</details>
+
+<details>
+<summary>Exodus 9:4-35 (MSG)</summary>
+
+4 <mark>God will draw a sharp line between the livestock of Israel and the livestock of Egypt. Not one animal that belongs to the Israelites will die.’”</mark> 5 <mark>Then God set the time: “Tomorrow God will do this thing.”</mark> 6-7 <mark>And the next day God did it. All the livestock of Egypt died, but not one animal of the Israelites died. Pharaoh sent men to find out what had happened and there it was: none of the livestock of the Israelites had died—not one death. But Pharaoh stayed stubborn. He wouldn't release the people.</mark> ... 27-28 <mark>Pharaoh summoned Moses and Aaron. He said, “I've sinned for sure this time—GOD is in the right and I and my people are in the wrong. Pray to GOD. We've had enough of GOD's thunder and hail. I'll let you go. The sooner you're out of here the better.”</mark> ... 33 Moses left Pharaoh, went out of the city, and stretched out his hands to GOD. The thunder and hail stopped; the rain let up. 34-35 <mark>When Pharaoh saw that the rain and hail and thunder had stopped, he sinned again. He and his officials dug their heels in. Pharaoh was as stubborn as ever and wouldn't let the Israelites go, exactly as GOD had said through Moses.</mark>
+
+</details>
+
+### Exodus 12
+
+Referenced in Topics 1 and 6.
+
+<details>
+<summary>Exodus 12:6-24 (NIV)</summary>
+
+6 Take care of it until the fourteenth day of the month, when all the members of the community of Israel must slaughter it at twilight. 7 <mark>Then they are to take some of the blood and put it on the sides and tops of the doorframes of the houses where they eat the lambs.</mark> ... 11 <mark>This is how you are to eat it: with your cloak tucked into your belt, your sandals on your feet and your staff in your hand. Eat it in haste; it is the Lord’s Passover.</mark> 12 <mark>“On that same night I will pass through Egypt and strike down every firstborn of both people and animals, and I will bring judgment on all the gods of Egypt. I am the Lord.</mark> 13 <mark>The blood will be a sign for you on the houses where you are, and when I see the blood, I will pass over you. No destructive plague will touch you when I strike Egypt.</mark> ... 21 Then Moses summoned all the elders of Israel and said to them, “Go at once and select the animals for your families and slaughter the Passover lamb. 22 <mark>Take a bunch of hyssop, dip it into the blood in the basin and put some of the blood on the top and on both sides of the doorframe. None of you shall go out of the door of your house until morning.</mark> 23 <mark>When the Lord goes through the land to strike down Egyptians, he will see the blood on the top and sides of the doorframe and will pass over that doorway, and he will not permit the destroyer to enter your houses and strike you down.”</mark> 24 “Obey these instructions as a lasting ordinance for you and your descendants.”
+
+</details>
+
+<details>
+<summary>Exodus 12:6-24 (NET)</summary>
+
+6 You must care for it until the fourteenth day of this month, and then the whole community of Israel will kill it around sundown. 7 <mark>They will take some of the blood and put it on the two side posts and top of the doorframe of the houses where they will eat it.</mark> ... 11 <mark>This is how you are to eat it – dressed to travel, your sandals on your feet, and your staff in your hand. You are to eat it in haste. It is the LORD’s Passover.</mark> 12 <mark>‘I will pass through the land of Egypt in the same night, and I will attack all the firstborn in the land of Egypt, both of humans and of animals, and on all the gods of Egypt I will execute judgment. I am the LORD.</mark> 13 <mark>The blood will be a sign for you on the houses where you are, so that when I see the blood I will pass over you, and this plague will not fall on you to destroy you when I attack the land of Egypt.</mark> ... 21 Then Moses summoned all the elders of Israel and said to them, “Go, select – and take – for yourselves lambs according to your families, and slaughter the Passover lamb. 22 <mark>Take a branch of hyssop, dip it in the blood that is in the basin, and apply to the top of the doorframe and the two side posts some of the blood that is in the basin. Not one of you is to go out the door of his house until morning.</mark> 23 <mark>For the LORD will pass through to smite the Egyptians; and when he sees the blood on the top and on the two side posts, the LORD will pass over the doorway and will not permit the destroyer to enter your houses to smite you.”</mark> 24 You must observe this event as an ordinance for you and for your children forever.
+
+</details>
+
+<details>
+<summary>Exodus 12:6-24 (MSG)</summary>
+
+6 Keep it penned until the fourteenth day of this month and then slaughter it—the entire community of Israel will do this—at dusk. 7 <mark>Then take some of the blood and smear it on the two doorposts and the lintel of the houses in which you will eat it.</mark> ... 11 <mark>And here is how you are to eat it: Be fully dressed with your sandals on and your stick in your hand. Eat in a hurry; it’s the Passover to God.</mark> 12-13 <mark>I will go through the land of Egypt on this night and strike down every firstborn in the land of Egypt, whether human or animal, and bring judgment on all the gods of Egypt. I am God. The blood will serve as a sign on the houses where you live. When I see the blood I will pass over you—no disaster will touch you when I strike the land of Egypt.</mark> ... 21-23 Moses assembled all the elders of Israel. He said, “Select a lamb for your families and slaughter the Passover lamb. <mark>Take a bunch of hyssop and dip it in the bowl of blood and smear it on the lintel and on the two doorposts. No one is to leave the house until morning. God will pass through to strike Egypt down. When he sees the blood on the lintel and the two doorposts, God will pass over the doorway; he won’t let the destroyer enter your house to strike you down with ruin.</mark> 24 Keep this word. It’s the law for you and your children, forever.
+
+</details>
+
+### Exodus 13
+
+Referenced in Topics 1 and 7.
+
+<details>
+<summary>Exodus 13:1-16 (NIV)</summary>
+
+1 <mark>The Lord said to Moses,</mark> 2 <mark>“Consecrate to me every firstborn male. The first offspring of every womb among the Israelites belongs to me, whether human or animal.”</mark> ... 11 “After the Lord brings you into the land of the Canaanites and gives it to you, as he promised on oath to you and your ancestors, 12 you are to give over to the Lord the first offspring of every womb. All the firstborn males of your livestock belong to the Lord. 13 <mark>Redeem every firstborn donkey with a lamb, but if you do not redeem it, break its neck. Redeem every firstborn among your sons.</mark> 14 <mark>“In days to come, when your son asks you, ‘What does this mean?’ say to him, ‘With a mighty hand the Lord brought us out of Egypt, out of the land of slavery.</mark> 15 <mark>When Pharaoh stubbornly refused to let us go, the Lord killed the firstborn in Egypt, both the firstborn of people and the firstborn of animals. This is why I sacrifice to the Lord the first male offspring of every womb and redeem each of my firstborn sons.’</mark> 16 <mark>And it will be like a sign on your hand and a symbol on your forehead that the Lord brought us out of Egypt with his mighty hand.”</mark>
+
+</details>
+
+<details>
+<summary>Exodus 13:1-16 (NET)</summary>
+
+1 <mark>Then the Lord spoke to Moses, saying,</mark> 2 <mark>“Dedicate to me every firstborn among the Israelites. The first offspring to be born, of both humans and animals, belongs to me.”</mark> ... 11 “When the Lord brings you into the land of the Canaanites, as he swore to you and your fathers, and gives it to you, 12 you must set apart to the Lord all that first opens the womb. Every firstborn male of your livestock belongs to the Lord. 13 <mark>Every firstborn donkey you must redeem with a lamb, but if you do not redeem it, you must break its neck. Every firstborn among your sons you must redeem.</mark> 14 <mark>When your son asks you in the future, ‘What is this?’ you will say to him, ‘With a mighty hand the Lord brought us out from Egypt, from the house of slavery.</mark> 15 <mark>When Pharaoh stubbornly refused to let us go, the Lord killed all the firstborn in the land of Egypt, from the firstborn of people to the firstborn of animals. Therefore I sacrifice to the Lord all the males that first open the womb, but every firstborn of my sons I redeem.’</mark> 16 <mark>It will be for a sign on your hand and for frontlets on your forehead, for with a mighty hand the Lord brought us out of Egypt.”</mark>
+
+</details>
+
+<details>
+<summary>Exodus 13:1-16 (MSG)</summary>
+
+1-2 <mark>God spoke to Moses, saying, “Set apart every firstborn to me—the first one to come from the womb among the Israelites, whether person or animal, is mine.”</mark> ... 11-13 “When God brings you into the land of the Canaanites, as he promised you and your fathers, and turns it over to you, you are to set aside the first birth out of every womb to God. Every first birth from your livestock belongs to God. <mark>You can redeem every first birth of a donkey if you want to by substituting a lamb; if you decide not to redeem it, you must break its neck. Redeem every firstborn child among your sons.</mark> 14-16 <mark>“When the time comes and your son asks you, ‘What does this mean?’ you tell him, ‘God brought us out of Egypt, out of a house of slavery, with a powerful hand. When Pharaoh stubbornly refused to let us go, God killed every firstborn in Egypt, the firstborn of both humans and animals. That's why I make a sacrifice for every first male birth from the womb to God and redeem every firstborn son.’ The observance functions like a sign on your hands or a symbol on the middle of your forehead: God brought us out of Egypt with a powerful hand.”</mark>
+
+</details>
+
+### Exodus 14
+
+Referenced in Topic 8.
+
+<details>
+<summary>Exodus 14:20-23 (NIV)</summary>
+
+20 coming between the armies of Egypt and Israel. Throughout the night the cloud brought darkness to the one side and light to the other side; so neither went near the other all night long. 21 <mark>Then Moses stretched out his hand over the sea, and all that night the Lord drove the sea back with a strong east wind and turned it into dry land. The waters were divided,</mark> 22 <mark>and the Israelites went through the sea on dry ground, with a wall of water on their right and on their left.</mark> 23 The Egyptians pursued them, and all Pharaoh’s horses and chariots and horsemen followed them into the sea.
+
+</details>
+
+<details>
+<summary>Exodus 14:20-23 (NET)</summary>
+
+20 It came between the Egyptian camp and the camp of Israel. The cloud was dark to the Egyptians, but it lit up the night for the Israelites; so the one camp did not come near the other all night. 21 <mark>Then Moses stretched out his hand toward the sea, and the Lord drove the sea back by a strong east wind all that night, and turned the sea into dry land, and the waters were divided.</mark> 22 <mark>So the Israelites went through the middle of the sea on dry ground, and the waters were a wall to them on their right and on their left.</mark> 23 The Egyptians chased them and followed them into the middle of the sea—all the horses of Pharaoh, his chariots, and his horsemen.
+
+</details>
+
+<details>
+<summary>Exodus 14:20-23 (MSG)</summary>
+
+20 The Cloud was now between the camp of Egypt and the camp of Israel. The Cloud enshrouded one camp in darkness and flooded the other with light. The two camps didn’t come near each other all night. 21 <mark>Then Moses stretched out his hand over the sea, and God swept the sea back with a strong east wind all night long. The seawaters split and turned the sea into dry land.</mark> 22 <mark>The people of Israel walked through the sea on dry ground, with a wall of water on their right side and on their left.</mark> 23 The Egyptians chased them. All Pharaoh’s horses and chariots and horsemen followed them into the sea.
+
+</details>
+
+---
 
 ## Midrash
 
-Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on verses discussed in this episode, explained in plain language:
 
-- **Exodus 7:19** — [Midrash Tanchuma, Vaera 13:1](https://www.sefaria.org/Midrash_Tanchuma%2C_Vaera_13%3A1?lang=bi): Why does the first plague strike the water? Because Pharaoh worshiped the Nile and claimed it as his own. God starts by striking Egypt's god, setting the pattern of the plagues as a contest between God and Egypt's powers.
-- **Exodus 7:17** — [Midrash Lekach Tov, Exodus 7:17:5](https://www.sefaria.org/Midrash_Lekach_Tov%2C_Exodus_7%3A17%3A5?lang=bi): The ten plagues were engraved on Moses's staff as the acronym *Detzach, Adash, Be'achav*. Because Egypt spilled Israel's blood like water in the Nile, the first plague turns the Nile to blood, measure for measure.
-- **Exodus 9:18** — [Shemot Rabbah 12:2](https://www.sefaria.org/Shemot_Rabbah_12%3A2?lang=bi): Before the hail, Moses scratched a mark on the wall and said, "When the sun reaches here tomorrow, the hail will fall." Each plague comes with warning and an exact time, which gives Pharaoh and his servants room to respond.
-- **Exodus 7:10** — [Midrash Tanchuma Buber, Vaera 13:3](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Vaera_13%3A3?lang=bi): Aaron's staff came first, then one plague, then another. Moses and Aaron did everything before him, "yet he paid no attention." The midrash traces Pharaoh's hardening as a steady refusal to look.
-- **Exodus 7:9** — [Midrash Tanchuma Buber, Vaera 12:1](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Vaera_12%3A1?lang=bi): "When Pharaoh says to you, 'perform a wonder'" is paired with "a fool vents all his anger, but a wise man quietly holds it back" (Prov 29:11). The midrash contrasts Moses's restraint with Pharaoh's rage.
+- **Exodus 7:9 — Restraint in the face of royal rage:** In [Midrash Tanchuma Buber, Vaera 12:1](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Vaera_12%3A1?lang=bi), the rabbis pair God's instruction—*"When Pharaoh says to you, 'Perform a wonder'"*—with Proverbs 29:11 (*"a fool vents all his anger, but a wise man quietly holds it back"*). They notice the calm discipline required of Moses and Aaron, contrasting steady prophetic restraint with Pharaoh's volatile temper.
+- **Exodus 7:10 — Hardening as a sustained refusal to look:** In [Midrash Tanchuma Buber, Vaera 13:3](https://www.sefaria.org/Midrash_Tanchuma_Buber%2C_Vaera_13%3A3?lang=bi), the rabbis observe that Aaron's staff appeared first, followed by plague after plague performed right in front of Pharaoh, *"yet he paid no attention."* Rather than treating Pharaoh's hardened heart as a sudden event, the midrash traces it as an ongoing refusal to see what stood directly before him.
+- **Exodus 7:17 — Measure for measure at the Nile:** In [Midrash Lekach Tov, Exodus 7:17:5](https://www.sefaria.org/Midrash_Lekach_Tov%2C_Exodus_7%3A17%3A5?lang=bi), the rabbis note that the ten plagues were remembered as an acronym (*Detzach, Adash, Be'achav*) engraved on Moses's staff, and ask why the Nile turns to blood first. They point out that Egypt spilled Israelite blood in the Nile, so God answers Egypt's violence measure for measure by turning that very water into blood.
+- **Exodus 7:19 — Confronting Egypt's self-made god:** In [Midrash Tanchuma, Vaera 13:1](https://www.sefaria.org/Midrash_Tanchuma%2C_Vaera_13%3A1?lang=bi), the rabbis notice that God begins the plagues by striking Egypt's river. Because Pharaoh treated the Nile as his own deity and source of security, striking the water sets up the plagues as a direct contest between God and the false gods Egypt trusted.
+- **Exodus 9:18 — Advance warning and exact timing:** In [Shemot Rabbah 12:2](https://www.sefaria.org/Shemot_Rabbah_12%3A2?lang=bi), the rabbis imagine Moses scratching a mark on the wall before the hail and saying, *"When the sun reaches here tomorrow, the hail will fall."* By giving clear warnings and fixed times, the midrash emphasizes that God repeatedly gave Pharaoh and his officials space to heed the sign and respond.
 
-## Discussion Questions
+---
 
-1. This episode piles up questions before reaching for answers, a practice Marty says makes the Western mind want to "freak out." Where in your own Bible reading do you rush to resolve a strange passage, and what might change if you first let the problems sit and "mess up the story"?
-2. Marty says God takes ten plagues because he is pursuing Pharaoh's heart, not just rescuing Israel—as Marty imagines God saying, "I would love, Pharaoh, to have you come on my team." Who in your life have you written off as merely an obstacle, and what would it mean to believe God is relentlessly pursuing even them?
-3. Hebrew uses two different words for a hardened heart: *kavod*, a heavy blindness where you cannot see what is right in front of you, and *chazak*, a stubborn resolve where you see clearly and choose to power through anyway. Which kind of stubbornness do you recognize in yourself right now—a blindness you cannot yet see past, or a resolve you have chosen against something you already see?
-4. To be God's firstborn (*bechor*) means carrying a double portion of responsibility—not just delivering God's message, but being the message to the world. If God is inviting you and your community to live as his firstborn among the people around you, what values of the Father would others actually see in your life this week?
-5. The rabbis read the Exodus as a birth, with Israel leaving through a bloody door and passing through the Red Sea as a birth canal opened by God's wind or spirit (*ruach*). Where do you sense God trying to birth something new in you that requires leaving an old "Egypt" behind in haste, and what makes that doorway feel costly?
-6. In Exodus 6, God moves beyond being known only by restraint (*El Shaddai*) and reveals his active, redeeming name, YHWH—known, as Marty puts it, "not for what He doesn't do, but for what He does." Have you mostly related to God through limits and restraint, or through active rescue and pursuit, and how would leaning into God's redeeming work reshape your picture of him?
+## Resources & Sources
 
-## Sources
+- **Transcript:** [1-19-a-strengthened-heart.md](../Transcripts/1-19-a-strengthened-heart.md)
+- **Referenced Authors, Scholars & Works:**
+  - [Rabbi David Fohrman](https://www.alephbeta.org/) — 📖 [*The Exodus You Almost Passed Over*](https://www.alephbeta.org/shop/books/the-exodus-you-almost-passed-over) (Aleph Beta Press; previously lectures at the Hoffberger Institute and 22 early YouTube videos), including Chapter 4 (*"The Tale of Two Speeches"*), Chapter 6 (*Shaddai*), the Monopoly / Parker Brothers illustration, and Part 4 (flagged as [Marty](https://www.bemadiscipleship.com/hosts)'s favorite section)
+  - [Genesis Rabbah 5:8](https://www.sefaria.org/Bereshit_Rabbah.5.8) — rabbinic midrash reading *El Shaddai* as *Mi She'amar Leolamo Dai* (*"the one who said to his world, enough"*)
+  - [Rabbi Akiva](https://en.wikipedia.org/wiki/Rabbi_Akiva) — tentatively recalled by [Marty](https://www.bemadiscipleship.com/hosts) as a possible source for the Passover *"bloody door"* birth reading (source unverified in the episode)
+  - 📖 [Tefillin](https://en.wikipedia.org/wiki/Tefillin) — Jewish prayer boxes and straps containing the *Shema*, *Ve'ahavta*, and the firstborn donkey law
+  - 🔗 [Blue Letter Bible: *chazak* (H2388)](https://www.blueletterbible.org/lexicon/h2388/kjv/wlc/0-1/) and [Blue Letter Bible: *kavod* (H3513)](https://www.blueletterbible.org/lexicon/h3513/kjv/wlc/0-1/) — word-study links recommended by [Brent](https://www.bemadiscipleship.com/hosts)
+  - 🎬 [*The Prince of Egypt*](https://en.wikipedia.org/wiki/The_Prince_of_Egypt) — DreamWorks animated film referenced for Exodus imagery
+- **Secondary Cross-References:** [Genesis 16:13 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2016%3A13&version=NIV) (Hagar naming *"the God who sees me"*) · [Genesis 22:14 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2022%3A14&version=NIV) (Abraham naming *"The LORD Will Provide"*) · [Genesis 32:29 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2032%3A29&version=NIV) (Jacob wrestling God: *"Why do you ask my name?"*) · [Exodus 4:24–26 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%204%3A24-26&version=NIV) (Zipporah and the desert stop callback on names) · [Exodus 19:5–6 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV) (Israel called to be a *"kingdom of priests"*) · [Deuteronomy 6:6–8 (NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%206%3A6-8&version=NIV) (*"tie them as symbols on your hands and bind them on your foreheads"*) · [John 3:1–8 (NIV)](https://www.biblegateway.com/passage/?search=John%203%3A1-8&version=NIV) (Jesus and Nicodemus on being born again of water and spirit)
 
-- Transcript: [1-19-a-strengthened-heart.md](../Transcripts/1-19-a-strengthened-heart.md)
-- [Exodus 5:1-3 (the two speeches, NIV)](https://www.biblegateway.com/passage/?search=Exodus%205%3A1-3&version=NIV)
-- [Exodus 5:3 (the three-day request, NIV)](https://www.biblegateway.com/passage/?search=Exodus%205%3A3&version=NIV)
-- [Exodus 6:2-8 (El Shaddai and the name YHWH; the "I will" promises, NIV)](https://www.biblegateway.com/passage/?search=Exodus%206%3A2-8&version=NIV)
-- [Exodus 6:2-3 (God insists on His name, NIV)](https://www.biblegateway.com/passage/?search=Exodus%206%3A2-3&version=NIV)
-- [Exodus 7:3 (God will harden Pharaoh's heart, NIV)](https://www.biblegateway.com/passage/?search=Exodus%207%3A3&version=NIV)
-- [Exodus 7:14–11:10 (the plague cycle, NIV)](https://www.biblegateway.com/passage/?search=Exodus%207%3A14-11%3A10&version=NIV)
-- [Exodus 8:9-10 ("tomorrow" for the frogs — precision, NIV)](https://www.biblegateway.com/passage/?search=Exodus%208%3A9-10&version=NIV)
-- [Exodus 9:13-35 (the hail — Pharaoh finally sees, NIV)](https://www.biblegateway.com/passage/?search=Exodus%209%3A13-35&version=NIV)
-- [Exodus 12:11-13 (the Passover, NIV)](https://www.biblegateway.com/passage/?search=Exodus%2012%3A11-13&version=NIV)
-- [Exodus 13:1-16 (consecrating the firstborn; the firstborn-donkey law, NIV)](https://www.biblegateway.com/passage/?search=Exodus%2013%3A1-16&version=NIV)
-- [Exodus 13:13 (the broken-neck donkey, NIV)](https://www.biblegateway.com/passage/?search=Exodus%2013%3A13&version=NIV)
-- [Deuteronomy 6:6-8 (write them on your heart / bind them — tefillin, NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%206%3A6-8&version=NIV)
-- [Exodus 4:24-26 (Zipporah; the desert stop — "names" callback, NIV)](https://www.biblegateway.com/passage/?search=Exodus%204%3A24-26&version=NIV)
-- [Exodus 19:5-6 (a kingdom of priests — forward pointer, NIV)](https://www.biblegateway.com/passage/?search=Exodus%2019%3A5-6&version=NIV)
-- [Genesis 16:13 (Hagar — "the God who sees me", NIV)](https://www.biblegateway.com/passage/?search=Genesis%2016%3A13&version=NIV)
-- [Genesis 22:14 (Abraham — "the God who provides", NIV)](https://www.biblegateway.com/passage/?search=Genesis%2022%3A14&version=NIV)
-- [Genesis 32:29 (Jacob — "Why do you ask my name?", NIV)](https://www.biblegateway.com/passage/?search=Genesis%2032%3A29&version=NIV)
-- [John 3:1-8 (Nicodemus — born again / water and spirit, NIV)](https://www.biblegateway.com/passage/?search=John%203%3A1-8&version=NIV)
-- Referenced resources named in the episode (not web-fetched): Rabbi David Fohrman, *The Exodus You Almost Passed Over* (Aleph Beta; the wall of questions, "The Tale of Two Speeches," the *Shaddai* chapter, the Monopoly image, Part 4); the Hoffberger Institute lectures; Genesis Rabbah 5:8 (the *Mi She'amar Leolamo Dai* midrash); tefillin; Blue Letter Bible (*kavod*/*chazak* word studies); *The Prince of Egypt* (DreamWorks); the forthcoming John/Nicodemus and Joseph material in Session 6.
+### Related BEMA Study Materials
+
+- 🎧 [BEMA Episode 19: A Strengthened Heart](https://www.bemadiscipleship.com/19) (episode page, show notes, and Episode 19 Companion)
+- 📚 [Episode 2: Knowing When to Say "Enough"](./1-02-knowing-when-to-say-enough.md) (*El Shaddai* and reading for textual problems)
+- 📚 [Previous Episode Study Guide: 1-18 A Tale of Two Kingdoms](./1-18-a-tale-of-two-kingdoms.md)
+- 📚 [Next Episode Study Guide: 1-20 With All Your Heart](./1-20-with-all-your-heart.md)
+- 📚 [Episode 25: A Kingdom of What?](./1-25-a-kingdom-of-what.md) (*"kingdom of priests"*)
+- 🎧 Session 6 Forward Pointers: [Character Study: Joseph, Part 1 (Episode 214)](https://www.bemadiscipleship.com/214) · [Part 2 (Episode 215)](https://www.bemadiscipleship.com/215) · [John — Water, Spirit, Darkness, Light (Episode 255)](https://www.bemadiscipleship.com/255)
+- 🗺️ [BEMA Discussion Groups & Map](https://www.bemadiscipleship.com/groups)
+
+---
+
+## Credits & Speakers
+
+- **Podcast:** [The BEMA Podcast](https://www.bemadiscipleship.com) · [Episodes Archive](https://www.bemadiscipleship.com/episodes) · BEMA 19 · Session 1
+- **Host:** [Marty Solomon](https://www.bemadiscipleship.com/hosts)
+- **Co-host:** [Brent Billings](https://www.bemadiscipleship.com/hosts)
+- **Companion Prayer:** Caty (Tucson, Arizona — [Episode 19](https://www.bemadiscipleship.com/19) Companion)

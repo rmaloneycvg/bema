@@ -1,162 +1,343 @@
 # With All Your Soul & "Very"
 
-> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 21:** [bemadiscipleship.com/21](https://www.bemadiscipleship.com/21)  
-> **Original Content By:** Marty Solomon (host), Brent Billings (co-host), and Reed Dent (guest) · *The BEMA Podcast* / Impact Campus Ministries
+## Episode Overview
 
-BEMA 21 · Session 1
-Source transcript: [1-21-with-all-your-soul-very.md](../Transcripts/1-21-with-all-your-soul-very.md)
+In this episode, [Marty Solomon](https://www.bemadiscipleship.com/hosts), [Brent Billings](https://www.bemadiscipleship.com/hosts), and returning guest [Reed Dent](https://www.bemadiscipleship.com/hosts) continue Israel's forty-day journey toward Mount Sinai (`Psalm 78:17–32`; `Exodus 17:1–16`), examining the second and third wilderness tests mapped onto the <abbr title="Hebrew for 'Hear' (Deuteronomy 6:4–9), Israel's central confession of allegiance to love God with all heart, soul, and might.">**Shema**</abbr>—the test of the <abbr title="Hebrew for 'soul,' meaning the whole integrated person (body, spirit, emotions, intellect, and essence) rather than a separate spiritual compartment.">**soul (nephesh)**</abbr> at Massah and Meribah and the test of the <abbr title="Hebrew for 'very,' translated 'might' or 'strength' in Deuteronomy 6:5 and meaning all of one's resources and capacity.">**"very" (meod)**</abbr> against the Amalekites at Rephidim. Together, the hosts trace how a self-giving God stands before the rock to absorb the blow on Israel's behalf, commands a <abbr title="Hebrew for 'peace,' 'wholeness,' and flourishing communal order, contrasted with coercive Empire.">**Shalom**</abbr> community that places the weak in the middle rather than on the fringes, and gathers all three wilderness tests into the <abbr title="Marty Solomon's paired recitation of Deuteronomy 6:4–5 and Leviticus 19:18, uniting total love for God with active love for neighbor.">**Jesus Shema**</abbr>.
 
-## Overview
+---
 
-Marty Solomon, Brent Billings, and returning guest Reed Dent continue the three desert tests on the road to Sinai (Exodus 17), covering the **second and third tests** — the **test of the soul (*nephesh*)** at Massah and Meribah, and the **test of the "very" / might (*meod*)** against the Amalekites at Rephidim. The episode reads the water-from-the-rock scene as a picture of a self-giving God who stands *before* the rock and takes the blow, and reads the battle against Amalek as the formation of a people who use their strength to protect the weak and marginalized. Both tests are gathered up into the **Jesus Shema** — love God with all your heart, soul, and might, and love your neighbor as yourself — and sit squarely inside the **Session 1 arc of partnership**: God forming a *bechor* people who can become what he intends to make them at Sinai.
+## 1. Narrative Arc Flyby and the Three Shema Tests
 
-## Key Lessons
+### Conversation Starters
 
-- **The test of the *nephesh* (soul) asks: does God *have* you, or only when he meets your demands?** Marty, relaying Ray Vander Laan: *"what they were doing was sitting in the desert... 'But he's shown you.' 'I know. Make him do it again.'... 'We're not going to go one more step unless God does what we say.' That is testing."* The soul-test exposes a conditional allegiance — *"Yeah, I'll follow God if He... as long as He...blank"* — and asks whether God has all of you.
+1. [Marty Solomon](https://www.bemadiscipleship.com/hosts) frames Israel's forty-day journey to Mount Sinai as a deliberate sequence of three tests patterned on the <abbr title="Hebrew for 'Hear' (Deuteronomy 6:4–9), Israel's central confession of allegiance to love God with all heart, soul, and might.">**Shema**</abbr>: the <abbr title="Hebrew for 'heart' (lev/levav), understood in Hebraic thought as the seat of the will and decision-making.">**heart (vav/levav)**</abbr>, the <abbr title="Hebrew for 'soul,' meaning the whole integrated person (body, spirit, emotions, intellect, and essence) rather than a separate spiritual compartment.">**soul (nephesh)**</abbr>, and the <abbr title="Hebrew for 'very,' translated 'might' or 'strength' in Deuteronomy 6:5 and meaning all of one's resources and capacity.">**might (meod)**</abbr>. How does reading Exodus 15–17 as an intentional curriculum for partnership—rather than isolated episodes of complaining—change what readers notice about God's goals before Sinai?
 
-- **Testing God is not the same as asking God for reassurance.** Marty distinguishes the Israelites' demand from Gideon's fleece: *"Gideon's not saying unless you do X, I won't move. Gideon was saying, I'm having a hard time believing. Help me believe... He wasn't making a demand of God. He was asking for some kind of reassurance."* The sin is the ultimatum, not the honest struggle.
+### Core Insights & Context
 
-- **God answers Moses' legitimate cry by first commanding him into vulnerability — "go out in front of the people."** When Moses raises a genuine *tsa'aqah* ("they are almost ready to stone me"), God's very first word is to walk out ahead of the crowd that wants to kill him. Marty: *"God's like, yeah, step number one, I want you to go out in front of the people, which in a sense is his own test of the nephesh. 'Moses, do I have you? Okay, go. I got you. Go.'"*
+- **The Session 1 narrative flyby:** Before entering Exodus 17, [Marty Solomon](https://www.bemadiscipleship.com/hosts) recaps the overarching storyline: Genesis establishes the goodness of creation and an invitation to trust, the narrative unfolds as a *"tale of two Kingdoms,"* and the Exodus leads Israel across the sea into a forty-day journey of desert testing on the way to Mount Sinai.
+- **Mapping the three tests onto the Shema:** Picking up directly from [Episode 20](./1-20-with-all-your-heart.md), [Marty](https://www.bemadiscipleship.com/hosts) notes that the first desert test targeted Israel's *vav* (heart, the seat of the will, explored through bitter water and manna in Exodus 15–16). This episode turns to the second test—the test of the *nephesh* (soul)—and the third test—the test of the *meod* (might/"very").
+- **A dangerous trajectory already visible in Exodus 16:** Although Exodus 16 contained both rough and beautiful moments around the manna, [Marty](https://www.bemadiscipleship.com/hosts) observes that Moses already sensed the people were heading into *"dangerous territory,"* shifting from learning to trust God's provision toward demanding that God prove himself on their terms.
 
-- **The water-from-the-rock scene pictures a God who takes the blow on our behalf.** With God standing *paniym* (face-to-face) before the rock and Moses commanded to *nakah* (strike-to-kill) it, the elders watch "Moses trying to kill the Holy One of Israel" (Reed). Marty: *"Moses is at God's command, striking the mountain of God, in picture, striking God. This whole thing just screams Jesus... It's the God that will put his bow in the clouds... that will walk the blood path on our behalf... a God that will take the blow on your behalf."*
+### Key Terms & Word Studies
 
-- **The test of the *meod* (might) asks whether you will spend your strength to protect the weak.** The Amalekites preyed on the weak at the back of the camp; the battle teaches Israel to use their "very" for the vulnerable. Marty: *"this is the message of the story of how God wants us to learn how to use our might, our meod, our very... use it for the larger community, use it for those that have need of it... Use your strength to fight for others."*
+- <abbr title="Hebrew for 'heart' (lev/levav), understood in Hebraic thought as the seat of the will and decision-making.">**vav / levav**</abbr> (לֵב / לֵבָב): The heart, understood as the seat of the will and the first faculty tested in the wilderness ([Episode 20](./1-20-with-all-your-heart.md)).
+- <abbr title="Hebrew for 'soul,' meaning the whole integrated person (body, spirit, emotions, intellect, and essence) rather than a separate spiritual compartment.">**nephesh**</abbr> (נֶפֶשׁ): The soul or whole essence of a person, encompassing body, spirit, emotions, intellect, and consciousness—the second faculty tested in Exodus 17.
+- <abbr title="Hebrew for 'very,' translated 'might' or 'strength' in Deuteronomy 6:5 and meaning all of one's resources and capacity.">**meod**</abbr> (מְאֹד): *"Very,"* translated *"might"* or *"strength"* in the <abbr title="Hebrew for 'Hear' (Deuteronomy 6:4–9), Israel's central confession of allegiance to love God with all heart, soul, and might.">**Shema**</abbr> and referring to all of one's available resources—the third faculty tested against Amalek.
 
-- **Shalom communities put the weak and marginalized in the *middle*; Empire leaves them on the fringes or the bottom.** Marty, from his rabbi: *"you will always know whether or not you're looking at a community of Shalom or a community of Empire based on where you find the weak and the marginalized... Are they on the fringes? Then I know... Empire. Are they on the bottom?... That's Empire. Or are they in the middle? Are the wagons circled around them?... then I know I have the community of God's Shalom."*
+### Illustrations, Quotes & Callbacks
 
-- **"Choose men who will fight *for us*" — strength is validated by self-forgetful care for others.** The rabbis move the Hebrew phrase "for us," and connect it to Gideon's 300 who drank from their hands to make way for others. Marty: *"'Those are men who will fight for us.' They're not just thinking about themselves... Let me get my water and get out of the way."* Moses' lifted arms, held up by Aaron and Hur, make the same point: strength is sustained communally, for others.
+- **Callback to [Episode 20](./1-20-with-all-your-heart.md) and manna:** [Reed Dent](https://www.bemadiscipleship.com/hosts) recommends his wife [LeAnn Dent](https://www.ccftruman.org/)'s 2020 quarantine sermon for [Campus Christian Fellowship (CCF)](https://www.ccftruman.org/), 🎧 [*"God Spreads a Table in the Wilderness"*](https://www.ccftruman.org/), noting how her teaching on manna pairs directly with this wilderness arc.
+- **Visual presentation note:** [Brent Billings](https://www.bemadiscipleship.com/hosts) confirms that the companion presentation for Episode 21 preserves [Marty](https://www.bemadiscipleship.com/hosts)'s original stick-figure diagram of Moses at Horeb alongside a photograph of ancient Egyptian city-gate banners.
 
-- **All three tests are finally one test — what the community does with those who cannot do for themselves.** Reed: *"all three of these tests... are in some way kind of the same test, looking for the same thing... which is what the community is doing with those who can't do for themselves... Are you the kind of people that can be this thing that I'm going to make you?"* The Shema's two halves are inseparable — Marty: *"It's loving God and it's loving others."*
+---
 
-## East/West Lens
+## 2. Craving, Unbelief, and Putting God to the Test (Psalm 78:17–32)
 
-- **Soul (*nephesh*) as the whole, integrated self over a detachable "spiritual" part.** The Western instinct splits soul from body (and often equates soul with spirit); the Hebraic *nephesh* is all of you at once. Marty: *"your soul is all of it. Your soul is you... soul and spirit are not the same thing. Your soul is all of you, body and spirit, and your seat of emotions... the sum total of that is your soul."* A test of the soul is therefore a claim on the entire person, not an inner compartment.
+### Conversation Starters
 
-- **Faith measured relationally (does God *have* you?) over faith as intellectual assent to God's existence.** Reed on Psalm 78: *"'they did not believe in God'... means something very different for them than it means for us. We talk about not believing in God as believing in the existence of God... what really makes God angry here... is that they doubt... God's generosity."* Belief is covenant trust, not propositional agreement.
+1. [Reed Dent](https://www.bemadiscipleship.com/hosts) observes that in `Psalm 78:22`, *"they did not believe in God"* does not mean questioning whether God exists, especially since Israel had just watched water gush from a rock and bread fall from heaven. Why does doubting God's generosity and demanding what they *"craved"* provoke divine anger far more sharply than intellectual doubt?
+   - **Why This Debate Matters:**
+     - If readers define biblical "belief" primarily as mental assent to God's existence, the Israelites' unbelief in Psalm 78 looks bizarre and irrational after witnessing miracles.
+     - Defining belief relationally—as trusting God's generous character even without getting every desired luxury—exposes the difference between honest struggle and manipulative craving.
 
-- **God revealed as self-giving and blow-absorbing over a primarily wrathful, demand-enforcing deity.** Faced with a people putting him to the test, the expected Western/"Empire" response would be judgment and fire; the Text shows restraint and substitution. Marty: *"He should probably respond with a whole bunch of judgment and... burning everybody up. But it's a God that instead says... 'I'm a God that will take the blow on your behalf.'"*
+### Core Insights & Context
 
-- **Strength (*meod*) as resource for the community over might as personal power or self-advancement.** *Meod* means "with all your resources, whatever you have to offer," and the lesson bends it outward. Marty: *"Are they going to use their resources... everything they have to protect the weak?"* The measure of might is who it serves.
+- **Psalm 78 as inspired commentary on Exodus:** Turning to `Psalm 78:17–31` ([Psalm 78](#psalm-78)), [Marty Solomon](https://www.bemadiscipleship.com/hosts) treats the psalm as *"as inspired as anything"* for illuminating dynamics left understated in the Exodus narrative. While the wilderness generation was not merely seeking basic survival, Psalm 78 highlights their demand that God prove he could indulge what they *"craved."*
+- **East/West Lens — Relational trust vs. propositional assent:** [Reed](https://www.bemadiscipleship.com/hosts) points out that Western readers routinely equate *"not believing in God"* with atheism or doubting God's existence. In `Psalm 78:22` and `78:32`, however, [Brent Billings](https://www.bemadiscipleship.com/hosts) and [Reed](https://www.bemadiscipleship.com/hosts) note that Israel witnessed God's wonders yet refused to trust his generosity and deliverance.
+- **The danger of reversing the test:** [Marty](https://www.bemadiscipleship.com/hosts) distinguishes between God testing Israel as part of a *"beautiful reciprocal life experience together"* and Israel putting God to the test by issuing demands.
 
-- **Where you locate the weak reveals the kingdom you belong to — a corporate/communal diagnostic over an individual ethic.** The fringe-vs-bottom-vs-middle test is about the *shape of the whole community*, not private virtue. The tribe of Dan guarding the rear so "the people that are sick, that are weak" are "in the middle of the pack" embodies this.
+### Scripture & Narrative Tensions
 
-- **Truth carried by image and embodied practice over abstract doctrine.** The banner (*Adonai Nissi*) teaches by pointing beyond itself; the Jesus Shema is learned by *standing and reciting it together* at the start of every class. Marty: *"every class from here on out... we'd start by standing together and reciting Shema together, and it just became a part of our practice."*
+- **Unbelief despite witnessing miracles (`unstated-cultural-assumption`):** `Psalm 78:17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32` ([Psalm 78](#psalm-78)). How can a community *"not believe in God"* while watching water split from rock and manna fall daily? **Resolved by redefining belief:** [Reed](https://www.bemadiscipleship.com/hosts) explains that biblical unbelief here means ignoring and doubting God's generosity while demanding indulgence for cravings rather than doubting God's existence.
 
-## Recurring Through-lines
+---
 
-- **Trust the story (the arc itself).** The episode opens with an explicit "flyby review" of the whole arc and keeps reading each test as part of one unfolding narrative toward Sinai. Marty: *"We got the book of Genesis... the goodness of creation, invitation to trust... this tale of two Kingdoms... the Exodus... now are in the middle of the story where they're on their way to Mount Sinai, this 40-day journey and a time of testing."* The story runs on, and the tests only make sense inside it.
+## 3. Thirst at Rephidim and the Test of the Nephesh (Exodus 17:1–3)
 
-- **Partnership / Israel as *bechor* (Session 1 overarching arc).** The three tests are God's formation of a people fit for what he will make them at Sinai. Reed names it directly: *"if you think about what... they're going to be made into at Sinai... God is testing to see what is in their heart. 'Are you the kind of people that can be this thing that I'm going to make you?'"* The soul- and might-tests are partnership being forged — reciprocal life, each test "an opportunity to show God where they were at" and "to learn something about who God was."
+### Conversation Starters
 
-- **The two kingdoms: Empire vs. Shalom.** Carried forward and sharpened into a concrete diagnostic: where the weak and marginalized sit. Marty: *"Are they on the fringes?... Are they on the bottom?... That's Empire. Or are they in the middle?... then I know I have the community of God's Shalom."* The Amalekites (who attack the weak at the back) are Empire; the tribe of Dan guarding the rear is Shalom.
+1. Drawing on [Ray Vander Laan](https://www.thattheworldmayknow.com/), [Marty Solomon](https://www.bemadiscipleship.com/hosts) defines testing God as refusing to take another step unless God performs on human terms (*"Make him do it again"*), yet explicitly separates that ultimatum from Gideon laying out a fleece in `Judges 6:36–40`. How clear is that boundary between a conditional demand and an honest plea for reassurance inside a biblical narrative?
+2. [Reed Dent](https://www.bemadiscipleship.com/hosts) and [Brent Billings](https://www.bemadiscipleship.com/hosts) note that in both tests Israel asks *"Why did you bring us up out of Egypt?"*—viewing slavery through *"rose-colored glasses"* because Egypt was at least predictable. What does this recurring nostalgia reveal about why leaving Empire is easier than unlearning Empire's habits?
 
-- **A God who hears the cry (continuing the [Episode 17](./1-17-a-god-who-hears-the-cry.md) thread).** Moses' *tsa'aqah* is explicitly named as the oppressed cry of those whose lives are threatened, and God answers it. Marty: *"The tsa'aqah is... the cry of the oppressed... their lives are being threatened. This is a tsa'aqah... Moses cries out before God. And so watch what God says."* The God who heard Israel in Egypt keeps hearing in the desert.
+### Core Insights & Context
 
-- **His bow in the clouds / walking the blood path — the consistent, self-giving character of God (callback to [Episodes 4](./1-04-his-bow-in-the-clouds.md) and 10).** The rock scene is explicitly tied to those earlier images of a God who absorbs the cost. Marty: *"It's the God that will put his bow in the clouds. It's the God that will walk the blood path on our behalf. This is who God has always been through Genesis and Exodus. This is not some angry God."*
+- **Whole-person Hebrew soul:** Moving into `Exodus 17:1–3` ([Exodus 17](#exodus-17)), [Marty](https://www.bemadiscipleship.com/hosts) explains that in the Hebraic mind, the <abbr title="Hebrew for 'soul,' meaning the whole integrated person (body, spirit, emotions, intellect, and essence) rather than a separate spiritual compartment.">**nephesh**</abbr> is not a detachable inner spirit contrasted with a physical body. Instead, soul and spirit are distinct concepts, and *nephesh* encompasses the sum total of body, spirit, emotions, consciousness, and what [Reed](https://www.bemadiscipleship.com/hosts) calls the *"quintessential nature"* that makes a person uniquely themselves.
+- **Conditional allegiance vs. honest reassurance:** [Marty](https://www.bemadiscipleship.com/hosts) sums up the test of the *nephesh* as a question of ownership: *"Does God have you or does God only have you when He meets your demands?"* Unlike Gideon—who asked for reassurance because he was struggling to believe—Israel put God on trial by refusing to move until he proved himself again.
+- **Predictable slavery vs. risky trust:** [Reed](https://www.bemadiscipleship.com/hosts) highlights how Israel repeatedly romanticized Egypt (*"Better that we had died there"*), and [Brent](https://www.bemadiscipleship.com/hosts) suggests their nostalgia came from predictability: in Egypt, they at least knew what each miserable day would bring.
 
-- *(Note: the "master the beast" / sin-as-failing-to-master-the-animal motif from `1-03-master-the-beast.md` is not engaged this episode — the struggle is framed through the soul/might tests and communal generosity, not the beast/instinct lens, so the motif is not claimed. The El Shaddai "God who knows when to say enough" motif from [Episode 2](./1-02-knowing-when-to-say-enough.md) is likewise not invoked here.)*
+### Scripture & Narrative Tensions
 
-## Narrative Tensions
+- **Israel's testing vs. Gideon's fleece (`contradiction`):** `Exodus 17:2` ([Exodus 17](#exodus-17)) compared with `Judges 6:36–40`. If putting God to the test is condemned at Rephidim, why is Gideon's fleece treated differently? **Distinguished:** [Marty](https://www.bemadiscipleship.com/hosts) argues that Gideon was not issuing an ultimatum (*"you don't get me unless you do X"*), but asking for reassurance in honest struggle—two attitudes that are not the same in Jewish thought, even if Gideon's request could still be critiqued.
 
-| Surface problem | Tag | Cited quote (speaker) | Verse citation + link | Resolution / status |
-|---|---|---|---|---|
-| Psalm 78 says the people "did not believe in God" even after seeing his wonders — how do you disbelieve what you've watched happen? | `unstated-cultural-assumption` | Reed: *"'they did not believe in God'... means something very different for them than it means for us... what really makes God angry here... is that they doubt... God's generosity."* | Psalm 78:17-22 — https://www.biblegateway.com/passage/?search=Psalm%2078:17-22&version=NIV | **Resolved by redefining belief:** not assent to God's existence but trust in his generosity; their unbelief is a refusal to trust what they crave will be given. |
-| Isn't the Israelites' "testing" the same thing Gideon does with the fleece? | `contradiction` | Marty: *"isn't that the same thing, testing the Lord? No, because Gideon's not saying unless you do X, I won't move... He was asking for some kind of reassurance."* | Judges 6:36-40 — https://www.biblegateway.com/passage/?search=Judges%206:36-40&version=NIV | **Distinguished:** demand/ultimatum ("you don't get me unless you do X") vs. an honest plea for reassurance in unbelief. Not the same in the Jewish mind. |
-| Moses sounds melodramatic — "they are almost ready to stone me." Is it really that bad? | `logic-gap` | Marty: *"sometimes... we're like, 'Oh, Moses, it's not that bad.' I think Moses has a legitimate fear and grievance... I believe that because of the cry that it's a tsa'aqah."* | Exodus 17:4 — https://www.biblegateway.com/passage/?search=Exodus%2017:4&version=NIV | **Resolved as genuine:** the word for his cry is *tsa'aqah*, the cry of those truly in danger — so the threat is real, not dramatic. |
-| "I will stand *before* you by the rock" reads as ordinary English — but what does it actually picture? | `translation-disagreement` | Marty: *"The word for 'before' is the word paniym, and paniym is the Hebrew word for faces... He is between Moses and the mountain."* | Exodus 17:6 — https://www.biblegateway.com/passage/?search=Exodus%2017:6&version=NIV | **Clarified by Hebrew:** *paniym* = "faces"; God stands face-to-the-rock, *between* Moses and the mountain — so striking the rock pictures striking God. |
-| Why would God tell Moses to *nakah* (strike-to-kill) the mountain of God — and what do the elders actually see? | `logic-gap` | Reed: *"Moses trying to kill the Holy One of Israel."* / Marty: *"in picture, striking God. This whole thing just screams Jesus."* | Exodus 17:6 — https://www.biblegateway.com/passage/?search=Exodus%2017:6&version=NIV | **Resolved theologically:** the image is deliberate — a self-giving God taking the blow, consistent with the bow-in-the-clouds and blood-path God. |
-| Why does God single out Amalek for having their "name blotted out" — isn't that unusually harsh? | `unstated-cultural-assumption` | Marty: *"The Amalekites attacked the weak parts of the camp... the marginalized always got attacked... 'It's so unjust... I want their name wiped out of history,' God says."* | Deuteronomy 25:17-19 — https://www.biblegateway.com/passage/?search=Deuteronomy%2025:17-19&version=NIV | **Reframed as justice:** the judgment targets a people whose defining act was preying on the weak and vulnerable — the opposite of Shalom. |
-| Is the lifted staff a magic trick — does Israel win because Moses' arms stay up? | `logic-gap` | Marty: *"It's not a magic trick about his staff being in the air. It's a reminder... where that true sustenance comes from."* | Exodus 17:11-12 — https://www.biblegateway.com/passage/?search=Exodus%2017:11-12&version=NIV | **Reframed via the banner:** the raised staff functions like a banner (*Adonai Nissi*) pointing past Moses to God; and the scene's real lesson is Aaron and Hur holding up the arms — strength sustained communally. |
-| "Choose some of our men" (NIV) seems to flatten a phrase the rabbis treat as crucial. | `translation-disagreement` | Marty: *"that phrase, 'for us'... got translated away in the NIV... Is it 'Choose for us men who will fight,' or... 'Choose men who will fight for us.'"* | Exodus 17:9 — https://www.biblegateway.com/passage/?search=Exodus%2017:9&version=NIV | **Recovered by Midrash:** the ESV's "for us" is read as "men who will fight *for us* (the community)" — connected to Gideon's self-forgetful 300. |
+### Illustrations, Quotes & Callbacks
 
-## Episode Flow (coverage backbone)
+- **Illustration — *"Make him do it again"*:** Relaying [Ray Vander Laan](https://www.thattheworldmayknow.com/)'s desert teaching, [Marty](https://www.bemadiscipleship.com/hosts) dramatizes the stalemate between Moses and Israel: *"'But he's shown you.' 'I know. Make him do it again.' 'But you've experienced it.' 'I know. Make him prove it. We're not going to go one more step unless God does what we say.'"*
+- **Quote — Conditional faith:** [Marty](https://www.bemadiscipleship.com/hosts) summarizes the *nephesh* snare as *"Yeah, I'll follow God if He... Yeah, God will get me as long as He...blank."*
 
-1. **Opening banter + the arc flyby** — Reed's wife LeAnn's manna sermon; the "flyby review" of Genesis → two kingdoms → Exodus → the 40-day journey of testing; naming the three tests as heart (*vav*), soul (*nephesh*), and might (*meod*). *(Marty: "they're on their way to Mount Sinai, this 40-day journey and a time of testing.")*
-2. **Psalm 78:17-31 as inspired commentary** — the people "willfully put God to the test by demanding the food they craved"; Reed on "crave" and disbelief-as-doubting-generosity; Brent: "In spite of his wonders they did not believe." *(Reed reads Psalm 78.)*
-3. **The soul-test defined (Exodus 17:1-3)** — Rephidim, no water, the people quarrel and "put the Lord to the test"; *nephesh* as the whole self; Ray's "make him do it again" teaching; testing vs. Gideon's reassurance; "Why did you bring us out of Egypt?" / rose-colored glasses. *(Brent reads; Marty and Reed on the soul.)*
-4. **Moses' *tsa'aqah* and God's first word (Exodus 17:4-5)** — the genuine cry of one in danger; God answers "Go out in front of the people" — Moses' own test of the *nephesh*. *(Marty: "'Moses, do I have you? Okay, go.'")*
-5. **The rock at Horeb (Exodus 17:6)** — Horeb = Sinai range, 11–17 miles off; *paniym* (God stands face-to-the-rock, between Moses and the mountain); *nakah* (strike-to-kill — Moses killing the Egyptian, God striking Egypt's gods); the elders "see" Moses striking God; "this whole thing just screams Jesus"; the bow-in-the-clouds / blood-path God; the elders *yada* it. *(Marty; Reed: "Moses trying to kill the Holy One of Israel.")*
-6. **Massah and Meribah named (Exodus 17:7)** — "Is the Lord among us or not?" — the quarreling/testing that gives the place its name. *(Brent reads.)*
-7. **Amalek attacks (Exodus 17:8-9)** — Amalekites prey on the weak at the back (Deuteronomy); God's "blot out their name"; the tribe of Dan guarding the rear (Numbers); the fringe/bottom/middle diagnostic of Empire vs. Shalom; the test of the *meod*. *(Marty on Amalek, Dan, and Shalom-vs-Empire.)*
-8. **The *meod* / Shema framework** — *meod* = "very" (*tov meod*, Genesis 1) = "might"/"all your resources"; the Shema and the Jesus Shema introduced; will they use their strength to protect the weak? *(Brent: "Very good. Tov meod.")*
-9. **The battle and the lifted arms (Exodus 17:10-16)** — Moses, Aaron, and Hur on the hill; arms up/down; Aaron and Hur hold the arms steady; "I will completely blot out the name of Amalek"; the altar *Adonai Nissi*. *(Brent reads.)*
-10. **"Choose men who will fight for us" (Exodus 17:9, ESV) + the Gideon Midrash** — the "for us" phrase; the 300 who drink from their hands to make way for others; strength spent for the community; Aaron and Hur as the lived form of it. *(Reed reads ESV; Marty on the Midrash.)*
-11. **The banner explained (*Adonai Nissi*)** — Egyptian city-gate banners 40–60 ft tall; the banner points past itself to where the god/temple is; the staff is not magic but a banner pointing to God who provides and who wants his people to fight for others. *(Marty on banners.)*
-12. **Reed's synthesis + the Jesus Shema close** — all three tests are one test (care for those who cannot do for themselves); formation for Sinai; the Jesus Shema recited; "loving God and loving others"; Episode 21B; campus-ministry application and support appeal; the "red squiggly line" / "back of God" closing joke. *(Reed's synthesis; Marty: "It's loving God and it's loving others.")*
+---
 
-**Coverage verification:** All transcript-cited passages are represented above — Exodus 17:1-16 (the whole chapter: 17:1-3 soul-test, 17:4-5 Moses' cry and God's command, 17:6 the rock/*paniym*/*nakah*, 17:7 Massah/Meribah, 17:8-9 Amalek and "for us," 17:10-16 the battle, lifted arms, blotting out Amalek, and *Adonai Nissi*) and Psalm 78:17-31 (the quail/manna/craving commentary). Cross-referenced passages named by the hosts — Deuteronomy (Amalek, blot out the name), Numbers (tribe of Dan at the rear), Genesis 1 (*tov meod*), Judges (Gideon's 300), Deuteronomy 6 + Leviticus 19 (the Shema / Jesus Shema) — are covered. All major teaching beats (soul/*nephesh*, testing-vs-reassurance, *tsa'aqah*, *paniym*, *nakah*, the Jesus/rock picture, Amalek, Dan, fringe/bottom/middle, *meod*/Shema, lifted arms, "for us"/Gideon Midrash, *Adonai Nissi* banner, three-tests-as-one, Jesus Shema) are represented.
+## 4. Moses' Tsa'aqah and Stepping Out in Front (Exodus 17:4–5)
 
-## Chiasm / Structure
+### Conversation Starters
 
-The hosts do not identify a formal chiasm in this episode; none is asserted here. The episode's own organizing structure is the **three-tests-as-the-three-faculties-of-the-Shema** — heart (*vav*/*levav*), soul (*nephesh*), and might (*meod*) — of which this episode covers the **second (soul)** and **third (might)** tests, with the first (heart) having been covered in [Episode 20](./1-20-with-all-your-heart.md). *(Marty: "love the Lord your God with all your heart, with all your soul and with all your very... the three tests map onto the three faculties of the Shema"; Reed: "all three of these tests... are in some way kind of the same test.")*
+1. When Moses cries out that the people are nearly ready to stone him (`Exodus 17:4`), God's immediate first instruction is *"Go out in front of the people"* (`Exodus 17:5`). Why does [Marty Solomon](https://www.bemadiscipleship.com/hosts) read that command not as divine indifference to Moses' danger, but as Moses' own personal test of the <abbr title="Hebrew for 'soul,' meaning the whole integrated person (body, spirit, emotions, intellect, and essence) rather than a separate spiritual compartment.">**nephesh**</abbr>?
 
-## Hebrew / Terms
+### Core Insights & Context
 
-- **nephesh** (נֶפֶשׁ) — the soul; in the Hebraic mind the whole essence of a person — body and spirit together, emotions, consciousness, "the sum total of that is your soul." Marty: *"your soul is all of you, body and spirit, and your seat of emotions... everything you can think of that makes 'you' you."* The second test is a test of the *nephesh*: *"does God have you or does God only have you when He meets your demands?"*
-- **meod** (מְאֹד) — "very"; translated "might" or "strength." Marty: *"It simply means with all your resources, with whatever you have to offer."* The third test is the test of the *meod* — will you use your strength to protect the weak? (cf. *tov meod*, "very good," Genesis 1 — Brent: "Very good. Tov meod.")
-- **vav / levav** (לֵב / לֵבָב) — the heart, the seat of the will (the first test, from [Episode 20](./1-20-with-all-your-heart.md)). Marty lists it first in the Shema triad: *"Their vav, their nephesh, their meod."*
-- **tsa'aqah** (צְעָקָה) — the cry of the oppressed, of those whose lives are threatened. Marty: *"the cry of those that are... their lives are being threatened. This is a tsa'aqah. I do not think Moses is being dramatic here."*
-- **paniym** (פָּנִים) — "faces," the word behind "before." Marty: *"The word for 'before' is the word paniym, and paniym is the Hebrew word for faces... He is between Moses and the mountain."*
-- **nakah** (נָכָה) — to strike, to smite in order to kill. Marty: *"That word nakah means to smite, to strike in order to kill."* The same word used when Moses struck down the Egyptian and when God struck the gods of Egypt; now Moses is told to *nakah* the rock — in picture, striking God, who stands *paniym* before it.
-- **Adonai Nissi** (יְהוָה נִסִּי) — "The LORD is my Banner," the name Moses gives the altar. Marty: *"the banner is not the point. It's what lies right behind the banner... The banner always points the way to where the god is."* The raised staff points past Moses to God.
-- **Shema / Ve'ahavta** (שְׁמַע / וְאָהַבְתָּ) — "Hear, O Israel, the LORD is our God, the LORD alone. Love the LORD your God with all your heart (*levav*), with all your soul (*nephesh*), and with all your might (*meod*)." Marty: *"Shema Yisrael Adonai Eloheinu Adonai Echad... the three tests map onto the three faculties of the Shema."*
-- **Jesus Shema** — Marty's shortened Shema joining Deuteronomy 6 (love God with heart/soul/might) and Leviticus 19 (love your neighbor as yourself). Marty: *"Why do we call it the Jesus Shema? Because that was the two greatest commands that Jesus gave in the Gospels."*
+- **Moses' cry is real danger, not melodrama:** Reading `Exodus 17:4` ([Exodus 17](#exodus-17)), [Marty Solomon](https://www.bemadiscipleship.com/hosts) points out that the Hebrew verb behind *"Moses cried out"* is <abbr title="Hebrew for an urgent cry of distress from the oppressed or those whose lives are genuinely threatened.">**tsa'aqah**</abbr>—the same cry of the oppressed introduced earlier in Exodus ([Episode 17](./1-17-a-god-who-hears-the-cry.md)). Because the text uses *tsa'aqah*, [Marty](https://www.bemadiscipleship.com/hosts) concludes that Moses faces a legitimate, life-threatening fear rather than exaggerating the crowd's anger.
+- **Vulnerability as Moses' soul-test:** Stopping right after God's opening words in `Exodus 17:5` (*"Go out in front of the people"*), [Marty](https://www.bemadiscipleship.com/hosts) notes that God asks Moses to walk straight out ahead of the very crowd threatening to stone him—testing whether God truly has Moses' *nephesh* (*"Moses, do I have you? Okay, go. I got you. Go."*) while entrusting him with the staff symbolizing God's authority and the elders as witnesses.
 
-## Illustrations & Images
+### Scripture & Narrative Tensions
 
-- **"Make him do it again" (Ray Vander Laan's soul-test picture)** — Marty: *"'But he's shown you.' 'I know. Make him do it again.' 'But you've experienced it.' 'I know. Make him prove it. We're not going to go one more step unless God does what we say.'"* — the demand that defines testing the soul.
-- **Rose-colored glasses on Egypt** — Reed and Brent on the people's selective memory: Reed: *"'Better that we had died there than had to live here'"*; Brent: *"How good could it have been?... they just knew what to expect."*
-- **The stick-figure Moses with a "glorious beard" and the red squiggly line for God** — Marty's own hand-drawn presentation diagram of God standing *paniym* before the rock; Marty: *"I didn't want to try to draw God. That seemed very sinful to me. So that's just how I represented where he stood"*; Brent: *"It's just the passing shadow, the back of God."*
-- **The tribe of Dan / walking in the back on BEMA trips** — Marty and Reed on being "the tribe of Dan"; Reed: *"I love being Dan. You get to watch out for everybody who's in front of you"* — the drawback being "I can't hear!" — embodying guarding the vulnerable at the rear.
-- **Fringe vs. bottom vs. middle (where you find the weak)** — Marty's rabbi's community diagnostic: *"Are they on the fringes?... Are they on the bottom?... Or are they in the middle? Are the wagons circled around them?"*
-- **Gideon's 300 drinking from their hands** — the men who scoop water "trying to get out of the way for all the other people that needed to drink" — the Midrash's picture of "men who will fight for us."
-- **Egyptian city-gate banners (40–60 feet)** — Marty: *"you would see these banners before you even saw the city... Right behind that banner is where the god resides"* — the image behind *Adonai Nissi*.
-- **Aaron and Hur holding up Moses' arms** — the lifted, tiring arms held steady by two others as the picture of strength (*meod*) sustained communally and spent for others.
+- **Is Moses overreacting to the crowd? (`logic-gap`):** `Exodus 17:4, 5` ([Exodus 17](#exodus-17)). Readers sometimes dismiss *"They are almost ready to stone me"* as theatrical exaggeration. **Resolved as genuine:** [Marty](https://www.bemadiscipleship.com/hosts) grounds the threat in the text's use of *tsa'aqah*, signaling mortal danger—which makes God's command to walk *"out in front of the people"* a profound test of Moses' own trust.
 
-## References & Resources
+### Key Terms & Word Studies
 
-- **Ray Vander Laan (RVL), *That the World May Know*** — Marty's rabbi; the soul-test teaching ("make him do it again"), the Shema framework, the fringe/bottom/middle Shalom-vs-Empire diagnostic, and the "tribe of Dan" trip practice all come through his teaching.
-- **The Midrash / rabbinic commentary** — the elders "seeing" Moses strike God at the rock; the "for us" reading of Exodus 17:9 connected to Gideon's 300 who drink from their hands.
-- **LeAnn Dent's sermon, "God Spreads a Table in the Wilderness"** (CCF, 2020) — Reed's wife's sermon on the manna, recommended for the show notes.
-- **BEMA Episode 21B** — a short companion episode that is a recording of the Jesus Shema. Marty: *"Episode 21B is basically a really short little episode where we've recorded the Jesus Shema."*
-- **The Shema (Deuteronomy 6) + Leviticus 19 ("love your neighbor as yourself")** — the two texts Jesus joins as the two greatest commandments; the basis of the "Jesus Shema."
-- **Psalm 78** — the poetic commentary on the manna, quail, and the people's craving, read as "as inspired as anything."
-- **Impact Campus Ministries / Campus Christian Fellowship (Truman State)** — the ministry context (Marty with Impact, Reed with CCF) framing the closing application to disciple college students with one's *meod*.
+- <abbr title="Hebrew for an urgent cry of distress from the oppressed or those whose lives are genuinely threatened.">**tsa'aqah**</abbr> (צְעָקָה): The anguished cry of the oppressed and endangered, connecting Moses' plea at Rephidim back to Israel's cry in Egypt ([Episode 17](./1-17-a-god-who-hears-the-cry.md)).
 
-## Callbacks & Foreshadowing
+---
 
-- **Callback — the whole Session 1 arc (Genesis, two kingdoms, Exodus, the testing journey).** The opening "flyby review" explicitly re-grounds the episode: Marty: *"We got the book of Genesis... this tale of two Kingdoms... the Exodus... now are in the middle of the story where they're on their way to Mount Sinai."*
-- **Callback — the first test (the heart), [Episode 20](./1-20-with-all-your-heart.md).** The soul- and might-tests are presented as tests two and three of the three named last episode: Marty: *"in the last episode, we talked about the test of the heart. So the next test... is the test of their nephesh."*
-- **Callback — the manna / "crave" ([Episode 20](./1-20-with-all-your-heart.md) and Psalm 78).** Reed and Marty revisit the manna episode through Psalm 78's "food they craved," tying the soul-test to the prior heart-test.
-- **Callback — God's bow in the clouds ([Episode 4](./1-04-his-bow-in-the-clouds.md)) and walking the blood path ([Episode 10](./1-10-walking-the-blood-path.md)).** Marty reaches back to both to establish the rock scene as the same self-giving God: *"It's the God that will put his bow in the clouds. It's the God that will walk the blood path on our behalf."*
-- **Callback — *tsa'aqah*, the cry of the oppressed (earlier in the Exodus arc).** Marty: *"we've talked about the tsa'aqah, I believe, already."*
-- **Callback — *nakah* in Moses' backstory and the plagues.** Reed recalls the word from Moses killing the Egyptian and God striking Egypt's gods, now reused at the rock.
-- **Foreshadowing — Sinai and what Israel is about to be made into.** Reed deliberately withholds the payoff: *"if you think about what... they're going to be made into at Sinai when we get there, it makes perfect sense that God is testing... but I don't want to spoil that. We'll leave it for Sinai."*
-- **Foreshadowing — the Gideon narrative (Judges).** Both the fleece (testing vs. reassurance) and the 300 (men who "fight for us") point ahead to a story "we haven't gotten there yet."
-- **Foreshadowing — the Jesus Shema as ongoing practice.** Marty frames reciting the Jesus Shema as the practice that will open "every class from here on out," pointing beyond this episode into the discipleship rhythm of the whole study.
+## 5. God Before the Rock at Horeb, Massah, and Meribah (Exodus 17:6–7)
+
+### Conversation Starters
+
+1. In `Exodus 17:6`, God tells Moses *"I will stand there before you by the rock at Horeb. Strike the rock."* [Marty Solomon](https://www.bemadiscipleship.com/hosts) and [Reed Dent](https://www.bemadiscipleship.com/hosts) highlight two Hebrew clues—<abbr title="Hebrew plural noun meaning 'faces,' translated 'before' in Exodus 17:6 and indicating that God stands facing the rock between Moses and the mountain.">**paniym**</abbr> and <abbr title="Hebrew verb meaning 'to strike' or 'smite in order to kill,' previously used of Moses killing the Egyptian and God striking Egypt's gods.">**nakah**</abbr>—to argue that the elders watch *"Moses trying to kill the Holy One of Israel."* How does reading this scene as God absorbing the blow alongside Genesis 9 and Genesis 15 challenge assumptions about an angry Old Testament deity?
+   - **Why This Debate Matters:**
+     - If `Exodus 17:6` is read only as a logistical miracle for getting water out of stone, the startling placement of God *between* Moses and the rock goes unnoticed.
+     - Reading the scene through *paniym* and *nakah* reveals a striking continuity with earlier Genesis covenants—portraying a God who meets rebellion by absorbing the strike himself rather than consuming his people in wrath.
+
+### Core Insights & Context
+
+- **Approaching Horeb (Sinai):** [Marty](https://www.bemadiscipleship.com/hosts) notes that Horeb belongs to the Mount Sinai mountain range, roughly 11 to 17 miles from Rephidim. Unlike gentle hills in Scotland or the Pacific Northwest, Sinai mountains rise abruptly like sheer walls of rock out of the desert floor, giving concrete geometry to standing before the *"face"* of a rock.
+- **Standing *paniym* and striking to kill (*nakah*):** In `Exodus 17:6` ([Exodus 17](#exodus-17)), God says *"I will stand there before you"* using the Hebrew word <abbr title="Hebrew plural noun meaning 'faces,' translated 'before' in Exodus 17:6 and indicating that God stands facing the rock between Moses and the mountain.">**paniym**</abbr> (*"faces"*), placing himself directly between Moses and the rock. God then commands Moses to <abbr title="Hebrew verb meaning 'to strike' or 'smite in order to kill,' previously used of Moses killing the Egyptian and God striking Egypt's gods.">**nakah**</abbr> (*"strike in order to kill"*) the rock—the exact verb used when Moses killed the Egyptian taskmaster (`Exodus 2:12`) and when God struck Egypt's gods (`Exodus 12:12`).
+- **A self-giving God *yada*-ed by the elders:** When [Marty](https://www.bemadiscipleship.com/hosts) asks what the elders literally saw, [Reed](https://www.bemadiscipleship.com/hosts) replies: *"Moses trying to kill the Holy One of Israel."* [Marty](https://www.bemadiscipleship.com/hosts) exclaims that *"this whole thing just screams Jesus"*—connecting the rock directly to the God who placed his bow in the clouds ([Episode 4](./1-04-his-bow-in-the-clouds.md)) and walked the blood path on Abraham's behalf ([Episode 10](./1-10-walking-the-blood-path.md)). Rather than answering Israel's testing with fire and judgment, God lets the leaders <abbr title="Hebrew verb meaning 'to know' intimately and experientially through personal encounter.">**yada**</abbr> (experientially know) him as a God who takes the blow for his people, even as the place is named <abbr title="Hebrew place name meaning 'testing,' commemorating Israel putting God to the test at Rephidim.">**Massah**</abbr> (testing) and <abbr title="Hebrew place name meaning 'quarreling,' commemorating Israel contending with Moses over water.">**Meribah**</abbr> (quarreling) in `Exodus 17:7`.
+
+### Scripture & Narrative Tensions
+
+- **God standing *"before"* Moses by the rock (`translation-disagreement`):** `Exodus 17:6` ([Exodus 17](#exodus-17)). English *"before you by the rock"* sounds like routine spatial positioning. **Clarified by Hebrew:** [Marty](https://www.bemadiscipleship.com/hosts) shows that *paniym* (*"faces"*) positions God facing the rock—directly *between* Moses and the mountain.
+- **Commanded to strike-to-kill the mountain of God (`logic-gap`):** `Exodus 17:6` ([Exodus 17](#exodus-17)). Why would God command Moses to *nakah* (strike-to-kill) the mountain of God in front of Israel's elders? **Resolved theologically:** [Reed](https://www.bemadiscipleship.com/hosts) and [Marty](https://www.bemadiscipleship.com/hosts) read the staged image as deliberate revelation—God stepping between the striker and the rock to bear the blow himself and demonstrate grace.
+
+### Key Terms & Word Studies
+
+- <abbr title="Hebrew plural noun meaning 'faces,' translated 'before' in Exodus 17:6 and indicating that God stands facing the rock between Moses and the mountain.">**paniym**</abbr> (פָּנִים): *"Faces,"* translated *"before"* in `Exodus 17:6` and signaling that God stands directly between Moses and the rock face.
+- <abbr title="Hebrew verb meaning 'to strike' or 'smite in order to kill,' previously used of Moses killing the Egyptian and God striking Egypt's gods.">**nakah**</abbr> (נָכָה): *"To strike"* or *"smite in order to kill,"* echoing Moses' killing of the Egyptian and the plagues on Egypt.
+- <abbr title="Hebrew verb meaning 'to know' intimately and experientially through personal encounter.">**yada**</abbr> (יָדַע): Experiential knowing; the elders were brought out apart from the crowd to *yada* God's self-giving character firsthand.
+
+### Illustrations, Quotes & Callbacks
+
+- **Illustration — Stick-figure Moses and the red squiggly line:** [Marty](https://www.bemadiscipleship.com/hosts) and [Brent](https://www.bemadiscipleship.com/hosts) laugh fondly over [Marty](https://www.bemadiscipleship.com/hosts)'s hand-drawn presentation slide featuring a stick-figure Moses with a *"glorious beard"* facing a vertical wall of rock, with a red squiggly line representing God standing in between—because [Marty](https://www.bemadiscipleship.com/hosts) *"didn't want to try to draw God"* and [Brent](https://www.bemadiscipleship.com/hosts) jokes it looks like *"the passing shadow, the back of God."*
+- **Callbacks to Genesis and Exodus:** Connects directly to God's bow in the clouds ([Episode 4](./1-04-his-bow-in-the-clouds.md); `Genesis 9:13`), walking the blood path ([Episode 10](./1-10-walking-the-blood-path.md); `Genesis 15:9–18`), and the earlier *nakah* motif in Moses' backstory and the plagues.
+
+### Topic-Specific Diagram
+
+```mermaid
+flowchart LR
+    M["Moses (with staff, raising a nakah blow)"] --> G["God standing paniym (between Moses & the rock)"]
+    G --> R["Rock Wall at Horeb (Mountain of God)"]
+    E["Elders of Israel (observing and yada-ing)"] -.witness.- G
+```
+
+---
+
+## 6. Amalek Attacks the Rear and Empire vs. Shalom (Exodus 17:8)
+
+### Conversation Starters
+
+1. Drawing on `Deuteronomy 25:17–19` and his rabbi [Ray Vander Laan](https://www.thattheworldmayknow.com/), [Marty Solomon](https://www.bemadiscipleship.com/hosts) argues that you can always distinguish a community of <abbr title="BEMA's term for coercive, self-serving human systems that push the weak to the fringes or crush them at the bottom.">**Empire**</abbr> from a community of <abbr title="Hebrew for 'peace,' 'wholeness,' and flourishing communal order, contrasted with coercive Empire.">**Shalom**</abbr> by where the weak and marginalized are located—on the fringes, at the bottom, or protected in the middle. Why is God's severe decree to blot out Amalek's name tied specifically to preying on stragglers at the back of the camp rather than military aggression in general?
+   - **Why This Debate Matters:**
+     - Without the Deuteronomy context, God's sweeping judgment against Amalek can read like arbitrary or disproportionate ancient tribal warfare.
+     - Reading Amalek through the Empire-versus-Shalom diagnostic reframes the conflict as God's uncompromising stand against any system built on exploiting the vulnerable.
+
+### Core Insights & Context
+
+- **Who Amalek targeted:** Immediately as Israel returns from Horeb (`Exodus 17:8`, [Exodus 17](#exodus-17)), the Amalekites attack at Rephidim. Cross-referencing `Deuteronomy 25:17–19`, [Marty](https://www.bemadiscipleship.com/hosts) explains that Amalek did not assault the front line; they preyed on the sick, weak, slow, and disadvantaged lagging behind the camp.
+- **The Empire vs. Shalom diagnostic:** [Marty](https://www.bemadiscipleship.com/hosts) shares a foundational teaching from his rabbi ([Ray Vander Laan](https://www.thattheworldmayknow.com/)): a community's kingdom allegiance is visible in where those without enough are found. If the weak are pushed to the fringes or crushed at the bottom so everything is built on their backs, that community is <abbr title="BEMA's term for coercive, self-serving human systems that push the weak to the fringes or crush them at the bottom.">**Empire**</abbr>; if *"the wagons [are] circled around them"* in the middle, that community embodies God's <abbr title="Hebrew for 'peace,' 'wholeness,' and flourishing communal order, contrasted with coercive Empire.">**Shalom**</abbr>.
+- **Dan guarding the rear:** Connecting forward to `Numbers 10:25`, [Marty](https://www.bemadiscipleship.com/hosts) notes that God later assigns the tribe of Dan to bring up the rear guard so the weak stay protected inside the middle of the marching formation.
+
+### Scripture & Narrative Tensions
+
+- **Severity of blotting out Amalek's name (`unstated-cultural-assumption`):** `Exodus 17:8` ([Exodus 17](#exodus-17)) read with `Deuteronomy 25:17–19`. Why does God single out Amalek to have their name wiped out under heaven? **Reframed as justice:** [Marty](https://www.bemadiscipleship.com/hosts) shows that Amalek's defining offense was preying on the weakest and most marginalized members of the camp—the exact opposite of Shalom.
+
+### Key Terms & Word Studies
+
+- <abbr title="Hebrew for 'peace,' 'wholeness,' and flourishing communal order, contrasted with coercive Empire.">**Shalom**</abbr> (שָׁלוֹם): Wholeness and flourishing justice in which the weak are guarded in the center of the community rather than exploited on the edges.
+
+### Illustrations, Quotes & Callbacks
+
+- **Illustration — Being *"the tribe of Dan"* on study trips:** [Marty](https://www.bemadiscipleship.com/hosts) and [Reed](https://www.bemadiscipleship.com/hosts) recall taking turns walking at the very back of the line on BEMA trips to watch out for everyone ahead—which [Reed](https://www.bemadiscipleship.com/hosts) loves, aside from one drawback: *"I can't hear!"*
+
+---
+
+## 7. The Test of the Meod and Men Who Fight "For Us" (Exodus 17:9)
+
+### Conversation Starters
+
+1. [Marty Solomon](https://www.bemadiscipleship.com/hosts) notes that the NIV renders Moses' instruction in `Exodus 17:9` as *"Choose some of our men,"* whereas the ESV preserves the Hebrew phrase *"Choose for us men"*—which rabbinic <abbr title="Ancient rabbinic commentary and storytelling that explores textual gaps, wordplay, and deeper moral patterns in Scripture.">**midrash**</abbr> shifts to *"Choose men who will fight for us."* How does connecting that translation detail to Gideon's 300 in `Judges 7:5–7` redefine what counts as strength (<abbr title="Hebrew for 'very,' translated 'might' or 'strength' in Deuteronomy 6:5 and meaning all of one's resources and capacity.">**meod**</abbr>)?
+
+### Core Insights & Context
+
+- **The third test—loving God with all your *"very"*:** Returning to Genesis 1 (`Genesis 1:31`), [Brent](https://www.bemadiscipleship.com/hosts) recalls the phrase <abbr title="Hebrew phrase meaning 'very good' in Genesis 1:31, introducing 'meod' as fullness of goodness and capacity.">**tov meod**</abbr> (*"very good"*). In the <abbr title="Hebrew for 'Hear' (Deuteronomy 6:4–9), Israel's central confession of allegiance to love God with all heart, soul, and might.">**Shema**</abbr>, <abbr title="Hebrew for 'very,' translated 'might' or 'strength' in Deuteronomy 6:5 and meaning all of one's resources and capacity.">**meod**</abbr> is translated *"might"* or *"strength,"* meaning all of one's resources and capacity. Against Amalek, Israel faces its third wilderness test: will they spend their *meod* to protect the vulnerable?
+- **Strength spent for the community:** Reading `Exodus 17:9` ([Exodus 17](#exodus-17)) in the ESV with [Reed](https://www.bemadiscipleship.com/hosts), [Marty](https://www.bemadiscipleship.com/hosts) highlights how rabbinic commentary reads *"for us"* not as men selected for Moses, but as men who will fight *for us*—for the community in need rather than for self-preservation.
+
+### Scripture & Narrative Tensions
+
+- **Flattening *"for us"* in English (`translation-disagreement`):** `Exodus 17:9` ([Exodus 17](#exodus-17)). The NIV's *"Choose some of our men"* obscures the Hebrew *"for us"* preserved in the ESV. **Recovered by Midrash:** Rabbis read the phrase as *"Choose men who will fight for us,"* linking it to Gideon's 300 who put others' thirst ahead of their own.
+
+### Key Terms & Word Studies
+
+- <abbr title="Hebrew phrase meaning 'very good' in Genesis 1:31, introducing 'meod' as fullness of goodness and capacity.">**tov meod**</abbr> (טוֹב מְאֹד): *"Very good"* (`Genesis 1:31`), linking creation's abundance to the *Shema*'s call to love God with all one's *meod* (resources and strength).
+- <abbr title="Ancient rabbinic commentary and storytelling that explores textual gaps, wordplay, and deeper moral patterns in Scripture.">**midrash**</abbr> (מִדְרָשׁ): Rabbinic interpretive inquiry into textual phrasing and cross-canonical connections, here linking `Exodus 17:9` to Gideon's army.
+
+### Illustrations, Quotes & Callbacks
+
+- **Illustration & Foreshadowing — Gideon's 300 at the water (`Judges 7:5–7`):** [Marty](https://www.bemadiscipleship.com/hosts) recounts the rabbinic reading of Gideon's final 300 soldiers: rather than kneeling down to lap directly from the stream like dogs, they cupped water in their hands so they could drink quickly and *"get out of the way for all the other people that needed to drink."* For the rabbis, those self-forgetful soldiers exemplify *"men who will fight for us."*
+
+---
+
+## 8. Lifted Hands, Aaron and Hur, and Adonai Nissi (Exodus 17:10–16)
+
+### Conversation Starters
+
+1. On first reading `Exodus 17:11–12`, Moses raising and lowering his staff can look like a battlefield superstition or magic trick controlling who wins. Why does [Marty Solomon](https://www.bemadiscipleship.com/hosts) argue that **Aaron and Hur** propping up Moses' heavy arms—together with the ancient symbol behind <abbr title="Hebrew name Moses gives the altar in Exodus 17:15, meaning 'The LORD is my Banner,' pointing past the visible marker to God behind it.">**Adonai Nissi**</abbr>—turns attention away from Moses' power and toward communal support and God's presence?
+
+### Core Insights & Context
+
+- **Communal strength holding up heavy arms:** In `Exodus 17:10–13` ([Exodus 17](#exodus-17)), Joshua fights in the valley while Moses, Aaron, and Hur ascend the hill. As Moses' arms grow heavy, Aaron and Hur set a stone beneath him and hold up his hands on either side until sunset. For [Marty](https://www.bemadiscipleship.com/hosts), this concretizes the *meod* lesson: strength is not heroic solo endurance, but coming alongside someone whose arms are failing.
+- **Not magic, but a banner pointing behind itself:** After Joshua defeats Amalek and God commands a memorial scroll declaring he will blot out Amalek's memory (`Exodus 17:14`), Moses builds an altar named <abbr title="Hebrew name Moses gives the altar in Exodus 17:15, meaning 'The LORD is my Banner,' pointing past the visible marker to God behind it.">**Adonai Nissi**</abbr> (*"The LORD is my Banner"*, `Exodus 17:15–16`). Drawing on historical images of 40-foot Egyptian city gates flying 60-foot banners visible from harbor approaches, [Marty](https://www.bemadiscipleship.com/hosts) explains that an ancient banner was never the destination: it marked where the temple stood and where the god resided behind it.
+- **What the lifted staff reminded Israel:** Looking up at Moses on the hill, the Israelites were not meant to trust a magical staff or Moses himself; they saw a banner pointing past Moses to the God who sustains his people and calls them to fight for the exploited and crushed.
+
+### Scripture & Narrative Tensions
+
+- **Does Moses' raised staff work like magic? (`logic-gap`):** `Exodus 17:11, 12, 15` ([Exodus 17](#exodus-17)). Israel wins when Moses' hands rise and loses when they drop. **Reframed via the banner:** [Marty](https://www.bemadiscipleship.com/hosts) rejects a magical reading, arguing the staff functioned as a banner (*Adonai Nissi*) directing the fighters' gaze beyond Moses to God, while Aaron and Hur modeled communal care.
+
+### Key Terms & Word Studies
+
+- <abbr title="Hebrew name Moses gives the altar in Exodus 17:15, meaning 'The LORD is my Banner,' pointing past the visible marker to God behind it.">**Adonai Nissi**</abbr> (יְהוָה נִסִּי): *"The LORD is my Banner,"* naming the altar in `Exodus 17:15` after the visible standard that points beyond itself to God's dwelling and faithfulness.
+
+### Illustrations, Quotes & Callbacks
+
+- **Illustration — Sixty-foot Egyptian city-gate banners:** Pointing to the episode's presentation slide, [Marty](https://www.bemadiscipleship.com/hosts) notes that sailors approaching an Egyptian harbor saw giant banners rising above 40-foot gates before seeing the city itself—signaling *"Right behind that banner is where the god resides."*
+
+---
+
+## 9. One Test of Care, Sinai Formation, and the Jesus Shema
+
+### Conversation Starters
+
+1. [Reed Dent](https://www.bemadiscipleship.com/hosts) synthesizes all three wilderness tests—bitter water and manna, water from the rock, and protecting the rear against Amalek—as variations of *"the same test, looking for the same thing... what the community is doing with those who can't do for themselves."* How does tying together love for God (`Deuteronomy 6:4–5`) and love for neighbor (`Leviticus 19:18`) in the <abbr title="Marty Solomon's paired recitation of Deuteronomy 6:4–5 and Leviticus 19:18, uniting total love for God with active love for neighbor.">**Jesus Shema**</abbr> prepare Israel for what God intends to make them at Mount Sinai?
+
+### Core Insights & Context
+
+- **Three tests as one formation question:** Stepping back across [Episode 20](./1-20-with-all-your-heart.md) and Episode 21, [Reed](https://www.bemadiscipleship.com/hosts) observes that every desert test probes the same core issue: how the community treats those who cannot provide for themselves. Foreshadowing Mount Sinai without spoiling it, he notes that God is examining Israel's heart to see whether they are becoming the kind of <abbr title="Hebrew for 'firstborn'—the partner who carries the Father's values and shares his mission with the wider family.">**bechor**</abbr> people capable of bearing the calling he is about to give them.
+- **Embodied liturgy — the Jesus Shema:** [Marty](https://www.bemadiscipleship.com/hosts) explains that while traditional Jewish prayer includes a longer *Shema* drawn from Deuteronomy and Numbers, he taught college students at [Impact Campus Ministries](https://impacttheu.com/) a shortened <abbr title="Marty Solomon's paired recitation of Deuteronomy 6:4–5 and Leviticus 19:18, uniting total love for God with active love for neighbor.">**Jesus Shema**</abbr>—combining `Deuteronomy 6:4–5` (*"love the LORD your God with all your heart, soul, and might"*) and `Leviticus 19:18` (*"love your neighbor as yourself"*), the two greatest commandments named by Jesus in the Gospels. Starting every class for two years by standing and reciting it together turned theology into shared practice, recorded separately in 🎧 [BEMA Episode 21B](https://www.bemadiscipleship.com/21b).
+- **Discipling college students with one's *meod*:** Closing alongside [Reed](https://www.bemadiscipleship.com/hosts) (who serves college students through [CCF](https://www.ccftruman.org/) at Truman State University), [Marty](https://www.bemadiscipleship.com/hosts) urges listeners to invest their *meod*—their time and resources—in discipling young adults and supporting campus ministry.
+
+### Key Terms & Word Studies
+
+- <abbr title="Hebrew for 'Hear' (Deuteronomy 6:4–9), Israel's central confession of allegiance to love God with all heart, soul, and might.">**Shema / Ve'ahavta**</abbr> (שְׁמַע / וְאָהַבְתָּ): *"Hear, O Israel, the LORD is our God, the LORD alone"* followed by *"And you shall love..."*—the confession structuring all three wilderness tests.
+- <abbr title="Marty Solomon's paired recitation of Deuteronomy 6:4–5 and Leviticus 19:18, uniting total love for God with active love for neighbor.">**Jesus Shema**</abbr>: [Marty](https://www.bemadiscipleship.com/hosts)'s paired recitation uniting total devotion to God (*vav*, *nephesh*, *meod*) with care for one's neighbor, embodying the summary that *"It's loving God and it's loving others."*
+- <abbr title="Hebrew for 'firstborn'—the partner who carries the Father's values and shares his mission with the wider family.">**bechor**</abbr> (בְּכוֹר): Firstborn partner; the desert tests form Israel for the covenant identity God will unveil at Sinai ([Episode 22](./1-22-under-the-chuppah.md)).
+
+### Illustrations, Quotes & Callbacks
+
+- **Foreshadowing Sinai:** [Reed](https://www.bemadiscipleship.com/hosts) withholds the specifics of Sinai (*"I don't want to spoil that. We'll leave it for Sinai"*), pointing listeners forward to [Episode 22: Under the Chuppah](./1-22-under-the-chuppah.md).
+- **Companion prayer:** Listener Grace Huisman (Yorktown, Indiana) closes [Episode 21](https://www.bemadiscipleship.com/21) with the Companion prayer asking God—who remains *"the rock and the banner before us"* even on days of unbelief—to help listeners love him with all heart, soul, and might and love their neighbors as themselves.
+
+---
+
+## Scripture Chapters
+
+### Exodus 17
+
+Referenced in Topics 3, 4, 5, 6, 7, 8, and 9.
+
+<details>
+<summary>Exodus 17:1-16 (NIV)</summary>
+
+1 <mark>The whole Israelite community set out from the Desert of Sin, traveling from place to place as the Lord commanded. They camped at Rephidim, but there was no water for the people to drink.</mark> 2 <mark>So they quarreled with Moses and said, “Give us water to drink.” Moses replied, “Why do you quarrel with me? Why do you put the Lord to the test?”</mark> 3 <mark>But the people were thirsty for water there, and they grumbled against Moses. They said, “Why did you bring us up out of Egypt to make us and our children and livestock die of thirst?”</mark> 4 <mark>Then Moses cried out to the Lord, “What am I to do with these people? They are almost ready to stone me.”</mark> 5 <mark>The Lord answered Moses, “Go out in front of the people. Take with you some of the elders of Israel and take in your hand the staff with which you struck the Nile, and go.</mark> 6 <mark>I will stand there before you by the rock at Horeb. Strike the rock, and water will come out of it for the people to drink.” So Moses did this in the sight of the elders of Israel.</mark> 7 <mark>And he called the place Massah and Meribah because the Israelites quarreled and because they tested the Lord saying, “Is the Lord among us or not?”</mark> 8 <mark>The Amalekites came and attacked the Israelites at Rephidim.</mark> 9 <mark>Moses said to Joshua, “Choose some of our men and go out to fight the Amalekites. Tomorrow I will stand on top of the hill with the staff of God in my hands.”</mark> 10 <mark>So Joshua fought the Amalekites as Moses had ordered, and Moses, Aaron and Hur went to the top of the hill.</mark> 11 <mark>As long as Moses held up his hands, the Israelites were winning, but whenever he lowered his hands, the Amalekites were winning.</mark> 12 <mark>When Moses’ hands grew tired, they took a stone and put it under him and he sat on it. Aaron and Hur held his hands up—one on one side, one on the other—so that his hands remained steady till sunset.</mark> 13 <mark>So Joshua overcame the Amalekite army with the sword.</mark> 14 <mark>Then the Lord said to Moses, “Write this on a scroll as something to be remembered and make sure that Joshua hears it, because I will completely blot out the memory of Amalek from under heaven.”</mark> 15 <mark>Moses built an altar and called it The Lord is my Banner.</mark> 16 <mark>He said, “Because hands were lifted up against the throne of the Lord, the Lord will be at war against the Amalekites from generation to generation.”</mark>
+
+</details>
+
+<details>
+<summary>Exodus 17:1-16 (NET)</summary>
+
+1 <mark>The whole community of the Israelites traveled on their journey from the wilderness of Sin according to the LORD’s instruction, and they pitched camp in Rephidim. Now there was no water for the people to drink.</mark> 2 <mark>So the people contended with Moses, and they said, “Give us water to drink!” Moses said to them, “Why do you contend with me? Why do you test the LORD?”</mark> 3 <mark>But the people were very thirsty there for water, and they murmured against Moses and said, “Why in the world did you bring us up from Egypt – to kill us and our children and our cattle with thirst?”</mark> 4 <mark>Then Moses cried out to the LORD, “What will I do with this people? – a little more and they will stone me!”</mark> 5 <mark>The LORD said to Moses, “Go over before the people; take with you some of the elders of Israel and take in your hand your staff with which you struck the Nile and go.</mark> 6 <mark>I will be standing before you there on the rock in Horeb, and you will strike the rock, and water will come out of it so that the people may drink.” And Moses did so in plain view of the elders of Israel.</mark> 7 <mark>He called the name of the place Massah and Meribah, because of the contending of the Israelites and because of their testing the LORD, saying, “Is the LORD among us or not?”</mark> 8 <mark>Amalek came and attacked Israel in Rephidim.</mark> 9 <mark>So Moses said to Joshua, “Choose some of our men and go out, fight against Amalek. Tomorrow I will stand on top of the hill with the staff of God in my hand.”</mark> 10 <mark>So Joshua fought against Amalek just as Moses had instructed him, and Moses and Aaron and Hur went up to the top of the hill.</mark> 11 <mark>Whenever Moses would raise his hands, then Israel prevailed, but whenever he would rest his hands, then Amalek prevailed.</mark> 12 <mark>When the hands of Moses became heavy, they took a stone and put it under him, and Aaron and Hur held up his hands, one on one side and one on the other, and so his hands were steady until the sun went down.</mark> 13 <mark>So Joshua destroyed Amalek and his army with the sword.</mark> 14 <mark>The LORD said to Moses, “Write this as a memorial in the book, and rehearse it in Joshua’s hearing; for I will surely wipe out the remembrance of Amalek from under heaven.”</mark> 15 <mark>Moses built an altar, and he called it “The LORD is my Banner,”</mark> 16 <mark>for he said, “For a hand was lifted up to the throne of the LORD – that the LORD will have war with Amalek from generation to generation.”</mark>
+
+</details>
+
+<details>
+<summary>Exodus 17:1-16 (MSG)</summary>
+
+1-2 <mark>Directed by God, the whole company of Israel moved on by stages from the Wilderness of Sin. They set camp at Rephidim. And there wasn’t a drop of water for the people to drink. The people took Moses to task: “Give us water to drink.” But Moses said, “Why pester me? Why are you testing GOD?”</mark> 3 <mark>But the people were thirsty for water there. They complained to Moses, “Why did you take us from Egypt and drag us out here with our children and animals to die of thirst?”</mark> 4 <mark>Moses cried out in prayer to GOD, “What can I do with these people? Any minute now they’ll kill me!”</mark> 5-6 <mark>GOD said to Moses, “Go on out ahead of the people, taking with you some of the elders of Israel. Take the staff you used to strike the Nile. And go. I’m going to be present before you there on the rock at Horeb. You are to strike the rock. Water will gush out of it and the people will drink.”</mark> 6-7 <mark>Moses did what he said, with the elders of Israel right there watching. He named the place Massah (Testing-Place) and Meribah (Quarreling) because of the quarreling of the Israelites and because of their testing of GOD when they said, “Is GOD here with us, or not?”</mark> 8-9 <mark>Amalek came and fought Israel at Rephidim. Moses ordered Joshua: “Select some men for us and go out and fight Amalek. Tomorrow I will take my stand on top of the hill holding God’s staff.”</mark> 10 <mark>Joshua did what Moses ordered in order to fight Amalek. And Moses, Aaron, and Hur went to the top of the hill.</mark> 11-12 <mark>It turned out that whenever Moses raised his hands, Israel was winning, but whenever he lowered his hands, Amalek was winning. But Moses’ hands got tired. So they got a stone and set it under him. He sat on it and Aaron and Hur held up his hands, one on each side. So his hands remained steady until the sun went down.</mark> 13 <mark>Joshua defeated Amalek and its army in battle.</mark> 14 <mark>God said to Moses, “Write this up as a reminder to Joshua, to keep it before him, because I will most certainly wipe the very memory of Amalek off the face of the Earth.”</mark> 15-16 <mark>Moses built an altar and named it “GOD My Banner.” He said, Salute GOD’s rule! GOD at war with Amalek Always and forever!</mark>
+
+</details>
+
+### Psalm 78
+
+Referenced in Topic 2.
+
+<details>
+<summary>Psalm 78:16-33 (NIV)</summary>
+
+16 he brought streams out of a rocky crag and made water flow down like rivers. 17 <mark>But they continued to sin against him, rebelling in the wilderness against the Most High.</mark> 18 <mark>They willfully put God to the test by demanding the food they craved.</mark> 19 <mark>They spoke against God; they said, “Can God really spread a table in the wilderness?</mark> 20 <mark>True, he struck the rock, and water gushed out, streams flowed abundantly, but can he also give us bread? Can he supply meat for his people?”</mark> 21 <mark>When the Lord heard them, he was furious; his fire broke out against Jacob, and his wrath rose against Israel,</mark> 22 <mark>for they did not believe in God or trust in his deliverance.</mark> 23 <mark>Yet he gave a command to the skies above and opened the doors of the heavens;</mark> 24 <mark>he rained down manna for the people to eat, he gave them the grain of heaven.</mark> 25 <mark>Human beings ate the bread of angels; he sent them all the food they could want.</mark> 26 <mark>By his power he sent out the east wind and drove the south wind-storm.</mark> 27 <mark>He rained meat down on them like dust, birds like sand on the seashore.</mark> 28 <mark>He made them come down inside their camp, all around their tents.</mark> 29 <mark>They ate till they were gorged—he gave them what they craved.</mark> 30 <mark>But before they turned from the food they craved, even while it was still in their mouths,</mark> 31 <mark>God’s anger rose against them; he put to death the sturdiest among them, cutting down the young men of Israel.</mark> 32 <mark>In spite of all this, they kept on sinning; in spite of his wonders, they did not believe.</mark> 33 So he ended their days in futility and their years in sudden terror.
+
+</details>
+
+<details>
+<summary>Psalm 78:16-33 (NET)</summary>
+
+16 He caused streams to flow from the rock, and made the water flow like rivers. 17 <mark>Yet they continued to sin against him, and rebelled against the sovereign One in the desert.</mark> 18 <mark>They willfully challenged God by asking for food to satisfy their appetite.</mark> 19 <mark>They insulted God, saying, “Is God really able to give us food in the wilderness?</mark> 20 <mark>Yes, he struck a rock and water flowed out, streams gushed forth. But can he also give us food? Will he provide meat for his people?”</mark> 21 <mark>When the LORD heard this, he was furious. A fire broke out against Jacob, and his anger flared up against Israel,</mark> 22 <mark>because they did not have faith in God, and did not trust his ability to deliver them.</mark> 23 <mark>He gave a command to the clouds above, and opened the doors in the sky.</mark> 24 <mark>He rained down manna for them to eat; he gave them the grain of heaven.</mark> 25 <mark>Man ate the food of the mighty ones. He sent them more than enough to eat.</mark> 26 <mark>He brought the east wind through the sky, and by his strength led forth the south wind.</mark> 27 <mark>He rained down meat on them like dust, birds as numerous as the sand on the seashores.</mark> 28 <mark>He caused them to fall right in the middle of their camp, all around their homes.</mark> 29 <mark>They ate until they were stuffed; he gave them what they desired.</mark> 30 <mark>They were not yet filled up, their food was still in their mouths,</mark> 31 <mark>when the anger of God flared up against them. He killed some of the strongest of them; he brought the young men of Israel to their knees.</mark> 32 <mark>Despite all this, they kept on sinning and did not believe in his amazing deeds.</mark> 33 So he made their days vanish like a breath, and their years in terror.
+
+</details>
+
+<details>
+<summary>Psalm 78:16-33 (MSG)</summary>
+
+16 He made creeks flow out from sheer rock, and water pour out like a river. 17-20 <mark>All they did was sin even more, rebel in the desert against the High God. They tried to get their own way with God, clamored for favors, for special attention. They whined like spoiled children, “Why can’t God give us a decent meal in this desert? Sure, he struck the rock and the water flowed, creeks cascaded from the rock. But how about some fresh-baked bread? How about a nice cut of meat?”</mark> 21-22 <mark>When GOD heard that, he was furious—his anger flared against Jacob, he lost his temper with Israel. It was clear they didn’t believe God, had no intention of trusting in his help.</mark> 23-25 <mark>But God helped them anyway, commanded the clouds and gave orders that opened the gates of heaven. He rained down showers of manna to eat, he gave them the Bread of Heaven. They ate the bread of the mighty angels; he sent them all the food they could eat.</mark> 26-28 <mark>He let East Wind break loose from the skies, gave a strong push to South Wind. This time it was birds that rained down—succulent birds, an abundance of birds. He aimed them right for the center of their camp; all round their tents there were birds.</mark> 29-31 <mark>They ate and had their fill; he handed them everything they craved on a platter. But their greed knew no bounds; they stuffed their mouths with more and more. Finally, God was fed up, his anger erupted—he cut down their brightest and best, he laid low Israel’s finest young men.</mark> 32 <mark>And—can you believe it?—they kept right on sinning; all those wonders and they still wouldn’t believe!</mark> 33 So their lives dribbled off to nothing—nothing to show for their lives but a ghost town.
+
+</details>
+
+---
 
 ## Midrash
 
-Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on verses discussed in this episode, explained in plain language:
 
-- **Exodus 17:8** — [Midrash Tanchuma, Yitro 3:3](https://www.sefaria.org/Midrash_Tanchuma%2C_Yitro_3%3A3?lang=bi): Rephidim is read as *rafu yadehem*, "their hands grew weak" in keeping the commandments. Amalek attacks when Israel's grip on God has slackened, after they tested God at Massah and Meribah.
-- **Exodus 17:11** — [Mekhilta DeRabbi Yishmael, Tractate Amalek 1:25](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Amalek_1%3A25?lang=bi): Did Moses's raised hands win the war? No. When Israel looked up at them and directed their hearts to the One who commanded Moses, they prevailed. The test is about where the people put their trust.
-- **Exodus 17:4** — [Mekhilta DeRabbi Yishmael, Tractate Vayassa 7:8](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Vayassa_7%3A8?lang=bi): The people quarrel with Moses at Massah, yet "Moses cried out to the LORD" for them. He does not say "since they fight with me I will not pray for them." The midrash praises a leader who intercedes for the people who are attacking him.
-- **Exodus 17:15** — [Midrash Tanchuma, Beshalach 28:5](https://www.sefaria.org/Midrash_Tanchuma%2C_Beshalach_28%3A5?lang=bi): Moses names the altar "The LORD is my banner" (*nissi*, from *nes*, a miracle or banner). The miracle was done for the sake of God's name, since the people were not worthy of it themselves.
-- **Exodus 17:9** — [Shemot Rabbah 26:3](https://www.sefaria.org/Shemot_Rabbah_26%3A3?lang=bi): Why does Moses send Joshua? The midrash says Moses was training him for the conquest he would later lead, so the first battle in the desert prepares the next generation's leader.
+- **Exodus 17:4 — A leader who prays even for the crowd turning on him:** In [Mekhilta DeRabbi Yishmael, Tractate Vayassa 7:8](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Vayassa_7%3A8?lang=bi), the rabbis notice that right after the people quarrel fiercely with Moses at Massah, the text says *"Moses cried out to the LORD."* Instead of refusing to intercede because the people were fighting him, Moses pleads on their behalf—modeling a shepherd who keeps praying for the very community attacking him.
+- **Exodus 17:8 — Why Amalek could attack at Rephidim:** In [Midrash Tanchuma, Yitro 3:3](https://www.sefaria.org/Midrash_Tanchuma%2C_Yitro_3%3A3?lang=bi), the rabbis play on the Hebrew sound of the place name *Rephidim* and read it as *rafu yadehem*—*"their hands grew slack"* in keeping God's Torah. Because Israel had just slackened in trust by testing God at Massah and Meribah, the rabbis observe that Amalek immediately found an opening to strike.
+- **Exodus 17:9 — Sending Joshua as preparation for what lies ahead:** In [Shemot Rabbah 26:3](https://www.sefaria.org/Shemot_Rabbah_26%3A3?lang=bi), the rabbis ask why Moses specifically selects Joshua to lead Israel's first armed defense. Their point is that Moses was deliberately training Joshua in the wilderness for the leadership and battles he would later carry into the land.
+- **Exodus 17:11 — Looking past Moses' hands to God:** In [Mekhilta DeRabbi Yishmael, Tractate Amalek 1:25](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael%2C_Tractate_Amalek_1%3A25?lang=bi), the rabbis ask the obvious question: did Moses' raised hands themselves have the power to win or lose a war? No—whenever Israel looked upward and turned their hearts in trust toward the God who commanded Moses, they prevailed; when they stopped looking to God, they faltered.
+- **Exodus 17:15 — Why Moses called the altar *"The LORD is my Banner"*:** In [Midrash Tanchuma, Beshalach 28:5](https://www.sefaria.org/Midrash_Tanchuma%2C_Beshalach_28%3A5?lang=bi), the rabbis connect the word *nissi* (*"my banner"*) to *nes* (*"miracle"* or *"standard"*). They conclude that God wrought the deliverance for the sake of his own name—because Israel was not acting out of merit on its own.
 
-## Discussion Questions
+---
 
-1. In Exodus 17, the test of the soul (*nephesh*) asks whether God truly has all of you, or only has you as long as he meets your demands. Where do you catch yourself placing conditions on your allegiance to God, and what would it look like for God to have that part of you unconditionally?
-2. Marty distinguishes putting God to the test—issuing an ultimatum that you will not move unless God acts on your terms—from Gideon's honest prayer for reassurance in Judges 6 when he was having a hard time believing. Think of a recent prayer of your own: were you making a demand of God, or honestly asking him to help you trust, and how can you tell the difference?
-3. In Exodus 17:6, as God stands before the rock, the elders watch what Reed calls "Moses trying to kill the Holy One of Israel," a scene Marty says "screams Jesus"—a God who steps between us and the blow, just as in the bow in the clouds and the blood path. How does seeing God as the one who takes the strike rather than delivering it reshape your picture of his character?
-4. Marty's rabbi teaches that you can tell a community of empire from a community of shalom by where the weak and marginalized are placed: left on the fringes, pushed to the bottom, or protected in the middle. Where are the weak located in your church, workplace, or family, and what would circling the wagons around them require of your strength and resources (*meod*)?
-5. In Exodus 17:9, the rabbis read "choose men who will fight for us" alongside Gideon's soldiers who drank from their hands so others could get water too. Where is your strength currently spent mostly on yourself, and where could it be spent for those who cannot do for themselves?
-6. Reed argues that all three wilderness tests come down to one question: what the community is doing with those who cannot do for themselves. If God were measuring your community by that single standard right now, what would it reveal, and what one change would move you closer to loving God and loving your neighbor?
-7. At the end of Exodus 17, Moses names the altar *Adonai Nissi*—"The LORD is my Banner"—because an ancient banner pointed past itself to where the god resided. What practices, gifts, or ministries in your life are meant to be banners pointing beyond themselves, and are people stopping at the banner or seeing the God behind it?
+## Resources & Sources
 
-## Sources
+- **Transcript:** [1-21-with-all-your-soul-very.md](../Transcripts/1-21-with-all-your-soul-very.md)
+- **Referenced Authors, Scholars & Works:**
+  - [Ray Vander Laan](https://www.thattheworldmayknow.com/) — 🎬 [*That the World May Know*](https://www.thattheworldmayknow.com/) (the desert *nephesh* test *"make him do it again"*, the Shema testing framework, the Empire vs. Shalom diagnostic, and the *"tribe of Dan"* study-trip practice)
+  - [LeAnn Dent](https://www.ccftruman.org/) — 🎧 [*"God Spreads a Table in the Wilderness"*](https://www.ccftruman.org/) (2020 sermon on the manna for [Campus Christian Fellowship (CCF)](https://www.ccftruman.org/) at Truman State University)
+  - Rabbinic commentary / *Midrash* — the elders witnessing Moses strike God at Horeb, the *"for us"* reading of `Exodus 17:9`, and Gideon's 300 drinking from their hands
+  - [Impact Campus Ministries](https://impacttheu.com/) & [Campus Christian Fellowship (CCF)](https://www.ccftruman.org/) — campus ministry context for practicing the *Jesus Shema* with college students
+- **Secondary Cross-References:** [Genesis 1:31 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%201%3A31&version=NIV) (*tov meod* — *"very good"*) · [Genesis 9:13 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%209%3A13&version=NIV) (God's bow in the clouds) · [Genesis 15:9–18 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2015%3A9-18&version=NIV) (walking the blood path) · [Exodus 2:11–12 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%202%3A11-12&version=NIV) & [Exodus 12:12 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%2012%3A12&version=NIV) (*nakah* — striking to kill) · [Numbers 10:25 (NIV)](https://www.biblegateway.com/passage/?search=Numbers%2010%3A25&version=NIV) (the tribe of Dan as rear guard) · [Deuteronomy 6:4–5 (NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%206%3A4-5&version=NIV) & [Leviticus 19:18 (NIV)](https://www.biblegateway.com/passage/?search=Leviticus%2019%3A18&version=NIV) (the Shema and *"love your neighbor as yourself"*) · [Deuteronomy 25:17–19 (NIV)](https://www.biblegateway.com/passage/?search=Deuteronomy%2025%3A17-19&version=NIV) (Amalek attacking the weak at the rear) · [Judges 6:36–40 (NIV)](https://www.biblegateway.com/passage/?search=Judges%206%3A36-40&version=NIV) & [Judges 7:5–7 (NIV)](https://www.biblegateway.com/passage/?search=Judges%207%3A5-7&version=NIV) (Gideon's fleece and the 300 drinking from their hands)
 
-- Transcript: [1-21-with-all-your-soul-very.md](../Transcripts/1-21-with-all-your-soul-very.md) (BEMA 21, Session 1; speakers Marty Solomon, Brent Billings, Reed Dent)
-- Biblical passages (NIV links): Exodus 17 — https://www.biblegateway.com/passage/?search=Exodus%2017&version=NIV ; Exodus 17:1-7 — https://www.biblegateway.com/passage/?search=Exodus%2017:1-7&version=NIV ; Exodus 17:8-16 — https://www.biblegateway.com/passage/?search=Exodus%2017:8-16&version=NIV ; Psalm 78:17-31 — https://www.biblegateway.com/passage/?search=Psalm%2078:17-31&version=NIV ; Genesis 1 — https://www.biblegateway.com/passage/?search=Genesis%201&version=NIV ; Deuteronomy 6:4-9 — https://www.biblegateway.com/passage/?search=Deuteronomy%206:4-9&version=NIV ; Deuteronomy 25:17-19 — https://www.biblegateway.com/passage/?search=Deuteronomy%2025:17-19&version=NIV ; Leviticus 19:18 — https://www.biblegateway.com/passage/?search=Leviticus%2019:18&version=NIV ; Judges 6:36-40 — https://www.biblegateway.com/passage/?search=Judges%206:36-40&version=NIV
-- Works and resources referenced in the episode: Ray Vander Laan, *That the World May Know*; the Midrash / rabbinic commentary (the rock scene; the "for us" / Gideon reading); LeAnn Dent, "God Spreads a Table in the Wilderness" (CCF, 2020); BEMA Episode 21B (the Jesus Shema); Impact Campus Ministries and Campus Christian Fellowship (Truman State).
+### Related BEMA Study Materials
+
+- 🎧 [BEMA Episode 21: With All Your Soul & "Very"](https://www.bemadiscipleship.com/21) (episode page, show notes, presentation slides, and Episode 21 Companion)
+- 🎧 [BEMA Episode 21B: The Jesus Shema](https://www.bemadiscipleship.com/21b) (short companion recording of the *Jesus Shema*)
+- 🎧 [BEMA Episode 4: His Bow in the Clouds](https://www.bemadiscipleship.com/4) · [Study Guide 1-04](./1-04-his-bow-in-the-clouds.md)
+- 🎧 [BEMA Episode 10: Walking the Blood Path](https://www.bemadiscipleship.com/10) · [Study Guide 1-10](./1-10-walking-the-blood-path.md)
+- 🎧 [BEMA Episode 17: A God Who Hears the Cry](https://www.bemadiscipleship.com/17) · [Study Guide 1-17](./1-17-a-god-who-hears-the-cry.md)
+- 🎧 [BEMA Episode 20: With All Your Heart](https://www.bemadiscipleship.com/20) · [Study Guide 1-20](./1-20-with-all-your-heart.md)
+- 🗺️ [BEMA Discussion Groups & Map](https://www.bemadiscipleship.com/groups)
+- 📚 [Next Episode Study Guide: 1-22 Under the Chuppah](./1-22-under-the-chuppah.md)
+
+---
+
+## Credits & Speakers
+
+- **Podcast:** [The BEMA Podcast](https://www.bemadiscipleship.com) · [Episodes Archive](https://www.bemadiscipleship.com/episodes) · BEMA 21 · Session 1
+- **Host:** [Marty Solomon](https://www.bemadiscipleship.com/hosts)
+- **Co-host:** [Brent Billings](https://www.bemadiscipleship.com/hosts)
+- **Guest:** [Reed Dent](https://www.bemadiscipleship.com/hosts)
+- **Companion Prayer:** Grace Huisman (Yorktown, Indiana — [Episode 21](https://www.bemadiscipleship.com/21) Companion)

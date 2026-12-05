@@ -1,83 +1,115 @@
 # The Preface
 
-> **The BEMA Podcast:** [bemadiscipleship.com](https://www.bemadiscipleship.com) · **Episode 7:** [bemadiscipleship.com/7](https://www.bemadiscipleship.com/7)  
-> **Original Content By:** Marty Solomon (host) and Brent Billings (co-host) · *The BEMA Podcast* / Impact Campus Ministries
+## Episode Overview
 
-BEMA 7 · Session 1
-Source transcript: [1-7-the-preface.md](../Transcripts/1-7-the-preface.md)
-Book: Genesis (review of Genesis 1–11; center text Genesis 5:28–29)
-Hosts: Marty Solomon (host), Brent Billings (co-host)
+In this synthesis episode, [Marty Solomon](https://www.bemadiscipleship.com/hosts) and [Brent Billings](https://www.bemadiscipleship.com/hosts) step back from individual narratives—introducing no new stories—to examine Genesis 1–11 as the <abbr title="Marty Solomon's term for Genesis 1–11: high-level backstory and origin narratives that reframe the world, God, and humanity before the main plot begins in Genesis 12.">**preface**</abbr> to God's larger story. Reviewing the eight stories of Genesis 1–11 as individual <abbr title="Symmetrical literary structures (such as A-B-C-X-C'-B'-A' or parallel A-B-C-D / A'-B'-C'-D') whose repeating design directs the reader's attention toward a central thesis.">**chiasms**</abbr> that also interlock as a single <abbr title="A macro-level literary pattern in Genesis 1–11 in which eight individually chiastic stories mirror one another in parallel (ABCD–ABCD) to form one unified overarching structure.">**chiasm of chiasms**</abbr>, the hosts highlight Lamech naming Noah—<abbr title="Hebrew for 'comfort' or 'rest' (נח), the name Lamech gives his son in Genesis 5:29, echoing Sabbath rest and trust in God's good creation.">**noach**</abbr> (*"comfort / rest"*) in `Genesis 5:28–29`—as the structural hinge inviting readers to <abbr title="BEMA's core Session 1 thesis: trusting that creation is good, that there is enough, that God loves creation, and that God intends its best interest.">**trust the story**</abbr> and reframe inherited assumptions about an angry Old Testament God.
 
-> A synthesis episode with no new stories. The hosts step back over Genesis 1–11 and read it as the **preface** to God's larger narrative — eight stories that each turn out to be a chiasm, which together form a *chiasm of chiasms*. Its center, the naming of Noah ("comfort/rest") in Genesis 5:28–29, makes the same point the individual stories kept making: **trust the story** — that creation is good, that there is enough, that God loves and intends good for the world. The preface is an invitation to reframe who we think God is, who we are, and what God is doing. In the Session 1 arc of **partnership**, this is the capstone of the backstory: before God calls a partner (Abraham, the "introduction"), the preface resets our assumptions about the God who seeks that partnership.
+---
 
-## Key Lessons
+## 1. The Whole Biblical Arc: Preface, Introduction, and Story (Genesis 1–11; 12–50; Exodus–Revelation)
 
-- **Genesis 1–11 is the "preface"; Genesis 12–50 is the "introduction"; Exodus–Revelation is the story.** Marty frames the whole Bible with a Tolkien analogy — the preface gives backstory and reframes the world, the introduction sets up the plot and characters. Marty: *"In Genesis 1-11, He's working with what I like to call the preface... High level backstory, stories of origin, big meta level conversations about what the world is like, who is God, who is mankind."* And: *"in the introduction, I'm going to get introduced to Abraham, the family of God."*
-- **The preface is eight stories, and every one of them is a chiasm.** Marty: *"The preface is made up of eight essential stories"* — creation, Adam and Eve, Cain and Abel, a genealogy, the flood, Noah's curse, the Tower of Babel, and another genealogy. *"Every story ended up being a chiasm. We didn't always talk about the chiasm, but every story, we talked about a lot of them and every story when you go back ends up being a chiasm."*
-- **The eight stories parallel one another — and together form a "chiasm of chiasms."** Not an inverted parallelism but an ABCD-ABCD parallelism. Marty: *"There is a chiasm of chiasms. It all relates to one another... you can see the ABCD-ABCD nature of this chiasm. So it's not an inverted parallelism. It's a parallelism."*
-- **The center is the naming of Noah — and "Noah" means comfort/rest.** Marty: *"here's the passage, Genesis 5:28-29, that lies as I see it at the center of the chiasm... the center of the center is literally the name Noah. Noah means in the Hebrew 'comfort,' noach, 'comfort.'"* The verse says Noah will relieve the labor and painful toil of the cursed ground — which, Marty and Brent agree, *"Sounds like Sabbath, sounds like rest, sounds like trusting the story."*
-- **The whole preface is one sustained invitation: trust the story.** Marty: *"the preface of God's story really is an invitation to what we're going to say over and over again: Trust the Story... trust that creation is good, trust that there's enough, trust that God loves creation, trust that God has the best interest in mind for creation."*
-- **The preface asks *us* to reframe our theology — especially the idea of an angry Old Testament God.** Marty: *"the beginning of God's story, the preface, is an invitation to reframe our understanding of the world... it's asking us to rethink and reframe what we understand about the world. Who is God? Is God full of wrath?"* He confronts the inherited split directly: *"I grew up in a Christian world that told me the Old Testament God, the Jewish God, was an angry God... But God has always been loving. From the opening pages."*
-- **Discovery is the point — the teacher deliberately leaves treasure for the student to find.** Brent and Marty close by refusing to lay out every remaining chiasm. Brent: *"we want to give you tools. We don't want to give you all the answers... we don't want to rob you of that chance to make your own discoveries."*
+### Conversation Starters
 
-## East/West Lens
+1. [Marty Solomon](https://www.bemadiscipleship.com/hosts) divides the Bible into three literary movements—the <abbr title="Marty Solomon's term for Genesis 1–11: high-level backstory and origin narratives that reframe the world, God, and humanity before the main plot begins in Genesis 12.">**preface**</abbr> (`Genesis 1–11`), the <abbr title="Marty Solomon's term for Genesis 12–50: the setup of the main plot and characters, beginning with Abraham and the family of God.">**introduction**</abbr> (`Genesis 12–50`), and the main narrative (`Exodus–Revelation`). How does treating `Genesis 1–11` as a world-reframing backstory rather than the opening scene of Israel's plot alter what a reader expects from those eleven chapters?
 
-- **Numbers / structure as symbol (vs. quantity).** The literary architecture — chiasm within chiasm — *carries* the meaning; form is content. Marty: *"to have a chiasm of chiasms. I had a teacher once that used to always use the joke... it's almost like the writers of Scripture had help... this is beyond what just a mere human being on his own... should be able to accomplish."*
-- **Words as word-picture/idiom (vs. abstract definition).** A name is not just a label but a loaded picture: *noach* ("comfort/rest") encodes the point of the whole structure. Marty: *"Noah means in the Hebrew 'comfort,' noach, 'comfort.' And this verse tells us how Noah is going to provide this comfort."*
-- **Truth over time: dynamic/discovery (vs. static delivery).** Meaning is dug up by the community over time, not merely stated — and the teacher protects that process. Brent: *"we want to make these discoveries. That's the point. We want to make the discovery. If we just tell you everything on the podcast... we're going to start to speed up."*
-- **Community over individual.** The breakthrough came communally — a student saw what the teacher could not yet see. Marty: *"no greater affirmation... exists for a teacher than watching students actually go beyond you and excel in the things that they see."*
-- **Truth as who/why (vs. how/what).** The reframe is not about mechanics of origins but about God's character and relationship to creation. Marty: *"We're being invited to reframe what we understand about what God is doing in the world and how he relates to it."*
+### Core Insights & Context
 
-## Recurring Through-lines
+- **No new stories in this episode:** [Brent Billings](https://www.bemadiscipleship.com/hosts) notes that the hosts are pausing at the end of Genesis 1–11 to examine the significance of those chapters within the broader narrative of Scripture. [Marty](https://www.bemadiscipleship.com/hosts) emphasizes that this is a slide-driven synthesis episode—telling listeners that the presentation slides on [bemadiscipleship.com](https://www.bemadiscipleship.com/7) are *"super helpful"* for appreciating the macro-structure.
+- **Three-part outline of God's story:** [Marty](https://www.bemadiscipleship.com/hosts) maps the biblical narrative into three distinct sections:
+  - <abbr title="Marty Solomon's term for Genesis 1–11: high-level backstory and origin narratives that reframe the world, God, and humanity before the main plot begins in Genesis 12.">**Preface**</abbr> (`Genesis 1–11`): High-level backstory and origin stories asking *"meta-level"* questions about what the world is like, who God is, who humanity is, and how they relate to one another.
+  - <abbr title="Marty Solomon's term for Genesis 12–50: the setup of the main plot and characters, beginning with Abraham and the family of God.">**Introduction**</abbr> (`Genesis 12–50`): The narrative setup that introduces Abraham, the family of God, and the core plot tension.
+  - **The story** (`Exodus–Revelation`): The unfolding narrative of deliverance and salvation built on top of that backstory and setup.
 
-- **Trust the story (the arc itself).** This episode names the thread explicitly and makes it the thesis of the entire preface. Marty: *"the preface of God's story really is an invitation to what we're going to say over and over again: Trust the Story."* The phrase is first named in `1-01-trust-the-story`; here it is shown to be the center of the whole Genesis 1–11 structure. Recurs across Session 1; condensed again at the Session 1 capstone ([episode 32](./1-32-session-1-capstone.md)).
-- **Knowing when to say "enough" / the goodness of creation.** Explicitly present as the recurring content of the chiasms: creation = *"a God who knew when to stop, when to say enough,"* and the flood = *"a God who knew how to stop, stop destroying."* Anchored in `1-02-knowing-when-to-say-enough`; flagged here as the repeated motif, not re-explained.
-- **Sabbath / rest.** The center text resolves into rest: Brent — *"Sounds like rest"*; Marty — *"sounds like Sabbath, sounds like rest."* Genuinely present as the payload of the chiasm of chiasms.
-- **The tragedy/obsession/mistrust pattern (failure to trust).** Marty traces it across the fallen stories: *"Instead of a good story, it was about tragedy. Instead of stopping, there was an obsession... Instead of rest, there was mistrust."* The dark mirror of trusting the story; recurs through the Adam-and-Eve, Cain-and-Abel, Noah's-curse, and Babel episodes.
-- **God is loving from the opening pages (not angry-then-nice).** Genuinely implied as a session-long reframe: Marty — *"God has always been loving. From the opening pages, this was a God that sat with Cain and pled with him."* Builds on the character of God surfaced in `1-03-master-the-beast` (the Cain narrative) and `1-04-his-bow-in-the-clouds` (the flood).
+### Key Terms & Word Studies
 
-## Episode Flow
+- <abbr title="Marty Solomon's term for Genesis 1–11: high-level backstory and origin narratives that reframe the world, God, and humanity before the main plot begins in Genesis 12.">**preface**</abbr>: High-level backstory (`Genesis 1–11`) that resets a reader's understanding of God, humanity, and creation before the main plot begins.
+- <abbr title="Marty Solomon's term for Genesis 12–50: the setup of the main plot and characters, beginning with Abraham and the family of God.">**introduction**</abbr>: Plot and character setup (`Genesis 12–50`), focusing on Abraham and the family of God prior to the Exodus.
 
-A walk through the whole episode in order, so every teaching point is covered. (This is a slide-driven synthesis episode; the hosts repeatedly note the slides are *"super helpful."*)
+### Illustrations, Quotes & Callbacks
 
-1. **Framing: no new stories, just a look back.** Brent: *"we look back over the first 11 chapters of Genesis and work to understand their significance to the greater narrative of Scripture."* Marty: *"there's no new stories today... we are going to look back over the group of stories."*
-2. **Slide 1 — the outline of God's story (Tolkien analogy).** Preface (Genesis 1–11) = backstory that reframes the world, like the opening of *The Lord of the Rings*; introduction (Genesis 12–50) = the setup/plot with Abraham; the rest (Exodus–Revelation) = the story of deliverance/salvation. Marty: *"it's going to introduce you to Middle Earth, because Middle Earth's a little different than the world we live in."*
-3. **Slide 2 — the eight stories.** Creation; Adam and Eve (Gen 2–3); Cain and Abel (Gen 4); a genealogy (Gen 5); the flood (Gen 6–9a); Noah's curse / the vineyard (rest of Gen 9–10); the Tower of Babel (Gen 11a); another genealogy (Gen 11b). Marty: *"these eight sections, these eight stories."*
-4. **The shared pattern across the stories.** Each had "problems" that drew them in; each is a chiasm; the good stories (creation, flood) are about goodness/stopping/rest, while the fallen stories (Adam and Eve, Cain and Abel, Noah's curse, Babel) are about tragedy/obsession/mistrust. Marty: *"every story when you go back ends up being a chiasm."*
-5. **Slide 3 — the parallels (arrows).** Brent: *"it seems like there's some parallels happening here."* The stories mirror each other down the list.
-6. **The Paris Shewey discovery (origin story of the insight).** Teaching on a whiteboard at Washington State University, Marty's first student recognized that all the chiasms together form one big chiasm. Marty: *"'Oh, so all of them actually are a chiasm. All of them together are like a big chiasm.'... There is a chiasm of chiasms."*
-7. **Slide 4 — ABCD-ABCD parallelism, and the question of a center.** Marty: *"it's not an inverted parallelism. It's a parallelism... you could actually argue that there's really no center because the center exists on the other side as well."*
-8. **Slide 5 — the center text: Genesis 5:28–29.** Brent reads Lamech naming Noah. Marty: *"the center of the center is literally the name Noah... noach, 'comfort.'"* Brent identifies the comfort as relief from *"the labor and painful toil."*
-9. **The payoff: the chiasm of chiasms makes the same point as the smallest chiasm.** Rest / Sabbath / trust the story. Marty: *"This really is... an invitation to what we're going to say over and over again: Trust the Story."*
-10. **The reframe: who is God, who are we, what is God doing.** Marty confronts the "angry OT God" assumption and insists God *"has always been loving,"* citing God pleading with Cain. *"The preface is inviting us to reframe some of our most central foundational assumptions when it comes to theology."*
-11. **Closing: leave treasure for discovery; keep moving.** Brent and Marty intentionally leave several chiasms unlaid-out (e.g., *"How is the Tower of Babel... how does that mirror and parallel the story of Cain and Abel?"*), encouraging listeners to dig. Brent: *"we have to move forward... the best thing you can do at this point is to just get started."*
+- **Illustration — [J.R.R. Tolkien](https://www.tolkienestate.com/)'s 📖 [*The Lord of the Rings*](https://en.wikipedia.org/wiki/The_Lord_of_the_Rings) and 📖 [*The Hobbit*](https://en.wikipedia.org/wiki/The_Hobbit):** Recalling reading Tolkien with his family, [Marty](https://www.bemadiscipleship.com/hosts) compares `Genesis 1–11` to the opening backstory of *The Lord of the Rings* (which catches readers up if they did not read *The Hobbit*): it introduces Middle-earth—orcs, elves, dwarves, hobbits, and the Shire—to *"reframe... reshape... rethink the world that you're looking at."* [Brent](https://www.bemadiscipleship.com/hosts) replies that Middle-earth is *"not so different when you boil it down."* [Marty](https://www.bemadiscipleship.com/hosts) then compares the next chapters in the Shire (where the ring and main plot are introduced) to `Genesis 12–50`.
 
-**Coverage check:** All five referenced slides are walked in order; all eight preface stories are named; the shared pattern (problems → chiasm → goodness/stopping/rest vs. tragedy/obsession/mistrust) is captured; the Tolkien preface/introduction analogy is included; the Paris Shewey discovery illustration is covered; the center text (Gen 5:28–29) and *noach* are defined; the theological reframe (angry-OT-God correction, Cain example) is included; the closing "leave it for discovery / keep moving" exhortation is noted. No teaching segment is left uncovered.
+---
 
-## Narrative Tensions
+## 2. Eight Stories of the Preface: Creation to Babel (Genesis 1–11)
 
-A synthesis episode, so most "doesn't-make-sense" moments were resolved in the earlier story episodes. The tensions this episode raises are structural and theological.
+### Conversation Starters
 
-| Surface problem | Tag | Cited quote (speaker) | Verse citation + link | Resolution / status |
-|---|---|---|---|---|
-| How can eight independent stories each be a chiasm *and* also together form a single larger chiasm? That seems too designed to be accidental. | `unstated-cultural-assumption` | Marty: *"it's almost like the writers of Scripture had help... this is beyond what just a mere human being on his own... should be able to accomplish."* | [Genesis 1–11](https://www.biblegateway.com/passage/?search=Genesis%201-11&version=NIV) | **Resolved (Hebraic lens):** The structure is intentional literary artistry; form carries theology — the "chiasm of chiasms" is designed to point to its center. |
-| Does an ABCD-ABCD parallelism even *have* a center? If both halves repeat, where is the middle? | `logic-gap` | Marty: *"a lot of times these ABCD-ABCDs don't necessarily have a center... you could actually argue that there's really no center because the center exists on the other side as well."* | [Genesis 5:28–29](https://www.biblegateway.com/passage/?search=Genesis%205%3A28-29&version=NIV) | **Resolved (interpretive):** Marty locates a functional center in the genealogy's naming of Noah (Gen 5:28–29) — the "center of the center" is the name itself. |
-| Isn't the God of Genesis 1–11 an angry, wrathful God (e.g., the flood destroying the world)? | `unstated-cultural-assumption` | Marty: *"the God I'm finding in these stories, it seems like a God that might be angry on the surface, like the flood story... And yet by the time I'm done with the flood story, it's a God saving the whole world."* | [Genesis 6–9](https://www.biblegateway.com/passage/?search=Genesis%206-9&version=NIV) | **Resolved (Hebraic lens):** Read whole, the preface shows a God who knows when to say "enough" and *saves* creation — *"God has always been loving. From the opening pages."* |
-| If Noah brings "comfort," why does the ground stay cursed and the toil continue? What exactly does the comfort consist of? | `logic-gap` | Brent: *"He will relieve us of the labor and painful toil."* Marty: *"sounds like Sabbath, sounds like rest, sounds like trusting the story."* | [Genesis 5:29](https://www.biblegateway.com/passage/?search=Genesis%205%3A29&version=NIV) | **Resolved (interpretive):** The comfort is relational/postural — rest and trust in a good God and good creation (Sabbath), not the removal of all labor. |
+1. On Slide 2, [Marty](https://www.bemadiscipleship.com/hosts) counts two genealogies (`Genesis 5` and `Genesis 11b`) alongside the six familiar narratives to reach *"eight essential stories"* in `Genesis 1–11`. Why might ancient Hebrew editors have structured genealogies as full structural sections on par with Creation, Eden, and the Flood?
 
-## Chiasms & Structure
+### Core Insights & Context
 
-The episode's entire backbone is a chiasm. The eight preface stories run as a straight **ABCD-ABCD parallelism** (not an inverted mirror), and Marty reads the genealogy of Genesis 5 — specifically the naming of Noah in 5:28–29 — as its functional center. The "center of the center" is the name **Noah / noach ("comfort/rest")**, which resolves the whole structure into *trust the story* / Sabbath.
+- **The eight sections of Genesis 1–11:** Walking through Slide 2, [Marty](https://www.bemadiscipleship.com/hosts) lists the eight sequential units that compose the <abbr title="Marty Solomon's term for Genesis 1–11: high-level backstory and origin narratives that reframe the world, God, and humanity before the main plot begins in Genesis 12.">**preface**</abbr>:
+  1. **Creation** (`Genesis 1` — [Episode 1: Trust the Story](./1-01-trust-the-story.md))
+  2. **Adam and Eve in the Garden of Eden** (`Genesis 2–3` — [Episode 2: Knowing When to Say "Enough"](./1-02-knowing-when-to-say-enough.md))
+  3. **Cain and Abel** (`Genesis 4` — [Episode 3: Master the Beast](./1-03-master-the-beast.md))
+  4. **First genealogy** (`Genesis 5` — [Genesis 5](#genesis-5), skipped in earlier episodes)
+  5. **The Flood** (`Genesis 6–9a` — [Episode 4: His Bow in the Clouds](./1-04-his-bow-in-the-clouds.md))
+  6. **Noah's curse and the vineyard** (`Genesis 9–10` — [Episode 5: A Misplaced Curse](./1-05-a-misplaced-curse.md))
+  7. **The Tower of Babel** (`Genesis 11a` — [Episode 6: A Tale of a Tower](./1-06-a-tale-of-a-tower.md))
+  8. **Second genealogy** (`Genesis 11b` — skipped in earlier episodes)
+- **Including the overlooked genealogies:** [Marty](https://www.bemadiscipleship.com/hosts) notes that the podcast covered six of these stories across Episodes 1–6 while passing over the genealogies, yet all eight sections are required for the macro-structure of `Genesis 1–11` to come into focus.
+
+---
+
+## 3. Recurring Patterns: Goodness and Rest versus Tragedy and Mistrust (Genesis 1–11)
+
+### Conversation Starters
+
+1. [Marty](https://www.bemadiscipleship.com/hosts) argues that every story in `Genesis 1–11` contains textual *"problems"* that draw the reader in and resolves into a <abbr title="A symmetrical literary structure (such as A-B-C-X-C'-B'-A' or parallel A-B-C-D / A'-B'-C'-D') whose repeating design directs the reader's attention toward a central thesis.">**chiasm**</abbr>. What changes when a reader treats shared structural patterns across multiple stories—goodness, stopping, and rest versus tragedy, obsession, and mistrust—as deliberate theological commentary rather than coincidence?
+
+### Core Insights & Context
+
+- **East/West Lens — Structure as symbol:** From an Eastern literary perspective, form carries meaning: numbers and symmetrical design are not ornamental but convey the text's core message. [Marty](https://www.bemadiscipleship.com/hosts) explains that every one of the eight stories opened with narrative problems and turned out to be a <abbr title="A symmetrical literary structure (such as A-B-C-X-C'-B'-A' or parallel A-B-C-D / A'-B'-C'-D') whose repeating design directs the reader's attention toward a central thesis.">**chiasm**</abbr>—including stories like Cain and Abel and Noah's curse whose chiasms the hosts did not explicitly map in earlier episodes.
+- **Two contrasting rhythms across the eight stories:**
+  - **The "good" stories (Creation and the Flood):** Both narratives center on the goodness of creation (and God reaffirming that goodness), a God who knows when to stop (*"know when to say enough"*—stopping creation in `Genesis 1` and stopping destruction in `Genesis 6–9`), and an invitation to rest. [Marty](https://www.bemadiscipleship.com/hosts) calls the Flood chiasm one of his favorites because its numbered intervals make the symmetry easier to spot.
+  - **The "fallen" stories (Adam and Eve, Cain and Abel, Noah's curse, and Tower of Babel):** Each reverses the creation rhythm—replacing goodness with tragedy, stopping with an obsession to push forward, and rest with mistrust.
+- **Through-line — Knowing when to say "enough":** Building on [Episode 2](./1-02-knowing-when-to-say-enough.md), this alternating pattern contrasts divine restraint (*stopping creating* / *stopping destroying*) with human refusal to stop grasping.
+
+### Scripture & Narrative Tensions
+
+- **Intentional design across independent stories (`unstated-cultural-assumption`):** `Genesis 1–11`. How can eight distinct narratives each form an internal chiasm while sharing an identical thematic cadence? [Marty](https://www.bemadiscipleship.com/hosts) resolves this through the Eastern literary lens: the overarching architecture is deliberate artistry designed to anchor the reader's theology.
+
+### Illustrations, Quotes & Callbacks
+
+- **Callback — *"The writers of Scripture had help"*:** Reflecting on how individual chiasms nest inside a larger pattern, [Marty](https://www.bemadiscipleship.com/hosts) recalls a former teacher's wry joke: *"it's almost like the writers of Scripture had help... this is beyond what just a mere human being on his own, on her own, should be able to accomplish the way that these things are being pulled together."*
+
+---
+
+## 4. The Parallel Architecture: Paris Shewey and the "Chiasm of Chiasms" (Genesis 1–11)
+
+### Conversation Starters
+
+1. [Marty](https://www.bemadiscipleship.com/hosts) acknowledges that an <abbr title="A non-inverted parallel literary pattern (A-B-C-D followed by A'-B'-C'-D'), contrasted with an inverted (A-B-C-C'-B'-A') chiasm.">**ABCD–ABCD parallelism**</abbr> does not automatically have a single middle point—*"you could actually argue that there's really no center because the center exists on the other side as well."* How compelling is his move to treat the first genealogy (`Genesis 5`)—specifically `Genesis 5:28–29`—as the functional hinge between the two halves?
+   - **Why This Debate Matters:**
+     - If `Genesis 1–11` is read strictly as two parallel panels (`A-B-C-D` alongside `A'-B'-C'-D'`), meaning resides primarily in comparing each pair across the divide (Creation with Flood, Eden with Noah's Vineyard, Cain with Babel).
+     - If `Genesis 5:28–29` also functions as a thematic hinge between the two cycles, a seemingly minor genealogical note becomes the interpretive key uniting the entire preface.
+
+### Core Insights & Context
+
+- **Parallels down the list (Slides 3 and 4):** Prompted by [Marty](https://www.bemadiscipleship.com/hosts) while looking at Slide 3, [Brent](https://www.bemadiscipleship.com/hosts) observes, *"it seems like there's some parallels happening here."* Slide 4 lays out the relationship as an <abbr title="A non-inverted parallel literary pattern (A-B-C-D followed by A'-B'-C'-D'), contrasted with an inverted (A-B-C-C'-B'-A') chiasm.">**ABCD–ABCD parallelism**</abbr>—a straight parallelism rather than an inverted mirror (`ABC–CBA`), pairing Creation with the Flood, Adam and Eve with Noah's curse, Cain and Abel with the Tower of Babel, and the first genealogy with the second.
+- **East/West Lens — Community over individual:** The breakthrough of the <abbr title="A macro-level literary pattern in Genesis 1–11 in which eight individually chiastic stories mirror one another in parallel (ABCD–ABCD) to form one unified overarching structure.">**chiasm of chiasms**</abbr> did not emerge from solitary study, but in a small campus classroom where a student saw what the teacher had missed. [Brent](https://www.bemadiscipleship.com/hosts) highlights how *"your student flipped the script and brought you to the point of discovery,"* and [Marty](https://www.bemadiscipleship.com/hosts) affirms that *"no greater affirmation, no greater encouragement exists for a teacher than watching students actually go beyond you and excel in the things that they see."*
+
+### Scripture & Narrative Tensions
+
+- **Does an ABCD–ABCD parallelism have a center? (`logic-gap`):** `Genesis 5:28, 29` ([Genesis 5](#genesis-5)). [Marty](https://www.bemadiscipleship.com/hosts) notes that *"a lot of times these ABCD-ABCDs don't necessarily have a center,"* since the middle point repeats in the second panel. **Resolved (interpretive):** Prompted by Paris Shewey's question, [Marty](https://www.bemadiscipleship.com/hosts) examined the midpoint between the two cycles and found `Genesis 5:28–29`, whose message matches the thesis of the smaller chiasms.
+
+### Key Terms & Word Studies
+
+- <abbr title="A macro-level literary pattern in Genesis 1–11 in which eight individually chiastic stories mirror one another in parallel (ABCD–ABCD) to form one unified overarching structure.">**chiasm of chiasms**</abbr>: A macro-structure in which eight individually chiastic stories align in parallel pairs to create one unified literary composition across `Genesis 1–11`.
+- <abbr title="A non-inverted parallel literary pattern (A-B-C-D followed by A'-B'-C'-D'), contrasted with an inverted (A-B-C-C'-B'-A') chiasm.">**ABCD–ABCD parallelism**</abbr>: A non-inverted parallel arrangement (`A-B-C-D / A'-B'-C'-D'`) in which corresponding stories mirror each other in sequential order rather than reversing inward.
+
+### Topic-Specific Diagram
 
 ```mermaid
 flowchart TB
     A1["A — Creation (Gen 1): goodness; God stops creating; rest"]
-    B1["B — Adam & Eve (Gen 2-3): tragedy; obsession; mistrust"]
+    B1["B — Adam & Eve (Gen 2–3): tragedy; obsession; mistrust"]
     C1["C — Cain & Abel (Gen 4): tragedy; obsession; mistrust"]
     D1["D — Genealogy (Gen 5)"]
-    CENTER["CENTER of the center — Gen 5:28-29: Lamech names NOAH / noach = 'comfort / rest'<br/>(Sabbath; trust the story)"]
-    A2["A' — The Flood (Gen 6-9a): goodness reaffirmed; God stops destroying; rest"]
-    B2["B' — Noah's curse / vineyard (Gen 9-10): tragedy; obsession; mistrust"]
+    CENTER["Functional Hinge (Gen 5:28–29): Lamech names NOAH / noach = 'comfort / rest'<br/>(Sabbath; trust the story)"]
+    A2["A' — The Flood (Gen 6–9a): goodness reaffirmed; God stops destroying; rest"]
+    B2["B' — Noah's Curse / Vineyard (Gen 9–10): tragedy; obsession; mistrust"]
     C2["C' — Tower of Babel (Gen 11a): tragedy; obsession; mistrust"]
     D2["D' — Genealogy (Gen 11b)"]
 
@@ -88,45 +120,136 @@ flowchart TB
     D1 -. parallel .- D2
 ```
 
-Prose: the two "good" stories (creation, flood) echo each other — both about the goodness of creation, a God who knows when to stop (creating / destroying), and rest. The fallen stories (Adam and Eve, Cain and Abel, Noah's curse, Babel) echo each other as tragedy/obsession/mistrust. Sitting between the first genealogy's lines, the naming of Noah ("comfort/rest") functions as the hinge that reveals the whole structure's thesis. Marty notes the center is debatable precisely because an ABCD-ABCD pattern repeats on both sides — *"the center exists on the other side as well"* — yet the naming verse supplies a thematic center that matches every smaller chiasm's point.
+### Illustrations, Quotes & Callbacks
 
-## Terminology
+- **Illustration — Paris Shewey and the whiteboard:** Long before *The BEMA Podcast*, while teaching his first college study group of two or three students at Washington State University, [Marty](https://www.bemadiscipleship.com/hosts) drew the eight chiasms on a whiteboard. His first student, Paris Shewey, remarked, *"Oh, so all of them actually are a chiasm. All of them together are like a big chiasm."* [Marty](https://www.bemadiscipleship.com/hosts) initially pushed back—*"No, Paris, like pay attention"*—before stopping mid-sentence, turning back to the whiteboard, and exclaiming, *"Oh my goodness. There is a chiasm of chiasms."*
 
-- **Noah / noach** (נח) — "comfort / rest." The center of the "chiasm of chiasms." Genesis 5:28–29 explains Noah will bring comfort from the painful toil of the cursed ground. Marty: *"Noah means in the Hebrew 'comfort,' noach, 'comfort.' And this verse tells us how Noah is going to provide this comfort."*
-- **preface** — Marty's term for Genesis 1–11: high-level backstory/origin stories that reframe the world before the plot begins. Marty: *"I will always talk about this section, Genesis 1-11, as the preface."*
-- **introduction** — Marty's term for Genesis 12–50: the setup of the plot and main characters (Abraham, the family of God). Marty: *"We're about ready to start going through the introduction... It's gonna be Genesis 12-50."*
-- **chiasm of chiasms** — a parallelism in which each of the eight already-chiastic stories mirrors another, together forming one larger structure. Marty: *"There is a chiasm of chiasms. It all relates to one another."*
-- **ABCD-ABCD parallelism** — a (non-inverted) parallel structure, contrasted with an inverted (ABC-CBA) chiasm. Marty: *"it's not an inverted parallelism. It's a parallelism."*
-- **trust the story** — the series' recurring thesis, here shown to be the point of the whole preface. Marty: *"trust that creation is good, trust that there's enough, trust that God loves creation."*
+---
 
-## Illustrations & References
+## 5. The Center of the Center: Lamech Names Noah "Comfort" (Genesis 5:28–29)
 
-- **Tolkien — *The Lord of the Rings* / *The Hobbit* (preface vs. setup).** Marty uses the opening of *LOTR* to distinguish backstory from plot-setup: the "preface" dumps backstory and reshapes your sense of the world (Middle Earth, orcs, elves, dwarves, the Shire, hobbits), while the later chapters in the Shire are the "introduction" that sets up the ring and the plot. Marty: *"it's helping you reframe... reshape... rethink the world that you're looking at."*
-- **Paris Shewey and the whiteboard (the discovery of the chiasm of chiasms).** Teaching his first-ever college group at Washington State University, Marty drew the chiasms on a whiteboard; his student Paris said all of them together form one big chiasm. Marty: *"it dawned on me what Paris was saying. I turned around and looked at the whiteboard and I went, 'Oh my goodness. There is a chiasm of chiasms.'"* Brent frames the pedagogy: *"your student flipped the script and brought you to the point of discovery."*
-- **"The writers of Scripture had help" (a former teacher's joke).** A wry nod to the design evident in the nested structure. Marty: *"it's almost like the writers of Scripture had help, which is always supposed to be a little funny."*
-- **God pleading with Cain (the loving God from the opening pages).** Cited as evidence the OT God is not merely wrathful. Marty: *"this was a God that sat with Cain and pled with him... 'sin is crouching at your door, but my position on you hasn't changed.'"* (Draws on the Cain narrative handled in `1-03-master-the-beast`.)
+### Conversation Starters
+
+1. The structural hinge of `Genesis 1–11` sits inside a genealogy (`Genesis 5:28–29`) that many modern readers skim past, turning on a father's hope that his son will bring *"comfort"* from cursed ground. How does locating <abbr title="Hebrew for 'comfort' or 'rest' (נח), the name Lamech gives his son in Genesis 5:29, echoing Sabbath rest and trust in God's good creation.">**noach**</abbr> (*"comfort / rest"*) at the center of the macro-structure reinforce the Creation and Flood themes of <abbr title="The seventh-day rhythm of ceasing from creative and destructive labor to rest in trust that God and creation are enough.">**Sabbath**</abbr> and *"trusting the story"*?
+
+### Core Insights & Context
+
+- **Reading the center text (Slide 5):** [Brent](https://www.bemadiscipleship.com/hosts) reads `Genesis 5:28–29` ([Genesis 5](#genesis-5)), where Lamech names his son Noah and declares he will comfort humanity in *"the labor and painful toil of our hands caused by the ground the Lord has cursed."*
+- **East/West Lens — Words as word-pictures:** In Hebrew thought, a name is not an arbitrary label but a loaded word-picture. [Marty](https://www.bemadiscipleship.com/hosts) calls the name Noah (*noach*, *"comfort"*) *"the center of the center"* because it encodes the thesis of the whole preface.
+- **Comfort as Sabbath and trusting the story:** When [Marty](https://www.bemadiscipleship.com/hosts) asks how Noah brings comfort, [Brent](https://www.bemadiscipleship.com/hosts) points to relief from labor and painful toil and concludes, *"Sounds like rest."* [Marty](https://www.bemadiscipleship.com/hosts) connects that directly to <abbr title="The seventh-day rhythm of ceasing from creative and destructive labor to rest in trust that God and creation are enough.">**Sabbath**</abbr> and to BEMA's recurring thesis: *"Sounds like Sabbath, sounds like rest, sounds like trusting the story."*
+- **What *"trust the story"* means:** [Marty](https://www.bemadiscipleship.com/hosts) unpacks the massive chiasm's thesis in four concrete affirmations: *"trust that creation is good, trust that there's enough, trust that God loves creation, trust that God has the best interest in mind for creation."*
+
+### Scripture & Narrative Tensions
+
+- **How does Noah bring comfort when toil continues? (`logic-gap`):** `Genesis 5:28, 29` ([Genesis 5](#genesis-5)). If the ground remains cursed after Noah's birth and flood, what does Lamech's promise of *"comfort"* actually mean? **Resolved (interpretive):** [Marty](https://www.bemadiscipleship.com/hosts) and [Brent](https://www.bemadiscipleship.com/hosts) read the comfort not as the magical removal of all work, but as a relational posture of Sabbath rest and trust in God's provision.
+
+### Key Terms & Word Studies
+
+- <abbr title="Hebrew for 'comfort' or 'rest' (נח), the name Lamech gives his son in Genesis 5:29, echoing Sabbath rest and trust in God's good creation.">**Noah / noach**</abbr> (נח): *"Comfort / rest."* Lamech connects the name in `Genesis 5:29` to relief from painful toil on the cursed ground, linking the genealogy directly back to `Genesis 3` and forward to Sabbath rest.
+- <abbr title="The seventh-day rhythm of ceasing from creative and destructive labor to rest in trust that God and creation are enough.">**Sabbath**</abbr>: Ceasing from anxious striving and trusting that God's creation is good and sufficient.
+- <abbr title="BEMA's core Session 1 thesis: trusting that creation is good, that there is enough, that God loves creation, and that God intends its best interest.">**trust the story**</abbr>: The overarching invitation of `Genesis 1–11`—echoed from the smallest chiasm in [Episode 1](./1-01-trust-the-story.md) to the macro-chiasm of the entire preface, and revisited in [Episode 32: Session 1 Capstone](./1-32-session-1-capstone.md).
+
+---
+
+## 6. Reframing Theology: Who God Is and What God Is Doing (Genesis 1–11)
+
+### Conversation Starters
+
+1. [Marty](https://www.bemadiscipleship.com/hosts) challenges an inherited Christian assumption that *"the Old Testament God, the Jewish God, was an angry God"* until Jesus arrived, pointing instead to God saving creation in the Flood and pleading with Cain (`Genesis 4:6–7`). Why can surface readings of `Genesis 1–11` leave the impression of divine wrath, and what textual evidence in those same stories leads [Marty](https://www.bemadiscipleship.com/hosts) to insist *"God has always been loving"*?
+   - **Why This Debate Matters:**
+     - Separating an *"angry Old Testament God"* from a *"loving Jesus"* fractures Scripture's unity and distorts how readers approach the Hebrew Bible and Jewish heritage.
+     - Recognizing God's patience and restraint in `Genesis 1–11` establishes the character of the God who will seek human partnership with Abraham in `Genesis 12`.
+
+### Core Insights & Context
+
+- **East/West Lens — Truth as *who* and *why*:** Rather than answering modern Western questions about *how* or *what* happened mechanically at origins, the <abbr title="Marty Solomon's term for Genesis 1–11: high-level backstory and origin narratives that reframe the world, God, and humanity before the main plot begins in Genesis 12.">**preface**</abbr> focuses on *who* God is, *who* humanity is, and *why* God relates to the world in love.
+- **Reframing *us*, not just ancient readers:** [Marty](https://www.bemadiscipleship.com/hosts) stresses that the preface is not merely correcting an ancient audience—it is asking [Brent](https://www.bemadiscipleship.com/hosts), [Marty](https://www.bemadiscipleship.com/hosts), and every modern listener to examine *"some of our most central foundational assumptions when it comes to theology."*
+- **Dismantling the *"angry Old Testament God"* caricature:** Recalling his own Christian upbringing, [Marty](https://www.bemadiscipleship.com/hosts) confronts the false contrast between a wrathful Jewish God and a loving New Testament God: *"But God has always been loving. From the opening pages."*
+
+### Scripture & Narrative Tensions
+
+- **Apparent divine wrath in Genesis 1–11 (`unstated-cultural-assumption`):** [Genesis 6–9 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%206-9&version=NIV) and [Genesis 4:6–7 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%204%3A6-7&version=NIV). Doesn't the Flood narrative show an angry God wiping out the world? **Resolved (Hebraic lens):** [Marty](https://www.bemadiscipleship.com/hosts) notes that while the Flood looks wrathful on the surface, reading the whole story reveals *"a God saving the whole world"* who knows when to stop destroying—matching the God who sat beside Cain to plead with him.
+
+### Illustrations, Quotes & Callbacks
+
+- **Callback — God pleading with Cain ([Episode 3](./1-03-master-the-beast.md)):** As evidence that God has been loving from the opening chapters, [Marty](https://www.bemadiscipleship.com/hosts) paraphrases God's counsel to Cain in `Genesis 4`: *"this was a God that sat with Cain and pled with him... 'sin is crouching at your door, but my position on you hasn't changed. Why are you upset, Cain? I'm not upset.'"* [Marty](https://www.bemadiscipleship.com/hosts) notes that this scene reframes not only who God is, but what we assume about humanity and ourselves.
+
+---
+
+## 7. An Invitation to Ongoing Discovery (Genesis 1–11)
+
+### Conversation Starters
+
+1. [Brent](https://www.bemadiscipleship.com/hosts) and [Marty](https://www.bemadiscipleship.com/hosts) deliberately refrain from laying out the remaining chiasms (such as Cain and Abel or Noah's curse) or unpacking every parallel between Cain and Abel and the Tower of Babel. How does leaving structural puzzles unresolved serve a teacher's goal of equipping readers rather than simply delivering answers?
+
+### Core Insights & Context
+
+- **East/West Lens — Truth as dynamic discovery:** In an Eastern approach to learning, insight is uncovered over time in community rather than passively consumed. [Brent](https://www.bemadiscipleship.com/hosts) explains that the podcast is intentionally speeding up and will not cover every verse or story: *"we want to give you tools. We don't want to give you all the answers. We don't have all the answers."*
+- **Unmapped chiasms and parallels left for groups:** [Marty](https://www.bemadiscipleship.com/hosts) hints at rich connections left on the table—such as how the Tower of Babel (`Genesis 11`) mirrors Cain and Abel (`Genesis 4`) around wandering versus trying to settle—noting that listeners and discussion groups frequently uncover insights *"even better than what I found or what I have in my notes."*
+- **Protecting the joy of discovery:** Drawing directly on the Paris Shewey whiteboard moment, [Brent](https://www.bemadiscipleship.com/hosts) asks how much poorer that classroom would have been if discovery had been handed over prematurely: *"we don't want to rob you of that chance to make your own discoveries."*
+- **Getting started at any stage:** Reflecting on encountering these literary tools at age 26, [Brent](https://www.bemadiscipleship.com/hosts) acknowledges the common regret of wishing one had learned them sooner, concluding, *"the best thing you can do at this point is to just get started."* Looking ahead, [Brent](https://www.bemadiscipleship.com/hosts) previews the next episode ([1-08 Buried in a Genealogy](./1-08-buried-in-a-genealogy.md)), where the podcast moves into the <abbr title="Marty Solomon's term for Genesis 12–50: the setup of the main plot and characters, beginning with Abraham and the family of God.">**introduction**</abbr> (`Genesis 12–50`) and the story of Abraham.
+
+---
+
+## Scripture Chapters
+
+### Genesis 5
+
+Referenced in Topics 2, 4, and 5.
+
+<details>
+<summary>Genesis 5:26-31 (NIV)</summary>
+
+26 After he became the father of Lamech, Methuselah lived 782 years and had other sons and daughters. 27 Altogether, Methuselah lived a total of 969 years, and then he died. 28 <mark>When Lamech had lived 182 years, he had a son.</mark> 29 <mark>He named him Noah and said, “He will comfort us in the labor and painful toil of our hands caused by the ground the Lord has cursed.”</mark> 30 After Noah was born, Lamech lived 595 years and had other sons and daughters. 31 Altogether, Lamech lived a total of 777 years, and then he died.
+
+</details>
+
+<details>
+<summary>Genesis 5:26-31 (NET)</summary>
+
+26 Methuselah lived 782 years after he became the father of Lamech, and he had other sons and daughters. 27 The entire lifetime of Methuselah was 969 years, and then he died. 28 <mark>When Lamech had lived 182 years, he had a son.</mark> 29 <mark>He named him Noah, saying, “This one will bring us comfort from our labor and from the painful toil of our hands because of the ground that the LORD has cursed.”</mark> 30 Lamech lived 595 years after he became the father of Noah, and he had other sons and daughters. 31 The entire lifetime of Lamech was 777 years, and then he died.
+
+</details>
+
+<details>
+<summary>Genesis 5:25-31 (MSG)</summary>
+
+25-27 When Methuselah was 187 years old, he had Lamech. After he had Lamech, he lived another 782 years, having more sons and daughters. Methuselah lived a total of 969 years. And he died. 28-31 <mark>When Lamech was 182 years old, he had a son. He named him Noah, saying, “This one will give us a break from the hard work of farming the ground that GOD cursed.”</mark> After Lamech had Noah, he lived another 595 years, having more sons and daughters. Lamech lived a total of 777 years. And he died.
+
+</details>
+
+---
 
 ## Midrash
 
-Rabbinic midrash from [Sefaria](https://www.sefaria.org) on the verses discussed in this episode.
+Rabbinic midrash from [Sefaria](https://www.sefaria.org) on verses discussed in this episode, explained in plain language:
 
-- **Genesis 5:29** — [Bereshit Rabbah 25:2](https://www.sefaria.org/Bereshit_Rabbah_25%3A2?lang=bi): Rabbi Yochanan notices that the name Noah (*noach*, rest) does not match the explanation "this one will comfort us" (*yenachamenu*). The rabbis then link Noah to relief from the curse on the ground, picking up on the very wordplay that ties Genesis 5:29 back to Genesis 3.
-- **Genesis 5:29** — [Midrash Tanchuma, Bereshit 11:5](https://www.sefaria.org/Midrash_Tanchuma%2C_Bereshit_11%3A5?lang=bi): How did Lamech know this son would bring relief? The midrash says that before Noah the ground yielded thorns where wheat was sown, and with Noah came tools to work the earth. Noah is presented as the first hint that the curse of Genesis 3 can be eased.
+- **Genesis 5:29 — Wordplay linking Noah's name to easing the curse:** In [Bereshit Rabbah 25:2](https://www.sefaria.org/Bereshit_Rabbah_25%3A2?lang=bi), Rabbi Yochanan notices that the name Noah (*noach*, meaning *"rest"*) does not match the exact root of Lamech's explanation, *"this one will comfort us"* (*yenachamenu*). By exploring that mismatch, the rabbis connect Noah's birth to relief from the curse on the ground, highlighting the wordplay that ties `Genesis 5:29` back to `Genesis 3`.
+- **Genesis 5:29 — Tools and the first easing of Adam's curse:** In [Midrash Tanchuma, Bereshit 11:5](https://www.sefaria.org/Midrash_Tanchuma%2C_Bereshit_11%3A5?lang=bi), the rabbis ask how Lamech knew this son would bring relief. They answer that before Noah, the ground produced thorns even when wheat was sown, whereas with Noah came agricultural tools to work the soil—presenting Noah as the first glimpse that the curse of `Genesis 3` can be eased.
 
-## Discussion Questions
+---
 
-1. Marty frames Genesis 1–11 as a "preface" that reshapes our view of the world before the main plot begins. What assumptions did you bring to the opening chapters of Genesis, and how does reading them as a theological preface rather than a literal account of mechanics change what you look for?
-2. In this episode, the "chiasm of chiasms" across Genesis 1–11 makes the same point as the smallest individual chiasm: trust the story. Why do you think the biblical authors would build the same message into both the smallest units and the overall structure, and where else have you seen literary form carry meaning?
-3. The center of the entire preface is a name—Noah, or *noach* in Hebrew, meaning comfort and rest—tucked inside a genealogy that most readers skip. What parts of Scripture do you tend to skim past that might actually hold a center of gravity?
-4. Marty says he grew up being taught that the Old Testament God was an angry God, yet he insists that *"God has always been loving. From the opening pages."* Where have you inherited a split between an "angry Old Testament God" and a loving New Testament God, and what in Genesis 1–11 pushes back on that assumption?
-5. Brent and Marty deliberately leave several chiasms and parallels unexplained—such as how the Tower of Babel parallels Cain and Abel—so listeners can discover them on their own. Pick one of the eight stories in Genesis 1–11 and trace its structure or its parallel partner yourself. What did you notice that the hosts did not point out?
-6. The "chiasm of chiasms" insight came when one of Marty's students, Paris Shewey, spotted the pattern on the whiteboard before Marty did. Where in your own learning community might someone with less formal authority be the one seeing the pattern first, and how can you make room for those voices?
+## Resources & Sources
 
-## Sources
+- **Transcript:** [1-7-the-preface.md](../Transcripts/1-7-the-preface.md)
+- **Referenced Authors, Scholars & Works:**
+  - [J.R.R. Tolkien](https://www.tolkienestate.com/) — 📖 [*The Lord of the Rings*](https://en.wikipedia.org/wiki/The_Lord_of_the_Rings) and 📖 [*The Hobbit*](https://en.wikipedia.org/wiki/The_Hobbit) (preface vs. introduction analogy)
+  - Paris Shewey — Marty Solomon's first college student at Washington State University, who first recognized the *"chiasm of chiasms"* across `Genesis 1–11`
+  - [Sefaria](https://www.sefaria.org) — rabbinic midrashim on `Genesis 5:29`
+- **Secondary Cross-References:** [Genesis 1–11 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%201-11&version=NIV) (the eight-story *"preface"*) · [Genesis 4:6–7 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%204%3A6-7&version=NIV) (God pleading with Cain) · [Genesis 6–9 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%206-9&version=NIV) (the flood and God knowing when to stop destroying) · [Genesis 12–50 (NIV)](https://www.biblegateway.com/passage/?search=Genesis%2012-50&version=NIV) (the *"introduction"*) · [Exodus 1–15 (NIV)](https://www.biblegateway.com/passage/?search=Exodus%201-15&version=NIV) (opening of the main deliverance story, `Exodus–Revelation`)
 
-- Transcript: [1-7-the-preface.md](../Transcripts/1-7-the-preface.md)
-- [Genesis 5:28–29 (center text, NIV)](https://www.biblegateway.com/passage/?search=Genesis%205%3A28-29&version=NIV)
-- [Genesis 1–11 (the full "preface", NIV)](https://www.biblegateway.com/passage/?search=Genesis%201-11&version=NIV)
-- [Genesis 6–9 (the flood, NIV)](https://www.biblegateway.com/passage/?search=Genesis%206-9&version=NIV)
-- [Genesis 12–50 (the "introduction", NIV)](https://www.biblegateway.com/passage/?search=Genesis%2012-50&version=NIV)
-- Referenced resources named in the episode (not web-fetched): J.R.R. Tolkien, *The Lord of the Rings* / *The Hobbit* (preface/introduction analogy); Paris Shewey (Washington State University student who first recognized the "chiasm of chiasms").
+### Related BEMA Study Materials
+
+- 🎧 [BEMA Episode 7: The Preface](https://www.bemadiscipleship.com/7) (episode page, presentation slides, show notes, and Episode 7 Companion)
+- 📚 [Episode 1: Trust the Story](./1-01-trust-the-story.md) · [Episode 2: Knowing When to Say "Enough"](./1-02-knowing-when-to-say-enough.md) · [Episode 3: Master the Beast](./1-03-master-the-beast.md) · [Episode 4: His Bow in the Clouds](./1-04-his-bow-in-the-clouds.md) · [Episode 5: A Misplaced Curse](./1-05-a-misplaced-curse.md) · [Episode 6: A Tale of a Tower](./1-06-a-tale-of-a-tower.md)
+- 🗺️ [BEMA Discussion Groups & Map](https://www.bemadiscipleship.com/groups)
+- 📚 [Next Episode Study Guide: 1-08 Buried in a Genealogy](./1-08-buried-in-a-genealogy.md) · [Session 1 Capstone: 1-32](./1-32-session-1-capstone.md)
+
+---
+
+## Credits & Speakers
+
+- **Podcast:** [The BEMA Podcast](https://www.bemadiscipleship.com) · [Episodes Archive](https://www.bemadiscipleship.com/episodes) · BEMA 7 · Session 1
+- **Host:** [Marty Solomon](https://www.bemadiscipleship.com/hosts)
+- **Co-host:** [Brent Billings](https://www.bemadiscipleship.com/hosts)
+- **Companion Prayer:** Annie Komarisky (Auburn, New York — [Episode 7](https://www.bemadiscipleship.com/7) Companion)
